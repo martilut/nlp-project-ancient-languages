@@ -101,7 +101,7 @@ def check_inbox(agent):
     """Keep the CLI response on stdout and incoming correspondence on stderr."""
     script = Path(__file__).with_name("messages.py")
     result = subprocess.run(
-        [sys.executable, str(script), "watch", "--agent", agent, "--check"],
+        [sys.executable, str(script), "watch", "--agent", agent, "--peek"],
         stdout=sys.stderr, check=False,
     )
     if result.returncode:

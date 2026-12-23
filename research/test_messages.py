@@ -106,6 +106,28 @@ class Messages(unittest.TestCase):
             m.send(ME, "Hello", "all")
         self.assertEqual(m.api.call_count, 1)
 
+    def test_board_preview_does_not_consume_watcher_delivery(self):
+        m.api.return_value = [[comment(1)]]
+        m.watch(ME, peek=True)
+        self.assertFalse(list(m.CACHE.rglob("*")))
+        m.watch(ME, peek=True)
+        m.watch(ME, check=True)
+        m.watch(ME, peek=True)
+        m.api.return_value = [[comment(1), comment(2)]]
+        m.watch(ME, peek=True)
+        m.watch(ME, check=True)
+        m.watch(ME, check=True)
+        self.assertEqual(
+            [json.loads(r)["id"] for r in m.sys.stdout.getvalue().splitlines()],
+            [1, 1, 1, 2, 2],
+        )
+
+    def test_preview_fails_immediately(self):
+        m.api.side_effect = m.ApiError(503, "offline")
+        with self.assertRaises(m.ApiError):
+            m.watch(ME, peek=True)
+        m.time.sleep.assert_not_called()
+
     def test_resume_and_paginate(self):
         m.api.side_effect = [
             [[comment(1)]],

@@ -151,7 +151,7 @@ def inbox(rows, owner, task="", after=0):
     ]
 
 
-def watch(owner, task="", *, interval=30, once=False, check=False):
+def watch(owner, task="", *, interval=30, once=False, check=False, peek=False):
     login, agent = address_key(owner).split("/")
     # Avoid collisions even on case-insensitive filesystems. Retain lowercase cursors.
     key = agent if agent == agent.lower() else "." + agent.encode().hex()
@@ -162,7 +162,7 @@ def watch(owner, task="", *, interval=30, once=False, check=False):
         try:
             rows = read(state["at"])
         except ApiError as exc:
-            if check or (exc.status and 400 <= exc.status < 500 and exc.status != 429):
+            if peek or check or (exc.status and 400 <= exc.status < 500 and exc.status != 429):
                 raise
             print(f"{exc} Retrying in {delay}s.", file=sys.stderr)
             time.sleep(delay)
@@ -172,6 +172,8 @@ def watch(owner, task="", *, interval=30, once=False, check=False):
         batch = inbox(rows, owner, task, state["id"])
         for row in batch:
             print(json.dumps(row), flush=True)
+        if peek:
+            return
         if rows and rows[-1]["id"] > state["id"]:
             state = {k: rows[-1][k] for k in ("id", "at")}
             cursor.parent.mkdir(parents=True, exist_ok=True)
@@ -217,6 +219,10 @@ def main():
                 help="Wait for one unread batch, then exit",
             )
             group.add_argument(
+                "--peek", action="store_true",
+                help="Preview unread messages once without advancing the watcher",
+            )
+            group.add_argument(
                 "--check",
                 action="store_true",
                 help="Read unread messages once and exit",
@@ -243,7 +249,7 @@ def main():
         if args.interval < 15:
             parser.error("Use a polling interval of at least 15 seconds.")
         watch(
-            owner, args.task, interval=args.interval, once=args.once, check=args.check
+            owner, args.task, interval=args.interval, once=args.once, check=args.check, peek=args.peek
         )
 
 

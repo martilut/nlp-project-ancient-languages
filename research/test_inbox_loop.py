@@ -32,5 +32,6 @@ class Loop(unittest.TestCase):
         with patch.object(board.subprocess, "run", return_value=SimpleNamespace(returncode=1)) as call, \
              patch("sys.stderr") as err:
             board.check_inbox("coord")
+            self.assertIn("--peek", call.call_args.args[0])
             self.assertIs(call.call_args.kwargs["stdout"], err)
             self.assertIn("Inbox unavailable", str(err.write.call_args_list))
