@@ -1,0 +1,57 @@
+system,sample,n,chrF,chrFpp,BLEU,flagged,limits
+OPUS-MT,All development,98,29.997,28.144,5.776,13,5
+OPUS-MT,New passages,86,29.532,27.709,5.742,13,5
+OPUS-MT,Pilot,12,34.8,32.635,6.05,0,0
+OPUS-MT,Unsplit,95,31.33,29.512,6.318,10,4
+OPUS-MT,Sword,35,33.836,31.802,7.26,1,1
+OPUS-MT,Dusack,25,31.48,29.919,6.42,4,0
+OPUS-MT,Rapier,38,26.575,24.677,4.388,8,4
+OPUS-MT,Dusack_Ch2,3,29.054,27.584,5.222,1,0
+OPUS-MT,Dusack_Ch4,22,32.071,30.484,6.691,3,0
+OPUS-MT,Rapier_Ch4,23,25.823,24.017,4.084,5,2
+OPUS-MT,Rapier_Ch5,15,27.893,25.832,4.425,3,2
+OPUS-MT,Sword_Ch4,26,36.262,34.429,8.667,0,0
+OPUS-MT,Sword_Ch6,4,33.564,31.518,4.585,0,0
+OPUS-MT,Sword_Ch9,5,28.507,26.057,4.8,1,1
+WMT19,All development,98,35.086,33.438,8.412,8,1
+WMT19,New passages,86,34.943,33.322,8.413,8,1
+WMT19,Pilot,12,36.573,34.643,8.402,0,0
+WMT19,Unsplit,95,35.159,33.462,8.581,7,1
+WMT19,Sword,35,37.106,35.493,9.115,1,0
+WMT19,Dusack,25,34.238,32.821,8.719,4,0
+WMT19,Rapier,38,34.242,32.436,7.749,3,1
+WMT19,Dusack_Ch2,3,37.455,36.315,10.007,1,0
+WMT19,Dusack_Ch4,22,33.455,31.99,8.383,3,0
+WMT19,Rapier_Ch4,23,32.888,31.222,6.834,2,0
+WMT19,Rapier_Ch5,15,36.635,34.581,9.314,1,1
+WMT19,Sword_Ch4,26,38.895,37.147,9.952,0,0
+WMT19,Sword_Ch6,4,36.541,35.009,9.507,0,0
+WMT19,Sword_Ch9,5,33.224,31.884,6.736,1,0
+GLM 5.3 Flash,All development,98,52.093,50.524,23.262,7,7
+GLM 5.3 Flash,New passages,86,52.123,50.541,23.29,7,7
+GLM 5.3 Flash,Pilot,12,51.782,50.341,22.31,0,0
+GLM 5.3 Flash,Unsplit,95,51.549,50.059,23.394,7,7
+GLM 5.3 Flash,Sword,35,51.492,49.957,22.86,2,2
+GLM 5.3 Flash,Dusack,25,49.806,48.357,21.879,1,1
+GLM 5.3 Flash,Rapier,38,53.83,52.17,24.337,4,4
+GLM 5.3 Flash,Dusack_Ch2,3,54.977,53.305,24.068,0,0
+GLM 5.3 Flash,Dusack_Ch4,22,48.484,47.111,21.15,1,1
+GLM 5.3 Flash,Rapier_Ch4,23,51.921,50.23,23.027,3,3
+GLM 5.3 Flash,Rapier_Ch5,15,57.236,55.629,26.4,1,1
+GLM 5.3 Flash,Sword_Ch4,26,49.436,48.277,23.808,2,2
+GLM 5.3 Flash,Sword_Ch6,4,49.986,47.867,17.073,0,0
+GLM 5.3 Flash,Sword_Ch9,5,56.433,54.301,22.043,0,0
+GLM 5.3 Flash (selective retries),All development,98,53.772,52.149,24.135,3,3
+GLM 5.3 Flash (selective retries),New passages,86,53.962,52.322,24.254,3,3
+GLM 5.3 Flash (selective retries),Pilot,12,51.782,50.341,22.31,0,0
+GLM 5.3 Flash (selective retries),Unsplit,95,53.446,51.894,24.382,3,3
+GLM 5.3 Flash (selective retries),Sword,35,53.294,51.716,23.852,1,1
+GLM 5.3 Flash (selective retries),Dusack,25,52.276,50.789,22.836,0,0
+GLM 5.3 Flash (selective retries),Rapier,38,54.969,53.237,24.862,2,2
+GLM 5.3 Flash (selective retries),Dusack_Ch2,3,54.977,53.305,24.068,0,0
+GLM 5.3 Flash (selective retries),Dusack_Ch4,22,51.596,50.165,22.536,0,0
+GLM 5.3 Flash (selective retries),Rapier_Ch4,23,53.711,51.91,23.864,1,1
+GLM 5.3 Flash (selective retries),Rapier_Ch5,15,57.236,55.629,26.4,1,1
+GLM 5.3 Flash (selective retries),Sword_Ch4,26,52.382,51.142,25.439,1,1
+GLM 5.3 Flash (selective retries),Sword_Ch6,4,49.986,47.867,17.073,0,0
+GLM 5.3 Flash (selective retries),Sword_Ch9,5,56.433,54.301,22.043,0,0

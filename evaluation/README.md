@@ -29,3 +29,7 @@ Use the unchanged local training and development pairs described in the data car
 Use research/RUN.md and one new entry in docs/experiments.json per condition. Include the run ID, model and revision in the report, training data, configuration, hardware actually used, resource use when known, sample count, split, aggregate metrics and repo-relative evidence path. Include failure or partial status when appropriate. The leaderboard ranks only full, comparable development runs within one corpus. A reported score is provisional. Independent reviewers verify metrics and update status. Published results on a different protocol require a separate table. Use docs/findings.json for reviewed conclusions, decisions and open questions.
 
 No external service, particular GPU, cloud environment or notebook is required. Never publish per-example outputs, raw data or checkpoint files. The held-out test is reserved for C5.
+
+## Primary rankings
+
+Use `"analysis": "secondary"` in the registry for sensitivity analyses such as selective retries. Omitted values default to primary. The CLI and Pages rankings exclude secondary runs. The full registry retains them and their evidence links. Run `python -m unittest evaluation.test_rankings` with Playwright and Chromium available for the browser check.
