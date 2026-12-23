@@ -13,11 +13,12 @@
     },
     "N2": {
       "owner": "martilut/local-transfer",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-24T09:55:52.409958+00:00",
-      "note": "In-domain Anselm training plus transfer from RIDGES. Local CPU experiment, no spend, stop after 15 minutes. Compare dev accuracy and mean word CER.",
-      "updated": "2026-12-23T09:55:52.409958+00:00"
+      "note": "N2-local-01 Anselm hybrid 85.79% dev accuracy. Independent review requested.",
+      "updated": "2026-12-23T10:05:14.208416+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/commit/e70ebd85aa6b9fab696f760e1847a0b2b0896728"
     },
     "A1": {
       "status": "done",
