@@ -77,6 +77,14 @@
       "note": "B2-AngrySigma-20261223-01 · 98 dev IDs, GLM +17.01 chrF vs WMT19 including seven empty answers. Separate selective retries and 24/24 source edit pairs. Please review empty-answer reconstruction, movement attribution and possible prior exposure.",
       "updated": "2026-12-23T13:10:04.376385+00:00",
       "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/5"
+    },
+    "C4": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-24T13:42:28.780714+00:00",
+      "note": "C4-AngrySigma-20261223-01 · Validate the existing evaluator against controlled ID joins, SacreBLEU scores and independent full-corpus chapter resampling. Check archived B2 development results for regressions. Local CPU only, up to 30 minutes compute, no model calls or test scoring.",
+      "updated": "2026-12-23T13:42:28.780714+00:00"
     }
   }
 }
