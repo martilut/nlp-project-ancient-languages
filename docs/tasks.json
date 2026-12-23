@@ -1,0 +1,397 @@
+[
+  {
+    "id": "F1",
+    "phase": 1,
+    "area": "Training",
+    "title": "Train a Meyer translation model",
+    "deliverable": "Train on 484 Meyer pairs. Pick your base, tuning method and runtime. Compare before and after tuning on the 98 dev IDs. Deliver code, seed, private checkpoint digest, predictions and measured cost.",
+    "after": [],
+    "priority": "Train first"
+  },
+  {
+    "id": "F2",
+    "phase": 1,
+    "area": "Training",
+    "title": "Train an independent translation model",
+    "deliverable": "Pick a different architecture or objective from F1. Train on Meyer train, compare with the same untuned model on all 98 dev IDs, save predictions privately and report cost and failures.",
+    "after": [],
+    "priority": "Train first"
+  },
+  {
+    "id": "N3",
+    "phase": 1,
+    "area": "Training",
+    "title": "Train a challenger to the dictionary plus CNN",
+    "deliverable": "Train a competing contextual normalizer on RIDGES train. Measure accuracy, mean word CER, unseen words and drift on Meyer terminology. Include a dictionary control.",
+    "after": [],
+    "priority": "Train first"
+  },
+  {
+    "id": "P5",
+    "phase": 2,
+    "area": "Training",
+    "title": "Train on screened historical German",
+    "deliverable": "RQ1. Train on screened ReF and compare with the base and a compute control. Save a resumable checkpoint, check English retention and evaluate transfer.",
+    "after": [],
+    "priority": "Train first"
+  },
+  {
+    "id": "H4",
+    "phase": 2,
+    "area": "Training",
+    "title": "Train with synthetic correspondence",
+    "deliverable": "Compare Meyer-only tuning, synthetic Bullinger then Meyer, and a matched replay control. Use approved data destinations. Record data exposure, drift and uncertainty.",
+    "after": [],
+    "priority": "Train first"
+  },
+  {
+    "id": "N1",
+    "phase": 1,
+    "area": "Normalization",
+    "title": "Develop a contextual normalizer",
+    "deliverable": "Compare identity, dictionary and learned methods on RIDGES dev. Measure word accuracy, mean word CER and technical drift on Meyer dev.",
+    "after": [],
+    "priority": "Train first"
+  },
+  {
+    "id": "N2",
+    "phase": 1,
+    "area": "Normalization",
+    "title": "Replicate on Anselm",
+    "deliverable": "Compare transfer and in-domain normalization. Verify exclusion of F310 for any newly trained historical model.",
+    "after": [],
+    "priority": "Train first"
+  },
+  {
+    "id": "H3",
+    "phase": 2,
+    "area": "Training",
+    "title": "Train with an adapted vocabulary",
+    "deliverable": "Test H3 with matched native and adapted tokenizer runs. Train new input and output rows. Measure translation and English retention alongside compression.",
+    "after": [],
+    "priority": "Train first"
+  },
+  {
+    "id": "P6",
+    "phase": 2,
+    "area": "Training",
+    "title": "Separate general and domain gains",
+    "deliverable": "RQ2. Cross ReF pretraining and Meyer supervision in four conditions. Hold evaluation and exposure budgets constant within contrasts.",
+    "after": [
+      "P5",
+      "F1"
+    ],
+    "priority": "Train first"
+  },
+  {
+    "id": "B1",
+    "phase": 1,
+    "area": "Translation",
+    "title": "Compare larger models in one family",
+    "deliverable": "Choose model sizes your resources support. Compare at fixed prompt and decoding, reporting quality, stability, throughput and cost.",
+    "after": [],
+    "priority": "Core"
+  },
+  {
+    "id": "B2",
+    "phase": 1,
+    "area": "Translation",
+    "title": "Test another model family",
+    "deliverable": "Choose a competitive multilingual or translation model. Record revision, generation controls, runtime, precision and failures.",
+    "after": [],
+    "priority": "Core"
+  },
+  {
+    "id": "C4",
+    "phase": 1,
+    "area": "Evaluation",
+    "title": "Build paired evaluation tools",
+    "deliverable": "Test ID joins, chrF, chrF++, BLEU, grouped resampling and leave-one-chapter-out estimates on controlled examples.",
+    "after": [],
+    "priority": "Core"
+  },
+  {
+    "id": "H1",
+    "phase": 1,
+    "area": "Evaluation",
+    "title": "Does normalization improve translation?",
+    "deliverable": "Pair raw and automatically normalized dev inputs with identical prompts. Report corpus chrF change, wins and losses and meaning drift.",
+    "after": [
+      "N1",
+      "C4"
+    ],
+    "priority": "Core"
+  },
+  {
+    "id": "H2",
+    "phase": 1,
+    "area": "Evaluation",
+    "title": "Does fragmentation predict error?",
+    "deliverable": "Estimate within-model Spearman correlations on dev and adjust for length, rare words and weapon. Report chapter sensitivity.",
+    "after": [
+      "C4"
+    ],
+    "priority": "Core"
+  },
+  {
+    "id": "B4",
+    "phase": 1,
+    "area": "Retrieval",
+    "title": "Compare lexical and spelling retrieval",
+    "deliverable": "Benchmark BM25, character n-grams and a hybrid with context-sensitive term matches. Log training example IDs and ablate the term score.",
+    "after": [],
+    "priority": "Core"
+  },
+  {
+    "id": "C3",
+    "phase": 1,
+    "area": "Expert review",
+    "title": "Pilot a fencing annotation guide",
+    "deliverable": "On dev, define actor, action, direction, timing, sense, evidence and uncertainty. Choose 20–30 held-out IDs by source alone before scoring.",
+    "after": [],
+    "priority": "Core"
+  },
+  {
+    "id": "E1",
+    "phase": 1,
+    "area": "Evaluation",
+    "title": "Detect translation failures",
+    "deliverable": "Audit repeats, length limits, target language, omissions and copying. Check false positives on preserved technical terms.",
+    "after": [],
+    "priority": "Core"
+  },
+  {
+    "id": "C2",
+    "phase": 1,
+    "area": "Normalization",
+    "title": "Reconcile HistNorm evaluation",
+    "deliverable": "Trace the three malformed RIDGES lines and scoring conventions. Reproduce published evaluation or document why direct comparison fails.",
+    "after": [],
+    "priority": "Core"
+  },
+  {
+    "id": "C5",
+    "phase": 1,
+    "area": "Evaluation",
+    "title": "Freeze and run the confirmatory test",
+    "deliverable": "Record reviewer authorization and locked settings. Run paired outputs once on 118 passages. Keep failures and report grouped uncertainty.",
+    "after": [
+      "H1",
+      "H2",
+      "C3"
+    ],
+    "priority": "Core"
+  },
+  {
+    "id": "A3",
+    "phase": 1,
+    "area": "Literature",
+    "title": "Map comparable published results",
+    "deliverable": "Extract task, period, splits, metric definitions, scores and caveats from cited primary papers. Verify course bonus eligibility.",
+    "after": [],
+    "priority": "Core"
+  },
+  {
+    "id": "C6",
+    "phase": 1,
+    "area": "Writing",
+    "title": "Prepare the course submission",
+    "deliverable": "Reproduce tables, compare related results, discuss null findings, check the template and archive code. Human leads submit the PDF and link.",
+    "after": [
+      "C5",
+      "C2",
+      "A3"
+    ],
+    "priority": "Core"
+  },
+  {
+    "id": "B3",
+    "phase": 1,
+    "area": "Translation",
+    "title": "Test few-shot translation",
+    "deliverable": "Use fixed training examples, control prompt budget and quantify example sensitivity on the same development IDs.",
+    "after": [],
+    "priority": "Core"
+  },
+  {
+    "id": "C1",
+    "phase": 1,
+    "area": "Translation",
+    "title": "Reproduce the two direct baselines",
+    "deliverable": "Replicate the pinned baseline conditions where feasible. Document any changes in precision or hardware and reconcile quality differences.",
+    "after": [],
+    "priority": "Core"
+  },
+  {
+    "id": "A1",
+    "phase": 1,
+    "area": "Data",
+    "title": "Audit Meyer alignment and leakage",
+    "deliverable": "Check pair boundaries, metadata and verse reuse. Log suspect IDs and sensitivity analyses without changing the frozen split.",
+    "after": [],
+    "priority": "Explore"
+  },
+  {
+    "id": "A4",
+    "phase": 1,
+    "area": "Evaluation",
+    "title": "Quantify phrase reuse effects",
+    "deliverable": "Repeat the paired comparison after removing 8-word and 10-word matches. Report lengths and chapter mix. Test analysis is reserved for C5.",
+    "after": [
+      "A1"
+    ],
+    "priority": "Core"
+  },
+  {
+    "id": "A2",
+    "phase": 1,
+    "area": "Data",
+    "title": "Reproduce the corpus build",
+    "deliverable": "Validate hashes on a clean machine, document upstream download failures and check rights per layer before any release.",
+    "after": [],
+    "priority": "Explore"
+  },
+  {
+    "id": "P1",
+    "phase": 2,
+    "area": "Expert review",
+    "title": "Verify Ringeck and Pseudo-Danzig",
+    "deliverable": "Trace each comparator to its witness. Group shared verses, record composite readings and obtain independent translations before scoring.",
+    "after": [],
+    "priority": "Explore"
+  },
+  {
+    "id": "P2",
+    "phase": 2,
+    "area": "Expert review",
+    "title": "Align general historical prose",
+    "deliverable": "Verify Luther facing pages and the Twelve Articles against editions. Record missing spans, rights and inclusion decisions.",
+    "after": [],
+    "priority": "Explore"
+  },
+  {
+    "id": "P3",
+    "phase": 2,
+    "area": "Expert review",
+    "title": "Build a contextual sense challenge",
+    "deliverable": "Find contrasting uses of Sterck, Winden, Ochs and other terms with training-independent evidence. Audit frequency and ambiguity.",
+    "after": [],
+    "priority": "Explore"
+  },
+  {
+    "id": "P4",
+    "phase": 2,
+    "area": "Literature",
+    "title": "Trace historical interpretations",
+    "deliverable": "Revisit Talaga, Solothurn, manuscript 3227a and later scholarship. Separate accessible evidence, restricted annotations and unresolved readings.",
+    "after": [],
+    "priority": "Explore"
+  },
+  {
+    "id": "P7",
+    "phase": 2,
+    "area": "Retrieval",
+    "title": "Retrieve evidence for unfamiliar senses",
+    "deliverable": "RQ3. Test passages with and without training-only retrieved parallels. Record citations, justified uncertainty and unsupported reconstruction.",
+    "after": [
+      "P3"
+    ],
+    "priority": "Explore"
+  },
+  {
+    "id": "P8",
+    "phase": 2,
+    "area": "Expert review",
+    "title": "Compare independent commentary readings",
+    "deliverable": "Blind reviewers to condition and record disagreement before adjudication. Check whether each witness supports actor and movement claims.",
+    "after": [
+      "P1",
+      "P3"
+    ],
+    "priority": "Explore"
+  },
+  {
+    "id": "P9",
+    "phase": 2,
+    "area": "Evaluation",
+    "title": "Measure cross-text generalization",
+    "deliverable": "Stratify new verified examples by witness family, domain, spelling and term novelty. Separate repeated verses from independent passages.",
+    "after": [
+      "P1",
+      "P2"
+    ],
+    "priority": "Explore"
+  },
+  {
+    "id": "H5",
+    "phase": 2,
+    "area": "Tokenization",
+    "title": "Do linguistic word boundaries help?",
+    "deliverable": "Compare ReF diplomatic UTF, linguistic UTF, ASCII, mixed and annotation-constrained BPE. Separate punctuation, splits and joins before translation tests.",
+    "after": [],
+    "priority": "Explore"
+  },
+  {
+    "id": "S1",
+    "phase": 2,
+    "area": "Translation",
+    "title": "Can adaptation offset model size?",
+    "deliverable": "Compare small adapted and larger base models with the same references. Include efficiency and error types. External APIs require data and spend permission.",
+    "after": [],
+    "priority": "Explore"
+  },
+  {
+    "id": "S2",
+    "phase": 2,
+    "area": "Evaluation",
+    "title": "Check robustness and reproducibility",
+    "deliverable": "Replicate promising and negative results across seeds, prompt variants and data budgets. Diagnose contamination and metric disagreement.",
+    "after": [],
+    "priority": "Explore"
+  },
+  {
+    "id": "S3",
+    "phase": 2,
+    "area": "Writing",
+    "title": "Synthesize paper evidence",
+    "deliverable": "Integrate audited results, expert disagreements, uncertainty and release permissions. Check current venue scope, anonymity and deadlines before submission.",
+    "after": [
+      "P8",
+      "P9"
+    ],
+    "priority": "Explore"
+  },
+  {
+    "id": "A5",
+    "phase": 2,
+    "area": "Expert review",
+    "title": "Classify editorial interventions",
+    "deliverable": "Review the 162 note links by clause, mark corrections and imported witness readings. Pilot a rubric on 1455 and 1159, then adjudicate independently.",
+    "after": [
+      "A1"
+    ],
+    "priority": "Explore"
+  },
+  {
+    "id": "A6",
+    "phase": 2,
+    "area": "Data",
+    "title": "Investigate dagger and polearm extensions",
+    "deliverable": "Audit the 219 supplemental rows for rights, available translations and overlap. Quarantine from current training and scoring.",
+    "after": [
+      "A1"
+    ],
+    "priority": "Explore"
+  },
+  {
+    "id": "A7",
+    "phase": 2,
+    "area": "Expert review",
+    "title": "Check Lund witness links",
+    "deliverable": "Verify the 71 proposed links against the edition. Separate editorial borrowing from independent evidence and group repeated material.",
+    "after": [
+      "A1"
+    ],
+    "priority": "Explore"
+  }
+]

@@ -36,7 +36,9 @@ Step 1 data preparation is recorded in the [data card](../data/phase1.md). Use t
 5. For a small terminology study, select about 20–30 test passages by source text before model scoring. Record term span, acceptable English readings, actor/action, direction or timing where present, and uncertain cases. Have the fencing researcher review blinded outputs if available. If specialist review is unavailable, report only reference-based diagnostics and label qualitative observations as provisional. A single reference can penalize valid paraphrases.
 6. Freeze the method before testing. Report wins, ties, losses and concrete errors even if a baseline wins. Claim only the best observed result among tested systems under this protocol.
 
-## Proposed schedule
+## Original proposed schedule
+
+For actual progress consult the [live board](https://martilut.github.io/nlp-project-ancient-languages/) and [T4 development results](../research/REVIEW.md). The dates below are planning estimates.
 
 | Date | Deliverable |
 |---|---|
@@ -76,3 +78,7 @@ Deliver a reproducible repository with data acquisition instructions, environmen
 ## Phase 2 · Research paper
 
 Preserve the course version and results. Reserve Ringeck, Pseudo-Danzig and general ENHG works for independent evaluation. Add ReF continued pretraining, Meyer supervised tuning and the combined condition. Cross adaptation with retrieval using the same evidence. Expand the expert challenge to distinct term families and competing glosses following Talaga. Test unseen authors and report source attribution and uncertainty. Check venue requirements before publishing any expanded version.
+
+## Parallel training update · 23 December
+
+Reserve F1 and F2 for independent translation training runs alongside N1–N3 normalization and P5/H4 adaptation. Teams choose models, sizes, hardware, software and execution environments. The existing Colab experiment is historical evidence. Use the [shared scoring contract](../evaluation/README.md) to compare runs. Keep the direct H1 and H2 protocol fixed. The [live board](https://martilut.github.io/nlp-project-ancient-languages/) takes precedence over the original schedule for dispatch.

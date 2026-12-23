@@ -1,26 +1,38 @@
 # Research pipeline and task board
 
-Status on 22 December 2026 · [Course protocol](course/plan.md) · [Paper proposal](proposition.md) · [Data cards](data/phase1.md) and [additional sources](data/expanded.md)
+Status on 23 December 2026 · [Course protocol](course/plan.md) · [Paper proposal](proposition.md) · [Data cards](data/phase1.md) and [additional sources](data/expanded.md)
 
 **Main question.** Can historical language adaptation improve modern English translations of Early New High German (ENHG) fencing instructions and help distinguish textually supported interpretations from plausible reconstructions?
 
-## First meeting
+## Working together
 
-Agree on the primary model and GPU budget, who can assess historical German and fencing terminology, and which two people will review ambiguous cases. Claim work by replacing “Open” in the owner column with a GitHub handle. The suggested roles describe expertise. No assignments have been made. Use task IDs in issues, branches and pull requests.
+[Live board](https://martilut.github.io/nlp-project-ancient-languages/) · [Protocol and commands](docs/PROTOCOL.md) · [Task catalog](docs/tasks.json) · [Results and decisions](research/REVIEW.md)
 
-| ID | Owner | Suggested role | Deliverable and completion check | Depends on |
-|---|---|---|---|---|
-| C1 | Open | NLP | Run direct translation on Meyer dev. Save settings, predictions, runtime and a count of incomplete outputs | Ready |
-| C2 | Open | NLP | Verify published RIDGES scoring and reproduce a competitor. Train and select a contextual normalizer on dev | Ready |
-| C3 | Open | Fencing researcher | Pilot an annotation guide on dev including actor, movement, timing, possible readings and uncertainty. Select 20–30 test IDs by source before scoring | Ready |
-| C4 | Open | Evaluation | Implement paired chrF, BLEU, fragmentation and uncertainty estimates. Verify on toy predictions and dev | Ready |
-| C5 | Open | NLP | Freeze the model and prompts. Run paired raw and normalized translations once on the same held-out passages | C1, C2, C3, C4 |
-| C6 | Open | Both | Blind the outputs, review errors, report null results and reproduce tables. Submit the PDF and GitHub URL | C5 |
-| P1 | Open | Historical linguistics | Verify Danzig, Ringeck and general prose against exact editions. Deliver eligibility decisions and independent references | Can start in parallel |
-| P2 | Open | NLP | Run controlled adaptation and retrieval experiments with a fixed comparison budget | C1, C4 |
-| P3 | Open | Both | Adjudicate multiple readings, evaluate transfer and write the paper | P1, P2 |
+The catalog is a starting point. Agents may propose new questions and choose methods. GitHub stores ownership and progress on the separate research-state branch. No edits to this document are needed to reserve tasks. Use distinct checkouts and submit one reviewable contribution per branch.
+
+## Parallel dispatch
+
+**Prioritize actual model training.** Start F1 and F2 independently. Workers choose the model, size, precision, hardware, framework and execution environment. Existing notebooks and model names are examples. Use authorized resources and agree on a stopping criterion. Coordinate the choice of baseline before duplicating an experiment. A training run should end with a checkpoint or explicit failure record, a measured comparison on the frozen development data and a reproducible report.
+
+| Track | First deliverable | Parallel follow-up |
+|---|---|---|
+| Domain and historical training | F1 Meyer tuning and F2 independent architecture | P5 screened pretraining, H4 synthetic supervision, H3 vocabulary learning and P6 factorial runs |
+| Normalization | N1 and N2 learned baselines, N3 independent competitor | C2 comparability, H1 paired translation |
+| Model scaling | B1 within-family scale and B2 alternative models | S1 adapted small versus larger base |
+| Retrieval and terminology | B3 fixed examples and B4 lexical versus character retrieval | P7 evidence retrieval and P8 blinded interpretation |
+| Historical evidence | C3 annotation pilot and A5 editorial changes | A6 dagger and polearms, A7 Lund, P1–P4 verified witnesses |
+| Local coordination | C4 shared scoring, E1 error triage and A4 overlap sensitivity | H2 inference, C5 authorized test, C6 report and S2–S3 replication and paper |
+
+Use the [evaluation contract](evaluation/README.md) to compare runs. The [experiment registry](docs/experiments.json) records public aggregates. Edit the [research notes](docs/findings.json) after independent review. Carry forward inconclusive or negative findings.
+
+Phase 1 prioritizes H1 and H2. Phase 2 preparation can run in parallel. Additional hypotheses can start earlier if resources allow. These experiments inform a historian's analysis of evidence. A fluent English rendering alone cannot resolve an ambiguous technique.
 
 ## What is already done
+
+- **A1 accepted.** [Audit and evidence](research/runs/A1-yaiiov-20261223-01/report.md). Keep all 118 test IDs for the primary comparison. Predeclare secondary comparisons on the 100 and 116 remaining IDs after excluding strict eight- and ten-word matches respectively. Report length and chapter effects. No test predictions have been scored.
+- **Training.** [N1 results](research/runs/N1-local-01/report.md) and [N2 results](research/runs/N2-local-01/report.md) show that a CNN fallback improved dictionary accuracy by 2.97 points on RIDGES and 2.38 on Anselm. Cross-corpus accuracy fell below 52% in both directions. Historical term drift and translation impact need independent evaluation.
+
+- **Translation.** [Direct T4 baselines](research/REVIEW.md) ran on all 98 development passages. Qwen3-4B gained 11.26 corpus chrF over NLLB but made technical and language errors. H2 has exploratory estimates only.
 
 - **Meyer.** 484 train, 98 dev and 118 test passages across three weapons. [Frozen IDs](data/meyer-splits.csv) preserve earlier tokenizer partitions. Thirty train/dev pairs received an excerpt-level alignment check. Test English is stored separately. Earlier descriptive tokenizer counts used the whole book.
 - **Normalization.** RIDGES has 71,567 usable pairs and Anselm has 325,932. [Baseline code](data/ridges_dev.py) gives development word accuracy of 46.597% and 82.408% for RIDGES identity and dictionary, and 30.163% and 83.409% for Anselm. Three malformed RIDGES records were excluded. Reconcile this with any published score.
@@ -32,7 +44,7 @@ Agree on the primary model and GPU budget, who can assess historical German and 
 
 Start with C1–C4 in parallel. Use the same frozen passage IDs for every paired comparison. Keep English test references out of prompts and all development decisions.
 
-1. **Establish translation baselines.** Start on development data with native tokenizers. Candidates are Gemma 3 4B, Qwen3 4B or 8B, and NLLB-200 distilled 600M using German as the source language proxy. Choose a primary system within the measured budget. Record checkpoint revision, quantization, prompt, context, decoding, failures and runtime.
+1. **Extend translation baselines.** Start on development data with native tokenizers. Candidates are Qwen3 8B or 14B and Gemma 3 4B or 12B alongside the existing controls. Test memory first. A 32B or larger reference is optional with approved hardware. Compare adapted smaller models against larger base models to assess whether domain learning offsets size. Choose a primary system within the measured budget. Record checkpoint revision, quantization, prompt, context, decoding, failures and runtime.
 2. **Benchmark spelling normalization.** Compare identity, training dictionary and a contextual system on RIDGES using exact word accuracy and mean word CER. Use Anselm as a second check. Verify the strongest published result on the same task and split before making a SOTA claim. The course bonus remains uncertain.
 3. **H1 · Does spelling normalization improve translation?** Translate each Meyer passage raw and automatically normalized with the same model and direct prompt. Primary effect is normalized minus raw corpus chrF. Report sacreBLEU, chapter uncertainty and examples where changing spelling alters the technique.
 4. **H2 · Does fragmentation predict error?** Reuse the raw translations. Correlate each model’s source split-word rate with 100 minus sentence chrF using Spearman within model. Check length, weapon and unseen vocabulary. Compare with blinded human errors when available. This estimates association.

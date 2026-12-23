@@ -1,0 +1,4 @@
+[
+  {"model":"Qwen3-4B","run":"53f6f6787d7d","precision":"NF4","n":98,"chrF":44.814,"chrFpp":43.095,"BLEU":14.719,"flagged":0,"chunked":0,"rho":0.1624,"minutes":21.11,"peak_GiB":2.90},
+  {"model":"NLLB-600M","run":"9dc497492781","precision":"FP16","n":98,"chrF":33.551,"chrFpp":31.522,"BLEU":5.509,"flagged":10,"chunked":6,"rho":-0.0669,"minutes":5.02,"peak_GiB":1.21}
+]

@@ -9,3 +9,11 @@ course/overleaf-template.zip
 .ipynb_checkpoints/
 checkpoints/
 wandb/
+# Private run artifacts
+research/runs/**/private/
+**/predictions*.csv
+**/predictions*.jsonl
+*.safetensors
+*.ckpt
+*.pt
+*.pth

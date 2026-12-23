@@ -1,0 +1,13 @@
+id,split,review
+903,train,A compound and a spelling variant trigger the body-part flag.
+949,dev,A figure reference complicates the comparison. Note 271 concerns a drawing.
+977,train,A compound and an adjective trigger the hand and direction flags.
+983,train,A compound and a non-directional adjective trigger the flags.
+1014,train,A spelling variant of a compound and an adjective trigger the flags.
+1064,train,Check the illustration separately. Note 321 explains a reversal in the drawing.
+1109,train,Nested row 1108 explains the numbering gap. The adjective and idiom give misleading direction and hand cues.
+1128,train,The numbering gap corresponds to the two excluded rows 1126 and 1127.
+1136,train,The English supplies a body part in brackets. Check the surrounding action.
+1170,train,English expands a short definition. No obvious boundary shift.
+1557,train,Bracketed additions expand a short guard transition. No obvious boundary shift.
+1588,train,Note 473 explains a body-part correction. The German weapon point triggers a false ear match.

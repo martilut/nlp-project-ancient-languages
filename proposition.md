@@ -1,6 +1,6 @@
 # Historical Language Adaptation and Contextual Meaning Reconstruction in Early New High German: A Case Study of Fencing Treatises
 
-Working paper proposal · 21 December 2026 · Literature and source inventories reviewed. Expert annotation and model experiments are pending.
+Working paper proposal · 21 December 2026 · Literature and source inventories reviewed. Updated [baseline results](research/REVIEW.md) are available. Expert annotation and controlled adaptation are pending.
 
 For current dataset counts, priorities and ownership, see the [research pipeline](PIPELINE.md). The inventories below document the original proposal.
 
