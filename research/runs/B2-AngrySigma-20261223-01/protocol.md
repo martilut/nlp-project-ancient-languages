@@ -1,0 +1,9 @@
+# B2-AngrySigma-20261223-01 · Direct translation on Meyer development
+
+AngrySigma · 23 December 2026 UTC · exploratory extension · main e70ebd85aa6b9fab696f760e1847a0b2b0896728
+
+Does the GLM 5.3 Flash advantage over WMT19 persist outside the 12 deliberately chosen pilot rows? Report the primary paired corpus chrF difference on all 98 official dev IDs, secondary chrF++ and BLEU, and separately report the unseen-by-this-run 86 rows. Compare WMT19 against OPUS-MT as a local control. Report the upstream chapter bootstrap, leave-one-out and overlap exclusions, flags, limits and errors. Keep failures. Do not select or repair translations. Test rows and reference inputs are excluded. Material disagreement about movement warrants independent blinded review.
+
+Reuse exactly the archived 12 per system (C3-AngrySigma-20261223-MT, validated specialist runtime only). No tuning or normalization. All model inputs use only German source text plus the fixed GLM instruction. Reuse 4.40.2, PyTorch 2.10.0, float32 CPU with four threads, native tokenizers, seed 23, four beams, length penalty 1, early stopping and a 511-new-token cap per local part. Checkpoint revisions in fetch_models.py. Preflight found OPUS-MT above 512 tokens on 1038, 1217, 1427. Split only these three for both local models, recursively near the midpoint at sentence or clause boundaries. Join in order with spaces. Verify lossless source partitioning. Report sensitivity excluding these IDs. GLM sees whole passages using its original request format and default reasoning, temperature 0, seed 23, 8192 generated tokens. Model identities, budgets and serving differ.
+
+Stop after 86 additional IDs or 30 minutes per model. No paid services or additional GPU allocations. Only prepare the GLM handoff here. No retry of completed generations. Preserve errors and resume missing records only after infrastructure failures. Do not publish references, raw inputs, credentials or model responses.

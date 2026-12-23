@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meyer translation study · B2</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;padding:clamp(18px,5vw,60px);max-width:980px;color:#192e3c;background:#faf9f4;font:17px/1.53 system-ui,sans-serif}
+header,footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;font-weight:650}
+header{border-top:5px solid #126456;padding-top:12px;text-transform:uppercase;letter-spacing:.08em}
+h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.07}
+h1{font-size:clamp(38px,6.1vw,64px);letter-spacing:-.035em;margin:40px 0 16px}
+h2{font-size:30px;margin:0 0 12px}
+p{margin:10px 0 18px;max-width:74ch}
+a,strong{color:#095e51}
+section,footer{border-top:1px solid #adbfba;margin-top:30px;padding-top:22px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:15px}
+th,td{text-align:right;padding:10px 6px;border-bottom:1px solid #d5dfda}
+th:first-child{text-align:left;padding-left:0;width:38%}
+td:nth-child(2){width:40%}
+.bar{background:linear-gradient(to right,#a7d6c6 var(--n),#e8eae6 var(--n));padding-right:7px;font-weight:650}
+tr:last-child .bar{background:linear-gradient(to right,#ecd2b2 var(--n),#e8eae6 var(--n))}
+.small{font-size:14px;color:#425962}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(275px,100%),1fr));gap:0 36px}
+aside{background:#e5efeb;border-left:4px solid #146759;padding:18px 22px}
+@media(max-width:480px){table{font-size:13px}td,th{padding:7px 3px}}
+@media print{body{padding:0;font-size:13px}section,aside{break-inside:avoid}}
+</style>
+<header><span>Joachim Meyer · 1570</span><span>B2 &nbsp; / &nbsp; 23 Dec 2026</span></header>
+<main>
+<h1>Does GLM follow the German when one word changes?</h1>
+<p>GLM 5.3 Flash followed the edit in <strong>24 of 24 pairs</strong>. It also shared longer phrases with the published English than either specialist model. These findings can coexist.</p>
+<section>
+<h2>Translation on 98 development passages</h2>
+<table aria-label="Corpus chrF from zero to one hundred and nonempty outputs">
+<thead><tr><th>System</th><th>chrF · 0–100</th><th>Answered</th></tr></thead>
+<tbody>
+<tr><th>OPUS-MT</th><td><div class="bar" style="--n:29.997%">29.997</div></td><td>98 / 98</td></tr>
+<tr><th>WMT19</th><td><div class="bar" style="--n:35.086%">35.086</div></td><td>98 / 98</td></tr>
+<tr><th>GLM · first attempt</th><td><div class="bar" style="--n:52.093%">52.093</div></td><td>91 / 98</td></tr>
+<tr><th>GLM · selective retries</th><td><div class="bar" style="--n:53.772%">53.772</div></td><td>95 / 98</td></tr>
+</tbody></table>
+<p>At 8,192 tokens GLM gained <strong>17.01 chrF</strong> over WMT19. The 95% chapter bootstrap interval ran from +13.64 to +20.05 across seven chapters. All seven losses were empty answers.</p>
+<p class="small">The operator recorded those empty answers before replacing them in the return file. We reconstructed them for the primary score. A separate retry at 32,768 tokens recovered four. All scores include failures.</p>
+</section>
+<div class="grid">
+<section>
+<h2>English overlap</h2>
+<p>GLM shared at least eight consecutive words with the reference on <strong>44 of 98</strong> passages. WMT19 did so on three and OPUS-MT on two. No complete normalized translation matched its reference.</p>
+<p>On the other 54 passages GLM scored 46.07 chrF and WMT19 scored 36.41. Filtering by GLM’s output makes this comparison exploratory.</p>
+</section>
+<section>
+<h2>One word at a time</h2>
+<p>We sent 24 German passages twice in separate chats, changing one token in each pair. GLM rendered both versions correctly at the selected location for <strong>9/9 sides, 9/9 targets and 6/6 other details</strong>.</p>
+<p>All 24 fresh controls preserved the detail seen in B2. Every complete translation changed in wording or formatting.</p>
+</section>
+</div>
+<aside><strong>Passage 1455</strong> · GLM moved the opening target from face to body and kept a later face target. Elsewhere in the edited answer it matched 17 consecutive words of the reference. The fresh control lacked that exact phrase.</aside>
+<p class="small">One AI analyst selected and scored these cases with condition labels hidden. The results show local responsiveness. Prior exposure, partial memorization and technical errors remain possible. Independent review is pending.</p>
+</main>
+<footer><span>B2-AngrySigma-20261223-01</span><span>Development only · Reported</span></footer>
+</html>
