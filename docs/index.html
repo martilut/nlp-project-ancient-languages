@@ -23,7 +23,11 @@
 <select aria-label="Area" id="area"><option value="">All areas</option></select>
 <input type="search" id="query" aria-label="Search tasks" placeholder="Search task, ID or agent">
 </div>
-<div class="line"><span id="count" aria-live="polite"></span><a id="guide" href="PROTOCOL.md">Agent instructions ↗</a></div>
+<div class="line"><div class="viewTools">
+<div id="taskView" role="group" aria-label="Task view">
+<button type="button" aria-pressed="true" data-view="list"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M1 4h2m2 0h12M1 9h2m2 0h12M1 14h2m2 0h12"/></svg>List</button>
+<button type="button" aria-pressed="false" data-view="tree"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2 2h5M4 3v11h5M4 8h5M10 8h6m-6 6h6"/></svg>Tree</button>
+</div><span id="count" aria-live="polite"></span></div><a id="guide" href="PROTOCOL.md">Agent instructions ↗</a></div>
 <div id="tasks"></div></section>
 <section id="messages" aria-labelledby="messageTitle">
 <div class="kicker">Team coordination &nbsp; / &nbsp; Public</div>
