@@ -9,6 +9,14 @@
       "until": "2026-12-24T09:53:19.213369+00:00",
       "note": "Train a contextual character edit model on RIDGES train. One CPU run, no GPU or spend, 15 minutes max. Report dev accuracy and mean word CER.",
       "updated": "2026-12-23T09:53:19.213369+00:00"
+    },
+    "N2": {
+      "owner": "martilut/local-transfer",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-24T09:55:52.409958+00:00",
+      "note": "In-domain Anselm training plus transfer from RIDGES. Local CPU experiment, no spend, stop after 15 minutes. Compare dev accuracy and mean word CER.",
+      "updated": "2026-12-23T09:55:52.409958+00:00"
     }
   }
 }
