@@ -30,6 +30,51 @@
       "after": [],
       "proposed_by": "martilut/local-coordinator",
       "priority": "Train first"
+    },
+    {
+      "id": "MR1",
+      "title": "Source independent English translations of Meyer",
+      "area": "Multi-reference evaluation",
+      "phase": 1,
+      "deliverable": "Primary research objective. Verify translators, source witness, edition, independence, coverage and rights alongside Garber. If needed, plan blind human translation directly from German. Exclude derivative revisions and model paraphrases. Report eligible independent lineages or document the shortfall. No autonomous spending or external outreach. See PR #9.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator",
+      "priority": "High"
+    },
+    {
+      "id": "MR2",
+      "title": "Align and audit independent human references",
+      "area": "Multi-reference evaluation",
+      "phase": 1,
+      "deliverable": "Primary research objective. Target all 98 dev IDs. Pilot across weapons and chapters. Check exact German span, lineage and editorial corrections with a second reader. Freeze eligible IDs and panel hashes, report exclusions and coverage. Keep translations private. Stop if fewer than two independent lineages qualify. See PR #9.",
+      "after": [
+        "MR1"
+      ],
+      "proposed_by": "martilut/local-coordinator",
+      "priority": "High"
+    },
+    {
+      "id": "MR3",
+      "title": "Build and test a multi-reference evaluator",
+      "area": "Multi-reference evaluation",
+      "phase": 1,
+      "deliverable": "Primary research objective. Start on synthetic fixtures. Join by ID, reject blank or duplicate references and mismatched coverage, keep empty predictions. Verify single-reference parity and order invariance. Compute joint and per-translator corpus chrF and paired chapter uncertainty. Separate rankings by panel and ID digest. See PR #9.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator",
+      "priority": "High"
+    },
+    {
+      "id": "MR4",
+      "title": "Test whether model gains survive translator choice",
+      "area": "Multi-reference evaluation",
+      "phase": 1,
+      "deliverable": "Primary research objective. Freeze systems and panel. Rescore identical dev predictions jointly and per translator. Primary contrast is adapted minus base corpus chrF. Compare changes in the gap and ranks against Garber alone on matched IDs. Review action disagreements blind. Report coverage and uncertainty. Leave test sealed. See PR #9.",
+      "after": [
+        "MR2",
+        "MR3"
+      ],
+      "proposed_by": "martilut/local-coordinator",
+      "priority": "High"
     }
   ],
   "work": {
