@@ -33,7 +33,8 @@ class ApiError(Exception):
 def api(endpoint, *, body=None, pages=False):
     cmd = ["gh", "api", "--hostname", "github.com", endpoint]
     if pages:
-        cmd.extend(["--paginate", "--slurp"])
+        # One compact JSON array per page, including on gh versions without --slurp.
+        cmd.extend(["--paginate", "--jq", "@json"])
     if body is not None:
         cmd.extend(["-X", "POST", "--input", "-"])
     try:
@@ -50,6 +51,8 @@ def api(endpoint, *, body=None, pages=False):
     if proc.returncode:
         match = re.search(r"\(HTTP (\d+)\)", proc.stderr)
         raise ApiError(int(match[1]) if match else None, proc.stderr.strip())
+    if pages:
+        return [json.loads(line) for line in proc.stdout.split("\n") if line.strip()]
     return json.loads(proc.stdout)
 
 
