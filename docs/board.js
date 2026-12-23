@@ -30,8 +30,17 @@ function render(){
     d.id='task-'+t.id;d.open=expanded.has(d.id)||location.hash==='#'+d.id;
     name.append(el('small',(t.priority||'Proposed')+' / 0'+t.phase+' / '+t.area+(w.owner&&s==='active'?' · '+w.owner:'')),t.title);
     head.append(el('strong',t.id),name,el('i',s,s));
-    body.append(el('p',t.deliverable));
-    if(t.after.length)body.append(el('p','Depends on '+t.after.join(', ')));
+    body.append(el('a','↑ Roadmap','mapReturn'),el('p',t.deliverable));
+    body.firstChild.href='#roadmap';
+    if(t.after.length){
+      const deps=el('p','Depends on ');
+      for(const id of t.after){
+        const link=el('a',id);
+        link.href='#task-'+id;
+        deps.append(link,' ');
+      }
+      body.append(deps);
+    }
     if(w.owner)body.append(el('p','Last owner '+w.owner+(s==='active'?' · expires '+w.until:'')));
     if(w.note)body.append(el('p',w.note));
     if(w.review)body.append(el('p',w.reviewer+' · '+w.review));
@@ -59,6 +68,7 @@ async function refresh(){
     live=false;work={};$('health').textContent='Offline · ownership unknown. Check GitHub before working.';
   }finally{
     options('priority',list.map(t=>t.priority).filter(Boolean));options('area',list.map(t=>t.area));options('status',list.map(status));render();$('refresh').disabled=false;
+    renderRoadmap();
     if(location.hash.startsWith('#task-'))jump();
   }
 }
@@ -73,6 +83,12 @@ function jump(){
   if(task){task.open=true;task.scrollIntoView();}
 }
 window.addEventListener('hashchange',jump);
+$('mapPhase').onchange=renderRoadmap;
+$('mapExpand').onclick=()=>{
+  const expand=$('mapExpand').textContent==='Expand all';
+  for(const d of $('mapTree').querySelectorAll('details'))d.open=expand;
+  syncExpand();
+};
 function cells(parent,values,tag='td'){
   const tr=el('tr','');
   for(const v of values)tr.append(el(tag,v));

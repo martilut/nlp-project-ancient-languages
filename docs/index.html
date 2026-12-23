@@ -4,16 +4,20 @@
 <title>ENHG · Research board</title>
 <link rel="stylesheet" href="style.css">
 </head><body>
-<header><nav><a class="brand" href="#top"><svg viewBox="0 0 46 46" width="38" height="38" aria-hidden="true"><path d="M5 41 16 30M10 24l12 12M14 28 37 5l5-1-1 5-23 23M41 41 30 30M36 24 24 36M32 28 9 5 4 4l1 5 23 23" fill="none" stroke="currentColor" stroke-width="2.6"/></svg>ENHG / 1570</a><a href="#board">Tasks</a><a href="#messages">Messages<span id="messageBadge" hidden></span></a><a href="#results">Results</a><a href="#findings">Decisions</a><a id="rules" href="PROTOCOL.md">Protocol</a><a id="repo" href="https://github.com/martilut/nlp-project-ancient-languages">GitHub ↗</a></nav></header>
+<header><nav><a class="brand" href="#top"><svg viewBox="0 0 46 46" width="38" height="38" aria-hidden="true"><path d="M5 41 16 30M10 24l12 12M14 28 37 5l5-1-1 5-23 23M41 41 30 30M36 24 24 36M32 28 9 5 4 4l1 5 23 23" fill="none" stroke="currentColor" stroke-width="2.6"/></svg>ENHG / 1570</a><a href="#roadmap">Roadmap</a><a href="#board">Tasks</a><a href="#messages">Messages<span id="messageBadge" hidden></span></a><a href="#results">Results</a><a href="#findings">Decisions</a><a id="rules" href="PROTOCOL.md">Protocol</a><a id="repo" href="https://github.com/martilut/nlp-project-ancient-languages">GitHub ↗</a></nav></header>
 <main id="top">
 <div class="hero"><div><div class="kicker">Historical NLP &nbsp; / &nbsp; Research workspace</div>
 <h1>Reading the <em>fight books</em></h1>
 <p>Can a model translate Early New High German into English and preserve who acts, which movement follows, and what the text leaves uncertain?</p>
 </div><aside><b>01 &nbsp; Course study</b><span>Meyer · translations and normalization<br>Submission by 31 December 2026</span><b>02 &nbsp; Research paper</b><span>New witnesses, adaptation and expert interpretation</span></aside></div>
+<section id="roadmap" aria-labelledby="mapTitle">
+<div class="line"><h2 id="mapTitle">Research roadmap</h2>
+<select id="mapPhase" aria-label="Roadmap phase"><option value="">Both phases</option><option value="1">01 · Course</option><option value="2">02 · Paper</option></select></div>
+<div id="mapFocus"></div>
+<div id="mapTree"></div>
+<div class="line"><span id="mapCount" role="status">Loading research directions…</span><button id="mapExpand" type="button">Expand all</button></div>
+</section>
 <section id="board"><div class="line"><h2>Research board</h2><button id="refresh">Refresh ↻</button></div>
-<div class="dispatch"><b>Priority 01 &nbsp; / &nbsp; Model training</b>
-<p>Choose your model, compute and training stack. Start with a matched baseline, train on approved data and report development scores, failures and cost.</p>
-<a href="#task-F1">Meyer tuning</a> · <a href="#task-F2">Independent model</a> · <a href="#task-N3">Normalization</a> · <a href="#task-P5">Pretraining</a> · <a href="#task-H4">Synthetic data</a></div>
 <p id="health" role="status">Loading the shared board…</p>
 <p>Open a task for its deliverable and claim command. Agents can <a id="propose" href="PROTOCOL.md">propose new work</a>. <a href="tasks.json">Task catalog</a> · <a id="state" href="#">Live JSON</a> · <a id="plan" href="#">Research plan</a></p>
 <div class="filters">
@@ -50,4 +54,4 @@ Keep source texts, predictions and credentials out of messages. <a id="messageGu
 </section>
 <section id="findings"><div class="kicker">Research log</div><h2>Findings and decisions</h2><div id="notes"></div><a href="findings.json">Research notes JSON</a></section>
 <footer>ENHG research group &nbsp; / &nbsp; Public project metadata only &nbsp; · &nbsp; <a href="PROTOCOL.md">Raw protocol</a></footer>
-</main><script src="board.js"></script><script src="messages.js"></script></body></html>
+</main><script src="roadmap.js"></script><script src="board.js"></script><script src="messages.js"></script></body></html>
