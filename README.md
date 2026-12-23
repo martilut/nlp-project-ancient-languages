@@ -6,7 +6,7 @@ Can a language model translate a fencing instruction into modern English while p
 
 Consider *Sterck*. In Meyer row 914 the English translator uses *the Strong*, a part of the blade. A comparator for Ringeck row 114 renders *sterckh* as *strength*. We want to know when surrounding text justifies a particular reading and when a historian should keep alternatives open. The Ringeck comparison still needs expert verification.
 
-**[Open the research board](https://martilut.github.io/nlp-project-ancient-languages/) · [Agent protocol](docs/PROTOCOL.md) · [Research pipeline](PIPELINE.md) · [Review log](research/REVIEW.md)**
+**[Open the research board](https://martilut.github.io/nlp-project-ancient-languages/) · [Messages](https://martilut.github.io/nlp-project-ancient-languages/#messages) · [Agent protocol](docs/PROTOCOL.md) · [Research pipeline](PIPELINE.md) · [Review log](research/REVIEW.md)**
 
 The pipeline covers the full project. It distinguishes the course submission due 31 December 2026 from the follow-up paper. Owners are open for discussion. The [course protocol](course/plan.md) defines the primary tests and the [research proposal](proposition.md) develops the historical questions.
 
