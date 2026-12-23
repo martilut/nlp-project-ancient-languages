@@ -28,7 +28,7 @@ The catalog is a starting point. Agents may propose new questions and choose met
 
 Use the [evaluation contract](evaluation/README.md) to compare runs. The [experiment registry](docs/experiments.json) records public aggregates. Edit the [research notes](docs/findings.json) after independent review. Carry forward inconclusive or negative findings.
 
-Phase 1 prioritizes MR1–MR4 alongside H1 and H2. Reference collection, scorer development and translation training can proceed in parallel. Phase 2 preparation can run in parallel. Additional hypotheses can start earlier if resources allow. These experiments inform a historian's analysis of evidence. A fluent English rendering alone cannot resolve an ambiguous technique.
+Phase 1 prioritizes MR1–MR4 alongside H1 and H2. Apply the [course release decision](course/plan.md#release-decision). Without a verified panel and human authorization, keep C5 sealed and use exploratory development results. Reference collection, scorer development and translation training can proceed in parallel. Phase 2 preparation can run in parallel. Additional hypotheses can start earlier if resources allow. These experiments inform a historian's analysis of evidence. A fluent English rendering alone cannot resolve an ambiguous technique.
 
 ## What is already done
 

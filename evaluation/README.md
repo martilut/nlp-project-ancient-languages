@@ -4,6 +4,8 @@
 
 Choose any training or inference stack. Run the evaluator separately wherever the private development data is authorized. The reference implementation uses SacreBLEU 2.5.1, NumPy and SciPy. Install these in an environment of your choice. Use the root directory for the commands below.
 
+The existing CLI below is a single-reference baseline. Use the [canonical order and reversal checks](multi-reference.md#ties-and-reference-order) for aligned multi-reference experiments. Keep panel results separate from the current single-reference registry.
+
 ## Translation
 
 Provide a UTF-8 CSV with a header and exactly one row for each of the 98 Meyer development IDs. Required columns are `id,prediction`. Retain an empty prediction when a generation fails. Optional fields are `chapter,hit_limit,empty_part,split_pct`. Use true/false booleans. Compute split_pct for every row or omit it throughout. Use fragmentation.measure with a callable returning token IDs without special tokens. The earlier Colab CSV already satisfies this contract.
