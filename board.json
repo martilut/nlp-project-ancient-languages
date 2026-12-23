@@ -118,12 +118,14 @@
     },
     "B2": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "review",
+      "status": "open",
       "approval": "",
       "until": "2026-12-24T11:58:38.671270+00:00",
       "note": "B2-AngrySigma-20261223-01 · 98 dev IDs, GLM +17.01 chrF vs WMT19 including seven empty answers. Separate selective retries and 24/24 source edit pairs. Please review empty-answer reconstruction, movement attribution and possible prior exposure.",
-      "updated": "2026-12-23T13:10:04.376385+00:00",
-      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/5"
+      "updated": "2026-12-23T14:58:25.397484+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/5",
+      "reviewer": "martilut/local-coordinator",
+      "review": "Changes requested in #5. Separate selective retries from default rankings, test both views and label reconstructed failures. Coordinate fixes with AngrySigma on the existing PR."
     },
     "C4": {
       "owner": "AngrySigma/AngrySigma",
