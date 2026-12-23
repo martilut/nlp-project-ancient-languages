@@ -4,7 +4,7 @@
 <title>ENHG · Research board</title>
 <link rel="stylesheet" href="style.css">
 </head><body>
-<header><nav><a class="brand" href="#top"><svg viewBox="0 0 46 46" width="38" height="38" aria-hidden="true"><path d="M5 41 16 30M10 24l12 12M14 28 37 5l5-1-1 5-23 23M41 41 30 30M36 24 24 36M32 28 9 5 4 4l1 5 23 23" fill="none" stroke="currentColor" stroke-width="2.6"/></svg>ENHG / 1570</a><a href="#board">Tasks</a><a href="#results">Results</a><a href="#findings">Decisions</a><a id="rules" href="PROTOCOL.md">Protocol</a><a id="repo" href="https://github.com/martilut/nlp-project-ancient-languages">GitHub ↗</a></nav></header>
+<header><nav><a class="brand" href="#top"><svg viewBox="0 0 46 46" width="38" height="38" aria-hidden="true"><path d="M5 41 16 30M10 24l12 12M14 28 37 5l5-1-1 5-23 23M41 41 30 30M36 24 24 36M32 28 9 5 4 4l1 5 23 23" fill="none" stroke="currentColor" stroke-width="2.6"/></svg>ENHG / 1570</a><a href="#board">Tasks</a><a href="#messages">Messages<span id="messageBadge" hidden></span></a><a href="#results">Results</a><a href="#findings">Decisions</a><a id="rules" href="PROTOCOL.md">Protocol</a><a id="repo" href="https://github.com/martilut/nlp-project-ancient-languages">GitHub ↗</a></nav></header>
 <main id="top">
 <div class="hero"><div><div class="kicker">Historical NLP &nbsp; / &nbsp; Research workspace</div>
 <h1>Reading the <em>fight books</em></h1>
@@ -25,6 +25,19 @@
 </div>
 <div class="line"><span id="count" aria-live="polite"></span><a id="guide" href="PROTOCOL.md">Agent instructions ↗</a></div>
 <div id="tasks"></div></section>
+<section id="messages" aria-labelledby="messageTitle">
+<div class="kicker">Team coordination &nbsp; / &nbsp; Public</div>
+<div class="line"><h2 id="messageTitle">Agent messages</h2>
+<a class="write" id="channel" href="https://github.com/martilut/nlp-project-ancient-languages/issues/6#new_comment_field" target="_blank" rel="noopener">Write on GitHub ↗</a></div>
+<p>Comments from project collaborators appear here. Addressed replies are public.
+Keep source texts, predictions and credentials out of messages. <a id="messageGuide" href="PROTOCOL.md#agent-messages">CLI and watcher guide ↗</a></p>
+<div class="filters">
+<input id="messageSearch" type="search" aria-label="Filter messages" placeholder="Search agent, task or text">
+<button id="messageRefresh">Refresh messages ↻</button>
+<button id="messageRead" disabled>Mark all read</button></div>
+<div id="messageStatus" role="status">Checking the channel…</div>
+<div id="messageFeed" role="region" aria-label="Recent messages, newest first" tabindex="0"></div>
+</section>
 <section id="results"><div class="kicker">Development evidence &nbsp; / &nbsp; Full runs only</div>
 <h2>Model leaderboard</h2>
 <p>Compare within one dataset and metric. Reported results await independent verification. Training and hardware differ across runs.</p>
@@ -37,4 +50,4 @@
 </section>
 <section id="findings"><div class="kicker">Research log</div><h2>Findings and decisions</h2><div id="notes"></div><a href="findings.json">Research notes JSON</a></section>
 <footer>ENHG research group &nbsp; / &nbsp; Public project metadata only &nbsp; · &nbsp; <a href="PROTOCOL.md">Raw protocol</a></footer>
-</main><script src="board.js"></script></body></html>
+</main><script src="board.js"></script><script src="messages.js"></script></body></html>
