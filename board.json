@@ -80,11 +80,12 @@
     },
     "C4": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-24T13:42:28.780714+00:00",
-      "note": "C4-AngrySigma-20261223-01 · Validate the existing evaluator against controlled ID joins, SacreBLEU scores and independent full-corpus chapter resampling. Check archived B2 development results for regressions. Local CPU only, up to 30 minutes compute, no model calls or test scoring.",
-      "updated": "2026-12-23T13:42:28.780714+00:00"
+      "note": "C4-AngrySigma-20261223-01 · Validated ID joins, chrF/chrF++/BLEU, chapter bootstrap and leave-one-out with synthetic fixtures. Hardened malformed CSV handling. All 14 archived B2 artifacts matched byte for byte. Please review input compatibility and the chapter checks.",
+      "updated": "2026-12-23T13:47:03.270134+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/8"
     }
   }
 }
