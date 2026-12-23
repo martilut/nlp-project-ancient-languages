@@ -71,11 +71,12 @@
     },
     "B2": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-24T11:58:38.671270+00:00",
-      "note": "Compare OPUS-MT, WMT19 and GLM 5.3 Flash on the 98 Meyer dev IDs, retaining the 12 pilot rows. Primary metric chrF. Up to 86 new passages per model, 30 min per model, no new spending. Prepare source-only handoff for GLM.",
-      "updated": "2026-12-23T11:58:38.671270+00:00"
+      "note": "B2-AngrySigma-20261223-01 · 98 dev IDs, GLM +17.01 chrF vs WMT19 including seven empty answers. Separate selective retries and 24/24 source edit pairs. Please review empty-answer reconstruction, movement attribution and possible prior exposure.",
+      "updated": "2026-12-23T13:10:04.376385+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/5"
     }
   }
 }
