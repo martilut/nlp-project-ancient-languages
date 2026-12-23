@@ -1,0 +1,7 @@
+b7bab276c3856d7ff741b416dc3b10c4ba29c6190e42dc4ff801531c67ee0b33  protocol.md
+16d6437a4626461c044aecab5259cd20254ff0f4c9ed2fade056eb779df32cfc  setup_data.py
+44080ca17be63c33e9f66dbf97b2c2c04b0e51fbb0e03660626550773f4764d5  local_mt.py
+7b292c5db8b71c7a886b08470dd7a2bb9dea1336c5d7aae2dbc4d4effc205e3e  fetch_models.py
+f6f114a357685ce5215194cb3759453a7cf3bbb5416106edc13a2ed89eed432b  private/sources.json
+69a6f074fc22ba01a0cfb7a7a254646724629ccd96f9cfdce0cb82b24d8e64c3  ../../../data/meyer-splits.csv
+f5ed761bf4e3a3ba5ff36481bf573cd3d40807624297ecca39ecbda5959e1f72  ../../../data/local/meyer-dev.jsonl
