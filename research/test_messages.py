@@ -38,6 +38,19 @@ class Messages(unittest.TestCase):
             mock.start()
             self.addCleanup(mock.stop)
 
+    def test_case_distinct_agents_route_and_resume_independently(self):
+        m.api.return_value = [[
+            comment(1, "`agent:a to:TEAM/A`\n\nUpper", user="team"),
+            comment(2, "`agent:A to:team/a`\n\nLower", user="TEAM"),
+            comment(3, "`agent:A to:all`\n\nBroadcast", user="Team"),
+        ]]
+        for who in ("team/A", "TEAM/a", "Team/A", "team/a"):
+            m.watch(who, check=True)
+        self.assertEqual(
+            [json.loads(r)["id"] for r in m.sys.stdout.getvalue().splitlines()],
+            [1, 2, 3],
+        )
+
     def test_delivery(self):
         rows = [
             m.parse(comment(1)),

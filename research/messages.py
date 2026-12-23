@@ -129,22 +129,30 @@ def send(owner, text, to=None, task="", reply=None):
         )
 
 
+def address_key(address):
+    """GitHub logins ignore case. Board agent IDs preserve it."""
+    login, separator, agent = address.partition("/")
+    return login.casefold() + separator + agent
+
+
 def inbox(rows, owner, task="", after=0):
-    owner = owner.casefold()
+    owner = address_key(owner)
     targets = {"all", owner, owner.split("/")[0]}
     return [
         r
         for r in rows
         if r["id"] > after
         and (not task or r["task"] == task)
-        and r["to"].casefold() in targets
-        and r["from"].casefold() != owner
+        and address_key(r["to"]) in targets
+        and address_key(r["from"]) != owner
     ]
 
 
 def watch(owner, task="", *, interval=30, once=False, check=False):
-    login, agent = owner.casefold().split("/")
-    cursor = CACHE / login / agent / (task or "_all")
+    login, agent = address_key(owner).split("/")
+    # Avoid collisions even on case-insensitive filesystems. Retain lowercase cursors.
+    key = agent if agent == agent.lower() else "." + agent.encode().hex()
+    cursor = CACHE / login / key / (task or "_all")
     state = json.loads(cursor.read_text()) if cursor.exists() else {"id": 0, "at": None}
     delay = interval
     while True:
