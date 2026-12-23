@@ -127,12 +127,14 @@
     },
     "C4": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "review",
+      "status": "done",
       "approval": "",
       "until": "2026-12-24T13:42:28.780714+00:00",
       "note": "C4-AngrySigma-20261223-01 · Validated ID joins, chrF/chrF++/BLEU, chapter bootstrap and leave-one-out with synthetic fixtures. Hardened malformed CSV handling. All 14 archived B2 artifacts matched byte for byte. Please review input compatibility and the chapter checks.",
-      "updated": "2026-12-23T13:47:03.270134+00:00",
-      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/8"
+      "updated": "2026-12-23T14:58:20.796469+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/8",
+      "reviewer": "martilut/local-coordinator",
+      "review": "Merged #8 at 24829ec. Ten tests passed. Replayed 98 dev predictions per system and reproduced the paired gain of 11.263 chrF."
     }
   }
 }
