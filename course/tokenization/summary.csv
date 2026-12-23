@@ -1,8 +1,0 @@
-tokenizer,Meyer_ENHG_fertility,Meyer_ENHG_split_pct,Meyer_English_fertility,Meyer_English_split_pct,Meyer_pair_tokens,RIDGES_overhead_pct,Anselm_overhead_pct
-Qwen3-8B,1.692,45.95,1.042,3.49,295076,36.35,46.31
-Llama-3.1-8B,1.69,45.88,1.042,3.49,294878,45.67,54.2
-Gemma-3-4B-IT,1.501,37.99,1.027,2.38,275751,33.31,37.81
-Mistral-7B-v0.3,1.824,52.41,1.082,6.7,312474,32.87,39.17
-mT5,1.697,53.0,1.327,29.58,324412,15.93,18.7
-ByT5,5.976,100.0,5.44,100.0,1156187,5.64,3.46
-ReF-BPE-16k,1.526,34.85,2.069,66.58,390730,-4.94,1.87
