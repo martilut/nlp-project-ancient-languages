@@ -62,11 +62,12 @@
     },
     "C3": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-24T10:43:33.587179+00:00",
-      "note": "Prepare the annotation guide, 24 source-only candidate IDs and a reproducible review of existing 12-passage dev pilots. Local checks only, no new inference or spending.",
-      "updated": "2026-12-23T10:43:33.587179+00:00"
+      "note": "C3-AngrySigma-20261223-01 and -02. Guide and 24 candidate IDs. Three parallels changed 12-passage totals by +4/48 for Qwen and 0/48 for GLM. GLM review unblinded. Independent review requested.",
+      "updated": "2026-12-23T10:48:57.242462+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/4"
     }
   }
 }
