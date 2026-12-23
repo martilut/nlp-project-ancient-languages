@@ -20,15 +20,31 @@ DIGEST='f5ed761bf4e3a3ba5ff36481bf573cd3d40807624297ecca39ecbda5959e1f72'
 
 
 def read(path,refs):
+    """Join on ID only. Reject CSV damage before it can silently alter a score."""
     result={}
     with path.open(encoding='utf-8-sig',newline='') as f:
-        for record in csv.DictReader(f):
-            i=int(record['id'])
-            if i in result or i not in refs or record.get('prediction') is None:
-                raise ValueError(f'Bad ID or missing prediction at {i}')
-            if record.get('chapter',refs[i]['chapter'])!=refs[i]['chapter']:
-                raise ValueError('Chapter mismatch')
-            result[i]=record
+        reader=csv.DictReader(f,strict=True)
+        try:
+            fields=reader.fieldnames or []
+            if not {'id','prediction'} <= set(fields) or len(fields)!=len(set(fields)):
+                raise ValueError('Expected unique headers including id and prediction')
+            for record in reader:
+                # DictReader otherwise accepts unquoted commas and missing cells.
+                if None in record or None in record.values():
+                    raise ValueError(f'Wrong column count on CSV line {reader.line_num}')
+                if not record['id'].strip().isdecimal():
+                    raise ValueError(f'Invalid ID on CSV line {reader.line_num}')
+                i=int(record['id'])
+                if i in result or i not in refs:
+                    raise ValueError(f'Duplicate or unknown ID at {i}')
+                if record.get('chapter',refs[i]['chapter'])!=refs[i]['chapter']:
+                    raise ValueError(f'Chapter mismatch at {i}')
+                for key in ('hit_limit','empty_part'):
+                    if key in record and record[key].lower() not in ('true','false','1','0'):
+                        raise ValueError(f'Invalid {key} at {i}')
+                result[i]=record
+        except csv.Error as exc:
+            raise ValueError(f'Malformed prediction CSV: {exc}') from exc
     if set(result)!=set(refs):
         raise ValueError('Missing IDs. Retain failures as empty predictions.')
     return result

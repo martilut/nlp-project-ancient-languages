@@ -8,9 +8,13 @@ Provide a UTF-8 CSV with a header and exactly one row for each of the 98 Meyer d
 
 ```bash
 python -m evaluation.translation_metrics MY-RUN path/to/candidate.csv --baseline path/to/control.csv --blind
-python -m unittest evaluation.test_metrics
+python -m unittest evaluation.test_metrics evaluation.test_paired
 python -m evaluation.leaderboard
 ```
+
+Use unique column names, decimal IDs and one cell per header. Quote predictions containing commas, line breaks or double quotes with a CSV writer. The reader accepts extra named columns. An empty prediction cell counts as a failed generation. A missing cell, duplicate header or invalid boolean raises an error. For hit_limit and empty_part, use true or false (case insensitive). Legacy 1 and 0 also work.
+
+The [C4 validation report](../research/runs/C4-AngrySigma-20261223-01/report.md) explains how to check the metrics and chapter resampling offline with synthetic examples.
 
 The evaluator validates the development digest, ID uniqueness and coverage. Results go to data/local/evaluation/MY-RUN. Reuse a run ID only for reading. The report includes chrF, chrF++, SacreBLEU, optional fragmentation correlation and two A1 sensitivity subsets. With a control, the primary paired delta is candidate minus control. Resample seven whole chapters 10,000 times at seed 42. The small number of chapters limits interpretation. Check leave-one-out estimates. A direct model comparison does not isolate a training effect unless its comparator is matched.
 
