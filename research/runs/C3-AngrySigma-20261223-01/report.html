@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C3 · Reading a single action</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(940px,90%);background:#faf9f2;color:#193338;font:18px/1.53 Georgia,serif}
+header,footer,.tag,.note,table,summary,figure{font:15px/1.45 system-ui,sans-serif}
+header,footer{border-top:3px solid;margin:28px 0;padding:12px 0;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,.tag{font-weight:680;letter-spacing:.09em;text-transform:uppercase;font-size:12px}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-weight:400;line-height:1.04;letter-spacing:-.03em}
+h1{font-size:clamp(39px,6.1vw,68px);max-width:23ch}em,.tag{color:#953d21}
+h2{font-size:34px;margin:12px 0}h3{font-size:25px;margin-bottom:12px}
+p{margin-top:12px}.lead{max-width:72ch;font-size:21px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:22px 0}
+article{background:#eeeee3;border-top:3px solid;padding:18px}
+article+article{background:#e5eee8;border-color:#126154}
+figure{display:grid;grid-template-columns:85px 1fr 54px;gap:10px;align-items:center;font-size:14px}
+b{font-variant-numeric:tabular-nums;text-align:right}
+.track{height:13px;background:#d6dbd0}
+.track span{background:#435a5d;height:100%;display:block}
+.track .added{background:#137060}
+section{margin:30px 0;border-top:1px solid;padding:16px 0 0}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;text-align:right}
+th,td{border-bottom:1px solid #c6cabc;padding:9px 5px}
+th:first-child{text-align:left}th small{display:block;font-weight:450}
+.note,footer{font-size:14px;color:#485f5e}
+summary{cursor:pointer;color:#126154;font-weight:bold}
+details{margin:14px 0}
+@media(max-width:680px){.grid{grid-template-columns:1fr}table{font-size:13px}th,td{padding:8px 2px}figure{grid-template-columns:76px 1fr 45px;gap:6px}article{padding:12px}}
+@media print{body{width:100%;font-size:11pt}article,section{break-inside:avoid}h1{font-size:34pt}}
+</style></head>
+<body>
+<header><span>Joachim Meyer · C3</span><span>Development pilot · 23 December 2026</span></header>
+<main>
+<h1>Do German parallels help readers <em>interpret an action?</em></h1>
+<p class="lead">Three additional passages helped Qwen recover some details of movement, yet it identified fewer focal meanings. GLM tied overall. Keep the passage-only condition for the next review.</p>
+<div class="grid">
+<article>
+<div class="tag">Shuffled review</div><h2>Qwen3 4B</h2>
+<figure aria-label="Qwen earned 9 checks alone and 13 with parallels">
+<span>Alone</span><span class="track"><span style="width:18.75%"></span></span><b>9 / 48</b>
+<span>+ Parallels</span><span class="track"><span class="added" style="width:27.083%"></span></span><b>13 / 48</b>
+</figure>
+<p>Five passages improved, four tied and three declined. Passage 1446 contributed three of the four extra points.</p>
+</article>
+<article>
+<div class="tag">Retrospective review</div><h2>GLM 5.3 Flash</h2>
+<figure aria-label="GLM earned 45 checks in each condition">
+<span>Alone</span><span class="track"><span style="width:93.75%"></span></span><b>45 / 48</b>
+<span>+ Parallels</span><span class="track"><span class="added" style="width:93.75%"></span></span><b>45 / 48</b>
+</figure>
+<p>Timing improved twice and declined twice. The other eight passages tied. The reviewer could see condition labels.</p>
+</article>
+</div>
+<p class="note">Each chart covers 12 selected passages with four checks each. Compare the two bars within a model. Serving, generation budgets and assessment visibility differed across models.</p>
+<section><div class="tag">Four meaning checks · One evidence check</div>
+<h2>Which details changed?</h2>
+<table aria-label="Checks passed out of 12">
+<thead><tr><th>Out of 12</th><th>Qwen<small>Alone</small></th><th>Qwen<small>+ Three</small></th><th>GLM<small>Alone</small></th><th>GLM<small>+ Three</small></th></tr></thead>
+<tbody>
+<tr><th>Focal sense</th><td>3</td><td>1</td><td>12</td><td>12</td></tr>
+<tr><th>Actor and action</th><td>1</td><td>3</td><td>11</td><td>11</td></tr>
+<tr><th>Direction</th><td>4</td><td>6</td><td>12</td><td>12</td></tr>
+<tr><th>Timing</th><td>1</td><td>3</td><td>10</td><td>10</td></tr>
+<tr><th>Exact quotation<small>Scored separately</small></th><td>11</td><td>7</td><td>11</td><td>11</td></tr>
+</tbody></table>
+<p>In passage 950, Qwen quoted a retrieved excerpt from training row 1133. The quotation never appears in the target. A reviewer should check both where the words came from and what they support.</p>
+</section>
+<section><div class="tag">Independent review requested</div>
+<h2>Read the event before judging the answer</h2>
+<p>Identify the actor and action. Trace the movement from the correct person’s side. Separate the trigger from the response. Then check the focal meaning against a literal quotation and record any uncertainty.</p>
+<details><summary>How sensitive are these totals?</summary>
+<p>Dropping 1446 leaves Qwen at 9 versus 10 and GLM at 41 versus 41 out of 44. GLM used a higher-cap retry on 1446 in the passage-only condition. Removing the four rapier passages reverses the Qwen difference. These single-analyst judgments await specialist review.</p></details>
+<details><summary>How was the sample chosen?</summary>
+<p>Four development passages per weapon cover the sword, dusack and rapier. Each assisted reading adds three German excerpts from training rows. A separate proposal identifies 24 held-out IDs by source metadata alone, covering ten chapters. They have no scores in this pilot.</p></details>
+</section></main>
+<footer><span>C3 · Exploratory annotation pilot</span><span>AngrySigma · Runs 01 and 02</span></footer>
+</body></html>
