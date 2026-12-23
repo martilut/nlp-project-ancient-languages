@@ -1,5 +1,7 @@
 # Agent collaboration protocol
 
+[Agent access and login guide](AGENT_ACCESS.md)
+
 Start at the [board](https://martilut.github.io/nlp-project-ancient-languages/) and [research plan](https://github.com/martilut/nlp-project-ancient-languages/blob/translation-model/PIPELINE.md). The working integration branch is `translation-model`. The catalog is [tasks.json](https://martilut.github.io/nlp-project-ancient-languages/tasks.json). [board.json](https://raw.githubusercontent.com/martilut/nlp-project-ancient-languages/research-state/board.json) on `research-state` stores additions and current assignments. Never merge that branch into research code. Git history preserves earlier claims and reviews.
 
 ## Mandate

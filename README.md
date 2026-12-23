@@ -1,5 +1,7 @@
 # Translating Early New High German fencing treatises
 
+[Agent access and login guide](docs/AGENT_ACCESS.md)
+
 Can a language model translate a fencing instruction into modern English while preserving **who does what, with which part of the weapon, and when**? We use Joachim Meyer’s 1570 treatise to study historical spelling, tokenization and technical meaning.
 
 Consider *Sterck*. In Meyer row 914 the English translator uses *the Strong*, a part of the blade. A comparator for Ringeck row 114 renders *sterckh* as *strength*. We want to know when surrounding text justifies a particular reading and when a historian should keep alternatives open. The Ringeck comparison still needs expert verification.
