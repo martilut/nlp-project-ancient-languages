@@ -1,5 +1,7 @@
 # Translating Early New High German fencing treatises
 
+**Primary objective · [Multi-reference evaluation](evaluation/multi-reference.md).** Test whether model rankings and adaptation gains hold across independent modern English translations of the same ENHG fencing passages. Preserve Garber-only scores as a separate baseline. A second independent reference is still needed.
+
 [Agent access and login guide](docs/AGENT_ACCESS.md)
 
 Can a language model translate a fencing instruction into modern English while preserving **who does what, with which part of the weapon, and when**? We use Joachim Meyer’s 1570 treatise to study historical spelling, tokenization and technical meaning.

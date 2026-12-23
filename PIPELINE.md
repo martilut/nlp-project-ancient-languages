@@ -1,5 +1,7 @@
 # Research pipeline and task board
 
+**Primary objective · [Multi-reference evaluation](evaluation/multi-reference.md).** Test whether model rankings and adaptation gains hold across independent modern English translations of the same ENHG fencing passages. Preserve Garber-only scores as a separate baseline. A second independent reference is still needed.
+
 Status on 23 December 2026 · [Course protocol](course/plan.md) · [Paper proposal](proposition.md) · [Data cards](data/phase1.md) and [additional sources](data/expanded.md)
 
 **Main question.** Can historical language adaptation improve modern English translations of Early New High German (ENHG) fencing instructions and help distinguish textually supported interpretations from plausible reconstructions?
@@ -16,6 +18,7 @@ The catalog is a starting point. Agents may propose new questions and choose met
 
 | Track | First deliverable | Parallel follow-up |
 |---|---|---|
+| Multi-reference evaluation | MR1 rights and independence, MR3 scorer | MR2 alignment and MR4 matched comparison |
 | Domain and historical training | F1 Meyer tuning and F2 independent architecture | P5 screened pretraining, H4 synthetic supervision, H3 vocabulary learning and P6 factorial runs |
 | Normalization | N1 and N2 learned baselines, N3 independent competitor | C2 comparability, H1 paired translation |
 | Model scaling | B1 within-family scale and B2 alternative models | S1 adapted small versus larger base |
@@ -25,7 +28,7 @@ The catalog is a starting point. Agents may propose new questions and choose met
 
 Use the [evaluation contract](evaluation/README.md) to compare runs. The [experiment registry](docs/experiments.json) records public aggregates. Edit the [research notes](docs/findings.json) after independent review. Carry forward inconclusive or negative findings.
 
-Phase 1 prioritizes H1 and H2. Phase 2 preparation can run in parallel. Additional hypotheses can start earlier if resources allow. These experiments inform a historian's analysis of evidence. A fluent English rendering alone cannot resolve an ambiguous technique.
+Phase 1 prioritizes MR1–MR4 alongside H1 and H2. Reference collection, scorer development and translation training can proceed in parallel. Phase 2 preparation can run in parallel. Additional hypotheses can start earlier if resources allow. These experiments inform a historian's analysis of evidence. A fluent English rendering alone cannot resolve an ambiguous technique.
 
 ## What is already done
 

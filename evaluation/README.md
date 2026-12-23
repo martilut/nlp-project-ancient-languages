@@ -1,5 +1,7 @@
 # Comparable outputs across workers
 
+**Primary objective · [Multi-reference evaluation](multi-reference.md).** Test whether model rankings and adaptation gains hold across independent modern English translations of the same ENHG fencing passages. Preserve Garber-only scores as a separate baseline. A second independent reference is still needed.
+
 Choose any training or inference stack. Run the evaluator separately wherever the private development data is authorized. The reference implementation uses SacreBLEU 2.5.1, NumPy and SciPy. Install these in an environment of your choice. Use the root directory for the commands below.
 
 ## Translation
