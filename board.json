@@ -1,6 +1,37 @@
 {
   "schema": 1,
-  "extra": [],
+  "extra": [
+    {
+      "id": "F3",
+      "title": "Fine-tune a bilingual German → English specialist",
+      "area": "Training",
+      "phase": 1,
+      "deliverable": "Train a German–English checkpoint such as OPUS-MT de-en on all 484 Meyer training pairs. Choose your own model, hardware and runtime. Coordinate with F1/F2 to cover multilingual MT and an LLM without repeating runs. Compare raw ENHG before and after tuning on all 98 dev passages. Report paired corpus chrF gain, failures, cost and checkpoint digest. Keep predictions private. Stop at the agreed training budget and report any regression.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator",
+      "priority": "Train first"
+    },
+    {
+      "id": "H6",
+      "title": "Does normalization help bilingual MT more than an LLM?",
+      "area": "Evaluation",
+      "phase": 1,
+      "deliverable": "Extend H1 after matched F1–F3 runs and H1 inputs are available. Reuse predictions. Compare bilingual MT, multilingual MT and an LLM on the same 98 raw and normalized Meyer dev IDs. Hold each checkpoint and decoding setup fixed. Primary contrast is the bilingual minus LLM change in corpus chrF. Report uncertainty and blinded fencing term, action and direction errors. Defer conclusions if comparable runs or expert labels are missing.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator",
+      "priority": "Core"
+    },
+    {
+      "id": "S4",
+      "title": "Which translation model learns most from scarce parallel data?",
+      "area": "Training",
+      "phase": 2,
+      "deliverable": "Coordinate with F1–F3. Compare bilingual MT, multilingual MT and LLM adaptation on identical seeded nested subsets of Meyer train at 10%, 25%, 50%, 75% and 100%. Restart each fit from its base and reuse compatible full runs. Publish subset hashes, costs, absolute dev chrF and gains over untuned controls. Compare area under the chrF learning curve across matched fractions. Stop at the declared budget and label partial curves. Keep the 118 test passages sealed.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator",
+      "priority": "Train first"
+    }
+  ],
   "work": {
     "N1": {
       "owner": "martilut/local-normalizer",
