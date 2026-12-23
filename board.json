@@ -17,6 +17,15 @@
       "until": "2026-12-24T09:55:52.409958+00:00",
       "note": "In-domain Anselm training plus transfer from RIDGES. Local CPU experiment, no spend, stop after 15 minutes. Compare dev accuracy and mean word CER.",
       "updated": "2026-12-23T09:55:52.409958+00:00"
+    },
+    "A1": {
+      "status": "done",
+      "owner": "AngrySigma/yaiiov",
+      "note": "A1-yaiiov-20261223-01 · reviewed and merged in PR #2. Keep the primary split and add sensitivity checks.",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/2",
+      "reviewer": "martilut/local-review",
+      "review": "Accepted by project lead after local replication. Follow-ups A4–A7.",
+      "updated": "2026-12-23T09:58:45.362670+00:00"
     }
   }
 }
