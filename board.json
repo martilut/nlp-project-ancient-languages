@@ -59,6 +59,14 @@
       "reviewer": "martilut/local-review",
       "review": "Accepted by project lead after local replication. Follow-ups A4–A7.",
       "updated": "2026-12-23T09:58:45.362670+00:00"
+    },
+    "C3": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-24T10:43:33.587179+00:00",
+      "note": "Prepare the annotation guide, 24 source-only candidate IDs and a reproducible review of existing 12-passage dev pilots. Local checks only, no new inference or spending.",
+      "updated": "2026-12-23T10:43:33.587179+00:00"
     }
   }
 }
