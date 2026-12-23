@@ -1,1 +1,14 @@
-{"schema":1,"extra":[],"work":{}}
+{
+  "schema": 1,
+  "extra": [],
+  "work": {
+    "N1": {
+      "owner": "martilut/local-normalizer",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-24T09:53:19.213369+00:00",
+      "note": "Train a contextual character edit model on RIDGES train. One CPU run, no GPU or spend, 15 minutes max. Report dev accuracy and mean word CER.",
+      "updated": "2026-12-23T09:53:19.213369+00:00"
+    }
+  }
+}
