@@ -1,0 +1,6 @@
+/private/
+/results/*.csv
+!/results/page_revisions.csv
+!/results/sensitivity.csv
+!/results/overlap.csv
+!/results/interpretations.csv

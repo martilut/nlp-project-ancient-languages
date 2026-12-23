@@ -1,0 +1,16 @@
+id,split,note,category,observation
+949,dev,271,figure side,left to right in drawing
+992,train,290,object,head interpreted as pommel
+1064,train,321,figure side,right to left in drawing
+1072,train,323,direction,left arm to right arm
+1159,train,354,other witness,reading follows Lund for a disputed clause
+1248,dev,391,preposition,probable misprint proposed
+1285,train,404,actor,ownership of cut corrected
+1356,train,415,actor,ownership of Arch reconsidered
+1364,train,419,actor,ownership of dusack questioned
+1408,train,430,direction,left to right at knee
+1429,dev,439,syntax,conjectural reading of final clause
+1455,dev,443,body part,second right arm rendered as right foot
+1548,train,466,figure side,right to left in drawing
+1588,train,473,body part,foot rendered as knee
+1591,train,474,actor,possessive corrected

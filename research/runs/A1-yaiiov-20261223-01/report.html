@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meyer 1570 · How much wording repeats? | A1 research note</title>
+<style>
+:root { --paper:#faf8f1; --ink:#192f31; --muted:#505e5c; --rust:#a23f21; --rule:#c9c9b9; --green:#16605a; }
+* { box-sizing:border-box }
+body { margin:0; color:var(--ink); background:var(--paper); font:17px/1.57 Georgia,serif }
+main { width:min(940px,89%); margin:0 auto; padding:34px 0 }
+h1,h2,h3,p,figure { margin:0 }
+p+p { margin-top:.8em }
+a { color:var(--green); text-underline-offset:.2em; text-decoration-thickness:1px }
+a:hover { color:var(--rust) }
+a:focus-visible,summary:focus-visible,input:focus-visible { outline:3px solid var(--rust); outline-offset:4px }
+.sans,small,summary,table,footer { font-family:system-ui,sans-serif; font-variant-numeric:tabular-nums }
+.label, .mast { font:600 12px/1.5 system-ui,sans-serif; letter-spacing:.12em; text-transform:uppercase }
+.mast,footer,.line { display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap }
+.mast { border-top:3px solid; border-bottom:1px solid; padding:12px 0 }
+.label,.mast b,em,.number { color:var(--rust) }
+.mast b { border-right:1px solid var(--rule); padding-right:14px; margin-right:12px }
+header { display:grid; grid-template-columns:1fr 26%; gap:16px; align-items:center; padding:42px 0 34px }
+h1,h2,h3 { font-weight:normal; line-height:1.09; text-wrap:balance }
+h1 { margin:.25em 0; font-size:clamp(43px,6.1vw,76px); letter-spacing:-.048em }
+header p { max-width:52ch; font-size:clamp(18px,2.1vw,22px); line-height:1.43 }
+header svg { width:100%; height:auto; color:var(--ink) }
+.verdict { padding:20px 24px; border-left:4px solid var(--green); background:#e9eee5; font:16px/1.6 system-ui,sans-serif }
+section { margin-top:42px; border-top:1px solid; padding-top:20px }
+h2 { font-size:clamp(30px,4.2vw,42px); letter-spacing:-.035em; margin-bottom:18px }
+.number { font-size:.57em; vertical-align:.2em; letter-spacing:0; font-style:italic; margin-right:12px }
+h3 { font-size:24px; letter-spacing:-.025em; margin-bottom:8px }
+.line { margin:12px 0; font:14px/1.45 system-ui,sans-serif; color:var(--muted) }
+label { cursor:pointer; display:flex; align-items:center; gap:7px; color:var(--ink) }
+input { width:17px; height:17px; accent-color:var(--green); margin:0 }
+table { width:100%; border-collapse:collapse; text-align:left; font-size:15px }
+td,th { padding:11px 0; border-bottom:1px solid var(--rule) }
+thead th { border-top:1px solid var(--rule); font-size:13px; font-weight:600 }
+.chart { table-layout:fixed }
+.chart th:first-child { width:19% }
+.chart tbody th { font-weight:500 }
+.chart td, .chart thead th+th { padding-left:3% }
+.bar { display:grid; grid-template-columns:1fr 7.3em; align-items:center; gap:10px }
+.bar span { text-align:right; white-space:nowrap; font-size:14px }
+.bar b { font-size:16px }
+.bar i { display:block; height:11px; background:linear-gradient(to right,var(--green) var(--w),#e2e4da var(--w)) }
+td:last-child i { --green:var(--rust) }
+.folded,figure:has(:checked) .strict { display:none }
+figure:has(:checked) .folded { display:grid }
+figure:has(:checked) span.folded { display:inline }
+figcaption,small,footer, .sub { font-size:14px; color:var(--muted); line-height:1.55 }
+figcaption { margin-top:14px; font-family:system-ui,sans-serif }
+details { margin-top:18px; border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:12px 0 }
+summary { color:var(--green); font-size:15px; font-weight:600; cursor:pointer }
+details p,details table { margin-top:10px }
+details td+td,details th+th { padding-left:10px }
+.columns { display:grid; grid-template-columns:1fr 1fr; gap:32px; margin-top:24px }
+article { display:grid; grid-template-columns:155px 1fr; gap:20px; padding:20px 0; border-top:1px solid var(--rule) }
+article p { max-width:76ch }
+article .label { padding-top:5px }
+article .label span { display:block; font-size:21px; font-family:Georgia,serif; letter-spacing:0; font-weight:normal }
+footer { margin-top:32px; border-top:3px double; padding:16px 0; font-size:13px }
+footer div { display:flex; gap:16px; flex-wrap:wrap }
+@media screen and (max-width:700px) {
+ main { width:90%; padding-top:18px }
+ .mast { font-size:10px; gap:5px; letter-spacing:.08em }
+ .mast b { padding-right:6px; margin-right:4px }
+ header { display:block; padding:28px 0 22px }
+ header svg { display:none }
+ h1 { font-size:clamp(40px,9vw,54px) }
+ .verdict { padding:16px }
+ section { margin-top:30px }
+ .columns,article { grid-template-columns:1fr; gap:18px }
+ article { gap:8px }
+ article .label span { display:inline; margin-right:8px; font-size:17px }
+ .bar { grid-template-columns:1fr; gap:6px }
+ .bar span { text-align:left; font-size:12px }
+ .bar i { height:7px }
+ .chart th:first-child { width:22% }
+ th,td { font-size:13px }
+ .line { gap:8px }
+}
+@media print {
+ @page { margin:12mm; size:A4 }
+ body { zoom:.95; background:white; font-size:10pt; line-height:1.38; print-color-adjust:exact; -webkit-print-color-adjust:exact }
+ main { width:100%; padding:0 }
+ h1 { font-size:39pt }
+ h2 { font-size:22pt }
+ h3 { font-size:15pt }
+ header { padding:14px 0; grid-template-columns:1fr 20% }
+ header p,.verdict { font-size:11pt }
+ section { margin-top:20px; padding-top:12px }
+ #placement { break-before:page; margin-top:0 }
+ article,figure,.columns { break-inside:avoid }
+ article { padding:8px 0; grid-template-columns:115px 1fr }
+ article h3 { font-size:13pt; margin-bottom:4px }
+ section h2 { font-size:19pt; margin-bottom:10px }
+ .sub,footer { font-size:9pt }
+ section br { display:none }
+ section article:first-of-type { margin-top:10px }
+ .columns { margin-top:14px }
+ footer { margin-top:14px }
+ details,label { display:none }
+ th,td { padding:6px 0 }
+ a { color:inherit }
+}
+</style>
+</head>
+<body>
+<main>
+<div class="mast"><span><b>A1</b> Meyer · 1570</span><span>Research note &nbsp; / &nbsp; 23 Dec 2026</span></div>
+<header>
+<div>
+<div class="label">Historical German fencing &nbsp; · &nbsp; For review</div>
+<h1>How much wording <em>repeats?</em></h1>
+<p>Joachim Meyer’s fencing manual is split by chapter for a translation experiment. How often does a phrase in a held-out chapter also appear in the training data?</p>
+</div>
+<svg viewBox="0 0 240 240" aria-hidden="true" fill="none" stroke="currentColor">
+<defs>
+<g id="sword" stroke-linejoin="round">
+<path fill="var(--paper)" stroke-width="1.7" d="M-5 61 L-3 -88 0 -122 3 -88 5 61Z"/>
+<path d="M0 -116 L0 60 4 60Z" fill="currentColor"/>
+<path d="M-4 62H4L3 101H-3Z" fill="currentColor"/>
+<path d="M-4 70l8 -3m-8 9 8 -3m-8 9 8 -3m-8 9 8 -3m-8 9 8 -3" stroke="var(--paper)"/>
+<path fill="var(--paper)" stroke-width="2" d="M-30 70Q-31 58 -19 58H19Q31 58 30 70L26 68Q26 62 19 63H-19Q-26 62 -26 68Z"/>
+<path fill="currentColor" d="M-6 55H6L4 66H-4Z M-4 99L-8 106 0 116 8 106 4 99Z"/>
+<path stroke="var(--paper)" d="M0 102V111M-4 106H4"/>
+</g></defs>
+<g transform="translate(120 120)">
+<g stroke="#ad8c5c"><circle r="88"/><circle r="94" stroke-dasharray="1 4.9" stroke-width="5"/>
+<circle r="75" stroke-dasharray="2 3"/><path d="M-104 0H104 M0 -104V104" stroke-dasharray="2 4"/></g>
+<use href="#sword" transform="rotate(-41)"/><use href="#sword" transform="rotate(41)"/>
+<path fill="var(--rust)" stroke="none" d="M0 -65L3 -53 11 -50 3 -47 0 -35 -3 -47 -11 -50 -3 -53Z"/>
+<text y="61" fill="var(--rust)" stroke="none" font-family="Georgia,serif" text-anchor="middle" font-size="16" letter-spacing="2">1570</text>
+</g></svg>
+</header>
+<div class="verdict"><strong>Keep the current split.</strong> Of 118 test passages, 18 share at least eight consecutive words with a training passage. Only two share ten or more. We can measure the repeated wording, but we have no evidence yet of its effect on translation scores.</div>
+<section id="reuse">
+<h2><span class="number">01</span>Short phrases recur often</h2>
+<figure>
+<div class="line"><span>Share of passages matching at least one training passage</span>
+<label><input type="checkbox" id="fold">Allow spelling variants</label></div>
+<table class="chart" aria-label="German phrase overlap with 484 training passages">
+<thead><tr><th scope="col">Minimum<br>length</th><th scope="col">Development<br>98 passages</th><th scope="col">Test<br>118 passages</th></tr></thead>
+<tbody>
+<tr><th scope="row">6 words</th><td><div class="bar strict"><i aria-hidden="true" style="--w:52.041%"></i><span><b>51</b> · 52.0%</span></div><div class="bar folded"><i aria-hidden="true" style="--w:54.082%"></i><span><b>53</b> · 54.1%</span></div></td><td><div class="bar strict"><i aria-hidden="true" style="--w:52.542%"></i><span><b>62</b> · 52.5%</span></div><div class="bar folded"><i aria-hidden="true" style="--w:52.542%"></i><span><b>62</b> · 52.5%</span></div></td></tr>
+<tr><th scope="row">8 words</th><td><div class="bar strict"><i aria-hidden="true" style="--w:9.184%"></i><span><b>9</b> · 9.2%</span></div><div class="bar folded"><i aria-hidden="true" style="--w:10.204%"></i><span><b>10</b> · 10.2%</span></div></td><td><div class="bar strict"><i aria-hidden="true" style="--w:15.254%"></i><span><b>18</b> · 15.3%</span></div><div class="bar folded"><i aria-hidden="true" style="--w:15.254%"></i><span><b>18</b> · 15.3%</span></div></td></tr>
+<tr><th scope="row">10 words</th><td><div class="bar strict"><i aria-hidden="true" style="--w:1.020%"></i><span><b>1</b> · 1.0%</span></div><div class="bar folded"><i aria-hidden="true" style="--w:1.020%"></i><span><b>1</b> · 1.0%</span></div></td><td><div class="bar strict"><i aria-hidden="true" style="--w:1.695%"></i><span><b>2</b> · 1.7%</span></div><div class="bar folded"><i aria-hidden="true" style="--w:1.695%"></i><span><b>2</b> · 1.7%</span></div></td></tr>
+<tr><th scope="row">12 words</th><td><div class="bar strict"><i aria-hidden="true" style="--w:0.000%"></i><span><b>0</b> · 0.0%</span></div><div class="bar folded"><i aria-hidden="true" style="--w:0.000%"></i><span><b>0</b> · 0.0%</span></div></td><td><div class="bar strict"><i aria-hidden="true" style="--w:0.000%"></i><span><b>0</b> · 0.0%</span></div><div class="bar folded"><i aria-hidden="true" style="--w:0.000%"></i><span><b>0</b> · 0.0%</span></div></td></tr>
+</tbody></table>
+<figcaption>Each passage counts once, even if it matches several training passages. Bars span 0–100%. <span class="strict">The default comparison ignores case and punctuation.</span><span class="folded">This comparison also strips combining marks and treats v/u and j/i as equivalent.</span> Allowing spelling variants adds one development passage at eight words and leaves the test count unchanged.</figcaption>
+</figure>
+<div class="columns">
+<div><h3>Two long matches</h3><p>Training row 1406 and test row 1461 share 11 words. Rows 1289 and 1317 share ten. A reviewer should check whether these phrases describe the same action or use a familiar formula.</p></div>
+<div><h3>What the search misses</h3><p>No 20-word sequence crossed splits with three or fewer substitutions after spelling changes. Insertions, omissions and paraphrases can still hide a shared instruction. Five passages were too short for this check.</p></div>
+</div>
+<details>
+<summary>Inspect all 18 test IDs with at least eight shared words</summary>
+<p class="sans sub">The table uses the default comparison. Each row lists all qualifying training IDs and the longest match for that test passage.</p>
+<table aria-label="Strict matches of eight words or more">
+<thead><tr><th scope="col">Test ID</th><th scope="col">Training IDs</th><th scope="col">Longest match</th></tr></thead>
+<tbody>
+<tr><th scope="row">1041</th><td>1230, 1290</td><td>8 words</td></tr>
+<tr><th scope="row">1042</th><td>1298</td><td>8 words</td></tr>
+<tr><th scope="row">1049</th><td>1136, 1363</td><td>9 words</td></tr>
+<tr><th scope="row">1301</th><td>1293, 1297, 1554</td><td>9 words</td></tr>
+<tr><th scope="row">1306</th><td>1346, 1358</td><td>9 words</td></tr>
+<tr><th scope="row">1310</th><td>1334</td><td>8 words</td></tr>
+<tr><th scope="row">1311</th><td>1500, 1522, 1536</td><td>9 words</td></tr>
+<tr><th scope="row">1312</th><td>1574</td><td>8 words</td></tr>
+<tr><th scope="row">1313</th><td>1534</td><td>8 words</td></tr>
+<tr><th scope="row">1317</th><td>1124, 1289, 1546</td><td>10 words</td></tr>
+<tr><th scope="row">1319</th><td>1292</td><td>8 words</td></tr>
+<tr><th scope="row">1321</th><td>1584</td><td>9 words</td></tr>
+<tr><th scope="row">1413</th><td>1394</td><td>8 words</td></tr>
+<tr><th scope="row">1416</th><td>1383</td><td>8 words</td></tr>
+<tr><th scope="row">1417</th><td>1383</td><td>9 words</td></tr>
+<tr><th scope="row">1419</th><td>1383</td><td>9 words</td></tr>
+<tr><th scope="row">1461</th><td>1406</td><td>11 words</td></tr>
+<tr><th scope="row">1481</th><td>1086</td><td>8 words</td></tr>
+</tbody>
+</table>
+<p class="sans sub"><a href="https://github.com/AngrySigma/nlp-project-ancient-languages/blob/233182a147c865de087c258b93b000a32d3fc55b/research/runs/A1-yaiiov-20261223-01/results/overlap.csv">Pair IDs and offsets</a> · <a href="https://github.com/AngrySigma/nlp-project-ancient-languages/blob/233182a147c865de087c258b93b000a32d3fc55b/research/runs/A1-yaiiov-20261223-01/results/sensitivity.csv">All comparisons</a></p>
+</details>
+</section>
+<section id="placement">
+<h2><span class="number">02</span>Do the passages line up?</h2>
+<p>The audit reproduced all <strong>742 candidate pairs</strong> and their metadata. The existing exclusions remove 40 introductory items and two duplicate rows. That leaves 484 training, 98 development and 118 test passages.</p>
+<div class="columns">
+<div><h3>Five section references</h3><p>Of 853 German fragments, 848 matched the cited section or whole page. The remaining five also appear on the right page. The parser could not resolve the section markers for rows 1038, 1173, 1212, 1298 and 1507.</p></div>
+<div><h3>Twelve pairs to examine</h3><p>The screen flagged 12 of 582 training and development pairs for length, numbering or body and direction terms. The <a href="https://github.com/AngrySigma/nlp-project-ancient-languages/blob/233182a147c865de087c258b93b000a32d3fc55b/research/runs/A1-yaiiov-20261223-01/review.csv">review log</a> explains both numbering gaps. This check cannot establish that every translation preserves the action.</p></div>
+</div>
+</section>
+<section>
+<h2><span class="number">03</span>When the reference changes the reading</h2>
+<p>The English reference sometimes reflects an editorial decision. The course extraction drops the explanatory notes. We found 162 note links across 130 training and development passages and <a href="https://github.com/AngrySigma/nlp-project-ancient-languages/blob/233182a147c865de087c258b93b000a32d3fc55b/research/runs/A1-yaiiov-20261223-01/results/interpretations.csv">selected 15 for review</a>. These examples illustrate the problem without estimating its frequency.</p>
+<br>
+<article>
+<div class="label"><span>1455</span>Development</div>
+<div><h3>Which limb moves?</h3><p>The <a href="https://www.digitale-sammlungen.de/en/view/bsb00024580?page=277">1570 print</a> names an arm during a step. The translator chooses a foot and explains why in <a href="https://www.wiktenauer.com/index.php?title=Joachim_Meyer&amp;oldid=168318#cite_note-443">note 443</a>. A model following the print could disagree with the reference. Reviewers should record both readings before assigning an error.</p></div>
+</article>
+<article>
+<div class="label"><span>1159</span>Training</div>
+<div><h3>Which manuscript informs the translation?</h3><p><a href="https://www.wiktenauer.com/index.php?title=Joachim_Meyer&amp;oldid=168318#cite_note-354">Note 354</a> credits the <a href="https://www.wiktenauer.com/index.php?title=Joachim_Meyer/Lund-1570_Comparison&amp;oldid=164492">Lund manuscript</a> for a reading that differs from the <a href="https://www.digitale-sammlungen.de/en/view/bsb00024580?page=130">printed edition</a>. The reviewer needs the source of each reading to judge the model fairly.</p></div>
+</article>
+<article>
+<div class="label"><span>1126–1127</span>Excluded</div>
+<div><h3>A genuine pairing error</h3><p>The <a href="https://www.digitale-sammlungen.de/en/view/bsb00024580?page=118">printed page</a> distinguishes two instructions. In row 1127 the German repeats section 6 while the label and English point to section 7. The existing exclusion catches this error.</p></div>
+</article>
+</section>
+<section>
+<h2><span class="number">04</span>What to keep separate</h2>
+<p>Nested tables hid two bilingual rows, 1108 and 1208. The Sword poem in 1108 shares at least eight consecutive words with ten training passages. Neither row shares even six consecutive words with a development or test passage under the default comparison.</p>
+<p>The audit also located 80 dagger and 139 polearm passages, including 58 polearm passages with draft English translations. A separate comparison links 71 training rows to possible Lund parallels. Keep these materials outside course training and retrieval until specialists verify the links.</p>
+</section>
+<section>
+<h2><span class="number">05</span>What to check next</h2>
+<p>Keep all 118 test passages in the primary evaluation. As a secondary check, the designated evaluator could compare the change in translation scores after setting aside the 18 passages at eight words and then, separately, the two at ten. Use the same IDs for both systems and report which chapters remain.</p>
+<p class="sans sub">This exploratory audit used German text for overlap checks. It ran no models and scored no test translations. Independent reproduction and historical review are pending.</p>
+</section>
+<footer>
+<span>A1-yaiiov-20261223-01 &nbsp; · &nbsp; Review pending</span>
+<div><a href="https://github.com/AngrySigma/nlp-project-ancient-languages/blob/233182a147c865de087c258b93b000a32d3fc55b/research/runs/A1-yaiiov-20261223-01/report.md">Methods and sources</a><a href="https://github.com/AngrySigma/nlp-project-ancient-languages/blob/233182a147c865de087c258b93b000a32d3fc55b/research/runs/A1-yaiiov-20261223-01/SHA256SUMS">Checksums</a><a href="https://github.com/martilut/nlp-project-ancient-languages/pull/2">PR #2</a></div>
+</footer>
+</main>
+</body>
+</html>
