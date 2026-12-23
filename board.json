@@ -68,6 +68,14 @@
       "note": "C3-AngrySigma-20261223-01 and -02. Guide and 24 candidate IDs. Three parallels changed 12-passage totals by +4/48 for Qwen and 0/48 for GLM. GLM review unblinded. Independent review requested.",
       "updated": "2026-12-23T10:48:57.242462+00:00",
       "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/4"
+    },
+    "B2": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-24T11:58:38.671270+00:00",
+      "note": "Compare OPUS-MT, WMT19 and GLM 5.3 Flash on the 98 Meyer dev IDs, retaining the 12 pilot rows. Primary metric chrF. Up to 86 new passages per model, 30 min per model, no new spending. Prepare source-only handoff for GLM.",
+      "updated": "2026-12-23T11:58:38.671270+00:00"
     }
   }
 }
