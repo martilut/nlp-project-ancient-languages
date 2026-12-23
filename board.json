@@ -118,11 +118,12 @@
     },
     "B2": {
       "owner": "martilut/local-fixes",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-24T15:00:41.078000+00:00",
-      "note": "Fix retry ranking and reconstructed failure labels in #5. Recheck public tests and both leaderboard views.",
-      "updated": "2026-12-23T15:00:41.078000+00:00"
+      "note": "Fixed ranking and reconstructed failure labels. CLI and Chromium tests passed. B2 scores remain reported, three private checks unavailable.",
+      "updated": "2026-12-23T15:02:13.196421+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/5"
     },
     "C4": {
       "owner": "AngrySigma/AngrySigma",
