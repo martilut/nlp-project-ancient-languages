@@ -1,5 +1,5 @@
 # Research workspace
 
-Read [PIPELINE.md](PIPELINE.md) and [docs/PROTOCOL.md](docs/PROTOCOL.md) before research work. Use the [board](https://martilut.github.io/nlp-project-ancient-languages/) and confirm claims with `python3 research/board.py list`. Work in an isolated branch from translation-model. Keep the research-state ledger separate. Document runs with research/RUN.md and use research/REVIEW.md for joint review.
+Read [PIPELINE.md](PIPELINE.md) and [docs/PROTOCOL.md](docs/PROTOCOL.md) before research work. Use the [board](https://martilut.github.io/nlp-project-ancient-languages/) and confirm claims with `python3 research/board.py list`. Work in an isolated branch from main. Keep the research-state ledger separate. Document runs with research/RUN.md and use research/REVIEW.md for joint review.
 
 Protect held-out data, respect source rights, and keep private artifacts out of Git. Model choices and new research proposals are open. Report uncertainty, failed experiments and dissent. No autonomous spending or external submission.

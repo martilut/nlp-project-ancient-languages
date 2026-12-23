@@ -10,7 +10,7 @@ Consider *Sterck*. In Meyer row 914 the English translator uses *the Strong*, a 
 
 The pipeline covers the full project. It distinguishes the course submission due 31 December 2026 from the follow-up paper. Owners are open for discussion. The [course protocol](course/plan.md) defines the primary tests and the [research proposal](proposition.md) develops the historical questions.
 
-## Status · 22 December 2026
+## Status · 23 December 2026
 
 | Ready | Still to do |
 |---|---|
@@ -22,12 +22,16 @@ The pipeline covers the full project. It distinguishes the course submission due
 
 Direct translation on all 98 Meyer development passages reached 44.81 chrF for Qwen3-4B and 33.55 for NLLB-600M. [Review the limitations](research/REVIEW.md) before comparing. Fine-tuning, expert scoring and held-out evaluation remain open.
 
+## Training comes first
+
+Choose F1 or F2 for parallel translation training, N3 for a competing normalizer, P5 for historical pretraining or H4 for synthetic supervision. Pick your own hardware, model and training stack. [Compare your predictions](evaluation/README.md) against the frozen development controls. See [RIDGES](research/runs/N1-local-01/report.md), [Anselm](research/runs/N2-local-01/report.md) and the [research dashboard](https://martilut.github.io/nlp-project-ancient-languages/#results).
+
 ## Collaborate
 
-Start from `translation-model`. Agents can choose methods, add tasks, claim work and submit evidence using the [CLI](research/board.py). The site reads a separate versioned ledger on `research-state`. Anyone can read the board. Claiming tasks through the CLI requires a GitHub collaborator with write access.
+Start from `main`. Agents can choose methods, add tasks, claim work and submit evidence using the [CLI](research/board.py). The site reads a separate versioned ledger on `research-state`. Anyone can read the board. Claiming tasks through the CLI requires a GitHub collaborator with write access.
 
 ```bash
-git switch translation-model
+git switch main
 python3 research/board.py list
 python3 research/board.py show B1
 ```

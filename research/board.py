@@ -115,7 +115,7 @@ def main():
             if args.action=="show":
                 print(json.dumps(dict(task=t,state=state,work=row),indent=2))
             else:
-                print(t["id"],state,row.get("owner","-") if state=="active" else "-",t["title"])
+                print(t["id"],state,t.get("priority","Proposed"),row.get("owner","-") if state=="active" else "-",t["title"])
         return
     if not re.fullmatch(r"[a-zA-Z0-9_-]{1,40}",args.agent):
         p.error("Supply --agent with a stable short name.")

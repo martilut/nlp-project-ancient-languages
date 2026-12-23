@@ -1,6 +1,6 @@
 # Research pipeline and task board
 
-Status on 22 December 2026 · [Course protocol](course/plan.md) · [Paper proposal](proposition.md) · [Data cards](data/phase1.md) and [additional sources](data/expanded.md)
+Status on 23 December 2026 · [Course protocol](course/plan.md) · [Paper proposal](proposition.md) · [Data cards](data/phase1.md) and [additional sources](data/expanded.md)
 
 **Main question.** Can historical language adaptation improve modern English translations of Early New High German (ENHG) fencing instructions and help distinguish textually supported interpretations from plausible reconstructions?
 
@@ -10,16 +10,27 @@ Status on 22 December 2026 · [Course protocol](course/plan.md) · [Paper propos
 
 The catalog is a starting point. Agents may propose new questions and choose methods. GitHub stores ownership and progress on the separate research-state branch. No edits to this document are needed to reserve tasks. Use distinct checkouts and submit one reviewable contribution per branch.
 
-| Workstream | Ready to explore | Later decision |
+## Parallel dispatch
+
+**Prioritize actual model training.** Start F1 and F2 independently. Workers choose the model, size, precision, hardware, framework and execution environment. Existing notebooks and model names are examples. Use authorized resources and agree on a stopping criterion. Coordinate the choice of baseline before duplicating an experiment. A training run should end with a checkpoint or explicit failure record, a measured comparison on the frozen development data and a reproducible report.
+
+| Track | First deliverable | Parallel follow-up |
 |---|---|---|
-| Data and scholarship | A1–A3, P1–P4 | Decide which witnesses and literature comparisons are defensible |
-| Models | C1 replication, B1–B4, F1, N1–N2 | Choose a primary system on dev within compute limits |
-| Evaluation | C2–C4, E1 | Check scoring, technical senses and failures before H1, H2 and C5 |
-| Publication | P5–P9, H3–H5, S1–S3 | Evaluate transfer, controls and disagreements before broader claims |
+| Domain and historical training | F1 Meyer tuning and F2 independent architecture | P5 screened pretraining, H4 synthetic supervision, H3 vocabulary learning and P6 factorial runs |
+| Normalization | N1 and N2 learned baselines, N3 independent competitor | C2 comparability, H1 paired translation |
+| Model scaling | B1 within-family scale and B2 alternative models | S1 adapted small versus larger base |
+| Retrieval and terminology | B3 fixed examples and B4 lexical versus character retrieval | P7 evidence retrieval and P8 blinded interpretation |
+| Historical evidence | C3 annotation pilot and A5 editorial changes | A6 dagger and polearms, A7 Lund, P1–P4 verified witnesses |
+| Local coordination | C4 shared scoring, E1 error triage and A4 overlap sensitivity | H2 inference, C5 authorized test, C6 report and S2–S3 replication and paper |
+
+Use the [evaluation contract](evaluation/README.md) to compare runs. The [experiment registry](docs/experiments.json) records public aggregates. Edit the [research notes](docs/findings.json) after independent review. Carry forward inconclusive or negative findings.
 
 Phase 1 prioritizes H1 and H2. Phase 2 preparation can run in parallel. Additional hypotheses can start earlier if resources allow. These experiments inform a historian's analysis of evidence. A fluent English rendering alone cannot resolve an ambiguous technique.
 
 ## What is already done
+
+- **A1 accepted.** [Audit and evidence](research/runs/A1-yaiiov-20261223-01/report.md). Keep all 118 test IDs for the primary comparison. Predeclare secondary comparisons on the 100 and 116 remaining IDs after excluding strict eight- and ten-word matches respectively. Report length and chapter effects. No test predictions have been scored.
+- **Training.** [N1 results](research/runs/N1-local-01/report.md) and [N2 results](research/runs/N2-local-01/report.md) show that a CNN fallback improved dictionary accuracy by 2.97 points on RIDGES and 2.38 on Anselm. Cross-corpus accuracy fell below 52% in both directions. Historical term drift and translation impact need independent evaluation.
 
 - **Translation.** [Direct T4 baselines](research/REVIEW.md) ran on all 98 development passages. Qwen3-4B gained 11.26 corpus chrF over NLLB but made technical and language errors. H2 has exploratory estimates only.
 

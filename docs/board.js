@@ -1,9 +1,9 @@
 'use strict';
 const $=id=>document.getElementById(id);
-const repo=$('repo').href, base=repo+'/blob/translation-model/';
+const repo=$('repo').href, base=repo+'/blob/main/';
 for(const id of ['rules','propose','guide']) $(id).href=base+'docs/PROTOCOL.md';
 $('plan').href=base+'PIPELINE.md';
-$('resultsLink').href=repo+'/tree/translation-model/research';
+$('resultsLink').href=repo+'/tree/main/research';
 $('state').href='https://raw.githubusercontent.com/martilut/nlp-project-ancient-languages/research-state/board.json';
 const el=(tag,txt,cls)=>{const a=document.createElement(tag);a.textContent=txt;if(cls)a.className=cls;return a};
 async function get(url){
@@ -24,11 +24,11 @@ function render(){
   target.replaceChildren();
   for(const t of list){
     const s=status(t),w=work[t.id]||{};
-    if(($('phase').value&&t.phase!= $('phase').value)||($('area').value&&t.area!==$('area').value)||
+    if(($('priority').value&&t.priority!==$('priority').value)||($('phase').value&&t.phase!= $('phase').value)||($('area').value&&t.area!==$('area').value)||
        ($('status').value&&s!==$('status').value)||!JSON.stringify([t,w]).toLowerCase().includes($('query').value.toLowerCase().trim()))continue;
     const d=el('details',''),head=el('summary',''),name=el('span',''),body=el('div','','body');
     d.id='task-'+t.id;d.open=expanded.has(d.id)||location.hash==='#'+d.id;
-    name.append(el('small','0'+t.phase+' / '+t.area+(w.owner&&s==='active'?' · '+w.owner:'')),t.title);
+    name.append(el('small',(t.priority||'Proposed')+' / 0'+t.phase+' / '+t.area+(w.owner&&s==='active'?' · '+w.owner:'')),t.title);
     head.append(el('strong',t.id),name,el('i',s,s));
     body.append(el('p',t.deliverable));
     if(t.after.length)body.append(el('p','Depends on '+t.after.join(', ')));
@@ -58,14 +58,49 @@ async function refresh(){
   }catch{
     live=false;work={};$('health').textContent='Offline · ownership unknown. Check GitHub before working.';
   }finally{
-    options('area',list.map(t=>t.area));options('status',list.map(status));render();$('refresh').disabled=false;
+    options('priority',list.map(t=>t.priority).filter(Boolean));options('area',list.map(t=>t.area));options('status',list.map(status));render();$('refresh').disabled=false;
+    if(location.hash.startsWith('#task-'))jump();
   }
 }
-for(const id of ['area','status','query','phase'])$(id).oninput=render;
+for(const id of ['priority','area','status','query','phase'])$(id).oninput=render;
 $('refresh').onclick=refresh;
 refresh();
-get('baselines.json').then(data=>{for(const r of data){
+function jump(){
+  if(!location.hash.startsWith('#task-'))return;
+  for(const id of ['priority','phase','status','area','query']) $(id).value='';
+  render();
+  const task=$(location.hash.slice(1));
+  if(task){task.open=true;task.scrollIntoView();}
+}
+window.addEventListener('hashchange',jump);
+function cells(parent,values,tag='td'){
   const tr=el('tr','');
-  for(const v of [r.model,r.chrF,r.chrFpp,r.BLEU,r.flagged,r.minutes])tr.append(el('td',v));
-  $('metrics').append(tr);
-}});
+  for(const v of values)tr.append(el(tag,v));
+  parent.append(tr);
+  return tr;
+}
+get('experiments.json').then(runs=>{
+  function rank(){
+    const corpus=$('corpus').value,mt=corpus==='Meyer';
+    const cols=mt?['chrF','chrFpp','BLEU']:['accuracy','cer'];
+    $('columns').replaceChildren();$('metrics').replaceChildren();
+    cells($('columns'),['Model','N',...(mt?['chrF ↑','chrF++ ↑','BLEU ↑']:['Accuracy % ↑','Mean word CER % ↓']),'Status'],'th');
+    const eligible=runs.filter(r=>r.dataset===corpus&&r.split==='dev'&&['verified','reported'].includes(r.status)&&r.n===({Meyer:98,RIDGES:11329,Anselm:45996})[corpus]);
+    for(const r of eligible.sort((a,b)=>b[cols[0]]-a[cols[0]])){
+      cells($('metrics'),[r.model,r.n,...cols.map(k=>r[k].toFixed(2)),r.status]);
+    }
+    $('scoreNote').textContent=mt?'Qwen won 90 of 98 sentence chrF comparisons, yet confused a cut with a thrust on row 947. Neither baseline tested normalization.':'Each normalization score compares historical words with modern German. English translation is a separate experiment.';
+  }
+  $('corpus').onchange=rank;rank();
+  for(const r of runs){
+    const tr=cells($('registry'),['',r.dataset,r.training,r.config,r.hardware,r.status]);
+    const a=el('a',r.id);a.href=base+r.evidence;tr.firstChild.append(a);
+  }
+}).catch(()=>{$('scoreNote').textContent='Registry unavailable. Check the aggregate JSON.'});
+get('findings.json').then(notes=>{
+  for(const n of notes){
+    const block=el('article','');
+    block.append(el('b',n.category+' / '+n.date),el('h3',n.title),el('p',n.text));
+    $('notes').append(block);
+  }
+});

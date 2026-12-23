@@ -15,7 +15,7 @@ Provide exact commands, configuration, restart policy and expected files. Identi
 
 ## Results
 
-| Condition | Eligible / scored | Primary metric | Paired difference and uncertainty | Failures | GPU hours / peak memory |
+| Condition | Eligible / scored | Primary metric | Paired difference and uncertainty | Failures | Measured resources and cost |
 |---|---|---|---|---|---|
 
 Report secondary metrics, deviations, subgroup sensitivity and specific row IDs for manual review. Include failed trials. Explain what remains unresolved and which experiment should follow.

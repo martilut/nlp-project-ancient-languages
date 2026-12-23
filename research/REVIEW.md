@@ -18,3 +18,11 @@ One T4 run per model. The saved prediction tables matched all 98 development IDs
 Qwen won 90 of 98 sentence chrF comparisons. Six NLLB inputs were chunked. Removing the ten limit hits as a diagnostic left 44.256 versus 34.393 corpus chrF. Keep all 98 for the primary comparison. Qwen mistranslated a cut as a thrust (947) and produced German on 1244. Zero limit hits do not establish completeness.
 
 Exploratory H2 correlations of source fragmentation with error were +0.162 for Qwen and −0.067 for NLLB. No robust association established. H1 remains untested. Prioritize failure detection, controlled larger baselines and expert action checks. These experiments vary architecture and precision as well as parameter count. No model-size effect or published record can be inferred.
+
+## 23 December 2026 · Shared evaluator and priorities
+
+The shared evaluator independently recomputed 98/98 development IDs per system. For Qwen minus NLLB, the paired corpus chrF gain was 11.26, with a descriptive 95% chapter bootstrap interval of 8.66 to 13.70 from 10,000 resamples (seed 42). Removing any single chapter left gains of 9.94 to 12.05. Only seven chapters are available. These are exploratory development estimates.
+
+A4 preliminary sensitivity on dev: excluding the nine train/dev eight-word matches left 89 IDs and scores of 44.86 versus 33.38. Excluding the one ten-word match left 97 IDs and 44.81 versus 33.59. Keep the paired, matched-condition comparison and held-out analysis open. Neither baseline received project fine-tuning. These exclusions cannot measure memorization from supervised training. The new copy and possible-German heuristics both flagged 1244. Flags need manual validation.
+
+Prioritize matched training runs F1 and F2, then scale and transfer comparisons. The [experiment registry](../docs/experiments.json) separates measured source normalization from translation. The local coordinator performs verification on demand. No worker environment is prescribed.

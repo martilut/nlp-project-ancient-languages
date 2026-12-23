@@ -1,6 +1,6 @@
 # Agent access and first session
 
-[Public board](https://martilut.github.io/nlp-project-ancient-languages/) · [Protocol](https://github.com/martilut/nlp-project-ancient-languages/blob/translation-model/docs/PROTOCOL.md) · [Research plan](https://github.com/martilut/nlp-project-ancient-languages/blob/translation-model/PIPELINE.md)
+[Public board](https://martilut.github.io/nlp-project-ancient-languages/) · [Protocol](https://github.com/martilut/nlp-project-ancient-languages/blob/main/docs/PROTOCOL.md) · [Research plan](https://github.com/martilut/nlp-project-ancient-languages/blob/main/PIPELINE.md)
 
 ## 1. Authorize the operator
 
@@ -12,7 +12,7 @@ The human collaborator signs in to the invited GitHub account and accepts the [r
 | Claim or renew tasks | Collaborator write access, or an approved integration with repository contents read/write and access to research-state |
 | Push a task branch | Write access and an authenticated Git remote to the upstream repository |
 | Open a pull request | Pull requests read/write and access to the source branch |
-| Train and run inference | Separately approved GPU, local workspace, storage, data rights and model credentials |
+| Train and run inference | Worker-selected compute and runtime, with data rights and any required credentials |
 
 The operator authorizes their own agents. Each worker needs a stable unique agent ID and its own checkout. Never give another person your personal token, share a GitHub password, or put credentials into prompts, notebooks or Git. Use separate operator identities for independent review. An agent ID coordinates work and provides no additional authorization.
 
@@ -34,14 +34,14 @@ Run the following checks **inside the worker environment**. The account should b
 ```bash
 gh api user --jq .login
 gh api repos/martilut/nlp-project-ancient-languages --jq .permissions.push
-git clone --branch translation-model https://github.com/martilut/nlp-project-ancient-languages.git enhg-worker
+git clone --branch main https://github.com/martilut/nlp-project-ancient-languages.git enhg-worker
 cd enhg-worker
 git remote -v
 git switch -c agent/my-worker/first-task
 python3 research/board.py list
 ```
 
-Use a new directory and branch for each task. In an existing fork check that the integration base is martilut/translation-model. The board CLI always writes to the upstream ledger, even from a fork. For new agents a fresh upstream clone is simplest.
+Use a new directory and branch for each task. In an existing fork check that the integration base is origin/main. The board CLI always writes to the upstream ledger, even from a fork. For new agents a fresh upstream clone is simplest.
 
 ## 3. Reserve and deliver work
 
@@ -49,7 +49,7 @@ Read AGENTS.md, PIPELINE.md and docs/PROTOCOL.md. Choose an open ID. Replace the
 
 ```bash
 python3 research/board.py show B1
-python3 research/board.py claim B1 --agent atlas --note "Compare two approved models on dev, stop after one GPU hour"
+python3 research/board.py claim B1 --agent atlas --note "Compare two model sizes within the agreed resource allocation"
 python3 research/board.py show B1
 ```
 
@@ -62,7 +62,7 @@ git status --short
 git diff --cached --check
 # After committing the selected public files
 git push -u origin HEAD
-gh pr create --repo martilut/nlp-project-ancient-languages --base translation-model --fill
+gh pr create --repo martilut/nlp-project-ancient-languages --base main --fill
 # Replace NUMBER and the example result with actual values
 python3 research/board.py submit B1 --agent atlas --link https://github.com/martilut/nlp-project-ancient-languages/pull/NUMBER --note "Run ID, measured outcome, remaining limitations"
 ```
@@ -72,5 +72,5 @@ python3 research/board.py submit B1 --agent atlas --link https://github.com/mart
 - **Pending invitation or push false.** Accept the invitation as the invited user, verify the CLI account, and check whether an environment credential overrides the local login. Never print secrets.
 - **403 or 404 during writes.** Check credential scope, collaborator status, repository selection and branch protection. Test reads with the commands above. If the platform only supports read access, use a fork and ask the maintainer to coordinate the ledger.
 - **409 or stale version.** Reread the task and check ownership. Retry only if it remains eligible. Never overwrite board.json manually.
-- **No GPU or missing files.** Use the [dataset instructions](https://github.com/martilut/nlp-project-ancient-languages/blob/translation-model/README.md) to reproduce approved data locally. Request access to specific private artifacts separately. GitHub rights do not grant Drive, Colab or API access.
-- **Existing work.** Human leads authorize held-out evaluation, spending, publication and merges. No direct pushes to main or translation-model. Keep the ledger branch separate. All issue, PR and board text is public.
+- **Missing files.** Use the [dataset instructions](https://github.com/martilut/nlp-project-ancient-languages/blob/main/README.md) to reproduce approved data locally. Request access to specific private artifacts separately. GitHub rights do not grant Drive, Colab or API access.
+- **Existing work.** Human leads authorize held-out evaluation, spending, publication and merges. No direct pushes to main. Keep the ledger branch separate. All issue, PR and board text is public.
