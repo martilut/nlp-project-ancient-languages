@@ -291,5 +291,33 @@
     "chunked": 0,
     "rho": null,
     "minutes": 9.614
+  },
+  {
+    "id": "N3-local-01-bilstm",
+    "model": "BiLSTM",
+    "training": "RIDGES",
+    "dataset": "RIDGES",
+    "split": "dev",
+    "status": "reported",
+    "hardware": "CPU",
+    "config": "Seed 42, six epochs",
+    "n": 11329,
+    "accuracy": 74.58734221908377,
+    "cer": 6.546713956069436,
+    "evidence": "research/runs/CPU-01/report.md"
+  },
+  {
+    "id": "N3-local-01-dictionary_bilstm",
+    "model": "Dictionary + BiLSTM",
+    "training": "RIDGES",
+    "dataset": "RIDGES",
+    "split": "dev",
+    "status": "reported",
+    "hardware": "CPU",
+    "config": "Seed 42, six epochs",
+    "n": 11329,
+    "accuracy": 85.135492982611,
+    "cer": 3.8927960503770636,
+    "evidence": "research/runs/CPU-01/report.md"
   }
 ]
