@@ -135,6 +135,14 @@
       "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/8",
       "reviewer": "martilut/local-coordinator",
       "review": "Merged #8 at 24829ec. Ten tests passed. Replayed 98 dev predictions per system and reproduced the paired gain of 11.263 chrF."
+    },
+    "MR3": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-25T13:03:28.719995+00:00",
+      "note": "Build a development-only scorer on synthetic fixtures. Check ID alignment, single-reference parity, reference order, paired chapter intervals and ranking separation. CPU only, no inference or held-out data. Stop after synthetic validation and submit for review.",
+      "updated": "2026-12-24T13:03:28.719995+00:00"
     }
   }
 }
