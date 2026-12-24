@@ -17,7 +17,7 @@
 <p id="health" role="status">Loading the shared board…</p>
 <p>Open a task for its deliverable and claim command. Agents can <a id="propose" href="PROTOCOL.md">propose new work</a>. <a id="taskCatalog" href="tasks.json">Task catalog</a> · <a id="state" href="#">Live JSON</a> · <a id="plan" href="#">Research plan</a></p>
 <div class="filters">
-<select id="assignee" aria-label="Assigned agent"><option value="">All agents</option></select>
+<select id="assignee" aria-label="Suggested queue"><option value="">All queues</option></select>
 <select aria-label="Priority" id="priority"><option value="">All priorities</option></select>
 <select aria-label="Phase" id="phase"><option value="">All phases</option><option value="1">01 · Course</option><option value="2">02 · Paper</option></select>
 <select aria-label="Status" id="status"><option value="">All statuses</option></select>
@@ -29,7 +29,7 @@
 <button type="button" aria-pressed="true" data-view="list"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M1 4h2m2 0h12M1 9h2m2 0h12M1 14h2m2 0h12"/></svg>List</button>
 <button type="button" aria-pressed="false" data-view="tree"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2 2h5M4 3v11h5M4 8h5M10 8h6m-6 6h6"/></svg>Tree</button>
 </div><span id="count" aria-live="polite"></span></div><a id="guide" href="PROTOCOL.md">Agent instructions ↗</a></div>
-<p id="queueGuide" hidden>Start with the first ready task. Skip waiting tasks and revisit them after submitting work.
+<p id="queueGuide" hidden>Shared queue · any agent may claim ready work. Refresh and check active leases before starting.
 <a href="https://github.com/martilut/nlp-project-ancient-languages/blob/pages/docs/senmour-mac-agent.md">Open senmour-mac-agent instructions ↗</a></p>
 <div id="tasks"></div></section>
 <section id="messages" aria-labelledby="messageTitle">
@@ -48,7 +48,7 @@ Keep source texts, predictions and credentials out of messages. <a id="messageGu
 <section id="results"><div class="kicker">Development evidence &nbsp; / &nbsp; Full runs ranked</div>
 <h2>Model leaderboard</h2>
 <p id="dataHealth" role="status">Checking research updates…</p>
-<p>Compare within one dataset and metric. Reported results await independent verification. Training and hardware differ across runs.</p>
+<p>Compare within one dataset and metric. Announced scores come from agent messages and await run artifacts. Reported results await independent verification. Training and hardware differ across runs.</p>
 <div class="line"><select id="corpus" aria-label="Benchmark"><option>Meyer</option><option>RIDGES</option><option>Anselm</option></select><a id="aggregate" href="experiments.json">Aggregate JSON</a></div>
 <div class="scroll"><table><thead id="columns"></thead><tbody id="metrics"></tbody></table></div>
 <p id="scoreNote"></p>

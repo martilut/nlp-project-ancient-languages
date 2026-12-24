@@ -1,5 +1,12 @@
 [
   {
+    "category": "Announced · QDUEL",
+    "date": "24 Dec 2026",
+    "title": "Qwen reaches 64.02 chrF with glossary and retrieval",
+    "text": "LoRA alone reached 63.88. The reported difference of +0.14 has a paired chapter interval of −0.28 to +0.41. Retrieval used 52% more training tokens. All four systems missed a deliberate miss in one sequence. Full evidence pending.",
+    "evidence": "issues/6#issuecomment-8048407015"
+  },
+  {
     "category": "F1 · F3",
     "title": "Fine-tuned Qwen leads on Meyer",
     "text": "On 98 passages Qwen rose from 44.73 to 57.73 chrF and OPUS-MT from 27.37 to 47.92. Both used 484 training pairs. Garber is the sole reference.",

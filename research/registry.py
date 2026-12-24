@@ -39,6 +39,8 @@ def main():
     rows = validate(json.loads((DOCS/'experiments.json').read_text()))
     by_path = {}
     for row in rows:
+        if row['status']=='announced':
+            continue  # The validator requires an issue 6 comment reference.
         path = (ROOT/row['evidence']).resolve()
         if not path.is_relative_to(ROOT) or not path.is_file():
             raise ValueError(f"Missing evidence for {row['id']}")

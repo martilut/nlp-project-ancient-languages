@@ -14,6 +14,7 @@ class Rankings(unittest.TestCase):
         result = subprocess.check_output(
             [sys.executable, "-m", "evaluation.leaderboard"], cwd=ROOT, text=True
         )
+        self.assertIn("QDUEL-03 chrF 64.02 announced", result)
         self.assertIn("B2-AngrySigma-20261223-01-glm chrF 52.09", result)
         self.assertNotIn("-glm-retry", result)
 
@@ -47,6 +48,11 @@ class Rankings(unittest.TestCase):
             self.assertIn("glm-retry", registry)
             self.assertIn("secondary", registry)
             self.assertIn("7 reconstructed", registry)
+            qduel = page.locator('#metrics tr').filter(has_text='QDUEL-03')
+            self.assertIn("64.02", qduel.inner_text())
+            self.assertIn("announced", qduel.inner_text())
+            self.assertEqual(qduel.inner_text().count('—'), 2)
+            self.assertTrue(qduel.locator('a').get_attribute('href').endswith('/issues/6#issuecomment-8048407015'))
             self.assertIn("57.73", primary)
             self.assertIn("47.92", primary)
             self.assertIn("matched control", primary)

@@ -11,7 +11,7 @@ async function get(url){
   if(!res.ok)throw Error(res.status);
   return res.json();
 }
-let list=[],work={},live=false,assignments={};
+let list=[],work={},live=false,preferences={};
 const requestedAgent=new URLSearchParams(location.search).get('agent');
 function status(t){
   if(!live)return 'offline';
@@ -71,18 +71,18 @@ function render(){
   target.replaceChildren();
   const agent=$('assignee').value;
   $('queueGuide').hidden=agent!=='senmour-mac-agent';
-  const visible=agent?list.filter(t=>assignments[t.id]?.agent===agent)
-    .sort((a,b)=>assignments[a.id].order-assignments[b.id].order):list;
+  const visible=agent?list.filter(t=>preferences[t.id]?.agent===agent)
+    .sort((a,b)=>preferences[a.id].order-preferences[b.id].order):list;
   for(const t of visible){
     const s=status(t),w=work[t.id]||{};
     if(($('priority').value&&t.priority!==$('priority').value)||($('phase').value&&t.phase!= $('phase').value)||($('area').value&&t.area!==$('area').value)||
-       ($('status').value&&s!==$('status').value)||!JSON.stringify([t,w,assignments[t.id]]).toLowerCase().includes($('query').value.toLowerCase().trim()))continue;
+       ($('status').value&&s!==$('status').value)||!JSON.stringify([t,w,preferences[t.id]]).toLowerCase().includes($('query').value.toLowerCase().trim()))continue;
     const d=el('details',''),head=el('summary',''),name=el('span',''),body=el('div','','body');
     d.id='task-'+t.id;d.open=expanded.has(d.id)||location.hash==='#'+d.id;
     const context=view==='tree'?'':' / 0'+t.phase+' / '+t.area;
     name.append(el('small',(t.priority||'Proposed')+context+(w.owner&&s==='active'?' · '+w.owner:'')),t.title);
-    const assignment=assignments[t.id];
-    if(assignment)name.querySelector('small').append(' · '+assignment.agent+' #'+assignment.order);
+    const preference=preferences[t.id];
+    if(preference)name.querySelector('small').append(' · shared queue '+preference.agent+' #'+preference.order);
     head.append(el('strong',t.id),name,el('i',s,s));
     body.append(el('p',t.deliverable));
     if(t.after.length){
@@ -135,8 +135,8 @@ async function refresh(){
     $('taskCatalog').href=raw+'docs/tasks.json';
     const data=await get($('state').href+'?v='+Date.now());
     if(data.schema!==1)throw Error('version');
-    list=list.concat(data.extra);work=data.work;assignments=data.assignments||{};live=true;
-    const agents=Object.values(assignments).map(a=>a.agent);
+    list=list.concat(data.extra);work=data.work;preferences=data.preferences||{};live=true;
+    const agents=Object.values(preferences).map(a=>a.agent);
     options('assignee',agents);
     if(initial&&agents.includes(requestedAgent))$('assignee').value=requestedAgent;
     $('health').textContent=(fallback?'Saved catalog · ledger fetched ':'Ledger fetched ')+new Date().toISOString().slice(0,16).replace('T',' ')+' UTC · Confirm ownership with the CLI';
@@ -203,6 +203,9 @@ function showSubmissions(){
   }
   if(!groups.size)target.textContent='No pending submissions.';
 }
+function evidenceURL(path){
+  return /^issues\/6#issuecomment-\d+$/.test(path)?repo+'/'+path:base+path;
+}
 function drawRuns(runs){
   $('registry').replaceChildren();
   function rank(){
@@ -210,17 +213,17 @@ function drawRuns(runs){
     const cols=mt?['chrF','chrFpp','BLEU']:['accuracy','cer'];
     $('columns').replaceChildren();$('metrics').replaceChildren();
     cells($('columns'),['Model','N',...(mt?['chrF ↑','chrF++ ↑','BLEU ↑']:['Accuracy % ↑','Mean word CER % ↓']),'Status'],'th');
-    const eligible=runs.filter(r=>(r.analysis??'primary')==='primary'&&r.dataset===corpus&&r.split==='dev'&&['verified','reported'].includes(r.status)&&r.n===({Meyer:98,RIDGES:11329,Anselm:45996})[corpus]);
+    const eligible=runs.filter(r=>(r.analysis??'primary')==='primary'&&r.dataset===corpus&&r.split==='dev'&&['verified','reported','announced'].includes(r.status)&&r.n===({Meyer:98,RIDGES:11329,Anselm:45996})[corpus]);
     for(const r of eligible.sort((a,b)=>b[cols[0]]-a[cols[0]])){
-      const row=cells($('metrics'),['',r.n,...cols.map(k=>r[k].toFixed(2)),r.status]);
-      row.firstChild.append(link(r.model,base+r.evidence));
+      const row=cells($('metrics'),['',r.n,...cols.map(k=>r[k]?.toFixed(2)??'—'),r.status]);
+      row.firstChild.append(link(r.model,evidenceURL(r.evidence)));
     }
-    $('scoreNote').textContent=mt?'Garber reference · 98 passages. Compare fine-tuned models with their matched controls. Earlier direct runs use different settings. GLM includes seven reconstructed empty responses. Selective retries appear below.':'Each normalization score compares historical words with modern German. English translation is a separate experiment.';
+    $('scoreNote').textContent=mt?'Garber reference · 98 passages. Dashes indicate unreported metrics. QDUEL-03 and QDUEL-01 differ by 0.14 chrF with an interval spanning zero. Compare fine-tuned models with their matched controls. Earlier direct runs use different settings. GLM includes seven reconstructed empty responses. Selective retries appear below.':'Each normalization score compares historical words with modern German. English translation is a separate experiment.';
   }
   $('corpus').onchange=rank;rank();
   for(const r of runs){
     const tr=cells($('registry'),['',r.model,r.dataset,r.n,(r.chrF??r.accuracy)?.toFixed(2)??'—',r.training,r.config,r.hardware,r.analysis==='secondary'?r.status+' · secondary':r.status]);
-    const a=el('a',r.id);a.href=base+r.evidence;tr.firstChild.append(a);
+    const a=el('a',r.id);a.href=evidenceURL(r.evidence);tr.firstChild.append(a);
   }
 }
 function drawNotes(notes){
@@ -228,7 +231,7 @@ function drawNotes(notes){
   for(const n of notes){
     const block=el('article','');
     block.append(el('b',n.category+' / '+n.date),el('h3',n.title),el('p',n.text));
-    if(n.evidence)block.append(link('Read evidence ↗',base+n.evidence));
+    if(n.evidence)block.append(link('Read evidence ↗',evidenceURL(n.evidence)));
     $('notes').append(block);
   }
 }

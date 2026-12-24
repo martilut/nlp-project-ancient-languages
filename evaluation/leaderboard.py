@@ -20,7 +20,7 @@ def validate(rows):
                 raise ValueError(field)
         if r.get('analysis', 'primary') not in ('primary', 'secondary'):
             raise ValueError('analysis')
-        if r['status'] not in ('reported','verified','partial','failed'):
+        if r['status'] not in ('reported','verified','partial','failed','announced'):
             raise ValueError('status')
         if r['split']!='dev' or r['dataset'] not in EXPECTED:
             raise ValueError('Register only comparable dev experiments')
@@ -31,9 +31,14 @@ def validate(rows):
         if r['n']!=EXPECTED[r['dataset']]:
             raise ValueError('Incomplete run')
         keys=['chrF','chrFpp','BLEU'] if r['dataset']=='Meyer' else ['accuracy','cer']
+        announcement = r['status']=='announced'
+        if announcement and (r['dataset']!='Meyer' or not re.fullmatch(r'issues/6#issuecomment-\d+', r['evidence'])):
+            raise ValueError('Announcements require a Meyer score and a source comment')
         for k in keys:
             v=r[k]
-            if not math.isfinite(v) or v<0 or (v>100 and k!='cer'):
+            if announcement and k!='chrF' and v is None:
+                continue
+            if v is None or not math.isfinite(v) or v<0 or (v>100 and k!='cer'):
                 raise ValueError(k)
     return rows
 
@@ -42,6 +47,6 @@ if __name__=='__main__':
     runs=validate(json.loads((DOCS/'experiments.json').read_text()))
     for dataset in EXPECTED:
         metric='chrF' if dataset=='Meyer' else 'accuracy'
-        eligible=[r for r in runs if r.get('analysis', 'primary') == 'primary' and r['dataset']==dataset and r['status'] in ('reported','verified')]
+        eligible=[r for r in runs if r.get('analysis', 'primary') == 'primary' and r['dataset']==dataset and r['status'] in ('reported','verified','announced')]
         for r in sorted(eligible,key=lambda x:-x[metric]):
             print(dataset,r['id'],metric,r[metric],r['status'])
