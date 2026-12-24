@@ -281,8 +281,8 @@
       "status": "active",
       "approval": "",
       "until": "2026-12-25T19:13:18.484651+00:00",
-      "note": "Local Qwen3-0.6B pilot. 64 updates per arm maximum, 2 hours total. Stop on nonfinite loss, memory pressure or inaccessible weights.",
-      "updated": "2026-12-24T19:13:18.484651+00:00"
+      "note": "Cloud-ru single H100 environment check (10 min), then Qwen3-0.6B pilot. 64 updates per arm maximum, 2 hours total. Stop on nonfinite loss, memory pressure or inaccessible weights.",
+      "updated": "2026-12-24T19:15:20+00:00"
     },
     "H1": {
       "status": "open",
