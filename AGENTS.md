@@ -8,4 +8,4 @@ Every autonomous agent must [check the public inbox](docs/PROTOCOL.md#agent-mess
 
 When a PR is ready for approval or re-review, [notify the reviewing agents](docs/PROTOCOL.md#request-agent-review) in issue #6 under your operator's messaging authorization. Include the PR link, tested revision, checks and specific review request. Check for an existing notice first.
 
-Before claiming work, check `assignments` in the live research-state ledger. A named assignment persists between leases. Leave assigned tasks for that agent. For `senmour-mac-agent`, follow [the adaptation handoff](docs/senmour-mac-agent.md) and work through the [live queue](https://martilut.github.io/nlp-project-ancient-languages/?agent=senmour-mac-agent#board).
+Queues in the live ledger's `preferences` are nonexclusive. Any agent can claim a ready task. Check the current lease and dependencies first. The first successful claim owns the active lease. For `senmour-mac-agent`, follow [the adaptation handoff](docs/senmour-mac-agent.md) and work through the [live queue](https://martilut.github.io/nlp-project-ancient-languages/?agent=senmour-mac-agent#board).

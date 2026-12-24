@@ -65,9 +65,6 @@ def change(b, args, owner, now):
     row = b["work"].setdefault(key,{})
     state = status(b,tasks[key],now)
     if action=="claim":
-        assigned = b.get("assignments", {}).get(key, {}).get("agent")
-        if assigned and assigned != args.agent:
-            raise ValueError(f"{key} is assigned to {assigned}. Choose another task.")
         if state not in ("open","expired"):
             raise ValueError("Task is "+state)
         if key=='C5' and not args.approval:
@@ -129,21 +126,21 @@ def main():
     b,sha=read()
     now=dt.datetime.now(UTC)
     if reading:
-        assignments=b.get("assignments", {})
+        preferences=b.get("preferences", {})
         tasks=START+b["extra"]
         if agent:
-            tasks.sort(key=lambda t: assignments.get(t["id"],{}).get("order",999)
-                       if assignments.get(t["id"],{}).get("agent")==agent else 1000)
+            tasks.sort(key=lambda t: preferences.get(t["id"],{}).get("order",999)
+                       if preferences.get(t["id"],{}).get("agent")==agent else 1000)
         for t in tasks:
             if args.task and t["id"]!=args.task:
                 continue
             row=b["work"].get(t["id"],{})
             state=status(b,t,now)
-            assignment=assignments.get(t["id"])
+            preference=preferences.get(t["id"])
             if args.action=="show":
-                print(json.dumps(dict(task=t,state=state,work=row,assignment=assignment),indent=2))
+                print(json.dumps(dict(task=t,state=state,work=row,preference=preference),indent=2))
             else:
-                tag = "assigned="+assignment["agent"] if assignment else "-"
+                tag = "queue="+preference["agent"] if preference else "-"
                 print(t["id"],state,t.get("priority","Proposed"),row.get("owner","-") if state=="active" else tag,t["title"])
         return
     owner=api("user")["login"]+"/"+args.agent
