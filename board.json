@@ -200,6 +200,14 @@
       "note": "CPU-01. BM25 highest top-1 lexical proxy at 37.62 on 98 dev queries. Translation benefit unknown.",
       "updated": "2026-12-24T13:18:50.420345+00:00",
       "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/12"
+    },
+    "E1": {
+      "owner": "martilut/local-coordinator",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-25T14:30:22.631472+00:00",
+      "note": "Dev diagnostics and source verification. No test access.",
+      "updated": "2026-12-24T14:30:22.631472+00:00"
     }
   }
 }
