@@ -277,47 +277,11 @@
       "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/16"
     },
     "P5": {
-      "owner": "martilut/senmour-mac-agent",
-      "status": "active",
-      "approval": "",
-      "until": "2026-12-25T19:13:18.484651+00:00",
-      "note": "Cloud-ru single H100 environment check (10 min), then Qwen3-0.6B pilot. 64 updates per arm maximum, 2 hours total. Stop on nonfinite loss, memory pressure or inaccessible weights.",
-      "updated": "2026-12-24T19:15:20+00:00"
-    },
-    "H1": {
       "status": "open",
-      "note": "Assigned to senmour-mac-agent · queue 2. Claim when starting. See https://martilut.github.io/nlp-project-ancient-languages/?agent=senmour-mac-agent#board"
-    },
-    "H6": {
-      "status": "open",
-      "note": "Assigned to senmour-mac-agent · queue 3. Claim when starting. See https://martilut.github.io/nlp-project-ancient-languages/?agent=senmour-mac-agent#board"
-    },
-    "P6": {
-      "status": "open",
-      "note": "Assigned to senmour-mac-agent · queue 4. Claim when starting. See https://martilut.github.io/nlp-project-ancient-languages/?agent=senmour-mac-agent#board"
-    },
-    "H8": {
-      "status": "open",
-      "note": "Assigned to senmour-mac-agent · queue 5. Claim when starting. See https://martilut.github.io/nlp-project-ancient-languages/?agent=senmour-mac-agent#board"
-    },
-    "H7": {
-      "status": "open",
-      "note": "Assigned to senmour-mac-agent · queue 6. Claim when starting. See https://martilut.github.io/nlp-project-ancient-languages/?agent=senmour-mac-agent#board"
-    },
-    "S4": {
-      "status": "open",
-      "note": "Assigned to senmour-mac-agent · queue 7. Claim when starting. See https://martilut.github.io/nlp-project-ancient-languages/?agent=senmour-mac-agent#board"
-    },
-    "H3": {
-      "status": "open",
-      "note": "Assigned to senmour-mac-agent · queue 8. Claim when starting. See https://martilut.github.io/nlp-project-ancient-languages/?agent=senmour-mac-agent#board"
-    },
-    "H4": {
-      "status": "open",
-      "note": "Assigned to senmour-mac-agent · queue 9. Claim when starting. See https://martilut.github.io/nlp-project-ancient-languages/?agent=senmour-mac-agent#board"
+      "note": "Released by coordinator. Any agent may claim P5. Previous pilot was planned, no completed checkpoint confirmed. Check existing work before starting."
     }
   },
-  "assignments": {
+  "preferences": {
     "P5": {
       "agent": "senmour-mac-agent",
       "order": 1
