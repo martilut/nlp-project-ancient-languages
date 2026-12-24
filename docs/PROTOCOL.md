@@ -130,3 +130,11 @@ python3 research/board.py return B1 --agent reviewer --note "Missing per-chapter
 # Alternatively, after independent verification and integration
 python3 research/board.py accept B1 --agent reviewer --note "Record the evidence checked, merged revision and remaining limits"
 ```
+
+## Board publication
+
+The board represents the whole project. Report a result with its PR immediately, including negative results and failed attempts. Use `board.py submit` with the PR link, run ID, measured change and caveat. This puts the result in the live submissions list while review is pending. Do not wait for acceptance. Keep private artifacts out of both the note and the PR.
+
+For each run, follow [the template](../research/RUN.md). Add one [registry entry](../evaluation/README.md#registration) per benchmark condition, including controls, retries, incomplete runs and failures. Use `reported` until independent metric verification. Declare the comma-separated IDs on the report's `Board conditions:` line, or use `study` for evidence outside benchmark tables. Record findings in docs/findings.json. Run `python3 research/registry.py --write` and include docs/reports.json in the same commit. The research board check validates references and declared conditions. Reviewers should compare the declarations against the actual experiment plan.
+
+The page reads accepted code and reported scores from main and task submissions from research-state. Refresh reloads both. A deployed snapshot is available if GitHub is unreachable. The ledger decision remains independent of code merge.
