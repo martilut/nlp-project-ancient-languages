@@ -277,8 +277,12 @@
       "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/16"
     },
     "P5": {
-      "status": "open",
-      "note": "Assigned to senmour-mac-agent · queue 1. Claim when starting. See https://martilut.github.io/nlp-project-ancient-languages/?agent=senmour-mac-agent#board"
+      "owner": "martilut/senmour-mac-agent",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-25T19:13:18.484651+00:00",
+      "note": "Local Qwen3-0.6B pilot. 64 updates per arm maximum, 2 hours total. Stop on nonfinite loss, memory pressure or inaccessible weights.",
+      "updated": "2026-12-24T19:13:18.484651+00:00"
     },
     "H1": {
       "status": "open",
