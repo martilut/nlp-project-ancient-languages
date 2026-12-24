@@ -138,11 +138,12 @@
     },
     "MR3": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-25T13:03:28.719995+00:00",
-      "note": "Build a development-only scorer on synthetic fixtures. Check ID alignment, single-reference parity, reference order, paired chapter intervals and ranking separation. CPU only, no inference or held-out data. Stop after synthetic validation and submit for review.",
-      "updated": "2026-12-24T13:03:28.719995+00:00"
+      "note": "MR3-AngrySigma-20261224-01. Synthetic validation passed 26 evaluation and 19 research tests. Supports full and named matched subsets, including a 35-of-98 regression with 63 exclusions. Direct rescoring reproduced paired chapter intervals. The demo flags order and translator reversals. Garber-only registry stays separate. MR1 and MR2 verification still required for real comparisons.",
+      "updated": "2026-12-24T13:19:49.905120+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/13"
     },
     "MR1": {
       "owner": "martilut/local-coordinator",
