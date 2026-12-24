@@ -1,5 +1,7 @@
 # Historical Language Adaptation and Contextual Meaning Reconstruction in Early New High German: A Case Study of Fencing Treatises
 
+**Primary objective · [Multi-reference evaluation](evaluation/multi-reference.md).** Test whether model rankings and adaptation gains hold across independent modern English translations of the same ENHG fencing passages. Preserve Garber-only scores as a separate baseline. A second independent reference is still needed.
+
 Working paper proposal · 21 December 2026 · Literature and source inventories reviewed. Updated [baseline results](research/REVIEW.md) are available. Expert annotation and controlled adaptation are pending.
 
 For current dataset counts, priorities and ownership, see the [research pipeline](PIPELINE.md). The inventories below document the original proposal.

@@ -14,7 +14,7 @@ class Cells(HTMLParser):
         if tag in ('td','th'):
             if self.depth:
                 self.depth += 1
-            elif (key := dict(attrs).get('id','')).startswith('LS'):
+            elif (key := dict(attrs).get('id','')).startswith(('LS', 'MFRome', 'MFCheney', 'SSRome', 'SSCheney')):
                 self.key = key
                 self.depth = 1
                 self.words = []

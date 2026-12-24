@@ -5,6 +5,7 @@ Task ID · owner · UTC dates · exploratory, confirmatory or replication · com
 ## Before running
 
 - What claim is at stake? What result would change our view?
+- Translation runs record reference panel, translator lineage, eligible ID digest and coverage. Keep single-reference results separate.
 - Comparator, primary metric, eligible sample, stopping rule and approved compute limit
 - Source commit, data versions, split and manifest hashes, exclusions, rights and leakage checks
 - Model and tokenizer revisions, prompt version, training mixture, decoding, precision, seeds, environment and hardware

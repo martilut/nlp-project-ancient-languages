@@ -26,3 +26,7 @@ The shared evaluator independently recomputed 98/98 development IDs per system. 
 A4 preliminary sensitivity on dev: excluding the nine train/dev eight-word matches left 89 IDs and scores of 44.86 versus 33.38. Excluding the one ten-word match left 97 IDs and 44.81 versus 33.59. Keep the paired, matched-condition comparison and held-out analysis open. Neither baseline received project fine-tuning. These exclusions cannot measure memorization from supervised training. The new copy and possible-German heuristics both flagged 1244. Flags need manual validation.
 
 Prioritize matched training runs F1 and F2, then scale and transfer comparisons. The [experiment registry](../docs/experiments.json) separates measured source normalization from translation. The local coordinator performs verification on demand. No worker environment is prescribed.
+
+## 24 December 2026 · CPU-01 · submitted for review
+
+[Development experiments](runs/CPU-01/report.md) and [source audit](runs/CPU-01/sources.md) share one development-only snapshot at ea09bd4. Local-coordinator reports MR1, A3, C2, N3, H2 and B4. Review the six claims independently. Check translator lineage and permissions before MR2, reconcile the 11 training rows before a published comparison, and distinguish word accuracy, lexical retrieval and translation quality. No release of C5 or approval of results is implied.

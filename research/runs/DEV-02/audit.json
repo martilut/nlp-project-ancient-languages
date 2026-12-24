@@ -1,0 +1,352 @@
+{
+  "dev": "f5ed761bf4e3a3ba5ff36481bf573cd3d40807624297ecca39ecbda5959e1f72",
+  "systems": [
+    {
+      "sha256": "7f067fa0d353dd640b6d20ab147254a887d5ee88e1cad582602bacb80ea4a778",
+      "alerts": {
+        "1244": [
+          "copy",
+          "possible_german"
+        ],
+        "1427": [
+          "repetition"
+        ]
+      },
+      "counts": {
+        "copy": 1,
+        "possible_german": 1,
+        "repetition": 1
+      }
+    },
+    {
+      "sha256": "b887ee43aae64d5fe13402a0db5bdf11ac5cf4f7375710b1f39b50330931f17e",
+      "alerts": {
+        "954": [
+          "repetition"
+        ],
+        "956": [
+          "repetition"
+        ],
+        "1016": [
+          "long",
+          "repetition"
+        ],
+        "1018": [
+          "repetition"
+        ],
+        "1034": [
+          "repetition"
+        ],
+        "1035": [
+          "under_half_reference"
+        ],
+        "1038": [
+          "repetition",
+          "hit_limit"
+        ],
+        "1216": [
+          "repetition"
+        ],
+        "1217": [
+          "repetition"
+        ],
+        "1234": [
+          "under_half_reference"
+        ],
+        "1235": [
+          "repetition"
+        ],
+        "1236": [
+          "repetition"
+        ],
+        "1240": [
+          "repetition"
+        ],
+        "1241": [
+          "repetition"
+        ],
+        "1245": [
+          "repetition"
+        ],
+        "1253": [
+          "repetition"
+        ],
+        "1254": [
+          "repetition"
+        ],
+        "1255": [
+          "repetition",
+          "hit_limit"
+        ],
+        "1421": [
+          "long",
+          "repetition",
+          "hit_limit"
+        ],
+        "1425": [
+          "repetition"
+        ],
+        "1427": [
+          "repetition",
+          "hit_limit"
+        ],
+        "1428": [
+          "repetition"
+        ],
+        "1430": [
+          "repetition",
+          "hit_limit"
+        ],
+        "1432": [
+          "long",
+          "repetition",
+          "hit_limit"
+        ],
+        "1434": [
+          "repetition",
+          "hit_limit"
+        ],
+        "1435": [
+          "long",
+          "repetition",
+          "hit_limit"
+        ],
+        "1437": [
+          "repetition",
+          "hit_limit"
+        ],
+        "1445": [
+          "repetition"
+        ],
+        "1446": [
+          "long",
+          "repetition"
+        ],
+        "1448": [
+          "repetition"
+        ],
+        "1449": [
+          "long",
+          "repetition",
+          "hit_limit"
+        ],
+        "1450": [
+          "repetition"
+        ],
+        "1451": [
+          "repetition"
+        ],
+        "1456": [
+          "repetition"
+        ],
+        "1458": [
+          "repetition"
+        ]
+      },
+      "counts": {
+        "repetition": 33,
+        "long": 6,
+        "under_half_reference": 2,
+        "hit_limit": 10
+      }
+    }
+  ],
+  "subsets": {
+    "all": {
+      "kept": {
+        "n": 98,
+        "chapters": {
+          "Sword_Ch4": 26,
+          "Sword_Ch6": 4,
+          "Sword_Ch9": 5,
+          "Dusack_Ch2": 3,
+          "Dusack_Ch4": 22,
+          "Rapier_Ch4": 23,
+          "Rapier_Ch5": 15
+        },
+        "words": 11727,
+        "median": 97.0
+      },
+      "removed": {
+        "n": 0,
+        "chapters": {},
+        "words": 0,
+        "median": null
+      },
+      "chrf": [
+        44.81417955000974,
+        33.55145241267354
+      ],
+      "paired": {
+        "delta_chrF": 11.2627271373362,
+        "draws": 10000,
+        "seed": 42,
+        "interval95": [
+          8.66300105973832,
+          13.701612589156872
+        ],
+        "without_chapter": {
+          "Dusack_Ch2": 11.448136017739962,
+          "Dusack_Ch4": 12.017747318710427,
+          "Rapier_Ch4": 9.935663196691046,
+          "Rapier_Ch5": 11.13300471735701,
+          "Sword_Ch4": 12.053999240279005,
+          "Sword_Ch6": 11.06808769430176,
+          "Sword_Ch9": 11.056781174232263
+        }
+      }
+    },
+    "unflagged": {
+      "kept": {
+        "n": 62,
+        "chapters": {
+          "Sword_Ch4": 24,
+          "Sword_Ch6": 2,
+          "Sword_Ch9": 2,
+          "Dusack_Ch2": 1,
+          "Dusack_Ch4": 12,
+          "Rapier_Ch4": 14,
+          "Rapier_Ch5": 7
+        },
+        "words": 5046,
+        "median": 81.5
+      },
+      "removed": {
+        "n": 36,
+        "chapters": {
+          "Sword_Ch4": 2,
+          "Sword_Ch6": 2,
+          "Sword_Ch9": 3,
+          "Dusack_Ch2": 2,
+          "Dusack_Ch4": 10,
+          "Rapier_Ch4": 9,
+          "Rapier_Ch5": 8
+        },
+        "words": 6681,
+        "median": 170.5
+      },
+      "chrf": [
+        43.63002898057232,
+        34.9520038179163
+      ],
+      "paired": {
+        "delta_chrF": 8.67802516265602,
+        "draws": 10000,
+        "seed": 42,
+        "interval95": [
+          6.537133117225821,
+          11.384895106618274
+        ],
+        "without_chapter": {
+          "Dusack_Ch2": 8.717249411610666,
+          "Dusack_Ch4": 9.531936920166729,
+          "Rapier_Ch4": 7.8207626896536055,
+          "Rapier_Ch5": 8.531951048168231,
+          "Sword_Ch4": 9.123973652983572,
+          "Sword_Ch6": 8.329334669255637,
+          "Sword_Ch9": 8.778605616416947
+        }
+      }
+    },
+    "exclude8": {
+      "kept": {
+        "n": 89,
+        "chapters": {
+          "Sword_Ch4": 23,
+          "Sword_Ch6": 4,
+          "Sword_Ch9": 5,
+          "Dusack_Ch2": 3,
+          "Dusack_Ch4": 19,
+          "Rapier_Ch4": 22,
+          "Rapier_Ch5": 13
+        },
+        "words": 10799,
+        "median": 93
+      },
+      "removed": {
+        "n": 9,
+        "chapters": {
+          "Sword_Ch4": 3,
+          "Dusack_Ch4": 3,
+          "Rapier_Ch4": 1,
+          "Rapier_Ch5": 2
+        },
+        "words": 928,
+        "median": 112
+      },
+      "chrf": [
+        44.85786655014254,
+        33.381052576169196
+      ],
+      "paired": {
+        "delta_chrF": 11.476813973973343,
+        "draws": 10000,
+        "seed": 42,
+        "interval95": [
+          8.862181971555216,
+          13.883368431740763
+        ],
+        "without_chapter": {
+          "Dusack_Ch2": 11.690590959451114,
+          "Dusack_Ch4": 12.222586782497785,
+          "Rapier_Ch4": 10.052939949211492,
+          "Rapier_Ch5": 11.427441957923307,
+          "Sword_Ch4": 12.211007519531627,
+          "Sword_Ch6": 11.272848377399647,
+          "Sword_Ch9": 11.272451745471592
+        }
+      }
+    },
+    "exclude10": {
+      "kept": {
+        "n": 97,
+        "chapters": {
+          "Sword_Ch4": 26,
+          "Sword_Ch6": 4,
+          "Sword_Ch9": 5,
+          "Dusack_Ch2": 3,
+          "Dusack_Ch4": 22,
+          "Rapier_Ch4": 23,
+          "Rapier_Ch5": 14
+        },
+        "words": 11591,
+        "median": 97
+      },
+      "removed": {
+        "n": 1,
+        "chapters": {
+          "Rapier_Ch5": 1
+        },
+        "words": 136,
+        "median": 136
+      },
+      "chrf": [
+        44.807773114196344,
+        33.59082817618268
+      ],
+      "paired": {
+        "delta_chrF": 11.216944938013661,
+        "draws": 10000,
+        "seed": 42,
+        "interval95": [
+          8.66300105973832,
+          13.696737412781317
+        ],
+        "without_chapter": {
+          "Dusack_Ch2": 11.402004450024151,
+          "Dusack_Ch4": 11.970671079680585,
+          "Rapier_Ch4": 9.849286899149043,
+          "Rapier_Ch5": 11.13300471735701,
+          "Sword_Ch4": 12.008958413198094,
+          "Sword_Ch6": 11.01868118524881,
+          "Sword_Ch9": 11.004389590932036
+        }
+      }
+    }
+  },
+  "reference_flags": {
+    "1427": [
+      "repetition"
+    ]
+  }
+}

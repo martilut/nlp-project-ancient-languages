@@ -196,9 +196,8 @@
     "phase": 1,
     "area": "Writing",
     "title": "Prepare the course submission",
-    "deliverable": "Reproduce tables, compare related results, discuss null findings, check the template and archive code. Human leads submit the PDF and link.",
+    "deliverable": "Prepare the exploratory development report after C2 and A3. Keep C5 sealed unless separately authorized. Include confirmatory results only after C5 is done. Reproduce tables, compare related work, discuss null findings, check the template and archive code. Human leads submit the PDF and link.",
     "after": [
-      "C5",
       "C2",
       "A3"
     ],
