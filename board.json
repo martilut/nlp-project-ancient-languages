@@ -203,11 +203,12 @@
     },
     "E1": {
       "owner": "martilut/local-coordinator",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-25T14:30:22.631472+00:00",
-      "note": "Dev diagnostics and source verification. No test access.",
-      "updated": "2026-12-24T14:30:22.631472+00:00"
+      "note": "DEV-02. Dev lead 11.26 chrF, 11.48 excluding eight-word matches. Flags affect 2 Qwen and 35 NLLB outputs. Single reference only.",
+      "updated": "2026-12-24T14:38:26.040271+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/15"
     },
     "A4": {
       "owner": "martilut/local-coordinator",
