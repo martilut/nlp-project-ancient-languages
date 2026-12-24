@@ -8,11 +8,12 @@ from pathlib import Path
 from evaluation.translation_metrics import DIGEST
 from fit import TRAIN_HASH
 
+RESULTS = Path(__file__).with_name('results.json')
 FULL = {'n': 484, 'sha256': '98bd83866514c57877fd937b4c9db629d20b83267181cae411c9df893b9b2706'}
 WEIGHTS = {'F1': 'fit/adapter_model.safetensors', 'F3': 'fit/model.safetensors'}
 
 
-def validate(directory, trial):
+def validate(directory, trial, *, published=False):
     required = {'config.json','metrics.json','base.csv','tuned.csv','loss.csv',WEIGHTS[trial],
                 'fit/adapter_config.json' if trial == 'F1' else 'fit/config.json'}
     files = {}
@@ -28,7 +29,10 @@ def validate(directory, trial):
     if not required.issubset(files):
         raise ValueError('Incomplete inventory')
     cfg = json.loads((directory/'config.json').read_text())
-    expected = json.loads(Path(__file__).with_name('results.json').read_text())['models'][trial]['config']
+    record = json.loads(RESULTS.read_text())['models'][trial]
+    if published and files != record['files']:
+        raise ValueError(f'{trial}: inventory differs from published artifacts')
+    expected = record['config']
     if (cfg['train'] != TRAIN_HASH or cfg['dev'] != DIGEST or cfg['subset'] != FULL
             or cfg['args'] != expected['args'] or cfg['args']['run'] != trial or cfg['args']['epochs'] != 1):
         raise ValueError('Unexpected trial configuration')
