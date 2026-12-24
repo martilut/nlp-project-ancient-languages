@@ -1,0 +1,1597 @@
+{
+  "queue_sha256": "f717c9d70acdcccaad86bcd1fb6fe3a2f3bb5d0e74911112fc21228500c1b679",
+  "works": {
+    "ringeck": 16,
+    "danzig": 119,
+    "luther": 19,
+    "twelve": 16
+  },
+  "raw": {
+    "twelve": "3ad7a717d3b3ac139e11587b7999a6423f6a982d25f01a187fc81052dc3c66f5",
+    "twelve-de": "2fa261b0825c1e1cb1c6eb138bddee2713afbc9e4760fde305e80c080a645315",
+    "Pseudo-Peter_von_Danzig.html": "7e8d062d471ca29e4742a33572b66f0a8b8d15c9adbd35b8058b710fcc964946"
+  },
+  "rome_locator_only": {
+    "MF": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107
+    ],
+    "SS": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      108,
+      109,
+      110,
+      111,
+      112
+    ]
+  },
+  "rows": [
+    {
+      "work": "ringeck",
+      "id": "LSAugsburg105",
+      "en_cell": "LSTrosclaira105",
+      "verse": "105-121",
+      "de_words": 91,
+      "en_words": 113
+    },
+    {
+      "work": "ringeck",
+      "id": "LSAugsburg106",
+      "en_cell": "LSTrosclaira106",
+      "verse": "106-123",
+      "de_words": 135,
+      "en_words": 165
+    },
+    {
+      "work": "ringeck",
+      "id": "LSAugsburg107",
+      "en_cell": "LSTrosclaira107",
+      "verse": "107-124",
+      "de_words": 86,
+      "en_words": 105
+    },
+    {
+      "work": "ringeck",
+      "id": "LSAugsburg108",
+      "en_cell": "LSTrosclaira108",
+      "verse": null,
+      "de_words": 26,
+      "en_words": 29
+    },
+    {
+      "work": "ringeck",
+      "id": "LSAugsburg109",
+      "en_cell": "LSTrosclaira109",
+      "verse": null,
+      "de_words": 18,
+      "en_words": 18
+    },
+    {
+      "work": "ringeck",
+      "id": "LSAugsburg110",
+      "en_cell": "LSTrosclaira110",
+      "verse": null,
+      "de_words": 25,
+      "en_words": 27
+    },
+    {
+      "work": "ringeck",
+      "id": "LSAugsburg111",
+      "en_cell": "LSTrosclaira111",
+      "verse": null,
+      "de_words": 35,
+      "en_words": 39
+    },
+    {
+      "work": "ringeck",
+      "id": "LSAugsburg112",
+      "en_cell": "LSTrosclaira112",
+      "verse": null,
+      "de_words": 63,
+      "en_words": 80
+    },
+    {
+      "work": "ringeck",
+      "id": "LSAugsburg113",
+      "en_cell": "LSTrosclaira113",
+      "verse": null,
+      "de_words": 33,
+      "en_words": 32
+    },
+    {
+      "work": "ringeck",
+      "id": "LSAugsburg114",
+      "en_cell": "LSTrosclaira114",
+      "verse": null,
+      "de_words": 21,
+      "en_words": 24
+    },
+    {
+      "work": "ringeck",
+      "id": "LSAugsburg116",
+      "en_cell": "LSTrosclaira116",
+      "verse": "116-127",
+      "de_words": 137,
+      "en_words": 158
+    },
+    {
+      "work": "ringeck",
+      "id": "LSAugsburg117",
+      "en_cell": "LSTrosclaira117",
+      "verse": null,
+      "de_words": 32,
+      "en_words": 40
+    },
+    {
+      "work": "ringeck",
+      "id": "LSAugsburg118",
+      "en_cell": "LSTrosclaira118",
+      "verse": null,
+      "de_words": 23,
+      "en_words": 40
+    },
+    {
+      "work": "ringeck",
+      "id": "LSAugsburg119",
+      "en_cell": "LSTrosclaira119",
+      "verse": null,
+      "de_words": 82,
+      "en_words": 84
+    },
+    {
+      "work": "ringeck",
+      "id": "LSAugsburg120",
+      "en_cell": "LSTrosclaira120",
+      "verse": null,
+      "de_words": 85,
+      "en_words": 84
+    },
+    {
+      "work": "ringeck",
+      "id": "LSAugsburg121",
+      "en_cell": "LSTrosclaira121",
+      "verse": null,
+      "de_words": 127,
+      "en_words": 139
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow4",
+      "en_cell": "LSWinslow4",
+      "verse": null,
+      "de_words": 115,
+      "en_words": 136
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow5",
+      "en_cell": "LSWinslow5",
+      "verse": null,
+      "de_words": 16,
+      "en_words": 79
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow6",
+      "en_cell": "LSWinslow6",
+      "verse": null,
+      "de_words": 78,
+      "en_words": 85
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow7",
+      "en_cell": "LSWinslow7",
+      "verse": null,
+      "de_words": 100,
+      "en_words": 125
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow8",
+      "en_cell": "LSWinslow8",
+      "verse": null,
+      "de_words": 38,
+      "en_words": 36
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow9",
+      "en_cell": "LSWinslow9",
+      "verse": null,
+      "de_words": 151,
+      "en_words": 188
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow10",
+      "en_cell": "LSWinslow10",
+      "verse": null,
+      "de_words": 122,
+      "en_words": 154
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow11",
+      "en_cell": "LSWinslow11",
+      "verse": null,
+      "de_words": 63,
+      "en_words": 67
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow12",
+      "en_cell": "LSWinslow12",
+      "verse": null,
+      "de_words": 50,
+      "en_words": 61
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow13",
+      "en_cell": "LSWinslow13",
+      "verse": null,
+      "de_words": 60,
+      "en_words": 67
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow14",
+      "en_cell": "LSWinslow14",
+      "verse": null,
+      "de_words": 91,
+      "en_words": 104
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow15",
+      "en_cell": "LSWinslow15",
+      "verse": null,
+      "de_words": 87,
+      "en_words": 116
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow16",
+      "en_cell": "LSWinslow16",
+      "verse": null,
+      "de_words": 53,
+      "en_words": 61
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow17",
+      "en_cell": "LSWinslow17",
+      "verse": null,
+      "de_words": 30,
+      "en_words": 31
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow18",
+      "en_cell": "LSWinslow18",
+      "verse": null,
+      "de_words": 122,
+      "en_words": 115
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow19",
+      "en_cell": "LSWinslow19",
+      "verse": null,
+      "de_words": 90,
+      "en_words": 108
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow20",
+      "en_cell": "LSWinslow20",
+      "verse": null,
+      "de_words": 23,
+      "en_words": 26
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow21",
+      "en_cell": "LSWinslow21",
+      "verse": null,
+      "de_words": 121,
+      "en_words": 135
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow22",
+      "en_cell": "LSWinslow22",
+      "verse": null,
+      "de_words": 110,
+      "en_words": 125
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow23",
+      "en_cell": "LSWinslow23",
+      "verse": null,
+      "de_words": 167,
+      "en_words": 194
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow24",
+      "en_cell": "LSWinslow24",
+      "verse": null,
+      "de_words": 175,
+      "en_words": 205
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow25",
+      "en_cell": "LSWinslow25",
+      "verse": null,
+      "de_words": 243,
+      "en_words": 252
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow26",
+      "en_cell": "LSWinslow26",
+      "verse": null,
+      "de_words": 100,
+      "en_words": 125
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow27",
+      "en_cell": "LSWinslow27",
+      "verse": null,
+      "de_words": 79,
+      "en_words": 82
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow28",
+      "en_cell": "LSWinslow28",
+      "verse": null,
+      "de_words": 49,
+      "en_words": 53
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow29",
+      "en_cell": "LSWinslow29",
+      "verse": null,
+      "de_words": 16,
+      "en_words": 15
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow30",
+      "en_cell": "LSWinslow30",
+      "verse": null,
+      "de_words": 66,
+      "en_words": 72
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow31",
+      "en_cell": "LSWinslow31",
+      "verse": null,
+      "de_words": 61,
+      "en_words": 64
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow32",
+      "en_cell": "LSWinslow32",
+      "verse": null,
+      "de_words": 18,
+      "en_words": 14
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow33",
+      "en_cell": "LSWinslow33",
+      "verse": null,
+      "de_words": 133,
+      "en_words": 139
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow34",
+      "en_cell": "LSWinslow34",
+      "verse": null,
+      "de_words": 102,
+      "en_words": 105
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow35",
+      "en_cell": "LSWinslow35",
+      "verse": null,
+      "de_words": 91,
+      "en_words": 93
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow36",
+      "en_cell": "LSWinslow36",
+      "verse": null,
+      "de_words": 140,
+      "en_words": 163
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow37",
+      "en_cell": "LSWinslow37",
+      "verse": null,
+      "de_words": 189,
+      "en_words": 199
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow41",
+      "en_cell": "LSWinslow41",
+      "verse": null,
+      "de_words": 101,
+      "en_words": 101
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow42",
+      "en_cell": "LSWinslow42",
+      "verse": null,
+      "de_words": 69,
+      "en_words": 100
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow43",
+      "en_cell": "LSWinslow43",
+      "verse": null,
+      "de_words": 46,
+      "en_words": 50
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow44",
+      "en_cell": "LSWinslow44",
+      "verse": null,
+      "de_words": 37,
+      "en_words": 40
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow45",
+      "en_cell": "LSWinslow45",
+      "verse": null,
+      "de_words": 53,
+      "en_words": 51
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow46",
+      "en_cell": "LSWinslow46",
+      "verse": null,
+      "de_words": 95,
+      "en_words": 116
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow48",
+      "en_cell": "LSWinslow48",
+      "verse": null,
+      "de_words": 70,
+      "en_words": 71
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow49",
+      "en_cell": "LSWinslow49",
+      "verse": null,
+      "de_words": 102,
+      "en_words": 119
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow50",
+      "en_cell": "LSWinslow50",
+      "verse": null,
+      "de_words": 113,
+      "en_words": 122
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow51",
+      "en_cell": "LSWinslow51",
+      "verse": null,
+      "de_words": 44,
+      "en_words": 41
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow52",
+      "en_cell": "LSWinslow52",
+      "verse": null,
+      "de_words": 89,
+      "en_words": 97
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow53",
+      "en_cell": "LSWinslow53",
+      "verse": null,
+      "de_words": 43,
+      "en_words": 59
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow54",
+      "en_cell": "LSWinslow54",
+      "verse": null,
+      "de_words": 68,
+      "en_words": 70
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow55",
+      "en_cell": "LSWinslow55",
+      "verse": null,
+      "de_words": 42,
+      "en_words": 59
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow56",
+      "en_cell": "LSWinslow56",
+      "verse": null,
+      "de_words": 124,
+      "en_words": 125
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow57",
+      "en_cell": "LSWinslow57",
+      "verse": null,
+      "de_words": 38,
+      "en_words": 41
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow58",
+      "en_cell": "LSWinslow58",
+      "verse": null,
+      "de_words": 145,
+      "en_words": 159
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow59",
+      "en_cell": "LSWinslow59",
+      "verse": null,
+      "de_words": 37,
+      "en_words": 37
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow60",
+      "en_cell": "LSWinslow60",
+      "verse": null,
+      "de_words": 70,
+      "en_words": 79
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow61",
+      "en_cell": "LSWinslow61",
+      "verse": null,
+      "de_words": 97,
+      "en_words": 100
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow62",
+      "en_cell": "LSWinslow62",
+      "verse": null,
+      "de_words": 59,
+      "en_words": 60
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow63",
+      "en_cell": "LSWinslow63",
+      "verse": null,
+      "de_words": 65,
+      "en_words": 76
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow64",
+      "en_cell": "LSWinslow64",
+      "verse": null,
+      "de_words": 24,
+      "en_words": 28
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow65",
+      "en_cell": "LSWinslow65",
+      "verse": null,
+      "de_words": 78,
+      "en_words": 82
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow66",
+      "en_cell": "LSWinslow66",
+      "verse": null,
+      "de_words": 97,
+      "en_words": 110
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow67",
+      "en_cell": "LSWinslow67",
+      "verse": null,
+      "de_words": 60,
+      "en_words": 67
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow68",
+      "en_cell": "LSWinslow68",
+      "verse": null,
+      "de_words": 57,
+      "en_words": 76
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow69",
+      "en_cell": "LSWinslow69",
+      "verse": null,
+      "de_words": 157,
+      "en_words": 159
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow73",
+      "en_cell": "LSWinslow73",
+      "verse": null,
+      "de_words": 54,
+      "en_words": 59
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow74",
+      "en_cell": "LSWinslow74",
+      "verse": null,
+      "de_words": 53,
+      "en_words": 55
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow77",
+      "en_cell": "LSWinslow77",
+      "verse": null,
+      "de_words": 53,
+      "en_words": 60
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow78",
+      "en_cell": "LSWinslow78",
+      "verse": null,
+      "de_words": 15,
+      "en_words": 16
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow79",
+      "en_cell": "LSWinslow79",
+      "verse": null,
+      "de_words": 13,
+      "en_words": 15
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow80",
+      "en_cell": "LSWinslow80",
+      "verse": null,
+      "de_words": 16,
+      "en_words": 17
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow81",
+      "en_cell": "LSWinslow81",
+      "verse": null,
+      "de_words": 15,
+      "en_words": 17
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow82",
+      "en_cell": "LSWinslow82",
+      "verse": null,
+      "de_words": 20,
+      "en_words": 22
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow83",
+      "en_cell": "LSWinslow83",
+      "verse": null,
+      "de_words": 94,
+      "en_words": 108
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow84",
+      "en_cell": "LSWinslow84",
+      "verse": null,
+      "de_words": 90,
+      "en_words": 105
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow85",
+      "en_cell": "LSWinslow85",
+      "verse": null,
+      "de_words": 169,
+      "en_words": 180
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow87",
+      "en_cell": "LSWinslow87",
+      "verse": null,
+      "de_words": 86,
+      "en_words": 92
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow88",
+      "en_cell": "LSWinslow88",
+      "verse": null,
+      "de_words": 103,
+      "en_words": 107
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow89",
+      "en_cell": "LSWinslow89",
+      "verse": null,
+      "de_words": 110,
+      "en_words": 115
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow90",
+      "en_cell": "LSWinslow90",
+      "verse": null,
+      "de_words": 44,
+      "en_words": 49
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow92",
+      "en_cell": "LSWinslow92",
+      "verse": null,
+      "de_words": 91,
+      "en_words": 92
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow93",
+      "en_cell": "LSWinslow93",
+      "verse": null,
+      "de_words": 134,
+      "en_words": 148
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow94",
+      "en_cell": "LSWinslow94",
+      "verse": null,
+      "de_words": 97,
+      "en_words": 113
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow95",
+      "en_cell": "LSWinslow95",
+      "verse": null,
+      "de_words": 148,
+      "en_words": 156
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow96",
+      "en_cell": "LSWinslow96",
+      "verse": null,
+      "de_words": 128,
+      "en_words": 144
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow97",
+      "en_cell": "LSWinslow97",
+      "verse": null,
+      "de_words": 72,
+      "en_words": 73
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow98",
+      "en_cell": "LSWinslow98",
+      "verse": null,
+      "de_words": 69,
+      "en_words": 84
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow99",
+      "en_cell": "LSWinslow99",
+      "verse": null,
+      "de_words": 92,
+      "en_words": 92
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow100",
+      "en_cell": "LSWinslow100",
+      "verse": null,
+      "de_words": 72,
+      "en_words": 70
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow101",
+      "en_cell": "LSWinslow101",
+      "verse": null,
+      "de_words": 78,
+      "en_words": 84
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow102",
+      "en_cell": "LSWinslow102",
+      "verse": null,
+      "de_words": 143,
+      "en_words": 175
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow103",
+      "en_cell": "LSWinslow103",
+      "verse": null,
+      "de_words": 84,
+      "en_words": 90
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow104",
+      "en_cell": "LSWinslow104",
+      "verse": null,
+      "de_words": 56,
+      "en_words": 76
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow105",
+      "en_cell": "LSWinslow105",
+      "verse": null,
+      "de_words": 116,
+      "en_words": 118
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow106",
+      "en_cell": "LSWinslow106",
+      "verse": null,
+      "de_words": 83,
+      "en_words": 89
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow107",
+      "en_cell": "LSWinslow107",
+      "verse": null,
+      "de_words": 79,
+      "en_words": 82
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow108",
+      "en_cell": "LSWinslow108",
+      "verse": null,
+      "de_words": 79,
+      "en_words": 80
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow109",
+      "en_cell": "LSWinslow109",
+      "verse": null,
+      "de_words": 52,
+      "en_words": 58
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow110",
+      "en_cell": "LSWinslow110",
+      "verse": null,
+      "de_words": 36,
+      "en_words": 36
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow111",
+      "en_cell": "LSWinslow111",
+      "verse": null,
+      "de_words": 67,
+      "en_words": 71
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow112",
+      "en_cell": "LSWinslow112",
+      "verse": null,
+      "de_words": 77,
+      "en_words": 84
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow113",
+      "en_cell": "LSWinslow113",
+      "verse": null,
+      "de_words": 47,
+      "en_words": 50
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow114",
+      "en_cell": "LSWinslow114",
+      "verse": null,
+      "de_words": 62,
+      "en_words": 65
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow115",
+      "en_cell": "LSWinslow115",
+      "verse": null,
+      "de_words": 121,
+      "en_words": 129
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow116",
+      "en_cell": "LSWinslow116",
+      "verse": null,
+      "de_words": 101,
+      "en_words": 100
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow117",
+      "en_cell": "LSWinslow117",
+      "verse": null,
+      "de_words": 51,
+      "en_words": 64
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow118",
+      "en_cell": "LSWinslow118",
+      "verse": null,
+      "de_words": 64,
+      "en_words": 66
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow119",
+      "en_cell": "LSWinslow119",
+      "verse": null,
+      "de_words": 74,
+      "en_words": 73
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow120",
+      "en_cell": "LSWinslow120",
+      "verse": null,
+      "de_words": 44,
+      "en_words": 45
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow121",
+      "en_cell": "LSWinslow121",
+      "verse": "105-121",
+      "de_words": 104,
+      "en_words": 111
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow122",
+      "en_cell": "LSWinslow122",
+      "verse": null,
+      "de_words": 64,
+      "en_words": 62
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow123",
+      "en_cell": "LSWinslow123",
+      "verse": "106-123",
+      "de_words": 98,
+      "en_words": 112
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow124",
+      "en_cell": "LSWinslow124",
+      "verse": "107-124",
+      "de_words": 121,
+      "en_words": 143
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow125",
+      "en_cell": "LSWinslow125",
+      "verse": null,
+      "de_words": 156,
+      "en_words": 167
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow126",
+      "en_cell": "LSWinslow126",
+      "verse": null,
+      "de_words": 149,
+      "en_words": 152
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow127",
+      "en_cell": "LSWinslow127",
+      "verse": "116-127",
+      "de_words": 192,
+      "en_words": 222
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow128",
+      "en_cell": "LSWinslow128",
+      "verse": null,
+      "de_words": 103,
+      "en_words": 115
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow129",
+      "en_cell": "LSWinslow129",
+      "verse": null,
+      "de_words": 52,
+      "en_words": 54
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow130",
+      "en_cell": "LSWinslow130",
+      "verse": null,
+      "de_words": 68,
+      "en_words": 73
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow131",
+      "en_cell": "LSWinslow131",
+      "verse": null,
+      "de_words": 54,
+      "en_words": 60
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow132",
+      "en_cell": "LSWinslow132",
+      "verse": null,
+      "de_words": 108,
+      "en_words": 105
+    },
+    {
+      "work": "danzig",
+      "id": "LSKrakow133",
+      "en_cell": "LSWinslow133",
+      "verse": null,
+      "de_words": 118,
+      "en_words": 115
+    },
+    {
+      "work": "luther",
+      "id": "a1r",
+      "en_cell": null,
+      "verse": null,
+      "de_words": 12,
+      "en_words": 16
+    },
+    {
+      "work": "luther",
+      "id": "a1v",
+      "en_cell": null,
+      "verse": null,
+      "de_words": 259,
+      "en_words": 280
+    },
+    {
+      "work": "luther",
+      "id": "a2r",
+      "en_cell": null,
+      "verse": null,
+      "de_words": 322,
+      "en_words": 333
+    },
+    {
+      "work": "luther",
+      "id": "a2v",
+      "en_cell": null,
+      "verse": null,
+      "de_words": 392,
+      "en_words": 386
+    },
+    {
+      "work": "luther",
+      "id": "a3r",
+      "en_cell": null,
+      "verse": null,
+      "de_words": 409,
+      "en_words": 407
+    },
+    {
+      "work": "luther",
+      "id": "a3v",
+      "en_cell": null,
+      "verse": null,
+      "de_words": 398,
+      "en_words": 403
+    },
+    {
+      "work": "luther",
+      "id": "a4r",
+      "en_cell": null,
+      "verse": null,
+      "de_words": 424,
+      "en_words": 430
+    },
+    {
+      "work": "luther",
+      "id": "a4v",
+      "en_cell": null,
+      "verse": null,
+      "de_words": 412,
+      "en_words": 389
+    },
+    {
+      "work": "luther",
+      "id": "b1r",
+      "en_cell": null,
+      "verse": null,
+      "de_words": 397,
+      "en_words": 384
+    },
+    {
+      "work": "luther",
+      "id": "b1v",
+      "en_cell": null,
+      "verse": null,
+      "de_words": 417,
+      "en_words": 413
+    },
+    {
+      "work": "luther",
+      "id": "b2r",
+      "en_cell": null,
+      "verse": null,
+      "de_words": 406,
+      "en_words": 407
+    },
+    {
+      "work": "luther",
+      "id": "b2v",
+      "en_cell": null,
+      "verse": null,
+      "de_words": 409,
+      "en_words": 419
+    },
+    {
+      "work": "luther",
+      "id": "b3r",
+      "en_cell": null,
+      "verse": null,
+      "de_words": 420,
+      "en_words": 409
+    },
+    {
+      "work": "luther",
+      "id": "b3v",
+      "en_cell": null,
+      "verse": null,
+      "de_words": 406,
+      "en_words": 421
+    },
+    {
+      "work": "luther",
+      "id": "b4r",
+      "en_cell": null,
+      "verse": null,
+      "de_words": 447,
+      "en_words": 427
+    },
+    {
+      "work": "luther",
+      "id": "b4v",
+      "en_cell": null,
+      "verse": null,
+      "de_words": 365,
+      "en_words": 383
+    },
+    {
+      "work": "luther",
+      "id": "c1r",
+      "en_cell": null,
+      "verse": null,
+      "de_words": 427,
+      "en_words": 438
+    },
+    {
+      "work": "luther",
+      "id": "c1v",
+      "en_cell": null,
+      "verse": null,
+      "de_words": 403,
+      "en_words": 423
+    },
+    {
+      "work": "luther",
+      "id": "c2r",
+      "en_cell": null,
+      "verse": null,
+      "de_words": 343,
+      "en_words": 371
+    },
+    {
+      "work": "twelve",
+      "id": 1,
+      "en_cell": null,
+      "verse": null,
+      "de_words": 158,
+      "en_words": 72
+    },
+    {
+      "work": "twelve",
+      "id": 2,
+      "en_cell": null,
+      "verse": null,
+      "de_words": 296,
+      "en_words": 182
+    },
+    {
+      "work": "twelve",
+      "id": 3,
+      "en_cell": null,
+      "verse": null,
+      "de_words": 195,
+      "en_words": 203
+    },
+    {
+      "work": "twelve",
+      "id": 4,
+      "en_cell": null,
+      "verse": null,
+      "de_words": 179,
+      "en_words": 189
+    },
+    {
+      "work": "twelve",
+      "id": 5,
+      "en_cell": null,
+      "verse": null,
+      "de_words": 151,
+      "en_words": 96
+    },
+    {
+      "work": "twelve",
+      "id": 6,
+      "en_cell": null,
+      "verse": null,
+      "de_words": 53,
+      "en_words": 68
+    },
+    {
+      "work": "twelve",
+      "id": 7,
+      "en_cell": null,
+      "verse": null,
+      "de_words": 102,
+      "en_words": 100
+    },
+    {
+      "work": "twelve",
+      "id": 8,
+      "en_cell": null,
+      "verse": null,
+      "de_words": 64,
+      "en_words": 72
+    },
+    {
+      "work": "twelve",
+      "id": 9,
+      "en_cell": null,
+      "verse": null,
+      "de_words": 56,
+      "en_words": 67
+    },
+    {
+      "work": "twelve",
+      "id": 10,
+      "en_cell": null,
+      "verse": null,
+      "de_words": 58,
+      "en_words": 66
+    },
+    {
+      "work": "twelve",
+      "id": 11,
+      "en_cell": null,
+      "verse": null,
+      "de_words": 94,
+      "en_words": 34
+    },
+    {
+      "work": "twelve",
+      "id": 12,
+      "en_cell": null,
+      "verse": null,
+      "de_words": 138,
+      "en_words": 159
+    },
+    {
+      "work": "twelve",
+      "id": "preface1",
+      "en_cell": null,
+      "verse": null,
+      "de_words": 9,
+      "en_words": 12
+    },
+    {
+      "work": "twelve",
+      "id": "preface2",
+      "en_cell": null,
+      "verse": null,
+      "de_words": 86,
+      "en_words": 109
+    },
+    {
+      "work": "twelve",
+      "id": "preface3",
+      "en_cell": null,
+      "verse": null,
+      "de_words": 140,
+      "en_words": 152
+    },
+    {
+      "work": "twelve",
+      "id": "preface4",
+      "en_cell": null,
+      "verse": null,
+      "de_words": 100,
+      "en_words": 123
+    }
+  ]
+}
