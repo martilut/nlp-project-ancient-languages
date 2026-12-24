@@ -249,12 +249,31 @@ async function refreshEvidence(){
   }
 }
 async function loadEvidence(root){
-  const [runs,notes,reports]=await Promise.all(['experiments','findings','reports'].map(name=>get(fresh(root+name+'.json'))));
+  const readData=name=>get(fresh(root+name+'.json'));
+  let [runs,notes,reports]=await Promise.all([
+    readData('experiments'),readData('findings'),readData('reports').catch(()=>null)
+  ]);
+  let source=root?'main':'Deployed snapshot';
+  // During a Pages-first rollout the new index may still be awaiting main review.
+  // Keep incoming registry and finding updates visible during that window.
+  if(root&&!reports){
+    const [savedRuns,savedNotes,index]=await Promise.all(
+      ['experiments','findings','reports'].map(name=>get(name+'.json')));
+    const ids=new Set(runs.map(r=>r.id)), titles=new Set(notes.map(n=>n.title));
+    runs=runs.concat(savedRuns.filter(r=>!ids.has(r.id)));
+    notes=savedNotes.filter(n=>!titles.has(n.title)).concat(notes);
+    reports=index;
+    source='main + deployed index';
+    $('aggregate').href='experiments.json';
+    $('notesData').href='findings.json';
+  }else{
+    $('aggregate').href=root+'experiments.json';
+    $('notesData').href=root+'findings.json';
+  }
   if(!Array.isArray(runs)||!Array.isArray(notes)||!reports||Array.isArray(reports))throw Error('Invalid board data');
   drawRuns(runs);drawNotes(notes);drawReports(reports);
-  $('aggregate').href=root+'experiments.json';$('notesData').href=root+'findings.json';
   $('dataHealth').textContent=runs.length+' model records · '+Object.keys(reports).length+' run reports · '+
-    (root?'main':'Deployed snapshot')+' · checked '+new Date().toISOString().slice(11,16)+' UTC';
+    source+' · checked '+new Date().toISOString().slice(11,16)+' UTC';
 }
 refresh();
 setInterval(()=>{if(!document.hidden)refresh()},60000);
