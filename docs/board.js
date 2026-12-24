@@ -117,18 +117,19 @@ let initial=true;
 async function refresh(){
   if($('refresh').disabled)return;
   const evidence=refreshEvidence();
+  let fallback=false;
 
   $('refresh').disabled=true;
   try{
     let catalog;
     try{catalog=await get(fresh(raw+'docs/tasks.json'))}
-    catch{catalog=await get('tasks.json')}
+    catch{catalog=await get('tasks.json');fallback=true}
     list=catalog;
     $('taskCatalog').href=raw+'docs/tasks.json';
     const data=await get($('state').href+'?v='+Date.now());
     if(data.schema!==1)throw Error('version');
     list=list.concat(data.extra);work=data.work;live=true;
-    $('health').textContent='Snapshot fetched '+new Date().toISOString().slice(0,16).replace('T',' ')+' UTC · Confirm ownership with the CLI';
+    $('health').textContent=(fallback?'Saved catalog · ledger fetched ':'Ledger fetched ')+new Date().toISOString().slice(0,16).replace('T',' ')+' UTC · Confirm ownership with the CLI';
   }catch{
     live=false;work={};$('health').textContent='Offline · ownership unknown. Check GitHub before working.';
   }finally{
@@ -215,6 +216,17 @@ function drawNotes(notes){
   }
 }
 function drawReports(reports){
+  const studies=[
+    ['Annotation pilot · 12 passages per model','research/runs/C3-AngrySigma-20261223-01/checks.csv'],
+    ['Retrieval and fragmentation · B4 and H2','research/runs/CPU-01/metrics.json'],
+    ['Development overlap and failure analysis','research/runs/DEV-02/audit.json'],
+    ['Translation breakdowns · weapons and chapters','research/runs/B2-AngrySigma-20261223-01/aggregate.csv'],
+    ['Tokenizer comparison · all languages','course/tokenization/metrics.csv'],
+    ['Continued BPE · German','course/tokenization/continued.csv'],
+    ['Bilingual training · joint and separate','course/tokenization/bilingual.csv'],
+    ['Combined vocabulary · merge order','course/tokenization/combined.csv']
+  ];
+  $('studies').replaceChildren(...studies.map(([label,path])=>link(label,base+path)));
   const target=$('reports');
   target.replaceChildren();
   $('allRuns').href=repo+'/tree/main/research/runs';
@@ -224,44 +236,26 @@ function drawReports(reports){
   target.append(link('Tokenizer benchmarks · pretrained, continued and bilingual BPE',base+'course/tokenization/README.md'),
                 link('Baseline reproduction and review log',base+'research/REVIEW.md'));
 }
-let previousTree;
 async function refreshEvidence(){
   try{
-    // Use one revision for all three files. The deployed snapshot remains available offline.
-    const api=repo.replace('github.com/','api.github.com/repos/');
-    const {sha}=await get(api+'/commits/main');
-    if(!/^[a-f0-9]{40}$/.test(sha))throw Error('commit');
-    if(previousTree?.commit!==sha){
-      const tree=await get(api+'/git/trees/'+sha+'?recursive=1');
-      if(tree.truncated)throw Error('Incomplete file list');
-      previousTree={commit:sha,tree:tree.tree};
-    }
-    const root=raw.replace(/main\/$/,sha+'/')+'docs/';
-    await loadEvidence(root,previousTree);
+    await loadEvidence(raw+'docs/');
   }catch{
-    // Public API rate limits must not prevent current main data from loading.
-    try{await loadEvidence(raw+'docs/',null);return}catch{}
     if($('registry').children.length){
       $('dataHealth').textContent='Live refresh unavailable · retaining the last successful results.';
       return;
     }
-    try{await loadEvidence('',null)}
+    try{await loadEvidence('')}
     catch{$('dataHealth').textContent='Results unavailable. Check GitHub.'}
   }
 }
-async function loadEvidence(root,tree){
+async function loadEvidence(root){
   const [runs,notes,reports]=await Promise.all(['experiments','findings','reports'].map(name=>get(fresh(root+name+'.json'))));
-  if(tree){
-    for(const f of tree.tree){
-      const id=/^research\/runs\/([^/]+)\/report\.md$/.exec(f.path)?.[1];
-      if(id&&!Object.hasOwn(reports,id))reports[id]='New report · registration pending';
-    }
-  }
+  if(!Array.isArray(runs)||!Array.isArray(notes)||!reports||Array.isArray(reports))throw Error('Invalid board data');
   drawRuns(runs);drawNotes(notes);drawReports(reports);
   $('aggregate').href=root+'experiments.json';$('notesData').href=root+'findings.json';
   $('dataHealth').textContent=runs.length+' model records · '+Object.keys(reports).length+' run reports · '+
-    (tree?'main '+tree.commit.slice(0,7):root?'main · revision unavailable':'Deployed snapshot')+' · checked '+new Date().toISOString().slice(11,16)+' UTC';
+    (root?'main':'Deployed snapshot')+' · checked '+new Date().toISOString().slice(11,16)+' UTC';
 }
 refresh();
-setInterval(()=>{if(!document.hidden)refresh()},120000);
+setInterval(()=>{if(!document.hidden)refresh()},60000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
