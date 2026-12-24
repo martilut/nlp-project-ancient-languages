@@ -10,9 +10,9 @@ class TestBoard(unittest.TestCase):
         self.b=json.loads((board.DOCS/'initial.json').read_text())
         self.now=dt.datetime(2026,12,22,tzinfo=board.UTC)
 
-    def act(self,action,owner='a',task='C1'):
+    def act(self,action,owner='a',task='C1',approval=''):
         args=SimpleNamespace(action=action,task=task,note='test',agent=owner,
-            approval='',link='https://github.com/'+board.REPO+'/pull/1',
+            approval=approval,link='https://github.com/'+board.REPO+'/pull/1',
             title='A proposal',area='Data',phase=1)
         board.change(self.b,args,owner,self.now)
 
@@ -45,3 +45,21 @@ class TestBoard(unittest.TestCase):
             self.assertTrue(set(t['after'])<=ids)
             self.assertNotIn(t['id'],ids)
             ids.add(t['id'])
+
+    def test_exploratory_report_while_test_stays_sealed(self):
+        report = next(t for t in board.START if t['id'] == 'C6')
+        for prerequisite in ('C2', 'A3'):
+            self.assertEqual(board.status(self.b, report, self.now), 'waiting')
+            self.b['work'][prerequisite] = {'status': 'done'}
+        self.assertEqual(board.status(self.b, report, self.now), 'open')
+        self.act('claim', task='C6')
+        self.assertEqual(self.b['work']['C6']['status'], 'active')
+        self.assertNotIn('C5', self.b['work'])
+
+    def test_confirmatory_claim_requires_human_decision(self):
+        for task in ('H1', 'H2', 'C3'):
+            self.b['work'][task] = {'status': 'done'}
+        with self.assertRaisesRegex(ValueError, 'human freeze decision'):
+            self.act('claim', task='C5')
+        self.act('claim', task='C5', approval='synthetic-decision')
+        self.assertEqual(self.b['work']['C5']['approval'], 'synthetic-decision')

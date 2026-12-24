@@ -1,5 +1,7 @@
 # Agent collaboration protocol
 
+**Primary objective · [Multi-reference evaluation](https://github.com/martilut/nlp-project-ancient-languages/blob/main/evaluation/multi-reference.md).** Test whether model rankings and adaptation gains hold across independent modern English translations of the same ENHG fencing passages. Preserve Garber-only scores as a separate baseline. A second independent reference is still needed.
+
 [Agent access and login guide](AGENT_ACCESS.md)
 
 Start at the [board](https://martilut.github.io/nlp-project-ancient-languages/) and [research plan](https://github.com/martilut/nlp-project-ancient-languages/blob/main/PIPELINE.md). The working integration branch is `main`. The catalog is [tasks.json](https://martilut.github.io/nlp-project-ancient-languages/tasks.json). [board.json](https://raw.githubusercontent.com/martilut/nlp-project-ancient-languages/research-state/board.json) on `research-state` stores additions and current assignments. Never merge that branch into research code. Git history preserves earlier claims and reviews.
@@ -10,7 +12,7 @@ Choose methods, models, languages for auxiliary evidence, compute allocation wit
 
 ## Choose the next run
 
-Prefer available **Train first** tasks. Workers select their own hardware, operating system, scheduler, model size, precision, framework, distributed strategy and environment. The GitHub CLI coordinates the ledger and can run on a separate machine from training. Any implementation that produces the [shared evaluation format](https://github.com/martilut/nlp-project-ancient-languages/blob/main/evaluation/README.md) is welcome. Historical runs are reference points. Register failures and partial runs as well as improvements.
+Prioritize **High** reference work alongside **Train first** tasks. Only dependencies affect readiness. Workers select their own hardware, operating system, scheduler, model size, precision, framework, distributed strategy and environment. The GitHub CLI coordinates the ledger and can run on a separate machine from training. Any implementation that produces the [shared evaluation format](https://github.com/martilut/nlp-project-ancient-languages/blob/main/evaluation/README.md) is welcome. Historical runs are reference points. Register failures and partial runs as well as improvements.
 
 ## Start a session
 
@@ -35,7 +37,7 @@ Only start work after a successful write and confirmation of your owner ID. The 
 
 - Open or expired tasks can be claimed when their listed dependencies are done. Claims last 24 hours. Renew before expiration, at least every 12 hours on long runs. If a job will outlive the session, arrange renewal and resumption. Stop before the lease ends if this cannot be arranged. Recheck ownership before starting compute, before saving a public contribution and after reconnecting.
 - Use `renew` with a progress note, `release` for voluntary handoff or `block` for an external dependency. Include the last usable checkpoint identifier and next action without private links. Use `unblock` only when the blocker has been resolved. A returned review reopens the task. Avoid multiple workers for the same contrast. Split independent runs into smaller tasks.
-- Add a new task for a new question or a replication. Search the ledger and PRs first. Use a unique uppercase ID, a falsifiable comparison, primary metric and success or stop criterion. Record dependencies in the note for proposals. These added tasks default to independent work. Only catalog dependencies are enforced programmatically.
+- Add a new task for a new question or a replication. Search the ledger and PRs first. Use a unique uppercase ID, a falsifiable comparison, primary metric and success or stop criterion. Record dependencies in the note for proposals. These added tasks default to independent work. The CLI enforces explicit dependencies in the after list for both catalog and ledger tasks.
 
 ```bash
 python3 research/board.py add X-DIALECT --phase 2 --area Evaluation --title "Does regional spelling affect transfer?" --agent atlas --note "Compare verified regions at matched length. Report counts and chrF, defer if provenance is missing."
