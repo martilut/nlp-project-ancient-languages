@@ -40,4 +40,15 @@ cp data/local/meyer-{train,dev}.jsonl "$stage/data/local/"
 PYTHONPATH=. python "$d/verify.py" "$stage/data/local/fits" > "$stage/aggregate.json"
 ```
 
-For offline replication skip training and point verify.py at the private directory containing F1 and F3. Run from repository root. Check the negative fixtures with `PYTHONPATH=. python research/runs/Meyer-01/test_evidence.py`. The inventory validates files and metadata but does not attest training provenance. Check metrics and intervals separately from run-dependent artifact hashes and elapsed time.
+For the original private F1 and F3 archives, skip training. Run the following
+from the repository root with `PRIVATE_FITS` pointing to their parent directory.
+
+```bash
+PYTHONPATH=. python research/runs/Meyer-01/verify.py --published "$PRIVATE_FITS"
+```
+
+This checks the full list of recorded filenames and hashes against `results.json`
+in addition to the local checksums. Omit `--published` for fresh reproductions.
+They can have new artifact hashes even when the trial configuration matches.
+
+Check the negative fixtures with `PYTHONPATH=. python research/runs/Meyer-01/test_evidence.py`. The inventory validates files and metadata but does not attest training provenance. Check metrics and intervals separately from run-dependent artifact hashes and elapsed time.

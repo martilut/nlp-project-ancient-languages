@@ -2,6 +2,7 @@ import hashlib
 import json
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 from evidence import validate, WEIGHTS
 
@@ -23,7 +24,22 @@ class Evidence(unittest.TestCase):
                     manifest.write_text(''.join(hashlib.sha256(p.read_bytes()).hexdigest()+'  '+
                         str(p.relative_to(folder))+'\n' for p in folder.rglob('*') if p.is_file() and p!=manifest))
                 write()
-                validate(folder,trial)
+                # Give the synthetic archive its own published inventory.
+                _, files = validate(folder, trial)
+                with tempfile.TemporaryDirectory() as testdir:
+                    pinned = Path(testdir)/'results.json'
+                    record = dict(config=cfg, files=files)
+                    pinned.write_text(json.dumps({'models': {trial: record}}))
+                    with patch('evidence.RESULTS', pinned):
+                        validate(folder, trial, published=True)
+                        # A fresh run can be internally valid but use new weights.
+                        (folder/weight).write_text('different fixture')
+                        write()
+                        validate(folder, trial)
+                        with self.assertRaisesRegex(ValueError, 'published artifacts'):
+                            validate(folder, trial, published=True)
+                        (folder/weight).write_text('fixture')
+                        write()
                 manifest.write_text('')
                 with self.assertRaises(ValueError):
                     validate(folder,trial)
