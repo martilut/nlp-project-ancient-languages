@@ -19,6 +19,7 @@ def main():
     with (HERE / "scores.csv").open(newline="") as stream:
         rows = list(csv.DictReader(stream))
     require(len(rows) == 24, "table length")
+    configs = json.loads((HERE / "configs.json").read_text())
     for number in range(1, 5):
         name = f"QDUEL-{number:02}"
         report = json.loads((HERE.parent / name / "aggregate.json").read_text())
@@ -27,8 +28,13 @@ def main():
         require(entry["evidence"] == f"research/runs/{name}/report.md", name)
         script = HERE / "replay" / ("baseline.py" if number == 1 else "fit.py")
         require(hashlib.sha256(script.read_bytes()).hexdigest() == report["training_script_sha256"], name)
+        require(configs[name]["script"] == report["training_script_sha256"], name)
+        require(configs[name]["args"] == dict(reference["config"]["args"], run=name), name)
         metrics = report["measurements"]
         for stage in ("base", "tuned"):
+            key_id = name if stage == "tuned" else name + "-base"
+            entry, = [e for e in registry if e["id"] == key_id]
+            require(entry["n"] == 98 and entry["evidence"] == f"research/runs/{name}/report.md", key_id)
             for cutoff, size in (("", 98), ("8", 89), ("10", 97)):
                 row, = [r for r in rows if r["run"] == name and r["stage"] == stage
                         and r["exclude_overlap_words"] == cutoff]
@@ -38,12 +44,13 @@ def main():
                 require(values["n"] == int(row["n"]) == size, name)
                 for key in ("chrF", "chrFpp", "BLEU"):
                     require(values[key] == float(row[key]), (name, stage, cutoff, key))
-                    if stage == "tuned" and not cutoff:
+                    if not cutoff:
                         require(entry[key] == values[key], (name, key))
+                if not cutoff:
+                    require(int(row["flagged"]) == entry["flagged"], key_id)
                 if stage != "tuned":
                     continue
                 if not cutoff:
-                    require(int(row["flagged"]) == entry["flagged"], name)
                     require(abs(float(row["vs_F1_unpaired"]) - values["chrF"] +
                                 reference["tuned"]["chrf"]) < 1e-8, name)
                 comparisons = {"vs_base": metrics["sensitivity"][cutoff] if cutoff else metrics["paired"]}

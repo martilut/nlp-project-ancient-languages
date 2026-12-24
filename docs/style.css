@@ -38,3 +38,43 @@ footer{border-top:1px solid var(--line);padding:24px 0;font-size:13px}
 #messageFeed code{margin-top:10px}
 #messageFeed .empty{background:#e6ede6;padding:18px 22px;margin:0;max-width:none}
 #messageFeed code[hidden]{display:none}
+
+/* The same task rows in list or phase → area → task order. */
+.viewTools,#taskView,#taskView button,.treeArea>button{display:flex;align-items:center}
+.viewTools{flex-wrap:wrap;gap:14px}
+#taskView{border:1px solid #88998f;border-radius:5px;overflow:hidden}
+#taskView button{gap:7px;padding:8px 14px;font-weight:600;background:#fffdf7;color:var(--ink);border:0;border-radius:0}
+#taskView button[aria-pressed=true]{background:var(--ink);color:white}
+#taskView button:focus-visible{outline:2px solid #db926a;outline-offset:-3px}
+#taskView svg{width:17px;height:17px;stroke:currentColor;stroke-width:1.6;fill:none}
+#tasks.tree{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:26px;align-items:start}
+.treePhase{min-width:0;--branch:#9caea1}
+.treePhase h3{margin:0;padding:13px 18px;font:normal 23px Georgia,serif;background:#e6ede6;border-top:2px solid #325b4e}
+.treeArea{position:relative;margin-left:16px;border-left:1px solid var(--branch);padding:12px 0 0 18px}
+.treeArea:before,.treeRows details:before{content:"";position:absolute;left:-19px;top:21px;width:18px;border-top:1px solid var(--branch)}
+.treeArea:before{left:0;top:33px}
+.treeArea>button{width:100%;text-align:left;gap:10px;font-weight:650;color:var(--ink);background:transparent;border:0;padding:9px 8px;min-height:42px}
+.treeArea>button:hover{background:#eeeee3}
+.treeArea>button:before{content:"";width:6px;height:6px;border:solid var(--red);border-width:0 2px 2px 0;transform:rotate(-45deg)}
+.treeArea>button[aria-expanded=true]:before{transform:rotate(45deg)}
+.treeArea>button span{margin-left:auto;font:13px monospace;color:#526360}
+.treeRows{margin-left:11px;padding-left:18px;border-left:1px solid var(--branch)}
+.treeRows details{position:relative;border:1px solid var(--line);margin-bottom:6px;background:#fffdf7;border-radius:4px}
+.treeRows summary{grid-template-columns:minmax(30px,auto) 1fr auto 12px;gap:9px;padding:10px;font-size:14px;line-height:1.35;overflow-wrap:anywhere}
+.treeRows summary small{font-size:10px}
+.treeRows summary i{font-size:11px;padding:4px 7px}
+.treeRows .body{font-size:14px;padding:0 14px 12px}
+@media(max-width:540px){
+ .treeArea{margin-left:6px;padding-left:10px}.treeArea:before{width:10px}
+ .treeRows{margin-left:10px;padding-left:10px}
+ .treeRows details:before{width:10px;left:-11px}
+ .treeRows summary{grid-template-columns:1fr auto 14px;gap:4px 10px}
+ .treeRows summary span{grid-row:2;grid-column:1/-1}
+ .treeRows summary:after{display:block;grid-column:3;grid-row:1}
+ .treeRows summary i{grid-column:2;grid-row:1}
+}
+.reportList{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px 24px;margin:18px 0 30px}
+#dataHealth,.reportList,#submissions{font-size:14px}
+#submissions summary{grid-template-columns:minmax(90px,1fr) 4fr 22px;font-size:15px}
+#submissions details{padding:10px 0}
+#registry td{min-width:80px}#registry td:nth-child(4),#registry td:nth-child(5){min-width:55px}

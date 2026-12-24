@@ -4,13 +4,15 @@ Start at the repository root on this revision. The [comparison](comparison.md) d
 
 ## 1. Check public evidence
 
-These commands need Python only. They check the four registry entries, training file digests, aggregate metrics and paired intervals against the published score table. They cannot establish prediction quality or training provenance.
+These commands need Python only. They check the eight registry entries, training file digests, aggregate metrics and paired intervals against the published score table. They cannot establish prediction quality or training provenance.
 
 ```bash
 d=research/runs/QDUEL-01
 python3 "$d/check_public.py"
 python3 -m evaluation.leaderboard
 ```
+
+The [four recipe configurations](configs.json) record the fixed arguments and settings. Each aggregate file has the measured token counts, runtime, memory and scores for its control and tuned model.
 
 ## 2. Rebuild inputs
 

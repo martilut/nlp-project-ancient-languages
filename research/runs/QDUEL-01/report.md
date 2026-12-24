@@ -9,3 +9,5 @@ On all 98 passages the untuned control scored 44.6861 chrF. The final adapter sc
 Read the [joint report](../QDUEL-01/comparison.md) for all four runs, failure cases, paired comparisons, compute, limitations and reproduction details. The [full scores](../QDUEL-01/scores.csv) include both overlap exclusions. The [artifact hashes](../QDUEL-01/artifacts.sha256) identify the private outputs.
 
 [Reproduction commands](../QDUEL-01/REPRODUCE.md) · [Training and input code](../QDUEL-01/replay)
+
+Board conditions: QDUEL-01, QDUEL-01-base
