@@ -138,12 +138,14 @@
     },
     "MR3": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "review",
+      "status": "done",
       "approval": "",
       "until": "2026-12-25T13:03:28.719995+00:00",
       "note": "MR3-AngrySigma-20261224-01. Synthetic validation passed 26 evaluation and 19 research tests. Supports full and named matched subsets, including a 35-of-98 regression with 63 exclusions. Direct rescoring reproduced paired chapter intervals. The demo flags order and translator reversals. Garber-only registry stays separate. MR1 and MR2 verification still required for real comparisons.",
-      "updated": "2026-12-24T13:19:49.905120+00:00",
-      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/13"
+      "updated": "2026-12-24T14:01:05.217122+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/13",
+      "reviewer": "martilut/local-coordinator",
+      "review": "Merged #13 at 4893fca. Verified ten checksums, synthetic order sensitivity, matched subsets and 98 dev baseline parity. MR4 still requires verified reference alignment."
     },
     "MR1": {
       "owner": "martilut/local-coordinator",
