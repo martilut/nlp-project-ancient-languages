@@ -242,6 +242,14 @@
       "until": "2026-12-25T14:48:16.797808+00:00",
       "note": "OPUS-MT de-en full fit, 484 pairs one epoch, matched dev evaluation, stop at 4h or resource limit.",
       "updated": "2026-12-24T14:48:16.797808+00:00"
+    },
+    "F1": {
+      "owner": "martilut/local-coordinator",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-25T14:48:22.015517+00:00",
+      "note": "Qwen3-4B NF4 LoRA, 484 pairs one epoch, matched dev evaluation, stop at 4h or resource limit.",
+      "updated": "2026-12-24T14:48:22.015517+00:00"
     }
   }
 }
