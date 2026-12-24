@@ -1,0 +1,99 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Synthetic demonstration · Reference sensitivity</title><style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f5ee;color:#192f34;font:16px/1.5 system-ui,sans-serif}
+main{width:min(980px,94%);margin:2em auto}
+header,section{padding:clamp(16px,3vw,32px);border:1px solid #d6ddd8;background:white}
+header{background:#123a3c;color:white;border:0;border-top:5px solid #e8ad60}
+h1,h2{font:normal 2.4em/1.15 Georgia,serif;margin:.4em 0}
+h2{font-size:1.55em}
+p{margin:.5em 0}
+small{font-size:.77em;font-weight:650;text-transform:uppercase;letter-spacing:.1em;color:#ffcf90}
+section{margin-top:16px}
+strong{color:#995112}
+.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;white-space:nowrap;font-variant-numeric:tabular-nums}
+td,th{padding:.65em .5em;text-align:right;border-bottom:1px solid #dfe6e1}
+td:first-child,th:first-child{text-align:left}
+th{font-size:.86em;color:#355558}
+tr.primary{background:#e5f4ed;font-weight:600}
+.axis{min-width:170px;background:linear-gradient(to right,transparent 49.7%,#778b8d 50%,transparent 50.3%)}
+.bar{position:relative;height:5px;background:#33756d;border-radius:4px}
+.dot{position:absolute;background:#992f10;width:10px;height:10px;top:-3px;border-radius:50%;
+transform:translateX(-50%);box-shadow:0 0 0 1px white}
+.note,footer{font-size:.91em;color:#526769}
+footer{padding:1em;overflow-wrap:anywhere}
+@media screen and (max-width:800px){
+main{margin:1em auto}h1{font-size:1.9em}
+thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%)}
+table,tbody{display:block}
+tr{display:grid;grid-template-columns:1fr auto;align-items:center;padding:10px;
+border-top:1px solid #dfe6e1;gap:6px}
+td{padding:0;border:0;text-align:left;font-size:.92em}
+td:first-child{font-weight:bold;white-space:normal;overflow-wrap:anywhere}
+td:nth-child(2){text-align:right;font-weight:bold}
+td.axis{grid-column:1/-1;padding:10px 0}
+td:last-child{text-align:right}
+td:nth-child(4):before{content:"95%  ";font-size:.85em;color:#526769}
+.scores tr{display:block}
+.scores td{display:flex;justify-content:space-between;font-weight:400}
+.scores td:first-child{font-weight:bold}
+.scores td:nth-child(2):before{content:"chrF"}
+.scores td:nth-child(3):before{content:"chrF++"}
+.scores td:nth-child(4):before{content:"BLEU";font:inherit;color:inherit}}
+@media print{body{background:white;font-size:11px}main{width:100%;margin:0}
+section{break-inside:avoid}header,small{background:white;color:#123a3c}}
+</style>
+<main><header><small>MR3 &nbsp; / &nbsp; Synthetic demonstration</small>
+<h1>Does the translator change the ranking?</h1><p>Invented passages and systems illustrate scoring behavior.</p>
+<p>8 passages · 4 chapters · 0 excluded
+· Empty outputs kept (0 baseline,
+1 candidate)</p></header>
+<section><h2>Paired chrF differences</h2><p><strong>Order reversal, translator reversal</strong></p>
+<p>Positive gaps favor the candidate. A dot marks the observed gap.
+The bar spans the descriptive 95% chapter interval. The center line marks zero.</p>
+<div class="scroll"><table><thead><tr><th>Translation order</th><th>Gap</th>
+<th style="text-align:center">Baseline ← 0 → Candidate</th><th>95% interval</th>
+<th>Higher score</th></tr></thead><tbody>
+<tr class="row">
+<td>alpha</td><td>-41.18</td><td class="axis">
+<div style="position:relative"><div class="bar" style="left:3.0%;width:35.9447781731225%"></div>
+<span class="dot" style="left:21.92721296757256%"></span></div></td>
+<td>[-68.94, -16.22]</td><td>baseline</td></tr>
+<tr class="row">
+<td>beta</td><td>+40.25</td><td class="axis">
+<div style="position:relative"><div class="bar" style="left:63.936550163848906%;width:22.789608338243298%"></div>
+<span class="dot" style="left:77.44208289619968%"></span></div></td>
+<td>[+20.44, +53.87]</td><td>candidate</td></tr>
+<tr class="primary">
+<td>alpha → beta</td><td>+3.49</td><td class="axis">
+<div style="position:relative"><div class="bar" style="left:46.222314361702225%;width:12.742739051338894%"></div>
+<span class="dot" style="left:52.37789870767216%"></span></div></td>
+<td>[-5.54, +13.15]</td><td>candidate</td></tr>
+<tr class="row">
+<td>beta → alpha</td><td>-15.93</td><td class="axis">
+<div style="position:relative"><div class="bar" style="left:15.939544853225662%;width:42.37618239641301%"></div>
+<span class="dot" style="left:39.13759279228878%"></span></div></td>
+<td>[-49.96, +12.20]</td><td>baseline</td></tr>
+</tbody></table></div><p class="note">10,000 paired draws ·
+seed 42. Few chapters limit precision. Intervals touching zero are inconclusive.</p>
+<p>Adding the second reference changes the gap by
+<b>+44.67</b> compared with alpha alone
+(95% interval [+21.49, +65.70]). Reversing the joint order shifts the gap by
+<b>-19.42</b> relative to the highlighted canonical order.</p>
+<p>One empty answer ties at zero against both translations.
+SacreBLEU keeps the first translation on that tie. A longer translation changes the
+corpus totals even though the answer stays empty.</p>
+</section><section><h2>Corpus scores</h2>
+<p>Each cell shows baseline → candidate. Compare rows only within this selection.</p>
+<div class="scroll"><table class="scores"><thead><tr><th>Translation order</th><th>chrF</th>
+<th>chrF++</th><th>BLEU</th></tr></thead><tbody>
+<tr><td>alpha</td><td>78.60 → 37.42</td><td>78.28 → 37.38</td><td>67.56 → 20.86</td></tr>
+<tr><td>beta</td><td>32.69 → 72.94</td><td>33.76 → 73.80</td><td>26.52 → 70.08</td></tr>
+<tr><td>alpha → beta</td><td>94.94 → 98.43</td><td>95.12 → 98.02</td><td>92.93 → 95.00</td></tr>
+<tr><td>beta → alpha</td><td>94.94 → 79.00</td><td>95.12 → 79.83</td><td>92.93 → 95.00</td></tr>
+</tbody></table></div></section><footer>
+Selection full · First reference alpha
+<br>Panel SHA-256 <code>1d450821fb7b46273e1560ec38e28c5892680b2861c6a34fcaffc47ec7e621a5</code>
+<br>Passage IDs SHA-256 <code>e23adc5635843e4e37c4bb45f59a94aa70a7af461689a9f50df02e14263a6afd</code></footer></main></html>

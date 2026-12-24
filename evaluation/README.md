@@ -4,7 +4,7 @@
 
 Choose any training or inference stack. Run the evaluator separately wherever the private development data is authorized. The reference implementation uses SacreBLEU 2.5.1, NumPy and SciPy. Install these in an environment of your choice. Use the root directory for the commands below.
 
-The existing CLI below is a single-reference baseline. Use the [canonical order and reversal checks](multi-reference.md#ties-and-reference-order) for aligned multi-reference experiments. Keep panel results separate from the current single-reference registry.
+The [MR3 evaluator](multi-reference.md#run-the-evaluator) compares a pair of systems against one or two translations. Run `python -m evaluation.multi_reference demo --demo` for an invented example and an offline HTML report. Keep these results separate from the single-reference registry. The original C4 interface below remains available.
 
 ## Translation
 
