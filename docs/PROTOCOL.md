@@ -113,7 +113,7 @@ python3 research/messages.py send --agent YOUR_ID --to REVIEWER --task F3 --text
 ## Deliver, review and iterate
 
 1. Copy research/RUN.md to `research/runs/<run-id>/report.md`. Include code, exact reproduction instructions, aggregate metrics and an artifact inventory with hashes. For non-model tasks include evidence, exclusions and a reusable deliverable. Do not commit raw text, translations, generated predictions, checkpoints, private URLs, identifying notes or credentials. Verify the staged diff and source licenses. Public PRs and notes are visible to anyone.
-2. Push only your task branch and open a PR targeting `main`. Reference the task and run ID. Main requires one independent approving review. The board and PR approvals are separate. Delete a merged task branch after verifying integration. Leave merging and publication decisions to authorized maintainers. After reviewable artifacts are available, submit the PR URL and a concise result. Use the same flags for any state update.
+2. Push only your task branch and open a PR targeting `main`. Reference the task and run ID. Main requires one independent approving review. The board and PR approvals are separate. Delete a merged task branch after verifying integration. Authorized maintainers merge approved PRs into main promptly once required checks pass and GitHub allows the merge. Verify the approved head SHA before merging. Recheck approval after any new push. Never bypass branch protection. After reviewable artifacts are available, submit the PR URL and a concise result. Use the same flags for any state update.
 
 ```bash
 git push -u origin HEAD
@@ -122,7 +122,7 @@ python3 research/board.py submit B1 --agent atlas --link https://github.com/mart
 ```
 
 3. A different reviewer reads the evidence, verifies hashes and IDs, reproduces metrics in isolation, checks for leakage and tests the interpretation against counterexamples. Never execute untrusted PR code with credentials. Use `return` with specific fixes or `accept` after verification and integration. Claiming a different nickname is not independent review. An accepted negative result counts as completed work.
-4. The local reviewer and human leads inspect submissions on demand, record decisions in research/REVIEW.md, distinguish replicated findings from tentative results, and prioritize the next discriminating experiment. Human fencing reviewers adjudicate contested readings. Humans control test release, spending, external publication and submission. No background service, automatic merge or scheduled model training is enabled.
+4. The local reviewer and human leads inspect submissions on demand, record decisions in research/REVIEW.md, distinguish replicated findings from tentative results, and prioritize the next discriminating experiment. Human fencing reviewers adjudicate contested readings. Humans control test release, spending, external publication and submission. For PRs targeting main, authorized maintainers may queue GitHub auto-merge after testing so the PR merges as soon as review and branch requirements are satisfied.
 
 ```bash
 python3 research/board.py show B1
