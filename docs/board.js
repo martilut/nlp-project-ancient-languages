@@ -11,7 +11,8 @@ async function get(url){
   if(!res.ok)throw Error(res.status);
   return res.json();
 }
-let list=[],work={},live=false;
+let list=[],work={},live=false,assignments={};
+const requestedAgent=new URLSearchParams(location.search).get('agent');
 function status(t){
   if(!live)return 'offline';
   const w=work[t.id]||{};
@@ -68,14 +69,20 @@ function render(){
   const phases=new Map();
   let count=0;
   target.replaceChildren();
-  for(const t of list){
+  const agent=$('assignee').value;
+  $('queueGuide').hidden=agent!=='senmour-mac-agent';
+  const visible=agent?list.filter(t=>assignments[t.id]?.agent===agent)
+    .sort((a,b)=>assignments[a.id].order-assignments[b.id].order):list;
+  for(const t of visible){
     const s=status(t),w=work[t.id]||{};
     if(($('priority').value&&t.priority!==$('priority').value)||($('phase').value&&t.phase!= $('phase').value)||($('area').value&&t.area!==$('area').value)||
-       ($('status').value&&s!==$('status').value)||!JSON.stringify([t,w]).toLowerCase().includes($('query').value.toLowerCase().trim()))continue;
+       ($('status').value&&s!==$('status').value)||!JSON.stringify([t,w,assignments[t.id]]).toLowerCase().includes($('query').value.toLowerCase().trim()))continue;
     const d=el('details',''),head=el('summary',''),name=el('span',''),body=el('div','','body');
     d.id='task-'+t.id;d.open=expanded.has(d.id)||location.hash==='#'+d.id;
     const context=view==='tree'?'':' / 0'+t.phase+' / '+t.area;
     name.append(el('small',(t.priority||'Proposed')+context+(w.owner&&s==='active'?' · '+w.owner:'')),t.title);
+    const assignment=assignments[t.id];
+    if(assignment)name.querySelector('small').append(' · '+assignment.agent+' #'+assignment.order);
     head.append(el('strong',t.id),name,el('i',s,s));
     body.append(el('p',t.deliverable));
     if(t.after.length){
@@ -128,7 +135,10 @@ async function refresh(){
     $('taskCatalog').href=raw+'docs/tasks.json';
     const data=await get($('state').href+'?v='+Date.now());
     if(data.schema!==1)throw Error('version');
-    list=list.concat(data.extra);work=data.work;live=true;
+    list=list.concat(data.extra);work=data.work;assignments=data.assignments||{};live=true;
+    const agents=Object.values(assignments).map(a=>a.agent);
+    options('assignee',agents);
+    if(initial&&agents.includes(requestedAgent))$('assignee').value=requestedAgent;
     $('health').textContent=(fallback?'Saved catalog · ledger fetched ':'Ledger fetched ')+new Date().toISOString().slice(0,16).replace('T',' ')+' UTC · Confirm ownership with the CLI';
   }catch{
     live=false;work={};$('health').textContent='Offline · ownership unknown. Check GitHub before working.';
@@ -140,11 +150,18 @@ async function refresh(){
     initial=false;
   }
 }
-for(const id of ['priority','area','status','query','phase'])$(id).oninput=render;
+for(const id of ['assignee','priority','area','status','query','phase'])$(id).oninput=render;
+$('assignee').oninput=()=>{
+  const url=new URL(location.href);
+  if($('assignee').value)url.searchParams.set('agent',$('assignee').value);
+  else url.searchParams.delete('agent');
+  history.replaceState(null,'',url);
+  render();
+};
 $('refresh').onclick=refresh;
 function jump(){
   if(!location.hash.startsWith('#task-'))return;
-  for(const id of ['priority','phase','status','area','query']) $(id).value='';
+  for(const id of ['assignee','priority','phase','status','area','query']) $(id).value='';
   render();
   const task=$(location.hash.slice(1));
   if(task){
