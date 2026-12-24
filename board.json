@@ -221,11 +221,11 @@
     },
     "P1": {
       "owner": "martilut/local-coordinator",
-      "status": "active",
+      "status": "open",
       "approval": "",
       "until": "2026-12-25T14:30:30.902156+00:00",
-      "note": "Dev diagnostics and source verification. No test access.",
-      "updated": "2026-12-24T14:30:30.902156+00:00"
+      "note": "DEV-02 PR #15. Four verse links and 215 Rome locators. Need rights and independent witness translations.",
+      "updated": "2026-12-24T14:38:34.336090+00:00"
     },
     "P2": {
       "owner": "martilut/local-coordinator",
