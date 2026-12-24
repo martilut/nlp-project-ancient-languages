@@ -208,6 +208,14 @@
       "until": "2026-12-25T14:30:22.631472+00:00",
       "note": "Dev diagnostics and source verification. No test access.",
       "updated": "2026-12-24T14:30:22.631472+00:00"
+    },
+    "A4": {
+      "owner": "martilut/local-coordinator",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-25T14:30:26.804143+00:00",
+      "note": "Dev diagnostics and source verification. No test access.",
+      "updated": "2026-12-24T14:30:26.804143+00:00"
     }
   }
 }
