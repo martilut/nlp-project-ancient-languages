@@ -9,6 +9,14 @@ Claim the specific run on the [board](../docs/PROTOCOL.md). Coordinate model fam
 3. S4 reuses compatible full runs. At each seed train fresh on nested 10, 25, 50, 75 and 100 percent prefixes sorted by SHA256 of decimal seed, colon and decimal ID. Round counts to nearest, halves up. Hash the ordered ID list as Python json.dumps UTF-8. [Seed 42 manifest](../research/runs/DEV-02/subsets.json). Predeclare further seeds before results. Repeated seeds measure training and sampling variability. Do not select the best seed.
 4. Primary response is paired corpus chrF gain over the matched untuned control. Compare absolute tuned scores too. Use trapezoidal area divided by 90 percentage points over the nominal 10–100 range. Compare only complete curves with common fractions and seeds. Report missing runs and failures. Analyze seed variation separately from paired chapter uncertainty. Keep Garber single-reference results separate from any later MR4 panel.
 
+Keep both prediction CSVs in every run directory. The curve command recomputes
+chrF on the frozen IDs and checks it against each logged score. It also checks
+that every fraction has the same untuned predictions, including empty outputs.
+The reported `base_sha256` hashes the ID and prediction pairs in numeric ID
+order. File order does not matter. If controls differ, investigate the runs
+separately before computing a matched curve. Incomplete series list missing
+fractions and omit both areas.
+
 ## Reference runner
 
 Tested with Python 3.12, Transformers 4.57.6, torch 2.16.0+cpu, SacreBLEU 2.5.1 and SciPy 1.18.1. Install the torch build suitable for your environment and model-specific tokenizer dependencies such as sentencepiece. Run from repository root. Set the shell variables below for your chosen model and approved budget. FAMILY is llm, bilingual or multilingual. REV is the full checkpoint commit SHA. Use an external job time limit.

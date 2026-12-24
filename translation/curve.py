@@ -1,13 +1,31 @@
 """Summarize one matched S4 series. Different families get separate curves."""
 import json
+import math
 import sys
 from pathlib import Path
 
-from .fit import FRACTIONS, TRAIN_HASH, DIGEST, load, manifest
+from sacrebleu.metrics import CHRF
+
+from evaluation.translation_metrics import read
+from .fit import FRACTIONS, TRAIN_HASH, DIGEST, load, manifest, sha
+
+
+def checked_score(folder, stage, index, recorded):
+    """Match the logged score to the complete, ID-aligned prediction file."""
+    system = read(folder / f'{stage}.csv', index)
+    pairs = [(i, system[i]['prediction']) for i in sorted(index)]
+    predictions = [text for _, text in pairs]
+    reference = [index[i]['en'] for i, _ in pairs]
+    value = CHRF().corpus_score(predictions, [reference]).score
+    if not math.isclose(value, recorded['chrF'], abs_tol=1e-8, rel_tol=0):
+        raise ValueError(f'{stage} chrF disagrees with saved predictions')
+    return value, sha(json.dumps(pairs, separators=(',', ':')).encode())
 
 
 def summarize(paths):
-    train, _ = load()
+    train, dev = load()
+    index = {r['id']: r for r in dev}
+    control = None
     points = {}
     common = None
     for folder in paths:
@@ -25,9 +43,13 @@ def summarize(paths):
         common = config
         if any(metrics[k]['n'] != 98 for k in ('base','tuned')):
             raise ValueError('Incomplete evaluation')
-        base, tuned = (metrics[k]['chrF'] for k in ('base','tuned'))
+        base, digest = checked_score(folder, 'base', index, metrics['base'])
+        if control is not None and digest != control:
+            raise ValueError(f'Unmatched base predictions at {pct}%')
+        control = digest
+        tuned, _ = checked_score(folder, 'tuned', index, metrics['tuned'])
         points[pct] = dict(base=base,tuned=tuned,gain=tuned-base,seconds=metrics['seconds'])
-    result = dict(points=points,missing=sorted(set(FRACTIONS)-points.keys()))
+    result = dict(points=points,base_sha256=control,missing=sorted(set(FRACTIONS)-points.keys()))
     if not result['missing']:
         for metric in ('gain','tuned'):
             result['normalized_auc_'+metric] = sum(

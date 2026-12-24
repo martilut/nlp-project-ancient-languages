@@ -1,3 +1,4 @@
+import csv
 import json
 import tempfile
 import unittest
@@ -50,22 +51,81 @@ class Training(unittest.TestCase):
                 self.assertFalse(torch.equal(before,restored.get_input_embeddings().weight))
                 self.assertEqual(json.loads((folder/'metrics.json').read_text())['tuned']['n'],2)
 
-    def test_curve(self):
+
+
+class MatchedCurve(unittest.TestCase):
+    def setUp(self):
         from unittest.mock import patch
-        from .curve import summarize, TRAIN_HASH, DIGEST, manifest
-        rows = [dict(id=i) for i in range(484)]
-        with patch('translation.curve.load',return_value=(rows,[])), tempfile.TemporaryDirectory() as tmp:
-            paths = []
-            for pct in FRACTIONS:
-                folder = Path(tmp)/str(pct)
-                folder.mkdir()
-                paths.append(folder)
-                cfg = dict(args=dict(pct=pct,seed=42,run=str(pct)),train=TRAIN_HASH,dev=DIGEST,
-                           subset=manifest(rows,42)[str(pct)])
-                (folder/'config.json').write_text(json.dumps(cfg))
-                metric = dict(base=dict(n=98,chrF=20),tuned=dict(n=98,chrF=pct),seconds=3)
-                (folder/'metrics.json').write_text(json.dumps(metric))
-            self.assertEqual(summarize(paths)['normalized_auc_gain'],35)
-            self.assertEqual(summarize(paths[:-1])['missing'],[100])
-            with self.assertRaises(ValueError):
-                summarize(paths+paths)
+        from .curve import TRAIN_HASH, DIGEST, manifest
+
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        train = [dict(id=i) for i in range(484)]
+        dev = [dict(id=i, chapter='fixture', en='perfect match') for i in range(98)]
+        self.enterContext(patch('translation.curve.load', return_value=(train, dev)))
+        self.paths = []
+        plan = manifest(train, 42)
+        for pct in FRACTIONS:
+            folder = Path(tmp.name) / str(pct)
+            folder.mkdir()
+            self.paths.append(folder)
+            cfg = dict(args=dict(pct=pct, seed=42, run=str(pct)), train=TRAIN_HASH,
+                       dev=DIGEST, subset=plan[str(pct)])
+            (folder/'config.json').write_text(json.dumps(cfg))
+            # Both orders contain the same 98 IDs, including an empty failure.
+            self.base(folder, 'zzz', reverse=pct == 25)
+            with (folder/'tuned.csv').open('w', newline='') as f:
+                writer = csv.writer(f)
+                writer.writerow(['id', 'prediction'])
+                writer.writerows((i, 'perfect match' if pct == 100 else 'zzz') for i in range(98))
+            metric = dict(base=dict(n=98, chrF=0),
+                          tuned=dict(n=98, chrF=100 if pct == 100 else 0), seconds=3)
+            (folder/'metrics.json').write_text(json.dumps(metric))
+
+    @staticmethod
+    def base(folder, text, reverse=False):
+        with (folder/'base.csv').open('w', newline='') as f:
+            writer = csv.writer(f)
+            writer.writerow(['id', 'prediction'])
+            ids = reversed(range(98)) if reverse else range(98)
+            writer.writerows((i, text if i else '') for i in ids)
+
+    def test_complete_reordered_partial_and_duplicate(self):
+        from .curve import summarize
+
+        full = summarize(self.paths)
+        # Only the last trapezoid has area, over the final 25 percentage points.
+        self.assertAlmostEqual(full['normalized_auc_gain'], 50 * 25 / 90)
+        self.assertAlmostEqual(full['normalized_auc_tuned'], 50 * 25 / 90)
+        partial = summarize(self.paths[:-1])
+        self.assertEqual(full['base_sha256'], partial['base_sha256'])
+        self.assertEqual(partial['missing'], [100])
+        self.assertNotIn('normalized_auc_gain', partial)
+        with self.assertRaises(ValueError):
+            summarize(self.paths + self.paths)
+
+    def test_changed_control_even_with_same_score(self):
+        from .curve import summarize
+
+        self.base(self.paths[-1], 'qqq')  # Both strings have zero reference overlap.
+        with self.assertRaisesRegex(ValueError, 'Unmatched base'):
+            summarize(self.paths)
+
+    def test_stale_logged_scores(self):
+        from .curve import summarize
+
+        path = self.paths[0]/'metrics.json'
+        original = path.read_text()
+        for stage, value in [('base', 95), ('tuned', 40), ('base', float('nan'))]:
+            metrics = json.loads(original)
+            metrics[stage]['chrF'] = value
+            path.write_text(json.dumps(metrics))
+            with self.subTest(stage=stage, value=value), self.assertRaisesRegex(ValueError, 'chrF'):
+                summarize(self.paths)
+
+    def test_missing_passage(self):
+        from .curve import summarize
+
+        (self.paths[0]/'base.csv').write_text('id,prediction\n0,zzz\n')
+        with self.assertRaisesRegex(ValueError, 'Missing IDs'):
+            summarize(self.paths)
