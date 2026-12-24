@@ -1,8 +1,7 @@
 """Recompute all four conditions and paired contrasts from private artifacts."""
-import csv
+from evidence import validate
 import hashlib
 import json
-import math
 import sys
 from pathlib import Path
 
@@ -10,24 +9,14 @@ from evaluation.translation_metrics import DEV, DIGEST, read, evaluate, compare,
 
 root = Path(sys.argv[1])
 rows = list(map(json.loads, DEV.read_text().splitlines()))
-assert hashlib.sha256(DEV.read_bytes()).hexdigest() == DIGEST
+if hashlib.sha256(DEV.read_bytes()).hexdigest() != DIGEST:
+    raise ValueError('Development hash mismatch')
 systems = {}
 result = {'dev': DIGEST, 'models': {}, 'contrasts': {}}
 for trial in ['F1', 'F3']:
     directory = root / trial
     log = json.loads((directory/'metrics.json').read_text())
-    cfg = json.loads((directory/'config.json').read_text())
-    assert cfg['dev'] == DIGEST and cfg['subset']['n'] == 484
-    files = {}
-    for entry in (directory/'SHA256SUMS').read_text().splitlines():
-        digest, name = entry.split(maxsplit=1)
-        with (directory/name).open('rb') as f:
-            assert hashlib.file_digest(f,'sha256').hexdigest() == digest
-        files[name] = digest
-    with (directory/'loss.csv').open() as f:
-        steps = list(csv.DictReader(f))
-    assert [int(r['step']) for r in steps] == list(range(484))
-    assert all(math.isfinite(float(r['loss'])) for r in steps)
+    cfg, files = validate(directory, trial)
     model = result['models'][trial] = dict(config=cfg, files=files, seconds=log['seconds'],
                                             peak_cuda_bytes=log['peak_cuda_bytes'])
     for stage in ['base','tuned']:
@@ -35,7 +24,8 @@ for trial in ['F1', 'F3']:
         systems[trial, stage] = system
         metrics, flags, _ = evaluate(rows, system)
         for key in ['chrF','chrFpp','BLEU']:
-            assert abs(metrics[key]-log[stage][key]) < 1e-8
+            if not abs(metrics[key]-log[stage][key]) < 1e-8:
+                raise ValueError('Score mismatch')
         model[stage] = dict(chrf=metrics['chrF'], chrfpp=metrics['chrFpp'], bleu=metrics['BLEU'],
                             n=metrics['n'], flags=metrics['flags'], flagged=sum(map(bool,flags.values())))
 for name, left, right in [('F1', ('F1','base'), ('F1','tuned')),
