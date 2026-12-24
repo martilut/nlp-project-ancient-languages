@@ -245,11 +245,12 @@
     },
     "F1": {
       "owner": "martilut/local-coordinator",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-25T14:48:22.015517+00:00",
-      "note": "Qwen3-4B NF4 LoRA, 484 pairs one epoch, matched dev evaluation, stop at 4h or resource limit.",
-      "updated": "2026-12-24T14:48:22.015517+00:00"
+      "note": "Meyer-01. All 484 training pairs and 98 dev. Qwen +13.00 to 57.73, OPUS +20.55 to 47.92. Single Garber reference, no test.",
+      "updated": "2026-12-24T17:28:51.067901+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/16"
     }
   }
 }
