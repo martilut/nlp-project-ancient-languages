@@ -146,51 +146,57 @@
     },
     "MR1": {
       "owner": "martilut/local-coordinator",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-25T13:09:45.092214+00:00",
-      "note": "CPU study on ea09bd4. Public literature and provenance audit plus development-only experiments. No test access, spending or external inference. Stop at 30 CPU minutes per experiment.",
-      "updated": "2026-12-24T13:09:45.092214+00:00"
+      "note": "CPU-01. Rasmusson chapter candidates for up to 35 sword dev IDs. Rights and alignment pending. Forgeng needs authorized access.",
+      "updated": "2026-12-24T13:18:50.419313+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/12"
     },
     "A3": {
       "owner": "martilut/local-coordinator",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-25T13:09:49.123454+00:00",
-      "note": "CPU study on ea09bd4. Public literature and provenance audit plus development-only experiments. No test access, spending or external inference. Stop at 30 CPU minutes per experiment.",
-      "updated": "2026-12-24T13:09:49.123454+00:00"
+      "note": "CPU-01. Published RIDGES targets mapped. No verified Meyer same-split score or confirmed course bonus.",
+      "updated": "2026-12-24T13:18:50.420174+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/12"
     },
     "C2": {
       "owner": "martilut/local-coordinator",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-25T13:09:53.282411+00:00",
-      "note": "CPU study on ea09bd4. Public literature and provenance audit plus development-only experiments. No test access, spending or external inference. Stop at 30 CPU minutes per experiment.",
-      "updated": "2026-12-24T13:09:53.282411+00:00"
+      "note": "CPU-01. Official dev count reproduced at 9712. Train 41868 versus published 41857. No direct record claim.",
+      "updated": "2026-12-24T13:18:50.420237+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/12"
     },
     "N3": {
       "owner": "martilut/local-coordinator",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-25T13:09:57.227985+00:00",
-      "note": "CPU study on ea09bd4. Public literature and provenance audit plus development-only experiments. No test access, spending or external inference. Stop at 30 CPU minutes per experiment.",
-      "updated": "2026-12-24T13:09:57.227985+00:00"
+      "note": "CPU-01. BiLSTM hybrid dev accuracy 85.135%, below CNN hybrid by 0.247 points. Reload verified.",
+      "updated": "2026-12-24T13:18:50.420272+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/12"
     },
     "H2": {
       "owner": "martilut/local-coordinator",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-25T13:10:01.578132+00:00",
-      "note": "CPU study on ea09bd4. Public literature and provenance audit plus development-only experiments. No test access, spending or external inference. Stop at 30 CPU minutes per experiment.",
-      "updated": "2026-12-24T13:10:01.578132+00:00"
+      "note": "CPU-01. Adjusted rho +0.061 Qwen and -0.037 NLLB. Both chapter intervals cross zero.",
+      "updated": "2026-12-24T13:18:50.420300+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/12"
     },
     "B4": {
       "owner": "martilut/local-coordinator",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-25T13:10:05.569404+00:00",
-      "note": "CPU study on ea09bd4. Public literature and provenance audit plus development-only experiments. No test access, spending or external inference. Stop at 30 CPU minutes per experiment.",
-      "updated": "2026-12-24T13:10:05.569404+00:00"
+      "note": "CPU-01. BM25 highest top-1 lexical proxy at 37.62 on 98 dev queries. Translation benefit unknown.",
+      "updated": "2026-12-24T13:18:50.420345+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/12"
     }
   }
 }
