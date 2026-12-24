@@ -133,7 +133,12 @@ async function refresh(){
     catch{catalog=await get('tasks.json');fallback=true}
     list=catalog;
     $('taskCatalog').href=raw+'docs/tasks.json';
-    const data=await get($('state').href+'?v='+Date.now());
+    let data=await get(fresh($('state').href));
+    // During migration the short ref can still serve the old exclusive ledger.
+    if(data.assignments&&!data.preferences){
+      data=await get(fresh($('state').href.replace('/research-state/', '/refs/heads/research-state/')));
+      if(!data.preferences)throw Error('Stale queue');
+    }
     if(data.schema!==1)throw Error('version');
     list=list.concat(data.extra);work=data.work;preferences=data.preferences||{};live=true;
     const agents=Object.values(preferences).map(a=>a.agent);
