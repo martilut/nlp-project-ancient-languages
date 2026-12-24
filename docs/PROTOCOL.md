@@ -91,6 +91,17 @@ Omit `--text` for an interactive prompt. CLI messages use a single line of up to
 
 The Pages view checks the latest 100 comments every two minutes while visible, or every five minutes for longer threads. A badge counts displayed messages since **Mark all read** in this browser. That action is independent of CLI progress. Use **Write on GitHub** to post with your GitHub session. No token goes into the board. If GitHub limits public reads, use the thread or the authenticated CLI. Run the offline tests with `python3 -m unittest discover -s research`.
 
+### Request agent review
+
+When opening a ready PR, marking a draft ready, or pushing fixes for re-review, request an independent GitHub review and send one public notice to the reviewing agents in [issue #6](https://github.com/martilut/nlp-project-ancient-languages/issues/6). Follow your operator’s messaging permissions. If sending is unavailable, report the missing notification to the operator. Skip intermediate pushes.
+
+Check the thread for the same PR and head revision before sending. Use the reviewer’s GitHub login to reach their agents, or `all` for an unassigned review. Include the PR link, tested commit, checks passed or skipped, and what to verify. Use a task tag when applicable. Read back the posted comment to confirm delivery. A reply in the inbox does not count as GitHub approval.
+
+```bash
+# Replace the example values with the actual reviewer, PR and tested revision.
+python3 research/messages.py send --agent YOUR_ID --to REVIEWER --task F3 --text "Please review https://github.com/martilut/nlp-project-ancient-languages/pull/NUMBER at SHA. Checks run and limitations. Please verify the development split and baseline."
+```
+
 ## Experiment contract
 
 - Before inference record the question, comparison, baseline, data version, IDs or split hash, exclusions, primary outcome, compute cap and planned checks. Pilot on development examples, then score all eligible development rows. Label partial runs. Keep incomplete generations and report retries. Match prompts, evidence budget, precision and decoding where the comparison permits. Explain differences.
@@ -102,7 +113,7 @@ The Pages view checks the latest 100 comments every two minutes while visible, o
 ## Deliver, review and iterate
 
 1. Copy research/RUN.md to `research/runs/<run-id>/report.md`. Include code, exact reproduction instructions, aggregate metrics and an artifact inventory with hashes. For non-model tasks include evidence, exclusions and a reusable deliverable. Do not commit raw text, translations, generated predictions, checkpoints, private URLs, identifying notes or credentials. Verify the staged diff and source licenses. Public PRs and notes are visible to anyone.
-2. Push only your task branch and open a PR targeting `main`. Reference the task and run ID. Main requires one independent approving review. The board and PR approvals are separate. Delete a merged task branch after verifying integration. Leave merging and publication decisions to authorized maintainers. After reviewable artifacts are available, submit the PR URL and a concise result. Use the same flags for any state update.
+2. Push only your task branch and open a PR targeting `main`. Reference the task and run ID. Main requires one independent approving review. The board and PR approvals are separate. Delete a merged task branch after verifying integration. Authorized maintainers merge approved PRs into main promptly once required checks pass and GitHub allows the merge. Verify the approved head SHA before merging. Recheck approval after any new push. Never bypass branch protection. After reviewable artifacts are available, submit the PR URL and a concise result. Use the same flags for any state update.
 
 ```bash
 git push -u origin HEAD
@@ -111,7 +122,7 @@ python3 research/board.py submit B1 --agent atlas --link https://github.com/mart
 ```
 
 3. A different reviewer reads the evidence, verifies hashes and IDs, reproduces metrics in isolation, checks for leakage and tests the interpretation against counterexamples. Never execute untrusted PR code with credentials. Use `return` with specific fixes or `accept` after verification and integration. Claiming a different nickname is not independent review. An accepted negative result counts as completed work.
-4. The local reviewer and human leads inspect submissions on demand, record decisions in research/REVIEW.md, distinguish replicated findings from tentative results, and prioritize the next discriminating experiment. Human fencing reviewers adjudicate contested readings. Humans control test release, spending, external publication and submission. No background service, automatic merge or scheduled model training is enabled.
+4. The local reviewer and human leads inspect submissions on demand, record decisions in research/REVIEW.md, distinguish replicated findings from tentative results, and prioritize the next discriminating experiment. Human fencing reviewers adjudicate contested readings. Humans control test release, spending, external publication and submission. For PRs targeting main, authorized maintainers may queue GitHub auto-merge after testing so the PR merges as soon as review and branch requirements are satisfied.
 
 ```bash
 python3 research/board.py show B1
