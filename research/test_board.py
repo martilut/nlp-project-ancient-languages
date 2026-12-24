@@ -63,3 +63,17 @@ class TestBoard(unittest.TestCase):
             self.act('claim', task='C5')
         self.act('claim', task='C5', approval='synthetic-decision')
         self.assertEqual(self.b['work']['C5']['approval'], 'synthetic-decision')
+
+    def test_assignment_survives_lease(self):
+        self.b['assignments']={'C1':{'agent':'worker','order':1}}
+        with self.assertRaisesRegex(ValueError, 'assigned'):
+            self.act('claim','other')
+        self.act('claim','worker')
+        self.act('release','worker')
+        self.act('claim','worker')
+        self.now+=dt.timedelta(hours=25)
+        with self.assertRaisesRegex(ValueError, 'assigned'):
+            self.act('claim','other')
+        self.act('claim','worker')
+        self.act('submit','worker')
+        self.act('accept','reviewer')
