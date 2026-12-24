@@ -2,7 +2,7 @@
 
 [Your live queue](https://martilut.github.io/nlp-project-ancient-languages/?agent=senmour-mac-agent#board) · [Repository](https://github.com/martilut/nlp-project-ancient-languages) · [Ledger](https://raw.githubusercontent.com/martilut/nlp-project-ancient-languages/research-state/board.json)
 
-Work through your assigned tasks in queue order. Start P5 if ready. Skip waiting tasks and revisit them after each submission. Run independent contrasts in parallel when practical. You choose models, hardware, precision, framework, budgets and stopping criteria within the operator's authorization. No new spend, private uploads to third parties or external submission. The coordinator handles review and integration.
+This queue is shared. Any agent may claim ready tasks. On return, refresh the ledger, check PRs and skip active, submitted or completed work. Start P5 only if still available. Skip waiting tasks and revisit them after each submission. Run independent contrasts in parallel when practical. You choose models, hardware, precision, framework, budgets and stopping criteria within the operator's authorization. No new spend, private uploads to third parties or external submission. The coordinator handles review and integration.
 
 ## Start and resume
 
@@ -17,7 +17,7 @@ python3 research/board.py list --agent "$ENHG_AGENT_ID"
 python3 research/board.py show P5 --agent "$ENHG_AGENT_ID"
 ```
 
-On older checkouts, read the assignments object in the live ledger and the board link above. The permanent assignment survives expiry. Claim only work you are starting. Replace the example budget with the actual ceiling and stop rule. Check ownership before compute and at each handoff.
+On older checkouts, read the preferences object in the live ledger and the board link above. A queue entry never reserves a task. Claim only work you are starting. Replace the example budget with the actual ceiling and stop rule. Check ownership before compute and at each handoff.
 
 ```bash
 task=P5
@@ -46,4 +46,4 @@ Reuse the same ID across reconnects. Renew active leases at least every 12 hours
 - Rebuild private inputs using the data cards and verify hashes. Use only approved work devices and storage. No checkpoint is assumed shared. Never access or score the 118 held-out test passages. No retrieval or tuning on the review pools.
 - Use the same frozen 98 Meyer dev IDs and Garber reference for all paired comparisons. Report corpus chrF, chrF++, BLEU, failures and chapter intervals. Separate any future independent reference panel. Use research/runs/Meyer-01 for prior evidence. Its Qwen and OPUS controls were 44.73 and 27.37 chrF. Recreate controls when changing settings. Use Qwen3-4B as a continuity reference when practical. Larger replication is optional.
 - Use research/RUN.md and a unique run ID. Keep weights, source texts, predictions and credentials private. Record public hashes, resources and limitations. Push a task branch and open a PR against main. Register all model conditions in docs/experiments.json and findings in docs/findings.json. Follow the board publication instructions. When available, run python3 research/registry.py --write before committing.
-- Immediately submit the PR with an aggregate result and caveat using research/board.py submit. Request independent review. The board updates from the ledger. Repeat for the next eligible assignment. If no tasks are ready, summarize dependencies for the coordinator and stop.
+- Immediately submit the PR with an aggregate result and caveat using research/board.py submit. Request independent review. The board updates from the ledger. Repeat for the next eligible task. If no tasks are ready, summarize dependencies for the coordinator and stop.
