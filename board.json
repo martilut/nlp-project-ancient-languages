@@ -159,6 +159,14 @@
       "until": "2026-12-25T13:09:49.123454+00:00",
       "note": "CPU study on ea09bd4. Public literature and provenance audit plus development-only experiments. No test access, spending or external inference. Stop at 30 CPU minutes per experiment.",
       "updated": "2026-12-24T13:09:49.123454+00:00"
+    },
+    "C2": {
+      "owner": "martilut/local-coordinator",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-25T13:09:53.282411+00:00",
+      "note": "CPU study on ea09bd4. Public literature and provenance audit plus development-only experiments. No test access, spending or external inference. Stop at 30 CPU minutes per experiment.",
+      "updated": "2026-12-24T13:09:53.282411+00:00"
     }
   }
 }
