@@ -17,7 +17,7 @@ OPUS generation caps fell from 11 to 1 and repetition alerts from 16 to 4. Qwen 
 
 ## Implementation and failures
 
-- Qwen3-4B uses NF4 double quantization, FP16 compute, PEFT QLoRA on query and value projections with alpha 16, dropout 0.05, 2,949,120 trainable parameters and learning rate 0.00005. The fixed non-thinking chat prompt in fit.py masks prompt tokens during training. Control includes the initial zero-update adapter.
+- Qwen3-4B uses NF4 double quantization and PEFT QLoRA on query and value projections with alpha 16, dropout 0.05, 2,949,120 trainable parameters and learning rate 0.00005. The recorded dtype is `auto`. The runner chooses BF16 or FP16 at runtime and the released configuration does not establish which was used. The fixed non-thinking chat prompt in fit.py masks prompt tokens during training. Control includes the initial zero-update adapter.
 - Helsinki-NLP/opus-mt-de-en uses learning rate 0.00001. Long passages exceed 512 positions. Loading the checkpoint directly at 2,048 failed on stored tables. The corrected run first loads native weights, extends the fixed sinusoidal tables to 2,048 and checks all original positions. Both control and tuned model use the extension. No passage truncation. Extrapolation beyond native positions is a limitation.
 - An initial L4 allocation timed out. The first T4 session disappeared during Qwen baseline generation. The completed trials started over on a replacement T4. No partial results entered the comparison. GPU process peaks were 10.01 GiB for Qwen and 2.44 GiB for OPUS. Measured trial times covering transfer to GPU, base generation, training, saving and tuned generation were 6,330 and 258 seconds respectively. Model downloads and final scoring excluded. The account meter fell by 3.07 units through shutdown including retries, subject to billing lag. No purchases.
 - The coordinator holds private prediction CSVs, loss histories, Qwen adapter and OPUS checkpoint. No weights or source text are redistributed. Independent review pending.
@@ -37,7 +37,23 @@ touch "$stage/translation/__init__.py"
 cp -r evaluation "$stage/"
 cp data/local/meyer-{train,dev}.jsonl "$stage/data/local/"
 (cd "$stage" && python "$d/start.py" F3 F1)
-PYTHONPATH=. python "$d/verify.py" "$stage/data/local/fits" > "$stage/aggregate.json"
+PYTHONPATH=. python "$d/verify.py" --replay "$stage/data/local/fits" > "$stage/aggregate.json"
 ```
 
-For offline replication skip training and point verify.py at the private directory containing F1 and F3. Run from repository root with assertions enabled. Check metrics and intervals separately from run-dependent artifact hashes and elapsed time.
+For the **original** run, skip training. From the repository root, point the
+verifier at the private directory containing F1 and F3. The default checks
+the inventory against the file hashes in `results.json`. Use `--replay` only
+for a fresh run of the same recipe. Its files can differ from the original,
+so compare metrics and intervals separately from run-dependent hashes and timing.
+
+```bash
+PYTHONPATH=. python "$d/verify.py" "$PRIVATE_FITS"
+# Synthetic checks only, no private artifacts required
+python -m unittest discover -s "$d" -p test_verify.py
+```
+
+Both modes check the local checksums, required adapter or checkpoint files,
+configuration, train and development digests, ordered subset digest, one
+epoch of 484 finite loss entries and scores recomputed from both CSVs.
+The checks run even under `python -O`. They validate recorded evidence and
+do not load the weights or attest to how the predictions were generated.
