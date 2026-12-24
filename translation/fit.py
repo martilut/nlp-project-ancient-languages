@@ -126,6 +126,22 @@ def run(args, folder, model, tok, train, dev):
                     print(hashlib.file_digest(src,'sha256').hexdigest(), path.relative_to(folder), file=f)
 
 
+def extend_marian(model, size):
+    """Load native tables first, then extend the fixed sinusoids identically in both arms."""
+    import torch
+    for layer in (model.model.encoder, model.model.decoder):
+        prior = layer.embed_positions
+        extended = type(prior)(size, prior.embedding_dim)
+        extended._init_weight()
+        extended = extended.to(prior.weight)
+        torch.testing.assert_close(extended.weight[:prior.num_embeddings], prior.weight,
+                                   atol=1e-5, rtol=1e-5)
+        layer.embed_positions = extended
+    model.model.encoder.max_source_positions = size
+    model.model.decoder.max_target_positions = size
+    model.config.max_position_embeddings = size
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument('--seed',type=int,default=42)
@@ -174,8 +190,9 @@ def main():
             cfg = hf.AutoConfig.from_pretrained(args.model, **opts)
             if cfg.model_type != 'marian' or args.marian_positions < cfg.max_position_embeddings:
                 raise ValueError('Only extend sinusoidal positions on Marian')
-            opts['max_position_embeddings'] = args.marian_positions
         model = cls.from_pretrained(args.model, dtype=args.dtype, **opts)
+        if args.marian_positions:
+            extend_marian(model, args.marian_positions)
         run(args, folder, model, tok, subset(train,args.pct,args.seed), dev)
     except Exception:
         (folder/'failure.txt').write_text(traceback.format_exc())

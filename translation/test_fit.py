@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 from types import SimpleNamespace
 
-from .fit import FRACTIONS, subset, encode, run
+from .fit import extend_marian, FRACTIONS, subset, encode, run
 
 
 class Training(unittest.TestCase):
@@ -41,7 +41,9 @@ class Training(unittest.TestCase):
                 folder = Path(tmp)
                 if family=='bilingual':
                     model.save_pretrained(folder/'initial')
-                    model = type(model).from_pretrained(folder/'initial',max_position_embeddings=64)
+                    model = type(model).from_pretrained(folder/'initial')
+                    extend_marian(model,64)
+                    self.assertEqual(model.model.encoder.embed_positions.weight.shape[0],64)
                 before = model.get_input_embeddings().weight.detach().clone()
                 run(args,folder,model,tok,dev[:1],dev[1:])
                 restored = type(model).from_pretrained(folder/'fit')
