@@ -3,6 +3,7 @@ import argparse
 import base64
 import datetime as dt
 import json
+import os
 from pathlib import Path
 import re
 import subprocess
@@ -96,6 +97,18 @@ def change(b, args, owner, now):
     row.update(note=args.note,updated=now.isoformat())
 
 
+def check_inbox(agent):
+    """Keep the CLI response on stdout and incoming correspondence on stderr."""
+    script = Path(__file__).with_name("messages.py")
+    result = subprocess.run(
+        [sys.executable, str(script), "watch", "--agent", agent, "--peek"],
+        stdout=sys.stderr, check=False,
+    )
+    if result.returncode:
+        print("Inbox unavailable. Check issue #6 directly. Continuing board operation.",
+              file=sys.stderr)
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("action",choices="list show add claim renew release block unblock submit accept return".split())
@@ -104,9 +117,15 @@ def main():
         p.add_argument("--"+name,default="")
     p.add_argument("--phase",type=int,choices=(1,2))
     args=p.parse_args()
+    reading = args.action in ("list", "show")
+    agent = args.agent or (os.getenv("ENHG_AGENT_ID", "") if reading else "")
+    if (agent or not reading) and not re.fullmatch(r"[a-zA-Z0-9_-]{1,40}",agent):
+        p.error("Supply --agent with a stable short name.")
+    if agent:
+        check_inbox(agent)
     b,sha=read()
     now=dt.datetime.now(UTC)
-    if args.action in ("list","show"):
+    if reading:
         for t in START+b["extra"]:
             if args.task and t["id"]!=args.task:
                 continue
@@ -117,8 +136,6 @@ def main():
             else:
                 print(t["id"],state,t.get("priority","Proposed"),row.get("owner","-") if state=="active" else "-",t["title"])
         return
-    if not re.fullmatch(r"[a-zA-Z0-9_-]{1,40}",args.agent):
-        p.error("Supply --agent with a stable short name.")
     owner=api("user")["login"]+"/"+args.agent
     change(b,args,owner,now)
     encoded=base64.b64encode((json.dumps(b,ensure_ascii=False,indent=2)+"\n").encode()).decode()

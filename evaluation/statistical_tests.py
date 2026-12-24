@@ -6,6 +6,8 @@ from sacrebleu.metrics import CHRF
 def compare(a,b,refs,groups,seed=42,draws=10000):
     if not len(a)==len(b)==len(refs)==len(groups) or len(set(groups))<2:
         raise ValueError('Paired predictions and at least two chapters required')
+    if not isinstance(draws,(int,np.integer)) or isinstance(draws,bool) or draws<1:
+        raise ValueError('A positive integer number of bootstrap draws is required')
     metric=CHRF()
     chapters=sorted(set(groups))
     def grouped(pred):

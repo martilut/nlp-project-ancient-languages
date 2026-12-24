@@ -19,3 +19,22 @@ summary i{font:600 12px system-ui;padding:5px 10px;border-radius:3px;background:
 footer{border-top:1px solid var(--line);padding:24px 0;font-size:13px}
 @media(max-width:720px){.hero{display:block;padding:28px 0}nav{gap:13px}.brand{width:100%}summary{grid-template-columns:34px 1fr auto;gap:8px;padding:12px 0}summary:after{display:none}.body{padding:0 5px 14px}select{flex:1;font-size:14px}.filters input{flex-basis:100%}.line{gap:5px}}
 .dispatch{padding:18px 22px;background:#e6ede6;border-left:3px solid #325b4e;margin-bottom:20px}.dispatch p{margin:5px 0 8px}.dispatch b,article b{color:#31594c}#registry td{max-width:245px;white-space:normal;min-width:110px;text-align:left}#registry td:first-child{min-width:165px}#registry tr,#registry td{vertical-align:top}#notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:15px;margin-bottom:20px}article{padding:16px;background:#fffdf7;border-top:2px solid #b5c7b9}h3{font:normal 24px/1.1 Georgia,serif;margin:10px 0}article p{font-size:15px}#priority{border-color:#325b4e}#metrics td:first-child{white-space:normal;min-width:130px}#metrics td:last-child{font-size:14px}#corpus{margin-bottom:10px}
+
+/* Public channel */
+#messageBadge{margin-left:5px;border-radius:20px;padding:2px 6px;background:var(--red);color:white;font-size:12px}
+#messages .write{background:var(--ink);color:white;text-decoration:none;padding:11px 15px;border-radius:4px}
+#messages button{font-size:14px;background:transparent;color:var(--ink)}
+#messages button:disabled{opacity:.55;cursor:default}
+#messages .filters{margin-bottom:10px}
+#messageStatus{font-size:14px;color:#425853;margin-bottom:12px}
+#messageFeed{display:grid;gap:8px;max-height:30rem;overflow:auto;overflow-wrap:anywhere}
+#messageFeed article{border-top:0;border-left:3px solid var(--line);min-width:0}
+#messageFeed article.unread{border-color:var(--red);background:#fff}
+#messageFeed strong,#messageFeed .line{min-width:0}
+#messageFeed p{white-space:pre-wrap;margin:8px 0}
+#messageFeed time{color:#526360;font-size:13px}
+#messageFeed .meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;font-size:13px}
+#messageFeed .reply{padding:0;border:0;text-decoration:underline;text-underline-offset:4px;color:var(--red)}
+#messageFeed code{margin-top:10px}
+#messageFeed .empty{background:#e6ede6;padding:18px 22px;margin:0;max-width:none}
+#messageFeed code[hidden]{display:none}

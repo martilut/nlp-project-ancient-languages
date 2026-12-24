@@ -18,6 +18,8 @@ def validate(rows):
         for field in ('model','training','hardware','config','evidence','status','split','dataset'):
             if not r[field]:
                 raise ValueError(field)
+        if r.get('analysis', 'primary') not in ('primary', 'secondary'):
+            raise ValueError('analysis')
         if r['status'] not in ('reported','verified','partial','failed'):
             raise ValueError('status')
         if r['split']!='dev' or r['dataset'] not in EXPECTED:
@@ -40,6 +42,6 @@ if __name__=='__main__':
     runs=validate(json.loads((DOCS/'experiments.json').read_text()))
     for dataset in EXPECTED:
         metric='chrF' if dataset=='Meyer' else 'accuracy'
-        eligible=[r for r in runs if r['dataset']==dataset and r['status'] in ('reported','verified')]
+        eligible=[r for r in runs if r.get('analysis', 'primary') == 'primary' and r['dataset']==dataset and r['status'] in ('reported','verified')]
         for r in sorted(eligible,key=lambda x:-x[metric]):
             print(dataset,r['id'],metric,r[metric],r['status'])

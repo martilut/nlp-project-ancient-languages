@@ -85,15 +85,15 @@ get('experiments.json').then(runs=>{
     const cols=mt?['chrF','chrFpp','BLEU']:['accuracy','cer'];
     $('columns').replaceChildren();$('metrics').replaceChildren();
     cells($('columns'),['Model','N',...(mt?['chrF ↑','chrF++ ↑','BLEU ↑']:['Accuracy % ↑','Mean word CER % ↓']),'Status'],'th');
-    const eligible=runs.filter(r=>r.dataset===corpus&&r.split==='dev'&&['verified','reported'].includes(r.status)&&r.n===({Meyer:98,RIDGES:11329,Anselm:45996})[corpus]);
+    const eligible=runs.filter(r=>(r.analysis??'primary')==='primary'&&r.dataset===corpus&&r.split==='dev'&&['verified','reported'].includes(r.status)&&r.n===({Meyer:98,RIDGES:11329,Anselm:45996})[corpus]);
     for(const r of eligible.sort((a,b)=>b[cols[0]]-a[cols[0]])){
       cells($('metrics'),[r.model,r.n,...cols.map(k=>r[k].toFixed(2)),r.status]);
     }
-    $('scoreNote').textContent=mt?'Qwen won 90 of 98 sentence chrF comparisons, yet confused a cut with a thrust on row 947. Neither baseline tested normalization.':'Each normalization score compares historical words with modern German. English translation is a separate experiment.';
+    $('scoreNote').textContent=mt?'GLM’s primary score includes seven reconstructed empty responses. Selective retries appear only in the registry.':'Each normalization score compares historical words with modern German. English translation is a separate experiment.';
   }
   $('corpus').onchange=rank;rank();
   for(const r of runs){
-    const tr=cells($('registry'),['',r.dataset,r.training,r.config,r.hardware,r.status]);
+    const tr=cells($('registry'),['',r.dataset,r.training,r.config,r.hardware,r.analysis==='secondary'?r.status+' · secondary':r.status]);
     const a=el('a',r.id);a.href=base+r.evidence;tr.firstChild.append(a);
   }
 }).catch(()=>{$('scoreNote').textContent='Registry unavailable. Check the aggregate JSON.'});
