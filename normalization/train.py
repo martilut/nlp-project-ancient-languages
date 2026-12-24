@@ -1,4 +1,4 @@
-"""Train a character edit CNN, score dev only, keep model and text local."""
+"""Train a character edit model, score dev only, keep model and text local."""
 import argparse
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -62,6 +62,26 @@ def network(chars,labels):
                          nn.Conv1d(64,len(labels),1))
 
 
+class BiLSTM(nn.Module):
+    """Match the CNN edit interface while masking padded suffixes."""
+    def __init__(self, chars, labels):
+        super().__init__()
+        self.embedding = nn.Embedding(len(chars)+1, 32, padding_idx=0)
+        self.encoder = nn.LSTM(32, 64, batch_first=True, bidirectional=True)
+        self.out = nn.Sequential(nn.Dropout(.1), nn.Linear(128, len(labels)))
+
+    def forward(self, x):
+        # Spaces and the terminal marker are training symbols. Unknown characters
+        # inside a passage must not shorten the sequence.
+        positions = torch.arange(1, x.size(1)+1, device=x.device)
+        lengths = ((x != 0)*positions).amax(1).clamp_min(1).cpu()
+        seq = nn.utils.rnn.pack_padded_sequence(
+            self.embedding(x), lengths, batch_first=True, enforce_sorted=False)
+        enc, _ = self.encoder(seq)
+        h, _ = nn.utils.rnn.pad_packed_sequence(enc, batch_first=True, total_length=x.size(1))
+        return self.out(h).transpose(1, 2)
+
+
 class Transpose(nn.Module):
     def forward(self,x):
         return x.transpose(1,2)
@@ -70,6 +90,7 @@ class Transpose(nn.Module):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--corpus',choices=['ridges','anselm'],default='ridges')
+    parser.add_argument('--arch',choices=['cnn','bilstm'],default='cnn')
     parser.add_argument('--seed',type=int,default=42)
     parser.add_argument('--run',required=True)
     parser.add_argument('--device',default='auto',help='Any PyTorch device, or auto')
@@ -95,7 +116,7 @@ def main():
     labels=list(dict.fromkeys(v for seq in edits for v in seq))
     codes={c:i for i,c in enumerate(labels)}
     lookup={x:v.most_common(1)[0][0] for x,v in counts.items()}
-    model=network(chars,labels).to(args.device)
+    model=(BiLSTM if args.arch=="bilstm" else network)(chars,labels).to(args.device)
     opt=torch.optim.AdamW(model.parameters(),lr=.004)
     def encode(texts):
         width=max(map(len,texts))
@@ -117,7 +138,7 @@ def main():
             loss_sum+=loss.item()*len(batch)
         print(epoch+1,loss_sum/len(train),flush=True)
     model.eval()
-    torch.save(dict(state=model.state_dict(),labels=labels,chars=chars,lookup=lookup),
+    torch.save(dict(arch=args.arch,state=model.state_dict(),labels=labels,chars=chars,lookup=lookup),
                folder/'model.pt')
 
     @torch.no_grad()
@@ -130,9 +151,9 @@ def main():
                 yield x,y,out,lookup.get(x,out)
 
     pred=list(infer(dev))
-    result=dict(device=args.device,threads=torch.get_num_threads(),train=len(train),dev=len(dev),seed=args.seed,torch=str(torch.__version__),
+    result=dict(arch=args.arch,device=args.device,threads=torch.get_num_threads(),train=len(train),dev=len(dev),seed=args.seed,torch=str(torch.__version__),
                 parameters=sum(p.numel() for p in model.parameters()))
-    for name,i in [('cnn',2),('dictionary_cnn',3)]:
+    for name,i in [(args.arch,2),('dictionary_'+args.arch,3)]:
         result[name]=dict(accuracy=100*sum(r[i]==r[1] for r in pred)/len(pred),
                           cer=100*sum(distance(r[i],r[1])/len(r[1]) for r in pred)/len(pred))
     (folder/'dev.json').write_text(json.dumps(pred))
