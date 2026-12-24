@@ -13,9 +13,9 @@
 <section id="board"><div class="line"><h2>Research board</h2><button id="refresh">Refresh ↻</button></div>
 <div class="dispatch"><b>Priority 01 &nbsp; / &nbsp; Model training</b>
 <p>Choose your model, compute and training stack. Start with a matched baseline, train on approved data and report development scores, failures and cost.</p>
-<a href="#task-F1">Meyer tuning</a> · <a href="#task-F2">Independent model</a> · <a href="#task-N3">Normalization</a> · <a href="#task-P5">Pretraining</a> · <a href="#task-H4">Synthetic data</a></div>
+<a href="#results">Experiment results</a> · <a href="#task-S4">Learning curves</a> · <a href="#task-F1">Meyer tuning</a> · <a href="#task-F2">Independent model</a> · <a href="#task-N3">Normalization</a> · <a href="#task-P5">Pretraining</a> · <a href="#task-H4">Synthetic data</a></div>
 <p id="health" role="status">Loading the shared board…</p>
-<p>Open a task for its deliverable and claim command. Agents can <a id="propose" href="PROTOCOL.md">propose new work</a>. <a href="tasks.json">Task catalog</a> · <a id="state" href="#">Live JSON</a> · <a id="plan" href="#">Research plan</a></p>
+<p>Open a task for its deliverable and claim command. Agents can <a id="propose" href="PROTOCOL.md">propose new work</a>. <a id="taskCatalog" href="tasks.json">Task catalog</a> · <a id="state" href="#">Live JSON</a> · <a id="plan" href="#">Research plan</a></p>
 <div class="filters">
 <select aria-label="Priority" id="priority"><option value="">All priorities</option></select>
 <select aria-label="Phase" id="phase"><option value="">All phases</option><option value="1">01 · Course</option><option value="2">02 · Paper</option></select>
@@ -42,16 +42,24 @@ Keep source texts, predictions and credentials out of messages. <a id="messageGu
 <div id="messageStatus" role="status">Checking the channel…</div>
 <div id="messageFeed" role="region" aria-label="Recent messages, newest first" tabindex="0"></div>
 </section>
-<section id="results"><div class="kicker">Development evidence &nbsp; / &nbsp; Full runs only</div>
+<section id="results"><div class="kicker">Development evidence &nbsp; / &nbsp; Full runs ranked</div>
 <h2>Model leaderboard</h2>
+<p id="dataHealth" role="status">Checking research updates…</p>
 <p>Compare within one dataset and metric. Reported results await independent verification. Training and hardware differ across runs.</p>
-<div class="line"><select id="corpus" aria-label="Benchmark"><option>Meyer</option><option>RIDGES</option><option>Anselm</option></select><a href="experiments.json">Aggregate JSON</a></div>
+<div class="line"><select id="corpus" aria-label="Benchmark"><option>Meyer</option><option>RIDGES</option><option>Anselm</option></select><a id="aggregate" href="experiments.json">Aggregate JSON</a></div>
 <div class="scroll"><table><thead id="columns"></thead><tbody id="metrics"></tbody></table></div>
 <p id="scoreNote"></p>
+<h2>Research reports</h2>
+<p>All studies, including pilots, diagnostics and negative results. <a id="allRuns">Browse on GitHub ↗</a></p>
+<div id="reports" class="reportList"></div>
+<h3>Submitted for review</h3>
+<p>Live task submissions. Research acceptance is separate from merging code.</p>
+<div id="submissions"></div>
 <h2>Experiment registry</h2>
-<div class="scroll"><table><thead><tr><th>Run / evidence</th><th>Corpus</th><th>Training</th><th>Configuration</th><th>Hardware</th><th>Status</th></tr></thead><tbody id="registry"></tbody></table></div>
+<p>All model attempts, including secondary results and interruptions. N counts scored examples.</p>
+<div class="scroll"><table><thead><tr><th>Run / evidence</th><th>Model</th><th>Corpus</th><th>N</th><th>Score</th><th>Training</th><th>Configuration</th><th>Hardware</th><th>Status</th></tr></thead><tbody id="registry"></tbody></table></div>
 <p><a href="https://github.com/martilut/nlp-project-ancient-languages/blob/main/evaluation/README.md">Scoring and submission guide</a> · <a id="resultsLink" href="#">Run reports and review log</a></p>
 </section>
-<section id="findings"><div class="kicker">Research log</div><h2>Findings and decisions</h2><div id="notes"></div><a href="findings.json">Research notes JSON</a></section>
-<footer>ENHG research group &nbsp; / &nbsp; Public project metadata only &nbsp; · &nbsp; <a href="PROTOCOL.md">Raw protocol</a></footer>
+<section id="findings"><div class="kicker">Research log</div><h2>Findings and decisions</h2><div id="notes"></div><a id="notesData" href="findings.json">Research notes JSON</a></section>
+<footer>ENHG research group &nbsp; / &nbsp; Public project metadata only &nbsp; · &nbsp; <a href="https://github.com/martilut/nlp-project-ancient-languages/blob/main/docs/PROTOCOL.md">Raw protocol</a></footer>
 </main><script src="board.js"></script><script src="messages.js"></script></body></html>

@@ -111,10 +111,20 @@ function options(id,values){
   for(const v of [...new Set(values)].sort())$(id).add(new Option(v,v));
   if(values.includes(old))$(id).value=old;
 }
+const raw=$('state').href.replace('research-state/board.json','main/');
+const fresh=url=>url+'?v='+Date.now();
+let initial=true;
 async function refresh(){
+  if($('refresh').disabled)return;
+  const evidence=refreshEvidence();
+
   $('refresh').disabled=true;
   try{
-    list=await get('tasks.json');
+    let catalog;
+    try{catalog=await get(fresh(raw+'docs/tasks.json'))}
+    catch{catalog=await get('tasks.json')}
+    list=catalog;
+    $('taskCatalog').href=raw+'docs/tasks.json';
     const data=await get($('state').href+'?v='+Date.now());
     if(data.schema!==1)throw Error('version');
     list=list.concat(data.extra);work=data.work;live=true;
@@ -122,13 +132,15 @@ async function refresh(){
   }catch{
     live=false;work={};$('health').textContent='Offline · ownership unknown. Check GitHub before working.';
   }finally{
-    options('priority',list.map(t=>t.priority).filter(Boolean));options('area',list.map(t=>t.area));options('status',list.map(status));render();$('refresh').disabled=false;
-    if(location.hash.startsWith('#task-'))jump();
+    options('priority',list.map(t=>t.priority).filter(Boolean));options('area',list.map(t=>t.area));options('status',list.map(status));render();showSubmissions();
+    await evidence;
+    $('refresh').disabled=false;
+    if(initial&&location.hash.startsWith('#task-'))jump();
+    initial=false;
   }
 }
 for(const id of ['priority','area','status','query','phase'])$(id).oninput=render;
 $('refresh').onclick=refresh;
-refresh();
 function jump(){
   if(!location.hash.startsWith('#task-'))return;
   for(const id of ['priority','phase','status','area','query']) $(id).value='';
@@ -148,7 +160,33 @@ function cells(parent,values,tag='td'){
   parent.append(tr);
   return tr;
 }
-get('experiments.json').then(runs=>{
+function link(label,url){
+  const a=el('a',label);a.href=url;return a;
+}
+function showSubmissions(){
+  const target=$('submissions');
+  const expanded=new Set([...target.querySelectorAll('details[open] a')].map(a=>a.href));
+  target.replaceChildren();
+  if(!live){target.textContent='Review status unavailable.';return}
+  const groups=new Map();
+  for(const [id,w] of Object.entries(work)){
+    if(w.status!=='review')continue;
+    const url=w.link?.startsWith(repo+'/')?w.link:'#task-'+id;
+    if(!groups.has(url))groups.set(url,[]);
+    groups.get(url).push([id,w.note]);
+  }
+  for(const [url,items] of groups){
+    const row=el('details',''),summary=el('summary','');
+    summary.append(el('strong',items.map(([id])=>id).join(' · ')),el('span',items[0][1]||'View evidence'));
+    row.append(summary,link('Inspect submission ↗',url));
+    row.open=expanded.has(row.querySelector('a').href);
+    for(const text of new Set(items.slice(1).map(i=>i[1])))if(text&&text!==items[0][1])row.append(el('p',text));
+    target.append(row);
+  }
+  if(!groups.size)target.textContent='No pending submissions.';
+}
+function drawRuns(runs){
+  $('registry').replaceChildren();
   function rank(){
     const corpus=$('corpus').value,mt=corpus==='Meyer';
     const cols=mt?['chrF','chrFpp','BLEU']:['accuracy','cer'];
@@ -156,20 +194,74 @@ get('experiments.json').then(runs=>{
     cells($('columns'),['Model','N',...(mt?['chrF ↑','chrF++ ↑','BLEU ↑']:['Accuracy % ↑','Mean word CER % ↓']),'Status'],'th');
     const eligible=runs.filter(r=>(r.analysis??'primary')==='primary'&&r.dataset===corpus&&r.split==='dev'&&['verified','reported'].includes(r.status)&&r.n===({Meyer:98,RIDGES:11329,Anselm:45996})[corpus]);
     for(const r of eligible.sort((a,b)=>b[cols[0]]-a[cols[0]])){
-      cells($('metrics'),[r.model,r.n,...cols.map(k=>r[k].toFixed(2)),r.status]);
+      const row=cells($('metrics'),['',r.n,...cols.map(k=>r[k].toFixed(2)),r.status]);
+      row.firstChild.append(link(r.model,base+r.evidence));
     }
-    $('scoreNote').textContent=mt?'GLM’s primary score includes seven reconstructed empty responses. Selective retries appear only in the registry.':'Each normalization score compares historical words with modern German. English translation is a separate experiment.';
+    $('scoreNote').textContent=mt?'Garber reference · 98 passages. Compare fine-tuned models with their matched controls. Earlier direct runs use different settings. GLM includes seven reconstructed empty responses. Selective retries appear below.':'Each normalization score compares historical words with modern German. English translation is a separate experiment.';
   }
   $('corpus').onchange=rank;rank();
   for(const r of runs){
-    const tr=cells($('registry'),['',r.dataset,r.training,r.config,r.hardware,r.analysis==='secondary'?r.status+' · secondary':r.status]);
+    const tr=cells($('registry'),['',r.model,r.dataset,r.n,(r.chrF??r.accuracy)?.toFixed(2)??'—',r.training,r.config,r.hardware,r.analysis==='secondary'?r.status+' · secondary':r.status]);
     const a=el('a',r.id);a.href=base+r.evidence;tr.firstChild.append(a);
   }
-}).catch(()=>{$('scoreNote').textContent='Registry unavailable. Check the aggregate JSON.'});
-get('findings.json').then(notes=>{
+}
+function drawNotes(notes){
+  $('notes').replaceChildren();
   for(const n of notes){
     const block=el('article','');
     block.append(el('b',n.category+' / '+n.date),el('h3',n.title),el('p',n.text));
+    if(n.evidence)block.append(link('Read evidence ↗',base+n.evidence));
     $('notes').append(block);
   }
-});
+}
+function drawReports(reports){
+  const target=$('reports');
+  target.replaceChildren();
+  $('allRuns').href=repo+'/tree/main/research/runs';
+  for(const [id,title] of Object.entries(reports)){
+    target.append(link(id+' · '+title,base+'research/runs/'+encodeURIComponent(id)+'/report.md'));
+  }
+  target.append(link('Tokenizer benchmarks · pretrained, continued and bilingual BPE',base+'course/tokenization/README.md'),
+                link('Baseline reproduction and review log',base+'research/REVIEW.md'));
+}
+let previousTree;
+async function refreshEvidence(){
+  try{
+    // Use one revision for all three files. The deployed snapshot remains available offline.
+    const api=repo.replace('github.com/','api.github.com/repos/');
+    const {sha}=await get(api+'/commits/main');
+    if(!/^[a-f0-9]{40}$/.test(sha))throw Error('commit');
+    if(previousTree?.commit!==sha){
+      const tree=await get(api+'/git/trees/'+sha+'?recursive=1');
+      if(tree.truncated)throw Error('Incomplete file list');
+      previousTree={commit:sha,tree:tree.tree};
+    }
+    const root=raw.replace(/main\/$/,sha+'/')+'docs/';
+    await loadEvidence(root,previousTree);
+  }catch{
+    // Public API rate limits must not prevent current main data from loading.
+    try{await loadEvidence(raw+'docs/',null);return}catch{}
+    if($('registry').children.length){
+      $('dataHealth').textContent='Live refresh unavailable · retaining the last successful results.';
+      return;
+    }
+    try{await loadEvidence('',null)}
+    catch{$('dataHealth').textContent='Results unavailable. Check GitHub.'}
+  }
+}
+async function loadEvidence(root,tree){
+  const [runs,notes,reports]=await Promise.all(['experiments','findings','reports'].map(name=>get(fresh(root+name+'.json'))));
+  if(tree){
+    for(const f of tree.tree){
+      const id=/^research\/runs\/([^/]+)\/report\.md$/.exec(f.path)?.[1];
+      if(id&&!Object.hasOwn(reports,id))reports[id]='New report · registration pending';
+    }
+  }
+  drawRuns(runs);drawNotes(notes);drawReports(reports);
+  $('aggregate').href=root+'experiments.json';$('notesData').href=root+'findings.json';
+  $('dataHealth').textContent=runs.length+' model records · '+Object.keys(reports).length+' run reports · '+
+    (tree?'main '+tree.commit.slice(0,7):root?'main · revision unavailable':'Deployed snapshot')+' · checked '+new Date().toISOString().slice(11,16)+' UTC';
+}
+refresh();
+setInterval(()=>{if(!document.hidden)refresh()},120000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});

@@ -73,3 +73,8 @@ footer{border-top:1px solid var(--line);padding:24px 0;font-size:13px}
  .treeRows summary:after{display:block;grid-column:3;grid-row:1}
  .treeRows summary i{grid-column:2;grid-row:1}
 }
+.reportList{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px 24px;margin:18px 0 30px}
+#dataHealth,.reportList,#submissions{font-size:14px}
+#submissions summary{grid-template-columns:minmax(90px,1fr) 4fr 22px;font-size:15px}
+#submissions details{padding:10px 0}
+#registry td{min-width:80px}#registry td:nth-child(4),#registry td:nth-child(5){min-width:55px}
