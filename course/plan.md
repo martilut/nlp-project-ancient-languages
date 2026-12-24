@@ -12,6 +12,8 @@ The supplied rubric allocates 35 points for report (2), repository (3), related 
 
 ## Release decision
 
+C6 covers course writing and opens after C2 and A3. It can be completed using development results alone. Leave C5 unclaimed when the test remains sealed. Only include confirmatory findings after an authorized C5 run has passed review.
+
 Use the 98 development IDs for the course pilot. Label H1 and H2 exploratory on this split. If the second independent translation is missing, report Garber-only development diagnostics and leave the multi-reference objective open. If coverage is partial, name the matched subset and report exclusions. Reserve the 118 held-out IDs for Phase 2 confirmation unless a human explicitly authorizes an earlier C5 release after the split, eligible panel, scoring order, metrics, prompts and systems are frozen and verified. Without all prerequisites, keep the test sealed and submit the exploratory report. An early release counts as the single confirmation and cannot be reused as fresh test evidence.
 
 ## Hypothesis tests
