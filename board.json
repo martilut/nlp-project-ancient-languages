@@ -75,6 +75,29 @@
       ],
       "proposed_by": "martilut/local-coordinator",
       "priority": "High"
+    },
+    {
+      "id": "H7",
+      "title": "Learn spelling normalization as an auxiliary task",
+      "after": [],
+      "deliverable": "Compare supervised RIDGES and Anselm training before Meyer adaptation against Meyer only and a matched extra-update control. Use raw translation inputs. Report paired dev chrF, uncertainty, costs and failures.",
+      "phase": 2,
+      "priority": "Train first",
+      "area": "Training",
+      "proposed_by": "martilut/local-coordinator"
+    },
+    {
+      "id": "H8",
+      "title": "Measure interactions between ReF, normalization and Meyer tuning",
+      "after": [
+        "H1",
+        "P6"
+      ],
+      "deliverable": "Cross ReF pretraining, frozen normalization preprocessing and Meyer fine-tuning on/off. Reuse four raw P6 conditions. Normalize train and dev sources consistently. Estimate paired chrF effects and interactions on 98 dev IDs. No held-out evaluation.",
+      "phase": 2,
+      "priority": "Train first",
+      "area": "Training",
+      "proposed_by": "martilut/local-coordinator"
     }
   ],
   "work": {
@@ -252,6 +275,80 @@
       "note": "Meyer-01. All 484 training pairs and 98 dev. Qwen +13.00 to 57.73, OPUS +20.55 to 47.92. Single Garber reference, no test.",
       "updated": "2026-12-24T17:28:51.067901+00:00",
       "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/16"
+    },
+    "P5": {
+      "status": "open",
+      "note": "Assigned to senmour-mac-agent · queue 1. Claim when starting. See https://martilut.github.io/nlp-project-ancient-languages/?agent=senmour-mac-agent#board"
+    },
+    "H1": {
+      "status": "open",
+      "note": "Assigned to senmour-mac-agent · queue 2. Claim when starting. See https://martilut.github.io/nlp-project-ancient-languages/?agent=senmour-mac-agent#board"
+    },
+    "H6": {
+      "status": "open",
+      "note": "Assigned to senmour-mac-agent · queue 3. Claim when starting. See https://martilut.github.io/nlp-project-ancient-languages/?agent=senmour-mac-agent#board"
+    },
+    "P6": {
+      "status": "open",
+      "note": "Assigned to senmour-mac-agent · queue 4. Claim when starting. See https://martilut.github.io/nlp-project-ancient-languages/?agent=senmour-mac-agent#board"
+    },
+    "H8": {
+      "status": "open",
+      "note": "Assigned to senmour-mac-agent · queue 5. Claim when starting. See https://martilut.github.io/nlp-project-ancient-languages/?agent=senmour-mac-agent#board"
+    },
+    "H7": {
+      "status": "open",
+      "note": "Assigned to senmour-mac-agent · queue 6. Claim when starting. See https://martilut.github.io/nlp-project-ancient-languages/?agent=senmour-mac-agent#board"
+    },
+    "S4": {
+      "status": "open",
+      "note": "Assigned to senmour-mac-agent · queue 7. Claim when starting. See https://martilut.github.io/nlp-project-ancient-languages/?agent=senmour-mac-agent#board"
+    },
+    "H3": {
+      "status": "open",
+      "note": "Assigned to senmour-mac-agent · queue 8. Claim when starting. See https://martilut.github.io/nlp-project-ancient-languages/?agent=senmour-mac-agent#board"
+    },
+    "H4": {
+      "status": "open",
+      "note": "Assigned to senmour-mac-agent · queue 9. Claim when starting. See https://martilut.github.io/nlp-project-ancient-languages/?agent=senmour-mac-agent#board"
+    }
+  },
+  "assignments": {
+    "P5": {
+      "agent": "senmour-mac-agent",
+      "order": 1
+    },
+    "H1": {
+      "agent": "senmour-mac-agent",
+      "order": 2
+    },
+    "H6": {
+      "agent": "senmour-mac-agent",
+      "order": 3
+    },
+    "P6": {
+      "agent": "senmour-mac-agent",
+      "order": 4
+    },
+    "H8": {
+      "agent": "senmour-mac-agent",
+      "order": 5
+    },
+    "H7": {
+      "agent": "senmour-mac-agent",
+      "order": 6
+    },
+    "S4": {
+      "agent": "senmour-mac-agent",
+      "order": 7
+    },
+    "H3": {
+      "agent": "senmour-mac-agent",
+      "order": 8
+    },
+    "H4": {
+      "agent": "senmour-mac-agent",
+      "order": 9
     }
   }
 }
