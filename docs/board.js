@@ -209,6 +209,8 @@ function showSubmissions(){
   if(!groups.size)target.textContent='No pending submissions.';
 }
 function evidenceURL(path){
+  // Pin evidence until the research PR lands on main.
+  if(path.startsWith('research/runs/QDUEL-'))return repo+'/blob/14b1848e44ccc694f4eb3c3b85ea80564920f876/'+path;
   return /^issues\/6#issuecomment-\d+$/.test(path)?repo+'/'+path:base+path;
 }
 function drawRuns(runs){
@@ -256,7 +258,7 @@ function drawReports(reports){
   target.replaceChildren();
   $('allRuns').href=repo+'/tree/main/research/runs';
   for(const [id,title] of Object.entries(reports)){
-    target.append(link(id+' · '+title,base+'research/runs/'+encodeURIComponent(id)+'/report.md'));
+    target.append(link(id+' · '+title,evidenceURL('research/runs/'+encodeURIComponent(id)+'/report.md')));
   }
   target.append(link('Tokenizer benchmarks · pretrained, continued and bilingual BPE',base+'course/tokenization/README.md'),
                 link('Baseline reproduction and review log',base+'research/REVIEW.md'));
