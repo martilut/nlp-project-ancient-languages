@@ -1,0 +1,222 @@
+{
+  "run": "QDUEL-02",
+  "measurements": {
+    "base": {
+      "chrF": 43.72179731845467,
+      "chrFpp": 41.58608323305686,
+      "BLEU": 13.543692281679247,
+      "signatures": {
+        "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+        "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+        "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+      },
+      "n": 98,
+      "chapters": 7,
+      "flags": {
+        "copy": 15,
+        "possible_german": 12,
+        "repetition": 1
+      },
+      "rho": null,
+      "excluding_overlap": {
+        "8": {
+          "chrF": 43.555896768323024,
+          "chrFpp": 41.401256295832916,
+          "BLEU": 13.433746331423041,
+          "signatures": {
+            "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+            "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+            "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+          },
+          "n": 89,
+          "chapters": 7
+        },
+        "10": {
+          "chrF": 43.68412884329686,
+          "chrFpp": 41.55197291251098,
+          "BLEU": 13.522158934273733,
+          "signatures": {
+            "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+            "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+            "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+          },
+          "n": 97,
+          "chapters": 7
+        }
+      }
+    },
+    "tuned": {
+      "chrF": 63.17162644079375,
+      "chrFpp": 61.952968566444554,
+      "BLEU": 37.70956273658837,
+      "signatures": {
+        "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+        "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+        "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+      },
+      "n": 98,
+      "chapters": 7,
+      "flags": {
+        "long": 1,
+        "repetition": 2,
+        "hit_limit": 1
+      },
+      "rho": null,
+      "excluding_overlap": {
+        "8": {
+          "chrF": 62.82390687197649,
+          "chrFpp": 61.57948895908546,
+          "BLEU": 37.1665450118592,
+          "signatures": {
+            "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+            "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+            "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+          },
+          "n": 89,
+          "chapters": 7
+        },
+        "10": {
+          "chrF": 63.08918758802834,
+          "chrFpp": 61.865247716263795,
+          "BLEU": 37.60687444727424,
+          "signatures": {
+            "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+            "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+            "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+          },
+          "n": 97,
+          "chapters": 7
+        }
+      }
+    },
+    "paired": {
+      "delta_chrF": 19.449829122339082,
+      "draws": 10000,
+      "seed": 42,
+      "interval95": [
+        15.876453848574826,
+        21.576455259879246
+      ],
+      "without_chapter": {
+        "Dusack_Ch2": 19.962000386842078,
+        "Dusack_Ch4": 18.378815997724153,
+        "Rapier_Ch4": 18.503798885657737,
+        "Rapier_Ch5": 19.67241159629252,
+        "Sword_Ch4": 19.857348948690884,
+        "Sword_Ch6": 19.54939344087267,
+        "Sword_Ch9": 19.91034527333241
+      }
+    },
+    "seconds": 2394.119733400992,
+    "peak_cuda_bytes": 11290996224,
+    "sensitivity": {
+      "8": {
+        "delta_chrF": 19.268010103653467,
+        "draws": 10000,
+        "seed": 42,
+        "interval95": [
+          15.562644547042673,
+          21.441414246091284
+        ],
+        "without_chapter": {
+          "Dusack_Ch2": 19.81163693917211,
+          "Dusack_Ch4": 18.215061112566822,
+          "Rapier_Ch4": 18.207375159956705,
+          "Rapier_Ch5": 19.639206099096796,
+          "Sword_Ch4": 19.540571668772195,
+          "Sword_Ch6": 19.36999765892542,
+          "Sword_Ch9": 19.752597465177942
+        }
+      },
+      "10": {
+        "delta_chrF": 19.405058744731477,
+        "draws": 10000,
+        "seed": 42,
+        "interval95": [
+          15.771947412957509,
+          21.557959699577268
+        ],
+        "without_chapter": {
+          "Dusack_Ch2": 19.920229334136067,
+          "Dusack_Ch4": 18.307563019118383,
+          "Rapier_Ch4": 18.426217276122316,
+          "Rapier_Ch5": 19.67241159629252,
+          "Sword_Ch4": 19.808364066966156,
+          "Sword_Ch6": 19.504403895351963,
+          "Sword_Ch9": 19.866900818428547
+        }
+      }
+    },
+    "vs_F1_unpaired": {
+      "base": -1.0093481390921397,
+      "tuned": 5.437500178584614
+    }
+  },
+  "token_counts": {
+    "training_input": 228000,
+    "supervised": 80186,
+    "max_sequence": 3350,
+    "dev_prompt": 28099
+  },
+  "paired_vs_01": {
+    "all": {
+      "delta_chrF": -0.7119960028244563,
+      "draws": 10000,
+      "seed": 42,
+      "interval95": [
+        -3.9914629416463967,
+        0.556276286780836
+      ],
+      "without_chapter": {
+        "Dusack_Ch2": 0.26141059764479735,
+        "Dusack_Ch4": -1.1716723114435084,
+        "Rapier_Ch4": -1.0038435800665582,
+        "Rapier_Ch5": -0.7953254703901393,
+        "Sword_Ch4": -0.927928665574278,
+        "Sword_Ch6": -0.7389252993659099,
+        "Sword_Ch9": -0.7856504163681848
+      }
+    },
+    "8": {
+      "delta_chrF": -0.6767702383687464,
+      "draws": 10000,
+      "seed": 42,
+      "interval95": [
+        -4.138514329537022,
+        0.7286778580310767
+      ],
+      "without_chapter": {
+        "Dusack_Ch2": 0.38191344078939693,
+        "Dusack_Ch4": -1.0725757742442923,
+        "Rapier_Ch4": -0.9750001591490332,
+        "Rapier_Ch5": -0.7379773585913014,
+        "Sword_Ch4": -1.0523904149158199,
+        "Sword_Ch6": -0.7050292697503338,
+        "Sword_Ch9": -0.7534250480734244
+      }
+    },
+    "10": {
+      "delta_chrF": -0.7135992394803594,
+      "draws": 10000,
+      "seed": 42,
+      "interval95": [
+        -4.022939494314549,
+        0.5597430496340567
+      ],
+      "without_chapter": {
+        "Dusack_Ch2": 0.2704707801749535,
+        "Dusack_Ch4": -1.1799282499258084,
+        "Rapier_Ch4": -1.0101197360869776,
+        "Rapier_Ch5": -0.7953254703901393,
+        "Sword_Ch4": -0.9327132872250274,
+        "Sword_Ch6": -0.7408881505274891,
+        "Sword_Ch9": -0.788234925866675
+      }
+    }
+  },
+  "training_script_sha256": "25ab676e485c7559909c06aa970290435b778527c35f081c2a89966ef9c40252",
+  "utc_day": "2026-12-24",
+  "gpu_elapsed_seconds": 2725.213174,
+  "gpu_timing_scope": "job",
+  "workflow_elapsed_seconds": 3056.0
+}
