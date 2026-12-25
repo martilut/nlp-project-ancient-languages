@@ -7,6 +7,13 @@
     "evidence": "research/runs/QDUEL-01/comparison.md"
   },
   {
+    "category": "S4 · Qwen arm · Reported",
+    "date": "25 Dec 2026",
+    "title": "242 Meyer pairs recovered 76.6% of the full Qwen gain",
+    "text": "At seed 42, Qwen3-4B gained 14.71 chrF with half the pairs and 19.20 with all 484. Each trial used one epoch and all 98 development IDs. Matched bilingual and multilingual curves are still needed.",
+    "evidence": "research/runs/S4-AngrySigma-20261225-01/report.md"
+  },
+  {
     "category": "F1 · F3",
     "title": "Fine-tuned Qwen leads on Meyer",
     "text": "On 98 passages Qwen rose from 44.73 to 57.73 chrF and OPUS-MT from 27.37 to 47.92. Both used 484 training pairs. Garber is the sole reference.",
