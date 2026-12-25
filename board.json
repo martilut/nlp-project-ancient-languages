@@ -314,6 +314,14 @@
       "until": "2026-12-26T11:09:02.539009+00:00",
       "note": "Qwen3-4B curve ready for independent review in https://github.com/martilut/nlp-project-ancient-languages/pull/24 at 2c0d104. Five nested seed-42 fractions on the 98 Meyer dev passages. Half the pairs recovered 76.6% of the full gain. Normalized gain over 10–100% was +13.63 chrF [11.39, 15.14]. Still open for bilingual and multilingual MT curves and a cross-family comparison. Reuse the subset digests, paired scoring and Qwen results in the PR.",
       "updated": "2026-12-25T15:07:26.632299+00:00"
+    },
+    "ASTRA": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-26T16:19:23.372555+00:00",
+      "note": "Preparing the aggregate report and replay instructions for independent review. All 98 development results and 48 separate diagnostic outputs are already archived. No additional inference needed.",
+      "updated": "2026-12-25T16:19:23.372555+00:00"
     }
   },
   "preferences": {
