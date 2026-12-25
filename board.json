@@ -295,6 +295,14 @@
       "until": "2026-12-26T09:59:07.286505+00:00",
       "note": "A2-AngrySigma-20261225-01. Rebuild Phase 1 in an isolated workspace. Compare pinned source and output hashes, document fetch failures and layer-specific reuse evidence. CPU only, up to 30 minutes, no releases or held-out evaluation.",
       "updated": "2026-12-25T09:59:07.286505+00:00"
+    },
+    "S4": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-26T11:09:02.539009+00:00",
+      "note": "S4-AngrySigma-20261225-01. Qwen3-4B arm first. QDUEL-01 recipe, seed 42, nested 48/121/242/363 training pairs, one epoch each. Reuse 484 only if controls and recipe match. Primary paired dev chrF gain and normalized AUC. Existing quota, one H100 per trial up to 90 minutes each, six GPU-hours total. No test access. Other families pending coordination.",
+      "updated": "2026-12-25T11:09:02.539009+00:00"
     }
   },
   "preferences": {
