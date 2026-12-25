@@ -326,11 +326,11 @@
     },
     "S2": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "open",
       "approval": "",
       "until": "2026-12-26T18:00:53.434169+00:00",
-      "note": "First robustness analysis using archived Astra, GLM and Qwen dev outputs. Lock blinded Astra source-change readings, compare matched technical details with reference metrics and inspect overlap and budget sensitivity. Keep replication across training seeds open.",
-      "updated": "2026-12-25T18:00:53.434169+00:00"
+      "note": "Partial S2 report https://github.com/martilut/nlp-project-ancient-languages/pull/26 at 02cb927. Qwen, Astra and GLM preserved 18/18 selected sides and targets. Pronoun mapping reduced the full Qwen lead over Astra by 3.29 chrF [2.41, 4.16]. One seed. Astra followed all 24 source edits. Still open for replication across training seeds and prompt conditions and independent checks of the judgments. See B3 for the fixed-example comparison.",
+      "updated": "2026-12-25T18:09:32.475513+00:00"
     },
     "B3": {
       "owner": "AngrySigma/AngrySigma",
