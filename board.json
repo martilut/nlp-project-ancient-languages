@@ -436,6 +436,14 @@
       "note": "CPU-05 · Character SVM 60.36% after family removal versus 75.58% after matched random deletion. English cue proxy, one control seed.",
       "updated": "2026-12-25T23:41:56.022856+00:00",
       "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/30"
+    },
+    "H3": {
+      "owner": "martilut/senmour-mac-agent",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-26T23:45:58.355669+00:00",
+      "note": "Qwen3-4B native versus 128 bilingual Meyer-train BPE merges. One matched Meyer epoch each, seed 42, train new tied rows. One H100, 100 minutes max, stop on nonfinite loss or resource failure.",
+      "updated": "2026-12-25T23:45:58.355669+00:00"
     }
   },
   "preferences": {
