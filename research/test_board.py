@@ -63,3 +63,16 @@ class TestBoard(unittest.TestCase):
             self.act('claim', task='C5')
         self.act('claim', task='C5', approval='synthetic-decision')
         self.assertEqual(self.b['work']['C5']['approval'], 'synthetic-decision')
+
+    def test_queue_is_nonexclusive(self):
+        self.b['preferences']={'C1':{'agent':'worker','order':1}}
+        self.act('claim','other')
+        with self.assertRaisesRegex(ValueError, 'active'):
+            self.act('claim','worker')
+        self.act('release','other')
+        self.act('claim','worker')
+        self.now+=dt.timedelta(hours=25)
+        self.act('claim','other')
+        self.act('submit','other')
+        self.act('accept','reviewer')
+        self.assertEqual(self.b['preferences']['C1']['agent'],'worker')

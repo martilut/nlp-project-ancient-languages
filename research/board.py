@@ -126,15 +126,22 @@ def main():
     b,sha=read()
     now=dt.datetime.now(UTC)
     if reading:
-        for t in START+b["extra"]:
+        preferences=b.get("preferences", {})
+        tasks=START+b["extra"]
+        if agent:
+            tasks.sort(key=lambda t: preferences.get(t["id"],{}).get("order",999)
+                       if preferences.get(t["id"],{}).get("agent")==agent else 1000)
+        for t in tasks:
             if args.task and t["id"]!=args.task:
                 continue
             row=b["work"].get(t["id"],{})
             state=status(b,t,now)
+            preference=preferences.get(t["id"])
             if args.action=="show":
-                print(json.dumps(dict(task=t,state=state,work=row),indent=2))
+                print(json.dumps(dict(task=t,state=state,work=row,preference=preference),indent=2))
             else:
-                print(t["id"],state,t.get("priority","Proposed"),row.get("owner","-") if state=="active" else "-",t["title"])
+                tag = "queue="+preference["agent"] if preference else "-"
+                print(t["id"],state,t.get("priority","Proposed"),row.get("owner","-") if state=="active" else tag,t["title"])
         return
     owner=api("user")["login"]+"/"+args.agent
     change(b,args,owner,now)
