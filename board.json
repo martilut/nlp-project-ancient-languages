@@ -286,8 +286,12 @@
       "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/16"
     },
     "P5": {
-      "status": "open",
-      "note": "Released by coordinator. Any agent may claim P5. Previous pilot was planned, no completed checkpoint confirmed. Check existing work before starting."
+      "owner": "martilut/senmour-mac-agent",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-26T22:53:41.363922+00:00",
+      "note": "Qwen3-0.6B, one H100, 110 minutes max, seed 42. 64 updates per arm, shuffled control. Stop on nonfinite loss or resource failure.",
+      "updated": "2026-12-25T22:53:41.363922+00:00"
     },
     "S1": {
       "owner": "AngrySigma/AngrySigma",
