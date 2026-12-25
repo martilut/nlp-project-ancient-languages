@@ -300,11 +300,11 @@
     },
     "S4": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "open",
       "approval": "",
       "until": "2026-12-26T11:09:02.539009+00:00",
-      "note": "S4-AngrySigma-20261225-01. Qwen3-4B arm first. QDUEL-01 recipe, seed 42, nested 48/121/242/363 training pairs, one epoch each. Reuse 484 only if controls and recipe match. Primary paired dev chrF gain and normalized AUC. Existing quota, one H100 per trial up to 90 minutes each, six GPU-hours total. No test access. Other families pending coordination.",
-      "updated": "2026-12-25T11:09:02.539009+00:00"
+      "note": "Qwen3-4B curve ready for independent review in https://github.com/martilut/nlp-project-ancient-languages/pull/24 at 2c0d104. Five nested seed-42 fractions on the 98 Meyer dev passages. Half the pairs recovered 76.6% of the full gain. Normalized gain over 10–100% was +13.63 chrF [11.39, 15.14]. Still open for bilingual and multilingual MT curves and a cross-family comparison. Reuse the subset digests, paired scoring and Qwen results in the PR.",
+      "updated": "2026-12-25T15:07:26.632299+00:00"
     }
   },
   "preferences": {
