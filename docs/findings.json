@@ -1,5 +1,26 @@
 [
   {
+    "category": "S4 · Qwen arm · Reported",
+    "date": "25 Dec 2026",
+    "title": "242 Meyer pairs recovered 76.6% of the full Qwen gain",
+    "text": "At seed 42, Qwen3-4B gained 14.71 chrF with half the pairs and 19.20 with all 484. Each trial used one epoch and all 98 development IDs. Matched bilingual and multilingual curves are still needed.",
+    "evidence": "research/runs/S4-AngrySigma-20261225-01/report.md"
+  },
+  {
+    "category": "A2 · Reported",
+    "date": "25 Dec 2026",
+    "title": "The pinned Meyer API reproduces both input hashes",
+    "text": "The HTML request returned HTTP 403 in a clean run. The same revision via MediaWiki reproduced all 742 candidates and the exact train and dev files. All RIDGES source hashes passed. The license text and link still disagree.",
+    "evidence": "research/runs/A2-AngrySigma-20261225-01/report.md"
+  },
+  {
+    "category": "S1 · Reported",
+    "date": "25 Dec 2026",
+    "title": "Meyer tuning reverses the Qwen–GLM ranking",
+    "text": "On 98 development passages Qwen3-4B moved from 7.41 chrF behind GLM to 11.79 ahead. The lead was 8.84 on 91 nonempty first answers. Different prompts and an unverified GLM size limit the comparison.",
+    "evidence": "research/runs/S1-AngrySigma-20261225-01/report.md"
+  },
+  {
     "category": "Reported · QDUEL",
     "date": "24 Dec 2026",
     "title": "Qwen reaches 64.02 chrF with glossary and retrieval",

@@ -1,0 +1,392 @@
+{
+  "points": {
+    "10": {
+      "base": 44.68607816103828,
+      "tuned": 46.92471517173432,
+      "gain": 2.2386370106960385,
+      "paired": {
+        "delta_chrF": 2.2386370106960385,
+        "draws": 10000,
+        "seed": 42,
+        "interval95": [
+          0.4664636946959362,
+          3.1580231271272563
+        ],
+        "without_chapter": {
+          "Dusack_Ch2": 2.327495558590293,
+          "Dusack_Ch4": 1.908952832025058,
+          "Rapier_Ch4": 1.6705699874860116,
+          "Rapier_Ch5": 2.592219272606812,
+          "Sword_Ch4": 2.1868251319352723,
+          "Sword_Ch6": 2.4303871747943404,
+          "Sword_Ch9": 2.397281749961998
+        }
+      },
+      "subset": {
+        "n": 48,
+        "sha256": "bbc2aebe7b3416714837f2a9d42df575ba484ef995ac18090cbbe8d67c0e2a88"
+      },
+      "adapter_sha256": "bb1eb7fb26c03801eaa0a836344973903b92911c79877c6c66e0529f9bf802da",
+      "seconds": 2232.166991707054,
+      "metrics": {
+        "base": {
+          "n": 98,
+          "chrF": 44.68607816103828,
+          "chrFpp": 42.93299092127996,
+          "BLEU": 14.82514350983595,
+          "flags": {
+            "repetition": 2,
+            "copy": 2,
+            "possible_german": 2
+          },
+          "flagged": 4
+        },
+        "tuned": {
+          "n": 98,
+          "chrF": 46.92471517173432,
+          "chrFpp": 45.56023947736051,
+          "BLEU": 18.71018990401621,
+          "flags": {
+            "copy": 1,
+            "possible_german": 1,
+            "long": 1,
+            "repetition": 1,
+            "hit_limit": 1
+          },
+          "flagged": 2
+        }
+      },
+      "tokens": {
+        "training_input": 19998,
+        "supervised": 7566,
+        "max_sequence": 1090,
+        "dev_prompt": 24746
+      },
+      "peak_cuda_bytes": 6310650880
+    },
+    "25": {
+      "base": 44.68607816103828,
+      "tuned": 53.28763511334363,
+      "gain": 8.601556952305351,
+      "paired": {
+        "delta_chrF": 8.601556952305351,
+        "draws": 10000,
+        "seed": 42,
+        "interval95": [
+          6.609740207847395,
+          10.598757257501475
+        ],
+        "without_chapter": {
+          "Dusack_Ch2": 8.870788031924064,
+          "Dusack_Ch4": 7.894065371952273,
+          "Rapier_Ch4": 9.192154483430187,
+          "Rapier_Ch5": 7.915976927697699,
+          "Sword_Ch4": 8.982155498157724,
+          "Sword_Ch6": 8.635014776878783,
+          "Sword_Ch9": 8.73072783807951
+        }
+      },
+      "subset": {
+        "n": 121,
+        "sha256": "0ee164a9b5f74fcfb1937a094e4ddde27525164da48024fc2be417895cb4764a"
+      },
+      "adapter_sha256": "4769d0135ec5fcf9411591c7610af5818f9595955863ff1831443032cfd847f9",
+      "seconds": 2383.6360900319996,
+      "metrics": {
+        "base": {
+          "n": 98,
+          "chrF": 44.68607816103828,
+          "chrFpp": 42.93299092127996,
+          "BLEU": 14.82514350983595,
+          "flags": {
+            "repetition": 2,
+            "copy": 2,
+            "possible_german": 2
+          },
+          "flagged": 4
+        },
+        "tuned": {
+          "n": 98,
+          "chrF": 53.28763511334363,
+          "chrFpp": 52.08421696807678,
+          "BLEU": 25.242927035515738,
+          "flags": {
+            "long": 1,
+            "repetition": 1,
+            "hit_limit": 1
+          },
+          "flagged": 1
+        }
+      },
+      "tokens": {
+        "training_input": 49506,
+        "supervised": 18732,
+        "max_sequence": 1455,
+        "dev_prompt": 24746
+      },
+      "peak_cuda_bytes": 7116260864,
+      "vs_previous": {
+        "delta_chrF": 6.362919941609313,
+        "draws": 10000,
+        "seed": 42,
+        "interval95": [
+          4.159526514853233,
+          9.283839621294852
+        ],
+        "without_chapter": {
+          "Dusack_Ch2": 6.543292473333771,
+          "Dusack_Ch4": 5.985112539927215,
+          "Rapier_Ch4": 7.521584495944175,
+          "Rapier_Ch5": 5.323757655090887,
+          "Sword_Ch4": 6.795330366222451,
+          "Sword_Ch6": 6.204627602084443,
+          "Sword_Ch9": 6.333446088117512
+        }
+      }
+    },
+    "50": {
+      "base": 44.68607816103828,
+      "tuned": 59.39813044900878,
+      "gain": 14.7120522879705,
+      "paired": {
+        "delta_chrF": 14.7120522879705,
+        "draws": 10000,
+        "seed": 42,
+        "interval95": [
+          11.97208316594881,
+          16.31115695726728
+        ],
+        "without_chapter": {
+          "Dusack_Ch2": 14.974935052634699,
+          "Dusack_Ch4": 14.159541088598147,
+          "Rapier_Ch4": 14.018754831177056,
+          "Rapier_Ch5": 14.281434167800143,
+          "Sword_Ch4": 15.590823718628123,
+          "Sword_Ch6": 14.860644003727437,
+          "Sword_Ch9": 14.908549803316582
+        }
+      },
+      "subset": {
+        "n": 242,
+        "sha256": "23a323693d4cf22f00e22aa4f274276250f53d2d57edb8823afa0bbc2b95991d"
+      },
+      "adapter_sha256": "f7053f8271e2bf5dff2500775da562dd80fe2bd23ff3964686e7610bd123e1a9",
+      "seconds": 2406.118213715963,
+      "metrics": {
+        "base": {
+          "n": 98,
+          "chrF": 44.68607816103828,
+          "chrFpp": 42.93299092127996,
+          "BLEU": 14.82514350983595,
+          "flags": {
+            "repetition": 2,
+            "copy": 2,
+            "possible_german": 2
+          },
+          "flagged": 4
+        },
+        "tuned": {
+          "n": 98,
+          "chrF": 59.39813044900878,
+          "chrFpp": 58.13429958043096,
+          "BLEU": 31.94324271546812,
+          "flags": {},
+          "flagged": 0
+        }
+      },
+      "tokens": {
+        "training_input": 101294,
+        "supervised": 38514,
+        "max_sequence": 1920,
+        "dev_prompt": 24746
+      },
+      "peak_cuda_bytes": 8139262976,
+      "vs_previous": {
+        "delta_chrF": 6.110495335665149,
+        "draws": 10000,
+        "seed": 42,
+        "interval95": [
+          4.298414059975201,
+          7.9536312778056155
+        ],
+        "without_chapter": {
+          "Dusack_Ch2": 6.104147020710634,
+          "Dusack_Ch4": 6.265475716645874,
+          "Rapier_Ch4": 4.826600347746869,
+          "Rapier_Ch5": 6.365457240102444,
+          "Sword_Ch4": 6.608668220470399,
+          "Sword_Ch6": 6.225629226848653,
+          "Sword_Ch9": 6.177821965237072
+        }
+      }
+    },
+    "75": {
+      "base": 44.68607816103828,
+      "tuned": 61.878900015017855,
+      "gain": 17.192821853979574,
+      "paired": {
+        "delta_chrF": 17.192821853979574,
+        "draws": 10000,
+        "seed": 42,
+        "interval95": [
+          14.173800386035236,
+          19.10001929708404
+        ],
+        "without_chapter": {
+          "Dusack_Ch2": 17.432637487059743,
+          "Dusack_Ch4": 16.352065251758,
+          "Rapier_Ch4": 16.49203441306149,
+          "Rapier_Ch5": 16.750559550379172,
+          "Sword_Ch4": 18.06002794941874,
+          "Sword_Ch6": 17.443448574650738,
+          "Sword_Ch9": 17.5810838865982
+        }
+      },
+      "subset": {
+        "n": 363,
+        "sha256": "875d7430129b941c4a1a0d0abe82b3cc85991d7aa56a5e96dedd4ceb52374fd4"
+      },
+      "adapter_sha256": "986d1c66de1bc67d4a1cfe9fa7c31e9288a720d4336b3b8f3d2320a9a251afef",
+      "seconds": 2454.494882244966,
+      "metrics": {
+        "base": {
+          "n": 98,
+          "chrF": 44.68607816103828,
+          "chrFpp": 42.93299092127996,
+          "BLEU": 14.82514350983595,
+          "flags": {
+            "repetition": 2,
+            "copy": 2,
+            "possible_german": 2
+          },
+          "flagged": 4
+        },
+        "tuned": {
+          "n": 98,
+          "chrF": 61.878900015017855,
+          "chrFpp": 60.669741241490335,
+          "BLEU": 35.27171272009141,
+          "flags": {
+            "repetition": 1
+          },
+          "flagged": 1
+        }
+      },
+      "tokens": {
+        "training_input": 153181,
+        "supervised": 58232,
+        "max_sequence": 1920,
+        "dev_prompt": 24746
+      },
+      "peak_cuda_bytes": 8139262976,
+      "vs_previous": {
+        "delta_chrF": 2.480769566009073,
+        "draws": 10000,
+        "seed": 42,
+        "interval95": [
+          1.6358034776958732,
+          3.0198351118695754
+        ],
+        "without_chapter": {
+          "Dusack_Ch2": 2.4577024344250447,
+          "Dusack_Ch4": 2.1925241631598524,
+          "Rapier_Ch4": 2.4732795818844338,
+          "Rapier_Ch5": 2.46912538257903,
+          "Sword_Ch4": 2.4692042307906164,
+          "Sword_Ch6": 2.582804570923301,
+          "Sword_Ch9": 2.6725340832816187
+        }
+      }
+    },
+    "100": {
+      "base": 44.68607816103828,
+      "tuned": 63.88362244361821,
+      "gain": 19.197544282579926,
+      "paired": {
+        "delta_chrF": 19.197544282579926,
+        "draws": 10000,
+        "seed": 42,
+        "interval95": [
+          16.29250858482763,
+          21.109237303063843
+        ],
+        "without_chapter": {
+          "Dusack_Ch2": 19.530558643063486,
+          "Dusack_Ch4": 18.611856145903083,
+          "Rapier_Ch4": 18.4201069573608,
+          "Rapier_Ch5": 18.525437206166984,
+          "Sword_Ch4": 20.032739608985132,
+          "Sword_Ch6": 19.480267820316712,
+          "Sword_Ch9": 19.53389017531679
+        }
+      },
+      "subset": {
+        "n": 484,
+        "sha256": "98bd83866514c57877fd937b4c9db629d20b83267181cae411c9df893b9b2706"
+      },
+      "adapter_sha256": "a317cdb2b6c25832040447dd56efd91037729672ea68d41915e1794986a1f384",
+      "seconds": 2468.7574738210533,
+      "metrics": {
+        "base": {
+          "n": 98,
+          "chrF": 44.68607816103828,
+          "chrFpp": 42.93299092127996,
+          "BLEU": 14.82514350983595,
+          "flags": {
+            "repetition": 2,
+            "copy": 2,
+            "possible_german": 2
+          },
+          "flagged": 4
+        },
+        "tuned": {
+          "n": 98,
+          "chrF": 63.88362244361821,
+          "chrFpp": 62.63658902381961,
+          "BLEU": 37.49632452155548,
+          "flags": {
+            "repetition": 1
+          },
+          "flagged": 1
+        }
+      },
+      "tokens": {
+        "training_input": 210441,
+        "supervised": 80186,
+        "max_sequence": 3292,
+        "dev_prompt": 24746
+      },
+      "peak_cuda_bytes": 11161982464,
+      "vs_previous": {
+        "delta_chrF": 2.0047224286003527,
+        "draws": 10000,
+        "seed": 42,
+        "interval95": [
+          1.3391409674207886,
+          2.600144193493051
+        ],
+        "without_chapter": {
+          "Dusack_Ch2": 2.0979211560037427,
+          "Dusack_Ch4": 2.259790894145084,
+          "Rapier_Ch4": 1.9280725442993116,
+          "Rapier_Ch5": 1.7748776557878116,
+          "Sword_Ch4": 1.972711659566393,
+          "Sword_Ch6": 2.036819245665974,
+          "Sword_Ch9": 1.952806288718591
+        }
+      }
+    }
+  },
+  "missing": [],
+  "control": "f84c05226743b3b655ffe132b357ed24d03f5d830c868fa93df5ee388e566a83",
+  "normalized_auc_tuned": 58.31287898000859,
+  "tuned_interval95": [
+    56.24076873916289,
+    59.66293853243025
+  ],
+  "normalized_auc_gain": 13.62680081897031,
+  "gain_interval95": [
+    11.392971515405513,
+    15.143197203325728
+  ]
+}
