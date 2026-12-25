@@ -1,11 +1,98 @@
 [
-  {"category":"Decision","date":"23 Dec 2026","title":"Train before adding more audits","text":"Start matched translation and normalization runs in parallel. Workers choose models and infrastructure. Keep the 118 held-out passages reserved."},
-  {"category":"Finding · development","date":"23 Dec 2026","title":"A learned fallback improves RIDGES","text":"The dictionary plus edit CNN reached 85.38% accuracy versus 82.41% for the dictionary. The standalone CNN scored 79.56%. Replicate before generalizing."},
-  {"category":"Finding · development","date":"23 Dec 2026","title":"The gain depends on the corpus","text":"On Anselm the hybrid reached 85.79% versus 83.41% for lookup. Training on RIDGES and applying to Anselm yielded 47.22%. The reverse yielded 51.91%. Test meaning preservation on Meyer before adopting either model."},
-  {"category":"Verified comparison","date":"23 Dec 2026","title":"Translation quality differs by model","text":"Qwen gained 11.26 corpus chrF over NLLB. Leaving one chapter out at a time gave gains between 9.94 and 12.05. Model architecture and precision also differ."},
-  {"category":"Decision · A1","date":"23 Dec 2026","title":"Keep the split and report sensitivity","text":"18 of 118 test passages share eight consecutive words with train. Repeated wording alone cannot establish leakage. Keep full scores primary."},
-  {"category":"Inconclusive · H2","date":"23 Dec 2026","title":"Does fragmentation predict errors?","text":"Unadjusted correlations were +0.162 for Qwen and −0.067 for NLLB. Check passage length, rare words, weapon and chapter effects."},
-  {"category":"Open question · H1","date":"23 Dec 2026","title":"Can normalization distort a technique?","text":"Compare matched raw and normalized translations. A changed historical spelling can help readability or change a technical term. Assess both."},
-  {"category":"Open question · RQ4","date":"23 Dec 2026","title":"What should an accurate translation preserve?","text":"Use A5 to distinguish literal source fidelity, editorial corrections and technical plausibility. Do not penalize a defensible alternative without examining its evidence."},
-  {"category":"Open questions · H3–H5","date":"23 Dec 2026","title":"Which adaptation actually transfers?","text":"Compare tokenizer extension, synthetic supervision and linguistic boundaries in separate controlled runs. Compression alone cannot show meaning preservation."}
+  {
+    "category": "Reported · QDUEL",
+    "date": "24 Dec 2026",
+    "title": "Qwen reaches 64.02 chrF with glossary and retrieval",
+    "text": "LoRA alone reached 63.88. The reported difference of +0.14 has a paired chapter interval of −0.28 to +0.41. Retrieval used 52% more training tokens. All four omitted the deliberate miss in one sequence. Independent review pending.",
+    "evidence": "research/runs/QDUEL-01/comparison.md"
+  },
+  {
+    "category": "F1 · F3",
+    "title": "Fine-tuned Qwen leads on Meyer",
+    "text": "On 98 passages Qwen rose from 44.73 to 57.73 chrF and OPUS-MT from 27.37 to 47.92. Both used 484 training pairs. Garber is the sole reference.",
+    "date": "24 Dec 2026",
+    "evidence": "research/runs/Meyer-01/report.md"
+  },
+  {
+    "category": "E1 · A4",
+    "title": "Overlap does not explain the earlier Qwen lead",
+    "text": "Removing nine passages with eight-word matches left Qwen ahead of NLLB by 11.48 chrF. All ten NLLB generation caps coincided with repetition.",
+    "date": "24 Dec 2026",
+    "evidence": "research/runs/DEV-02/report.md"
+  },
+  {
+    "category": "MR3",
+    "title": "Multiple references can change the ranking",
+    "text": "The evaluator passed synthetic checks. An independent human translation is still needed for a real comparison.",
+    "date": "24 Dec 2026",
+    "evidence": "research/runs/MR3-AngrySigma-20261224-01/report.md"
+  },
+  {
+    "category": "H2 · B4 · N3",
+    "title": "Fragmentation results remain inconclusive",
+    "text": "Adjusted intervals include zero. Word BM25 led the retrieval proxy. Dictionary plus BiLSTM reached 85.14% on RIDGES, just below the CNN hybrid.",
+    "date": "24 Dec 2026",
+    "evidence": "research/runs/CPU-01/report.md"
+  },
+  {
+    "category": "C3",
+    "title": "Preserve the passage-only control",
+    "text": "The annotation pilot found mixed effects of adding German parallels. Score technical meaning and quotation accuracy separately.",
+    "date": "23 Dec 2026",
+    "evidence": "research/runs/C3-AngrySigma-20261223-01/report.md"
+  },
+  {
+    "category": "Decision",
+    "date": "23 Dec 2026",
+    "title": "Train before adding more audits",
+    "text": "Start matched translation and normalization runs in parallel. Workers choose models and infrastructure. Keep the 118 held-out passages reserved."
+  },
+  {
+    "category": "Finding · development",
+    "date": "23 Dec 2026",
+    "title": "A learned fallback improves RIDGES",
+    "text": "The dictionary plus edit CNN reached 85.38% accuracy versus 82.41% for the dictionary. The standalone CNN scored 79.56%. Replicate before generalizing."
+  },
+  {
+    "category": "Finding · development",
+    "date": "23 Dec 2026",
+    "title": "The gain depends on the corpus",
+    "text": "On Anselm the hybrid reached 85.79% versus 83.41% for lookup. Training on RIDGES and applying to Anselm yielded 47.22%. The reverse yielded 51.91%. Test meaning preservation on Meyer before adopting either model."
+  },
+  {
+    "category": "Verified comparison",
+    "date": "23 Dec 2026",
+    "title": "Translation quality differs by model",
+    "text": "Qwen gained 11.26 corpus chrF over NLLB. Leaving one chapter out at a time gave gains between 9.94 and 12.05. Model architecture and precision also differ."
+  },
+  {
+    "category": "Decision · A1",
+    "date": "23 Dec 2026",
+    "title": "Keep the split and report sensitivity",
+    "text": "18 of 118 test passages share eight consecutive words with train. Repeated wording alone cannot establish leakage. Keep full scores primary."
+  },
+  {
+    "category": "Inconclusive · H2",
+    "date": "23 Dec 2026",
+    "title": "Does fragmentation predict errors?",
+    "text": "Unadjusted correlations were +0.162 for Qwen and −0.067 for NLLB. Check passage length, rare words, weapon and chapter effects."
+  },
+  {
+    "category": "Open question · H1",
+    "date": "23 Dec 2026",
+    "title": "Can normalization distort a technique?",
+    "text": "Compare matched raw and normalized translations. A changed historical spelling can help readability or change a technical term. Assess both."
+  },
+  {
+    "category": "Open question · RQ4",
+    "date": "23 Dec 2026",
+    "title": "What should an accurate translation preserve?",
+    "text": "Use A5 to distinguish literal source fidelity, editorial corrections and technical plausibility. Do not penalize a defensible alternative without examining its evidence."
+  },
+  {
+    "category": "Open questions · H3–H5",
+    "date": "23 Dec 2026",
+    "title": "Which adaptation actually transfers?",
+    "text": "Compare tokenizer extension, synthetic supervision and linguistic boundaries in separate controlled runs. Compression alone cannot show meaning preservation."
+  }
 ]

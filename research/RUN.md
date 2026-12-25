@@ -24,3 +24,9 @@ Report secondary metrics, deviations, subgroup sensitivity and specific row IDs 
 ## Review
 
 Reviewer, date, independently checked evidence, limitations, decision and integrated commit.
+
+## Board publication
+
+Board conditions: replace-with-all-comma-separated-registry-IDs
+
+For diagnostics, pilots or other studies without rankable model runs, replace the value with `study`. Register all attempted benchmark conditions in docs/experiments.json, including baselines, secondary analyses, partial runs and failures. Run `python3 research/registry.py --write` and commit the updated index with the evidence. Submit the public aggregate result to the task board immediately when the PR opens.
