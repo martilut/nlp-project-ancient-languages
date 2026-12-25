@@ -1,0 +1,248 @@
+{
+  "F1_base": {
+    "all": {
+      "gold_proxy": 140,
+      "found": 150,
+      "matched": 93,
+      "f1": 0.6414
+    },
+    "side": {
+      "gold_proxy": 93,
+      "found": 131,
+      "matched": 84,
+      "f1": 0.75
+    },
+    "edge": {
+      "gold_proxy": 29,
+      "found": 4,
+      "matched": 4,
+      "f1": 0.2424
+    },
+    "action": {
+      "gold_proxy": 2,
+      "found": 5,
+      "matched": 0,
+      "f1": 0.0
+    },
+    "negation": {
+      "gold_proxy": 3,
+      "found": 4,
+      "matched": 1,
+      "f1": 0.2857
+    },
+    "count": {
+      "gold_proxy": 13,
+      "found": 6,
+      "matched": 4,
+      "f1": 0.4211
+    },
+    "eligible": 61,
+    "rho": 0.2274
+  },
+  "F1_tuned": {
+    "all": {
+      "gold_proxy": 140,
+      "found": 144,
+      "matched": 125,
+      "f1": 0.8803
+    },
+    "side": {
+      "gold_proxy": 93,
+      "found": 91,
+      "matched": 84,
+      "f1": 0.913
+    },
+    "edge": {
+      "gold_proxy": 29,
+      "found": 27,
+      "matched": 27,
+      "f1": 0.9643
+    },
+    "action": {
+      "gold_proxy": 2,
+      "found": 7,
+      "matched": 1,
+      "f1": 0.2222
+    },
+    "negation": {
+      "gold_proxy": 3,
+      "found": 3,
+      "matched": 3,
+      "f1": 1.0
+    },
+    "count": {
+      "gold_proxy": 13,
+      "found": 16,
+      "matched": 10,
+      "f1": 0.6897
+    },
+    "eligible": 61,
+    "rho": 0.0537
+  },
+  "F3_base": {
+    "all": {
+      "gold_proxy": 140,
+      "found": 65,
+      "matched": 31,
+      "f1": 0.3024
+    },
+    "side": {
+      "gold_proxy": 93,
+      "found": 61,
+      "matched": 30,
+      "f1": 0.3896
+    },
+    "edge": {
+      "gold_proxy": 29,
+      "found": 0,
+      "matched": 0,
+      "f1": 0.0
+    },
+    "action": {
+      "gold_proxy": 2,
+      "found": 2,
+      "matched": 1,
+      "f1": 0.5
+    },
+    "negation": {
+      "gold_proxy": 3,
+      "found": 2,
+      "matched": 0,
+      "f1": 0.0
+    },
+    "count": {
+      "gold_proxy": 13,
+      "found": 0,
+      "matched": 0,
+      "f1": 0.0
+    },
+    "eligible": 61,
+    "rho": 0.3437
+  },
+  "F3_tuned": {
+    "all": {
+      "gold_proxy": 140,
+      "found": 127,
+      "matched": 99,
+      "f1": 0.7416
+    },
+    "side": {
+      "gold_proxy": 93,
+      "found": 83,
+      "matched": 67,
+      "f1": 0.7614
+    },
+    "edge": {
+      "gold_proxy": 29,
+      "found": 23,
+      "matched": 23,
+      "f1": 0.8846
+    },
+    "action": {
+      "gold_proxy": 2,
+      "found": 8,
+      "matched": 2,
+      "f1": 0.4
+    },
+    "negation": {
+      "gold_proxy": 3,
+      "found": 3,
+      "matched": 2,
+      "f1": 0.6667
+    },
+    "count": {
+      "gold_proxy": 13,
+      "found": 10,
+      "matched": 5,
+      "f1": 0.4348
+    },
+    "eligible": 61,
+    "rho": 0.1317
+  },
+  "edits": {
+    "direction": {
+      "n": 272,
+      "ids": 62,
+      "word": {
+        "sim": 0.9903,
+        "unchanged": 0.93015
+      },
+      "char": {
+        "sim": 0.99843,
+        "unchanged": 0.98162
+      }
+    },
+    "height": {
+      "n": 50,
+      "ids": 50,
+      "word": {
+        "sim": 0.9856,
+        "unchanged": 0.92
+      },
+      "char": {
+        "sim": 0.99758,
+        "unchanged": 0.98
+      }
+    },
+    "number": {
+      "n": 11,
+      "ids": 11,
+      "word": {
+        "sim": 0.97812,
+        "unchanged": 0.90909
+      },
+      "char": {
+        "sim": 0.98892,
+        "unchanged": 0.90909
+      }
+    },
+    "edge": {
+      "n": 18,
+      "ids": 18,
+      "word": {
+        "sim": 0.98427,
+        "unchanged": 0.88889
+      },
+      "char": {
+        "sim": 0.99205,
+        "unchanged": 0.77778
+      }
+    },
+    "time": {
+      "n": 10,
+      "ids": 10,
+      "word": {
+        "sim": 0.98054,
+        "unchanged": 0.9
+      },
+      "char": {
+        "sim": 0.98358,
+        "unchanged": 0.9
+      }
+    },
+    "negation": {
+      "n": 23,
+      "ids": 23,
+      "word": {
+        "sim": 0.98821,
+        "unchanged": 0.86957
+      },
+      "char": {
+        "sim": 0.99825,
+        "unchanged": 0.95652
+      }
+    },
+    "action": {
+      "n": 59,
+      "ids": 59,
+      "word": {
+        "sim": 0.98351,
+        "unchanged": 0.89831
+      },
+      "char": {
+        "sim": 0.99443,
+        "unchanged": 0.9661
+      }
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "transfer": {
+    "dev": {
+      "words": 11721,
+      "oov": 0.05256,
+      "normalized": 0.05025,
+      "js_distance": 0.15016,
+      "trigram_perplexity": 3.8695
+    },
+    "ringeck-review": {
+      "words": 1028,
+      "oov": 0.2179,
+      "normalized": 0.17218,
+      "js_distance": 0.48419,
+      "trigram_perplexity": 5.672
+    },
+    "danzig-review": {
+      "words": 10049,
+      "oov": 0.24191,
+      "normalized": 0.2239,
+      "js_distance": 0.40774,
+      "trigram_perplexity": 5.6989
+    },
+    "ref-core-train": {
+      "words": 3386191,
+      "oov": 0.54449,
+      "normalized": 0.48098,
+      "js_distance": 0.4853,
+      "trigram_perplexity": 14.6211
+    },
+    "N1_query_only": {
+      "words": 11751,
+      "oov": 0.16279,
+      "normalized": 0.12263,
+      "js_distance": 0.26736,
+      "trigram_perplexity": 4.9709
+    },
+    "N2_query_only": {
+      "words": 11731,
+      "oov": 0.23425,
+      "normalized": 0.21064,
+      "js_distance": 0.30903,
+      "trigram_perplexity": 5.6355
+    }
+  },
+  "queries": 426,
+  "random_hit5": 0.76671,
+  "exact": {
+    "hit1": 0.97418,
+    "hit5": 0.97418,
+    "hit10": 0.97418,
+    "mrr": 0.97418
+  },
+  "bm25": {
+    "hit1": 0.72535,
+    "hit5": 0.97887,
+    "hit10": 0.99531,
+    "mrr": 0.83531
+  },
+  "word": {
+    "hit1": 0.69249,
+    "hit5": 0.96948,
+    "hit10": 0.99296,
+    "mrr": 0.80886
+  },
+  "char": {
+    "hit1": 0.65493,
+    "hit5": 0.9554,
+    "hit10": 0.99296,
+    "mrr": 0.78194
+  },
+  "normalized": {
+    "hit1": 0.68075,
+    "hit5": 0.96948,
+    "hit10": 0.99765,
+    "mrr": 0.80422
+  },
+  "masked": {
+    "hit1": 0.49296,
+    "hit5": 0.89437,
+    "hit10": 0.96714,
+    "mrr": 0.66168
+  },
+  "hybrid": {
+    "hit1": 0.71596,
+    "hit5": 0.98592,
+    "hit10": 0.99765,
+    "mrr": 0.83382
+  }
+}
