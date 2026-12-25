@@ -331,6 +331,14 @@
       "until": "2026-12-26T18:00:53.434169+00:00",
       "note": "First robustness analysis using archived Astra, GLM and Qwen dev outputs. Lock blinded Astra source-change readings, compare matched technical details with reference metrics and inspect overlap and budget sensitivity. Keep replication across training seeds open.",
       "updated": "2026-12-25T18:00:53.434169+00:00"
+    },
+    "B3": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-26T18:04:27.756362+00:00",
+      "note": "Compare two disjoint fixed three-example prompts with the archived no-example Astra high run. Match prompt budgets and score all 98 Meyer dev IDs with paired chapter intervals. Up to 196 calls on existing quota. Test remains sealed.",
+      "updated": "2026-12-25T18:04:27.756362+00:00"
     }
   },
   "preferences": {
