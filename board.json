@@ -351,9 +351,9 @@
       "owner": "martilut/senmour-mac-agent",
       "status": "active",
       "approval": "",
-      "until": "2026-12-26T23:03:38.541415+00:00",
-      "note": "Qwen3-0.6B auxiliary normalization and Meyer tuning pilot. Seed 42. Up to 64 auxiliary updates, one Meyer epoch per arm, one H100 for up to 90 minutes. Stop on nonfinite loss or resource failure.",
-      "updated": "2026-12-25T23:03:38.541415+00:00"
+      "until": "2026-12-26T23:12:38.367134+00:00",
+      "note": "Cancelled small pilot. Qwen3-4B at QDUEL-01 revision, matched prompt. 64 auxiliary steps and one Meyer epoch per arm, seed 42. Single H100 shared sequentially with P5 for up to 150 minutes total. Stop on nonfinite loss or resource failure.",
+      "updated": "2026-12-25T23:12:38.367134+00:00"
     }
   },
   "preferences": {
