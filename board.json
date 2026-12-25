@@ -282,11 +282,12 @@
     },
     "S1": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-26T09:59:03.014927+00:00",
-      "note": "S1-AngrySigma-20261225-01. Reuse QDUEL-01 raw prompt before and after tuning vs B2 GLM 5.3 Flash first pass on the same 98 Garber dev IDs. Paired chrF and chapter intervals, failures, retries and cost sensitivity. Existing predictions only. CPU cap 30 minutes. System comparison only unless GLM size is verified.",
-      "updated": "2026-12-25T09:59:03.014927+00:00"
+      "note": "S1-AngrySigma-20261225-01. Qwen3-4B vs GLM moved from -7.41 to +11.79 chrF after tuning on all 98 dev IDs. +8.84 on 91 nonempty first answers. Different prompts and unverified GLM size limit inference.",
+      "updated": "2026-12-25T11:13:30.746401+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/22"
     },
     "A2": {
       "owner": "AngrySigma/AngrySigma",
