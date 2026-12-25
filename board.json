@@ -107,6 +107,15 @@
       "deliverable": "Report the completed no-tool Astra run on all 98 Meyer development passages. Compare the archived QDUEL-01 and GLM first-pass translations with paired chapter intervals. Supply reproducible instructions and keep the separate source-edit diagnostic out of the translation scores.",
       "after": [],
       "proposed_by": "AngrySigma/AngrySigma"
+    },
+    {
+      "id": "CPU-02",
+      "title": "Context and spelling in sense discovery",
+      "area": "Terminology",
+      "phase": 2,
+      "deliverable": "T11/15 compare held-chapter weak-label accuracy and cluster coherence. CPU only, stop after full train/dev pilot or failed input validation.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator"
     }
   ],
   "work": {
