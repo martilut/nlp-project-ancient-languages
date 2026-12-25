@@ -420,11 +420,12 @@
     },
     "CPU-04": {
       "owner": "martilut/local-coordinator",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-26T23:33:10.506331+00:00",
-      "note": "Scoped exploratory run, 30 CPU minutes per package maximum, no spend, no test data.",
-      "updated": "2026-12-25T23:33:10.506331+00:00"
+      "note": "CPU-04 · Hybrid retrieval hit@5 98.59% versus random 76.67% on 426 queries. Family presence only, sense relevance unverified.",
+      "updated": "2026-12-25T23:41:51.929011+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/30"
     },
     "CPU-05": {
       "owner": "martilut/local-coordinator",
