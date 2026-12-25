@@ -12,5 +12,6 @@
   "QDUEL-01": "Original LoRA",
   "QDUEL-02": "Weapon + glossary",
   "QDUEL-03": "Glossary + retrieval",
-  "QDUEL-04": "Weighted loss + accumulation"
+  "QDUEL-04": "Weighted loss + accumulation",
+  "S1-AngrySigma-20261225-01": "Adapted Qwen3-4B versus the served GLM baseline"
 }
