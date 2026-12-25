@@ -334,11 +334,12 @@
     },
     "B3": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-26T18:04:27.756362+00:00",
-      "note": "Compare two disjoint fixed three-example prompts with the archived no-example Astra high run. Match prompt budgets and score all 98 Meyer dev IDs with paired chapter intervals. Up to 196 calls on existing quota. Test remains sealed.",
-      "updated": "2026-12-25T18:04:27.756362+00:00"
+      "note": "Astra high scored 60.10 and 59.89 chrF with two disjoint three-example sets against 50.66 zero-shot. Mean gain +9.33 [7.89, 10.63] on all 98 dev IDs. B minus A −0.22 [−0.57, +0.16]. After S2 pronoun mapping the gain was +6.05. All 196 calls succeeded. Matched word and byte budgets, earlier zero-shot control, single Garber reference. Tests, digests and reproduction in #27 at 9b7272a.",
+      "updated": "2026-12-25T18:30:23.254845+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/27"
     }
   },
   "preferences": {
