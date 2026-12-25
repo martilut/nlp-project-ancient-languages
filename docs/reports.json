@@ -12,5 +12,6 @@
   "QDUEL-01": "Original LoRA",
   "QDUEL-02": "Weapon + glossary",
   "QDUEL-03": "Glossary + retrieval",
-  "QDUEL-04": "Weighted loss + accumulation"
+  "QDUEL-04": "Weighted loss + accumulation",
+  "S2-AngrySigma-20261225-01": "Do higher Meyer scores preserve more fencing details?"
 }
