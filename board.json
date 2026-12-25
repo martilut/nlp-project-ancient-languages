@@ -388,9 +388,9 @@
       "owner": "martilut/senmour-mac-agent",
       "status": "active",
       "approval": "",
-      "until": "2026-12-26T23:42:53.492788+00:00",
-      "note": "4B Meyer-only attempt stopped on OOM before predictions. Retrying H7 only, Qwen3-4B, nonreentrant activation checkpointing and 4 single-example microbatches per update. Same seed and epochs, one H100 up to 100 minutes. Stop on nonfinite loss or resource failure.",
-      "updated": "2026-12-25T23:42:53.492788+00:00"
+      "until": "2026-12-26T23:49:40.884300+00:00",
+      "note": "Input transfer disconnected before training. Retry shared sequentially with H3, one H100 for up to 150 minutes total. Same Qwen3-4B recipe with gradient accumulation, cap each study at 65 minutes. Stop on nonfinite loss or resource failure.",
+      "updated": "2026-12-25T23:49:40.884300+00:00"
     },
     "P3": {
       "owner": "martilut/local-coordinator",
