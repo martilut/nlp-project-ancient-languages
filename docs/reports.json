@@ -16,5 +16,6 @@
   "QDUEL-03": "Glossary + retrieval",
   "QDUEL-04": "Weighted loss + accumulation",
   "S1-AngrySigma-20261225-01": "Adapted Qwen3-4B versus the served GLM baseline",
+  "S2-AngrySigma-20261225-01": "Do higher Meyer scores preserve more fencing details?",
   "S4-AngrySigma-20261225-01": "How much Meyer training data does Qwen3-4B need?"
 }
