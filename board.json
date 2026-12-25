@@ -354,6 +354,14 @@
       "until": "2026-12-26T23:12:38.367134+00:00",
       "note": "Cancelled small pilot. Qwen3-4B at QDUEL-01 revision, matched prompt. 64 auxiliary steps and one Meyer epoch per arm, seed 42. Single H100 shared sequentially with P5 for up to 150 minutes total. Stop on nonfinite loss or resource failure.",
       "updated": "2026-12-25T23:12:38.367134+00:00"
+    },
+    "P3": {
+      "owner": "martilut/local-coordinator",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-26T23:14:37.143621+00:00",
+      "note": "T1–T17 CPU exploratory study, frozen train/dev only. No spend. Stop at 30 CPU minutes or input mismatch.",
+      "updated": "2026-12-25T23:14:37.143621+00:00"
     }
   },
   "preferences": {
