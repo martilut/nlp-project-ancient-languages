@@ -1,6 +1,7 @@
 {
   "A1-yaiiov-20261223-01": "Does the Meyer split keep repeated passages apart?",
   "A2-AngrySigma-20261225-01": "Phase 1 clean build and attribution audit",
+  "ASTRA-AngrySigma-20261225-01": "How does high-reasoning Astra compare with adapted Qwen on Meyer?",
   "B2-AngrySigma-20261223-01": "Does the GLM pilot lead persist on all 98 Meyer passages?",
   "C3-AngrySigma-20261223-01": "Can German parallels help readers interpret a fencing action?",
   "C4-AngrySigma-20261223-01": "Can we trust the paired evaluator?",

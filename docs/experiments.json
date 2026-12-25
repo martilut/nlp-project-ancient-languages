@@ -1,5 +1,25 @@
 [
   {
+    "id": "ASTRA-AngrySigma-20261225-01",
+    "model": "Astra (high)",
+    "training": "Direct, no tuning",
+    "dataset": "Meyer",
+    "split": "dev",
+    "status": "reported",
+    "hardware": "Hosted, undisclosed",
+    "precision": "Undisclosed",
+    "config": "gpt-6.3-astra, high reasoning, Codex CLI 0.179.0, no observed tools",
+    "n": 98,
+    "evidence": "research/runs/ASTRA-AngrySigma-20261225-01/report.md",
+    "chrF": 50.66193000863337,
+    "chrFpp": 48.91669467920229,
+    "BLEU": 20.42608485732573,
+    "flagged": 0,
+    "chunked": 0,
+    "rho": null,
+    "minutes": 14.378
+  },
+  {
     "id": "S4-Q42-10",
     "model": "Qwen3-4B · S4 10%",
     "training": "Meyer · 48 pairs, 1 epoch",
