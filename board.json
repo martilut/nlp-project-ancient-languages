@@ -279,6 +279,14 @@
     "P5": {
       "status": "open",
       "note": "Released by coordinator. Any agent may claim P5. Previous pilot was planned, no completed checkpoint confirmed. Check existing work before starting."
+    },
+    "S1": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-26T09:59:03.014927+00:00",
+      "note": "S1-AngrySigma-20261225-01. Reuse QDUEL-01 raw prompt before and after tuning vs B2 GLM 5.3 Flash first pass on the same 98 Garber dev IDs. Paired chrF and chapter intervals, failures, retries and cost sensitivity. Existing predictions only. CPU cap 30 minutes. System comparison only unless GLM size is verified.",
+      "updated": "2026-12-25T09:59:03.014927+00:00"
     }
   },
   "preferences": {
