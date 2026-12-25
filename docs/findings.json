@@ -1,5 +1,17 @@
 [
   {
+    "category": "Exploratory · P5",
+    "date": "25 Dec 2026",
+    "title": "Short ReF continuation reduced Qwen3-4B transfer",
+    "text": "Qwen3-4B scored 45.89 chrF untuned, 45.37 after 64 ReF updates and 45.07 with shuffled tokens. The ReF difference versus base was −0.52 [−0.81, −0.22] across seven Meyer dev chapters. ReF beat shuffling by 0.30 [0.02, 0.61]. The English proxy improved in both arms. One seed and a short budget leave longer adaptation untested."
+  },
+  {
+    "category": "Exploratory · P5",
+    "date": "25 Dec 2026",
+    "title": "Short ReF continuation gives uncertain transfer",
+    "text": "Qwen3-0.6B moved from 14.14 to 15.09 chrF on 98 Meyer dev passages after 64 ReF updates. The paired chapter interval for the gain includes zero (−0.58 to +3.20). The shuffled control scored 11.41. BLEU fell and more generations reached the cap. This small pilot cannot establish transfer to the larger leaderboard models."
+  },
+  {
     "category": "S4 · Qwen arm · Reported",
     "date": "25 Dec 2026",
     "title": "242 Meyer pairs recovered 76.6% of the full Qwen gain",
