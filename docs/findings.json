@@ -94,5 +94,12 @@
     "date": "23 Dec 2026",
     "title": "Which adaptation actually transfers?",
     "text": "Compare tokenizer extension, synthetic supervision and linguistic boundaries in separate controlled runs. Compression alone cannot show meaning preservation."
+  },
+  {
+    "category": "A2 · Reported",
+    "date": "25 Dec 2026",
+    "title": "The pinned Meyer API reproduces both input hashes",
+    "text": "The HTML request returned HTTP 403 in a clean run. The same revision via MediaWiki reproduced all 742 candidates and the exact train and dev files. All RIDGES source hashes passed. The license text and link still disagree.",
+    "evidence": "research/runs/A2-AngrySigma-20261225-01/report.md"
   }
 ]
