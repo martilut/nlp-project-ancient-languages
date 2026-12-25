@@ -134,6 +134,15 @@
       "deliverable": "T16/17 compare retrieval hit rates, OOV and domain shift on review pools. CPU only, stop after full train/dev pilot or failed input validation.",
       "after": [],
       "proposed_by": "martilut/local-coordinator"
+    },
+    {
+      "id": "CPU-05",
+      "title": "Generalization to held-out terminology",
+      "area": "Terminology",
+      "phase": 2,
+      "deliverable": "T14 compare lexical and contextual baselines under spelling and family exclusions. CPU only, stop after full train/dev pilot or failed input validation.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator"
     }
   ],
   "work": {
