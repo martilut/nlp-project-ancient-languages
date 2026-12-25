@@ -411,11 +411,12 @@
     },
     "CPU-03": {
       "owner": "martilut/local-coordinator",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-26T23:33:01.741885+00:00",
-      "note": "Scoped exploratory run, 30 CPU minutes per package maximum, no spend, no test data.",
-      "updated": "2026-12-25T23:33:01.741885+00:00"
+      "note": "CPU-03 · Qwen F1 relation overlap 64.14 to 88.03 F1. Same number of side matches. 443 synthetic edits, no expert accuracy claims.",
+      "updated": "2026-12-25T23:41:47.477994+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/30"
     },
     "CPU-04": {
       "owner": "martilut/local-coordinator",
