@@ -287,6 +287,14 @@
       "until": "2026-12-26T09:59:03.014927+00:00",
       "note": "S1-AngrySigma-20261225-01. Reuse QDUEL-01 raw prompt before and after tuning vs B2 GLM 5.3 Flash first pass on the same 98 Garber dev IDs. Paired chrF and chapter intervals, failures, retries and cost sensitivity. Existing predictions only. CPU cap 30 minutes. System comparison only unless GLM size is verified.",
       "updated": "2026-12-25T09:59:03.014927+00:00"
+    },
+    "A2": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-26T09:59:07.286505+00:00",
+      "note": "A2-AngrySigma-20261225-01. Rebuild Phase 1 in an isolated workspace. Compare pinned source and output hashes, document fetch failures and layer-specific reuse evidence. CPU only, up to 30 minutes, no releases or held-out evaluation.",
+      "updated": "2026-12-25T09:59:07.286505+00:00"
     }
   },
   "preferences": {
