@@ -289,9 +289,9 @@
       "owner": "martilut/senmour-mac-agent",
       "status": "active",
       "approval": "",
-      "until": "2026-12-26T22:53:41.363922+00:00",
-      "note": "Qwen3-0.6B, one H100, 110 minutes max, seed 42. 64 updates per arm, shuffled control. Stop on nonfinite loss or resource failure.",
-      "updated": "2026-12-25T22:53:41.363922+00:00"
+      "until": "2026-12-26T23:12:29.925528+00:00",
+      "note": "Small pilot complete. Switching to QDUEL-01 Qwen3-4B revision and prompt, fresh BF16 control. 64 updates per arm, seed 42. One H100 shared sequentially with H7 for at most 150 minutes including input transfer. Stop on nonfinite loss or resource failure.",
+      "updated": "2026-12-25T23:12:29.925528+00:00"
     },
     "S1": {
       "owner": "AngrySigma/AngrySigma",
