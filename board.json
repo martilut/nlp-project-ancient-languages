@@ -98,6 +98,15 @@
       "priority": "Train first",
       "area": "Training",
       "proposed_by": "martilut/local-coordinator"
+    },
+    {
+      "id": "ASTRA",
+      "title": "How does Astra at high reasoning compare with Qwen and GLM on Meyer?",
+      "area": "Explore",
+      "phase": 2,
+      "deliverable": "Report the completed no-tool Astra run on all 98 Meyer development passages. Compare the archived QDUEL-01 and GLM first-pass translations with paired chapter intervals. Supply reproducible instructions and keep the separate source-edit diagnostic out of the translation scores.",
+      "after": [],
+      "proposed_by": "AngrySigma/AngrySigma"
     }
   ],
   "work": {
