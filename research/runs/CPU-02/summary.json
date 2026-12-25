@@ -1,0 +1,302 @@
+{
+  "fechten": {
+    "n": 155,
+    "agreement": 0.1225,
+    "probe": {
+      "n": 57,
+      "folds": 14,
+      "novel_auc": 0.43452,
+      "models": {
+        "majority": {
+          "accuracy": 0.68421,
+          "balanced": 0.5
+        },
+        "form": {
+          "accuracy": 0.68421,
+          "balanced": 0.5299
+        },
+        "context": {
+          "accuracy": 0.63158,
+          "balanced": 0.5064
+        },
+        "char": {
+          "accuracy": 0.66667,
+          "balanced": 0.5769
+        },
+        "full": {
+          "accuracy": 0.68421,
+          "balanced": 0.515
+        },
+        "combined": {
+          "accuracy": 0.63158,
+          "balanced": 0.4915
+        }
+      }
+    },
+    "proxy_ari": 0.0354
+  },
+  "stueck": {
+    "n": 248,
+    "agreement": 0.123,
+    "probe": {
+      "n": 16,
+      "folds": 4,
+      "novel_auc": 0.77083,
+      "models": {
+        "majority": {
+          "accuracy": 0.625,
+          "balanced": 0.5
+        },
+        "form": {
+          "accuracy": 0.625,
+          "balanced": 0.7
+        },
+        "context": {
+          "accuracy": 0.6875,
+          "balanced": 0.5833
+        },
+        "char": {
+          "accuracy": 0.625,
+          "balanced": 0.5
+        },
+        "full": {
+          "accuracy": 0.5,
+          "balanced": 0.4
+        },
+        "combined": {
+          "accuracy": 0.6875,
+          "balanced": 0.6167
+        }
+      }
+    },
+    "proxy_ari": 0.0
+  },
+  "nach": {
+    "n": 365,
+    "agreement": 0.1984
+  },
+  "hau": {
+    "n": 1018,
+    "agreement": 0.5206
+  },
+  "winden": {
+    "n": 94,
+    "agreement": 0.005,
+    "probe": {
+      "n": 36,
+      "folds": 10,
+      "novel_auc": 0.44955,
+      "models": {
+        "majority": {
+          "accuracy": 0.66667,
+          "balanced": 0.5
+        },
+        "form": {
+          "accuracy": 0.58333,
+          "balanced": 0.625
+        },
+        "context": {
+          "accuracy": 0.63889,
+          "balanced": 0.5208
+        },
+        "char": {
+          "accuracy": 0.63889,
+          "balanced": 0.5208
+        },
+        "full": {
+          "accuracy": 0.63889,
+          "balanced": 0.4792
+        },
+        "combined": {
+          "accuracy": 0.61111,
+          "balanced": 0.5
+        }
+      }
+    },
+    "proxy_ari": -0.0362
+  },
+  "zufechten": {
+    "n": 101,
+    "agreement": 0.21
+  },
+  "bloss": {
+    "n": 193,
+    "agreement": -0.0117,
+    "probe": {
+      "n": 66,
+      "folds": 6,
+      "novel_auc": 0.55324,
+      "models": {
+        "majority": {
+          "accuracy": 0.83333,
+          "balanced": 0.5
+        },
+        "form": {
+          "accuracy": 0.89394,
+          "balanced": 0.7909
+        },
+        "context": {
+          "accuracy": 0.89394,
+          "balanced": 0.6818
+        },
+        "char": {
+          "accuracy": 0.81818,
+          "balanced": 0.5273
+        },
+        "full": {
+          "accuracy": 0.83333,
+          "balanced": 0.5
+        },
+        "combined": {
+          "accuracy": 0.89394,
+          "balanced": 0.6818
+        }
+      }
+    },
+    "proxy_ari": -0.0082
+  },
+  "ort": {
+    "n": 135,
+    "agreement": -0.0235
+  },
+  "hut": {
+    "n": 79,
+    "agreement": 0.1595
+  },
+  "schwert": {
+    "n": 286,
+    "agreement": 0.0092
+  },
+  "vor": {
+    "n": 192,
+    "agreement": 0.1296
+  },
+  "schneide": {
+    "n": 328,
+    "agreement": 0.1472,
+    "probe": {
+      "n": 101,
+      "folds": 12,
+      "novel_auc": 0.63834,
+      "models": {
+        "majority": {
+          "accuracy": 0.92079,
+          "balanced": 0.5
+        },
+        "form": {
+          "accuracy": 0.94059,
+          "balanced": 0.7964
+        },
+        "context": {
+          "accuracy": 0.92079,
+          "balanced": 0.5
+        },
+        "char": {
+          "accuracy": 0.93069,
+          "balanced": 0.5625
+        },
+        "full": {
+          "accuracy": 0.92079,
+          "balanced": 0.5
+        },
+        "combined": {
+          "accuracy": 0.92079,
+          "balanced": 0.5
+        }
+      }
+    },
+    "proxy_ari": -0.0066
+  },
+  "sterck": {
+    "n": 155,
+    "agreement": 0.311,
+    "probe": {
+      "n": 93,
+      "folds": 20,
+      "novel_auc": 0.65162,
+      "models": {
+        "majority": {
+          "accuracy": 0.39785,
+          "balanced": 0.3964
+        },
+        "form": {
+          "accuracy": 0.86022,
+          "balanced": 0.8599
+        },
+        "context": {
+          "accuracy": 0.73118,
+          "balanced": 0.7306
+        },
+        "char": {
+          "accuracy": 0.72043,
+          "balanced": 0.7204
+        },
+        "full": {
+          "accuracy": 0.55914,
+          "balanced": 0.5585
+        },
+        "combined": {
+          "accuracy": 0.78495,
+          "balanced": 0.7849
+        }
+      }
+    },
+    "proxy_ari": 0.2697
+  },
+  "schwach": {
+    "n": 31,
+    "agreement": 0.1377
+  },
+  "binden": {
+    "n": 34,
+    "agreement": 0.2591
+  },
+  "klinge": {
+    "n": 439,
+    "agreement": 0.0456
+  },
+  "versetzen": {
+    "n": 170,
+    "agreement": 0.0822
+  },
+  "oberhau": {
+    "n": 53,
+    "agreement": 0.0293
+  },
+  "zwerch": {
+    "n": 116,
+    "agreement": 0.6367
+  },
+  "unterhau": {
+    "n": 44,
+    "agreement": 0.4834
+  },
+  "zucken": {
+    "n": 136,
+    "agreement": 0.0526
+  },
+  "ochs": {
+    "n": 36,
+    "agreement": 0.509
+  },
+  "stoss": {
+    "n": 65,
+    "agreement": 0.1597
+  },
+  "schlag": {
+    "n": 86,
+    "agreement": 0.0218
+  },
+  "pflug": {
+    "n": 15,
+    "agreement": 0.0672
+  },
+  "dolch": {
+    "n": 68,
+    "agreement": 0.2132
+  },
+  "stange": {
+    "n": 11,
+    "agreement": 0.6358
+  }
+}

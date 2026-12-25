@@ -1,5 +1,33 @@
 [
   {
+    "category": "CPU-02 · Exploratory",
+    "date": "26 Dec 2026",
+    "title": "Spelling beat masked context for six rendering probes",
+    "text": "Across 369 examples spelling scored 71.70% balanced accuracy versus 58.72% for nearby words. English inflections can drive the gap. Senses await review.",
+    "evidence": "research/runs/CPU-02/report.md"
+  },
+  {
+    "category": "CPU-03 · Exploratory",
+    "date": "26 Dec 2026",
+    "title": "Qwen gained 23 edge matches after tuning",
+    "text": "Exact reference tuple F1 rose from 64.14 to 88.03 on archived F1 predictions. Side matches stayed at 84 of 93. This is a lexical proxy.",
+    "evidence": "research/runs/CPU-03/report.md"
+  },
+  {
+    "category": "CPU-04 · Exploratory",
+    "date": "26 Dec 2026",
+    "title": "Retrieval found the same family for 420 of 426 queries",
+    "text": "Hybrid hit@5 was 98.59% versus 76.67% expected at random. Historical relevance needs human judgment.",
+    "evidence": "research/runs/CPU-04/report.md"
+  },
+  {
+    "category": "CPU-05 · Exploratory",
+    "date": "26 Dec 2026",
+    "title": "Removing entire families reduced English cue prediction",
+    "text": "Character SVM scored 60.36% balanced accuracy after family removal versus 75.58% after removing the same number of random passages.",
+    "evidence": "research/runs/CPU-05/report.md"
+  },
+  {
     "category": "S4 · Qwen arm · Reported",
     "date": "25 Dec 2026",
     "title": "242 Meyer pairs recovered 76.6% of the full Qwen gain",
