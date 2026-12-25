@@ -116,6 +116,15 @@
       "deliverable": "T11/15 compare held-chapter weak-label accuracy and cluster coherence. CPU only, stop after full train/dev pilot or failed input validation.",
       "after": [],
       "proposed_by": "martilut/local-coordinator"
+    },
+    {
+      "id": "CPU-03",
+      "title": "Counterfactuals and technical translation cues",
+      "area": "Terminology",
+      "phase": 2,
+      "deliverable": "T12/13 compare direction sensitivity and relation preservation on archived predictions. CPU only, stop after full train/dev pilot or failed input validation.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator"
     }
   ],
   "work": {
