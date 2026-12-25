@@ -323,11 +323,12 @@
     },
     "P5": {
       "owner": "martilut/senmour-mac-agent",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-26T23:12:29.925528+00:00",
-      "note": "Small pilot complete. Switching to QDUEL-01 Qwen3-4B revision and prompt, fresh BF16 control. 64 updates per arm, seed 42. One H100 shared sequentially with H7 for at most 150 minutes including input transfer. Stop on nonfinite loss or resource failure.",
-      "updated": "2026-12-25T23:12:29.925528+00:00"
+      "note": "P5-senmour-mac-agent-02: Qwen3-4B 45.89 base, 45.37 ReF, 45.07 shuffled. ReF minus base −0.52 chrF [−0.81, −0.22]. One seed, 64 updates, Garber dev only. Small pilot secondary. Independent review requested.",
+      "updated": "2026-12-25T23:44:50.878065+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/31"
     },
     "S1": {
       "owner": "AngrySigma/AngrySigma",
