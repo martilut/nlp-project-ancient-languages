@@ -402,11 +402,12 @@
     },
     "CPU-02": {
       "owner": "martilut/local-coordinator",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-26T23:32:52.521980+00:00",
-      "note": "Scoped exploratory run, 30 CPU minutes per package maximum, no spend, no test data.",
-      "updated": "2026-12-25T23:32:52.521980+00:00"
+      "note": "CPU-02 · English wording proxy across six families. Spelling 71.70% versus nearby masked words 58.72% balanced accuracy. Sense labels pending.",
+      "updated": "2026-12-25T23:41:42.955957+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/30"
     },
     "CPU-03": {
       "owner": "martilut/local-coordinator",
