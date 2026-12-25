@@ -317,11 +317,12 @@
     },
     "ASTRA": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-26T16:19:23.372555+00:00",
-      "note": "Preparing the aggregate report and replay instructions for independent review. All 98 development results and 48 separate diagnostic outputs are already archived. No additional inference needed.",
-      "updated": "2026-12-25T16:19:23.372555+00:00"
+      "note": "Astra high returned 98/98 Meyer dev translations with no recorded tool calls. Garber chrF was 50.66 against 44.69 for base Qwen3-4B, 63.88 for tuned QDUEL-01 and 52.09 for GLM first pass including seven blanks. Tuned Qwen led Astra by 13.22 [11.77, 14.13]. Single reference, different serving budgets. All 48 source checks remain separate pending blind review. Instructions, replay and checks in #25 at 584facc.",
+      "updated": "2026-12-25T16:23:03.809351+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/25"
     }
   },
   "preferences": {
