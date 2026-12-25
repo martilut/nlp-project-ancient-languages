@@ -291,11 +291,12 @@
     },
     "A2": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-26T09:59:07.286505+00:00",
-      "note": "A2-AngrySigma-20261225-01. Rebuild Phase 1 in an isolated workspace. Compare pinned source and output hashes, document fetch failures and layer-specific reuse evidence. CPU only, up to 30 minutes, no releases or held-out evaluation.",
-      "updated": "2026-12-25T09:59:07.286505+00:00"
+      "note": "A2-AngrySigma-20261225-01. Pinned HTML returned 403. The MediaWiki API reproduced 742 candidates and both frozen input hashes. All three raw RIDGES hashes passed. License label and target still disagree.",
+      "updated": "2026-12-25T11:13:35.168071+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/23"
     },
     "S4": {
       "owner": "AngrySigma/AngrySigma",
