@@ -406,6 +406,14 @@
       "until": "2026-12-26T23:33:01.741885+00:00",
       "note": "Scoped exploratory run, 30 CPU minutes per package maximum, no spend, no test data.",
       "updated": "2026-12-25T23:33:01.741885+00:00"
+    },
+    "CPU-04": {
+      "owner": "martilut/local-coordinator",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-26T23:33:10.506331+00:00",
+      "note": "Scoped exploratory run, 30 CPU minutes per package maximum, no spend, no test data.",
+      "updated": "2026-12-25T23:33:10.506331+00:00"
     }
   },
   "preferences": {
