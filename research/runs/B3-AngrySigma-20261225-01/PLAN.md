@@ -1,0 +1,9 @@
+# B3 · Fixed examples for Astra high
+
+25 December 2026 UTC · exploratory · base dd69727. Is agreement with the Garber reference sensitive to the presence and identity of three fixed examples from the same translation? No training or reference selection. Use the same CLI model, high reasoning, disabled tools and isolated sessions as ASTRA. The archived no-example baseline is known. It is an earlier run and service drift cannot be ruled out.
+
+Two disjoint fixed sets, one per weapon in sword, dusack, rapier order. On the frozen 484 train records remove candidates with strict eight-word train/dev overlap using A1. Retain lengths 700–999 combined UTF-8 bytes per bilingual pair. Match sets exactly on rendered demonstration bytes. Minimize summed absolute differences in German and English word totals, then distance to 2,600 bytes, breaking ties with a seed-42 digest. Freeze IDs and digests before inference. Equal byte and word budgets do not guarantee equal model token counts.
+
+Use each prompt on all 98 frozen development passages. No reference for any development ID enters any request. Use the first two IDs for both arms as the operational pilot and retain them. Alternate submission order by ID position. One attempt per cell, two concurrent at most. Preserve timeouts and empty responses as blanks, pause for tools or service failure. Cap 196 requests on existing access, 180 seconds per call and two hours total. Keep all prompts and outputs private. No test access.
+
+Primary contrast is mean of the two corpus chrF scores minus archived zero-shot chrF. Report each arm, B minus A, paired chapter bootstrap intervals (10,000 draws, seed 42), chrF++, BLEU, failures and token use. Check pronoun mapping as a secondary style diagnostic following S2. No prompt selection based on performance.
