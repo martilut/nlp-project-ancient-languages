@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="912" height="498" viewBox="0 0 912 498" role="img" aria-labelledby="title desc">
+<title id="title">Qwen minus Astra, original and pronoun-mapped chrF</title>
+<desc id="desc">The mapped interval crosses zero at 121 training pairs. Both intervals are above zero at 242, 363 and 484 pairs.</desc>
+<rect width="912" height="498" fill="#fafbf9" rx="14"/>
+<g font-family="system-ui,sans-serif" fill="#1c3246">
+<text x="26" y="34" text-anchor="start" font-size="23" font-weight="700" fill="#1c3246">How much does pronoun choice change the gap?</text>
+<text x="26" y="60" text-anchor="start" font-size="15" font-weight="400" fill="#1c3246">Qwen3-4B minus Astra high  ·  98 Meyer passages  ·  chrF points</text>
+<path d="M28.00 87 L53.00 87" stroke="#006f68" stroke-width="4"/>
+<text x="61" y="92" text-anchor="start" font-size="15" font-weight="650" fill="#006f68">Original</text>
+<path d="M196.00 87 L221.00 87" stroke="#9d4812" stroke-width="4"/>
+<text x="229" y="92" text-anchor="start" font-size="15" font-weight="650" fill="#9d4812">Pronouns mapped</text>
+<text x="26" y="125" text-anchor="start" font-size="14" font-weight="650" fill="#1c3246">Train pairs</text>
+<text x="822" y="125" text-anchor="middle" font-size="14" font-weight="650" fill="#1c3246">Gap</text>
+<path d="M183.00 136 L183.00 438" stroke="#dce4e4" stroke-width="1"/>
+<text x="183" y="125" text-anchor="middle" font-size="13" font-weight="400" fill="#1c3246">-8</text>
+<path d="M231.00 136 L231.00 438" stroke="#dce4e4" stroke-width="1"/>
+<text x="231" y="125" text-anchor="middle" font-size="13" font-weight="400" fill="#1c3246">-6</text>
+<path d="M279.00 136 L279.00 438" stroke="#dce4e4" stroke-width="1"/>
+<text x="279" y="125" text-anchor="middle" font-size="13" font-weight="400" fill="#1c3246">-4</text>
+<path d="M327.00 136 L327.00 438" stroke="#dce4e4" stroke-width="1"/>
+<text x="327" y="125" text-anchor="middle" font-size="13" font-weight="400" fill="#1c3246">-2</text>
+<path d="M375.00 136 L375.00 438" stroke="#93a3aa" stroke-width="2"/>
+<text x="375" y="125" text-anchor="middle" font-size="13" font-weight="400" fill="#1c3246">0</text>
+<path d="M423.00 136 L423.00 438" stroke="#dce4e4" stroke-width="1"/>
+<text x="423" y="125" text-anchor="middle" font-size="13" font-weight="400" fill="#1c3246">+2</text>
+<path d="M471.00 136 L471.00 438" stroke="#dce4e4" stroke-width="1"/>
+<text x="471" y="125" text-anchor="middle" font-size="13" font-weight="400" fill="#1c3246">+4</text>
+<path d="M519.00 136 L519.00 438" stroke="#dce4e4" stroke-width="1"/>
+<text x="519" y="125" text-anchor="middle" font-size="13" font-weight="400" fill="#1c3246">+6</text>
+<path d="M567.00 136 L567.00 438" stroke="#dce4e4" stroke-width="1"/>
+<text x="567" y="125" text-anchor="middle" font-size="13" font-weight="400" fill="#1c3246">+8</text>
+<path d="M615.00 136 L615.00 438" stroke="#dce4e4" stroke-width="1"/>
+<text x="615" y="125" text-anchor="middle" font-size="13" font-weight="400" fill="#1c3246">+10</text>
+<path d="M663.00 136 L663.00 438" stroke="#dce4e4" stroke-width="1"/>
+<text x="663" y="125" text-anchor="middle" font-size="13" font-weight="400" fill="#1c3246">+12</text>
+<path d="M711.00 136 L711.00 438" stroke="#dce4e4" stroke-width="1"/>
+<text x="711" y="125" text-anchor="middle" font-size="13" font-weight="400" fill="#1c3246">+14</text>
+<text x="75" y="163" text-anchor="end" font-size="16" font-weight="650" fill="#1c3246">0</text>
+<path d="M200.08 149 L285.98 149" stroke="#006f68" stroke-width="2"/>
+<path d="M200.08 145 L200.08 153" stroke="#006f68" stroke-width="2"/>
+<path d="M285.98 145 L285.98 153" stroke="#006f68" stroke-width="2"/>
+<circle cx="231.58" cy="149" r="5" fill="#006f68"/>
+<text x="822" y="154" text-anchor="middle" font-size="14" font-weight="650" fill="#006f68">-5.98</text>
+<path d="M168.29 167 L278.21 167" stroke="#9d4812" stroke-width="2"/>
+<path d="M168.29 163 L168.29 171" stroke="#9d4812" stroke-width="2"/>
+<path d="M278.21 163 L278.21 171" stroke="#9d4812" stroke-width="2"/>
+<circle cx="208.30" cy="167" r="5" fill="#9d4812"/>
+<text x="822" y="172" text-anchor="middle" font-size="14" font-weight="650" fill="#9d4812">-6.95</text>
+<text x="75" y="214" text-anchor="end" font-size="16" font-weight="650" fill="#1c3246">48</text>
+<path d="M236.49 200 L324.72 200" stroke="#006f68" stroke-width="2"/>
+<path d="M236.49 196 L236.49 204" stroke="#006f68" stroke-width="2"/>
+<path d="M324.72 196 L324.72 204" stroke="#006f68" stroke-width="2"/>
+<circle cx="285.31" cy="200" r="5" fill="#006f68"/>
+<text x="822" y="205" text-anchor="middle" font-size="14" font-weight="650" fill="#006f68">-3.74</text>
+<path d="M176.60 218 L297.05 218" stroke="#9d4812" stroke-width="2"/>
+<path d="M176.60 214 L176.60 222" stroke="#9d4812" stroke-width="2"/>
+<path d="M297.05 214 L297.05 222" stroke="#9d4812" stroke-width="2"/>
+<circle cx="238.45" cy="218" r="5" fill="#9d4812"/>
+<text x="822" y="223" text-anchor="middle" font-size="14" font-weight="650" fill="#9d4812">-5.69</text>
+<text x="75" y="265" text-anchor="end" font-size="16" font-weight="650" fill="#1c3246">121</text>
+<path d="M403.78 251 L483.35 251" stroke="#006f68" stroke-width="2"/>
+<path d="M403.78 247 L403.78 255" stroke="#006f68" stroke-width="2"/>
+<path d="M483.35 247 L483.35 255" stroke="#006f68" stroke-width="2"/>
+<circle cx="438.02" cy="251" r="5" fill="#006f68"/>
+<text x="822" y="256" text-anchor="middle" font-size="14" font-weight="650" fill="#006f68">+2.63</text>
+<path d="M322.22 269 L407.52 269" stroke="#9d4812" stroke-width="2"/>
+<path d="M322.22 265 L322.22 273" stroke="#9d4812" stroke-width="2"/>
+<path d="M407.52 265 L407.52 273" stroke="#9d4812" stroke-width="2"/>
+<circle cx="359.01" cy="269" r="5" fill="#9d4812"/>
+<text x="822" y="274" text-anchor="middle" font-size="14" font-weight="650" fill="#9d4812">-0.67</text>
+<text x="75" y="316" text-anchor="end" font-size="16" font-weight="650" fill="#1c3246">242</text>
+<path d="M554.55 302 L612.20 302" stroke="#006f68" stroke-width="2"/>
+<path d="M554.55 298 L554.55 306" stroke="#006f68" stroke-width="2"/>
+<path d="M612.20 298 L612.20 306" stroke="#006f68" stroke-width="2"/>
+<circle cx="584.67" cy="302" r="5" fill="#006f68"/>
+<text x="822" y="307" text-anchor="middle" font-size="14" font-weight="650" fill="#006f68">+8.74</text>
+<path d="M474.26 320 L535.32 320" stroke="#9d4812" stroke-width="2"/>
+<path d="M474.26 316 L474.26 324" stroke="#9d4812" stroke-width="2"/>
+<path d="M535.32 316 L535.32 324" stroke="#9d4812" stroke-width="2"/>
+<circle cx="505.66" cy="320" r="5" fill="#9d4812"/>
+<text x="822" y="325" text-anchor="middle" font-size="14" font-weight="650" fill="#9d4812">+5.44</text>
+<text x="75" y="367" text-anchor="end" font-size="16" font-weight="650" fill="#1c3246">363</text>
+<path d="M604.44 353 L675.84 353" stroke="#006f68" stroke-width="2"/>
+<path d="M604.44 349 L604.44 357" stroke="#006f68" stroke-width="2"/>
+<path d="M675.84 349 L675.84 357" stroke="#006f68" stroke-width="2"/>
+<circle cx="644.21" cy="353" r="5" fill="#006f68"/>
+<text x="822" y="358" text-anchor="middle" font-size="14" font-weight="650" fill="#006f68">+11.22</text>
+<path d="M526.58 371 L598.01 371" stroke="#9d4812" stroke-width="2"/>
+<path d="M526.58 367 L526.58 375" stroke="#9d4812" stroke-width="2"/>
+<path d="M598.01 367 L598.01 375" stroke="#9d4812" stroke-width="2"/>
+<circle cx="565.20" cy="371" r="5" fill="#9d4812"/>
+<text x="822" y="376" text-anchor="middle" font-size="14" font-weight="650" fill="#9d4812">+7.92</text>
+<text x="75" y="418" text-anchor="end" font-size="16" font-weight="650" fill="#1c3246">484</text>
+<path d="M657.54 404 L714.20 404" stroke="#006f68" stroke-width="2"/>
+<path d="M657.54 400 L657.54 408" stroke="#006f68" stroke-width="2"/>
+<path d="M714.20 400 L714.20 408" stroke="#006f68" stroke-width="2"/>
+<circle cx="692.32" cy="404" r="5" fill="#006f68"/>
+<text x="822" y="409" text-anchor="middle" font-size="14" font-weight="650" fill="#006f68">+13.22</text>
+<path d="M586.78 422 L633.30 422" stroke="#9d4812" stroke-width="2"/>
+<path d="M586.78 418 L586.78 426" stroke="#9d4812" stroke-width="2"/>
+<path d="M633.30 418 L633.30 426" stroke="#9d4812" stroke-width="2"/>
+<circle cx="613.31" cy="422" r="5" fill="#9d4812"/>
+<text x="822" y="427" text-anchor="middle" font-size="14" font-weight="650" fill="#9d4812">+9.93</text>
+<text x="26" y="474" text-anchor="start" font-size="14" font-weight="400" fill="#1c3246">95% paired chapter intervals  ·  One training seed  ·  Positive values favor Qwen</text>
+</g></svg>
