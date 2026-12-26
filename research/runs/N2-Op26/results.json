@@ -1,0 +1,89 @@
+{
+  "42": {
+    "metrics": {
+      "lookup": {
+        "accuracy": 83.40942690668753,
+        "cer": 6.5463863053055595,
+        "novel_accuracy": 6.493506493506493
+      },
+      "alone": {
+        "accuracy": 80.34829115575268,
+        "cer": 6.147982267833482,
+        "novel_accuracy": 27.78433687524597
+      },
+      "hybrid": {
+        "accuracy": 85.76180537438039,
+        "cer": 4.752497812600865,
+        "novel_accuracy": 27.78433687524597
+      },
+      "vs_lookup": {
+        "pp": 2.352378467692843,
+        "interval95": [
+          1.968029397647314,
+          2.785894379512081
+        ],
+        "wins": 1202,
+        "losses": 120
+      }
+    },
+    "summary": {
+      "arch": "cnn",
+      "device": "cpu",
+      "threads": 4,
+      "train": 233937,
+      "dev": 45996,
+      "seed": 42,
+      "torch": "2.16.0+cpu",
+      "parameters": 102398,
+      "cnn": {
+        "accuracy": 80.34829115575268,
+        "cer": 6.147982267833482
+      },
+      "dictionary_cnn": {
+        "accuracy": 85.76180537438039,
+        "cer": 4.752497812600865
+      },
+      "seconds": 347.0689651290886,
+      "term_counts": {
+        "schwerdt": 27,
+        "ort": 17,
+        "oberhauw": 18,
+        "hauw": 95,
+        "zornhauw": 11,
+        "winden": 1,
+        "sterck": 3
+      },
+      "changed": {
+        "schwerdt": 19,
+        "ort": 8,
+        "oberhauw": 18,
+        "hauw": 95,
+        "zornhauw": 10,
+        "winden": 0,
+        "sterck": 3
+      }
+    },
+    "unseen": 5082,
+    "transfer": {
+      "target": "ridges",
+      "n": 11329,
+      "cnn": {
+        "accuracy": 52.696619295613026,
+        "cer": 26.7034274501576
+      },
+      "dictionary_cnn": {
+        "accuracy": 52.35237002383264,
+        "cer": 27.33209219171845
+      }
+    },
+    "sha256": {
+      "summary.json": "66b0525853cad2fe0a32ad4d517821bc8f91bd859f2baa7e25352b4381946400",
+      "dev.json": "f6f7c4aec3d76ce8a9d5abf778a519d65c4aac506b64baad60769223fd240d73",
+      "transfer.json": "5fa2715638ef43c748ef7aa40bda380d306549c41b3bb11d268113971e643d54",
+      "meyer-normalized.jsonl": "e02a1eb302b346bfc46b01c0c8f4c39c68be61222103741a837f5dff0c0f0718",
+      "model.pt": "2c1cf7f07eda94f637c14e89e240f5c4544f24b0a548c2493fd2ec13616bdf1d",
+      "anselm-train.tsv": "52a71eb74c9cfff3aa04ce2b7b4ec8055c67fc9d424bbe313557d6f561b7d740",
+      "anselm-dev.tsv": "26fbb0fac34fa7b66c668de08366d9d5ae14eb75a384f8cca848fdda1493bba7"
+    }
+  }
+}
