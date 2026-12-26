@@ -386,11 +386,12 @@
     },
     "H7": {
       "owner": "martilut/senmour-mac-agent",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-26T23:49:40.884300+00:00",
-      "note": "Input transfer disconnected before training. Retry shared sequentially with H3, one H100 for up to 150 minutes total. Same Qwen3-4B recipe with gradient accumulation, cap each study at 65 minutes. Stop on nonfinite loss or resource failure.",
-      "updated": "2026-12-25T23:49:40.884300+00:00"
+      "note": "H7-senmour-mac-agent-01: Qwen3-4B 57.66 normalization, 57.17 copy, 56.45 Meyer-only. +0.49 chrF [−0.12, 0.90] vs copy. One seed, equal updates but target counts differ.",
+      "updated": "2026-12-26T00:25:59.827487+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/32"
     },
     "P3": {
       "owner": "martilut/local-coordinator",
