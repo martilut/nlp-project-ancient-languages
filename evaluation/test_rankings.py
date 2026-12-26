@@ -43,6 +43,8 @@ class Rankings(unittest.TestCase):
             page.wait_for_selector("#registry tr")
             primary = page.locator("#metrics").inner_text()
             registry = page.locator("#registry").inner_text()
+            for arm in ("A", "B"):
+                self.assertIn("B3-AngrySigma-20261225-01-" + arm, primary)
             self.assertIn("52.09", primary)
             self.assertNotIn("selective retries", primary)
             self.assertIn("glm-retry", registry)
