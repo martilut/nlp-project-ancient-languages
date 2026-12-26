@@ -1,0 +1,290 @@
+{
+  "42": {
+    "metrics": {
+      "lookup": {
+        "accuracy": 82.40797952158178,
+        "cer": 5.61965846690629,
+        "novel_accuracy": 17.726991970352067
+      },
+      "alone": {
+        "accuracy": 74.58734221908377,
+        "cer": 6.546713956069436,
+        "novel_accuracy": 36.81284743668932
+      },
+      "hybrid": {
+        "accuracy": 85.135492982611,
+        "cer": 3.8927960503770636,
+        "novel_accuracy": 36.81284743668932
+      },
+      "vs_lookup": {
+        "pp": 2.727513461029217,
+        "interval95": [
+          2.1001683465148133,
+          3.490528431827884
+        ],
+        "wins": 337,
+        "losses": 28
+      },
+      "vs_cnn": {
+        "pp": -0.26480713213875895,
+        "interval95": [
+          -0.5762359943032211,
+          0.01852931673796178
+        ],
+        "wins": 112,
+        "losses": 142
+      }
+    },
+    "summary": {
+      "arch": "bilstm",
+      "device": "cpu",
+      "threads": 4,
+      "train": 48987,
+      "dev": 11329,
+      "seed": 42,
+      "torch": "2.16.0+cpu",
+      "parameters": 129245,
+      "bilstm": {
+        "accuracy": 74.58734221908377,
+        "cer": 6.546713956069436
+      },
+      "dictionary_bilstm": {
+        "accuracy": 85.135492982611,
+        "cer": 3.8927960503770636
+      },
+      "seconds": 166.2725558381062,
+      "term_counts": {
+        "schwerdt": 27,
+        "ort": 17,
+        "oberhauw": 18,
+        "hauw": 95,
+        "zornhauw": 11,
+        "winden": 1,
+        "sterck": 3
+      },
+      "changed": {
+        "schwerdt": 0,
+        "ort": 13,
+        "oberhauw": 0,
+        "hauw": 29,
+        "zornhauw": 0,
+        "winden": 0,
+        "sterck": 3
+      }
+    },
+    "unseen": 1619,
+    "transfer": {
+      "target": "anselm",
+      "n": 45996,
+      "bilstm": {
+        "accuracy": 43.821201843638576,
+        "cer": 21.011915007949828
+      },
+      "dictionary_bilstm": {
+        "accuracy": 47.7324115140447,
+        "cer": 19.85965446568798
+      }
+    },
+    "sha256": {
+      "summary.json": "ede0255cc71ccd03a8fea9fb3756094ad3c6a6865ba92cabff58222d64300be0",
+      "dev.json": "903c0aa7276101cc7054aba5ad195944dbe9a3bfc6acba3c1fb6718c7e3ec7e0",
+      "transfer.json": "f98a817bc1ffb4cadba1df7a1a5319a38cb9c2796db93907acc8c03b16afef32",
+      "meyer-normalized.jsonl": "83dea5d71be27f84d36afb3a295eb8d9455f4436a1c7dfd789882f6ebb4be9d6",
+      "model.pt": "44ce956fb18861c87622979f7483eab01e863c3990874b36a44707f2b98db604",
+      "ridges-train.tsv": "577367d79e44aa56393151e7d3af013a7b90730e2501ee424546b1cc13537bda",
+      "ridges-dev.tsv": "6d1c1df327c9c3a8f684b868d25fee50ee0eccb8d801a52bd0b7ff58132a0cee"
+    }
+  },
+  "7": {
+    "metrics": {
+      "lookup": {
+        "accuracy": 82.40797952158178,
+        "cer": 5.61965846690629,
+        "novel_accuracy": 17.726991970352067
+      },
+      "alone": {
+        "accuracy": 74.92276458645954,
+        "cer": 6.3561173975623095,
+        "novel_accuracy": 36.62754786905497
+      },
+      "hybrid": {
+        "accuracy": 85.10901226939713,
+        "cer": 3.894201343550489,
+        "novel_accuracy": 36.62754786905497
+      },
+      "vs_lookup": {
+        "pp": 2.701032747815341,
+        "interval95": [
+          2.06635372578459,
+          3.454750357547891
+        ],
+        "wins": 347,
+        "losses": 41
+      },
+      "vs_cnn": {
+        "pp": -0.326595462971136,
+        "interval95": [
+          -0.6222231086291716,
+          -0.062834076145386
+        ],
+        "wins": 90,
+        "losses": 127
+      }
+    },
+    "summary": {
+      "arch": "bilstm",
+      "device": "cpu",
+      "threads": 4,
+      "train": 48987,
+      "dev": 11329,
+      "seed": 7,
+      "torch": "2.16.0+cpu",
+      "parameters": 129245,
+      "bilstm": {
+        "accuracy": 74.92276458645952,
+        "cer": 6.3561173975623095
+      },
+      "dictionary_bilstm": {
+        "accuracy": 85.10901226939713,
+        "cer": 3.894201343550489
+      },
+      "seconds": 157.516544964863,
+      "term_counts": {
+        "schwerdt": 27,
+        "ort": 17,
+        "oberhauw": 18,
+        "hauw": 95,
+        "zornhauw": 11,
+        "winden": 1,
+        "sterck": 3
+      },
+      "changed": {
+        "schwerdt": 0,
+        "ort": 17,
+        "oberhauw": 1,
+        "hauw": 15,
+        "zornhauw": 2,
+        "winden": 0,
+        "sterck": 3
+      }
+    },
+    "unseen": 1619,
+    "transfer": {
+      "target": "anselm",
+      "n": 45996,
+      "bilstm": {
+        "accuracy": 44.54735194364727,
+        "cer": 20.681704926484205
+      },
+      "dictionary_bilstm": {
+        "accuracy": 47.68240716584051,
+        "cer": 19.79412746833539
+      }
+    },
+    "sha256": {
+      "summary.json": "74169fd7b21b81412e6184978142ae285aef7f03f670875f7858edb52ad0dde9",
+      "dev.json": "aad38f2820b95cfca838949e8af3b20d7e7f5d2f308675c7a62d9b5824d5b2de",
+      "transfer.json": "063f2efdedb3d8ec31a6f46ab463b871fa9790bf7b772b00727a05b3c939ba29",
+      "meyer-normalized.jsonl": "9392d73e3320166358932190aba6a4f88b69564395f8ca3690797d711ec4bc55",
+      "model.pt": "65698afd702ce763d808dd281ede5205d39e7adb3c3cb3e5e3cf98111bf2fd2d",
+      "ridges-train.tsv": "577367d79e44aa56393151e7d3af013a7b90730e2501ee424546b1cc13537bda",
+      "ridges-dev.tsv": "6d1c1df327c9c3a8f684b868d25fee50ee0eccb8d801a52bd0b7ff58132a0cee"
+    }
+  },
+  "123": {
+    "metrics": {
+      "lookup": {
+        "accuracy": 82.40797952158178,
+        "cer": 5.61965846690629,
+        "novel_accuracy": 17.726991970352067
+      },
+      "alone": {
+        "accuracy": 75.37293671109542,
+        "cer": 6.312736911252952,
+        "novel_accuracy": 37.43051266213712
+      },
+      "hybrid": {
+        "accuracy": 85.22376202665724,
+        "cer": 3.8684820879397,
+        "novel_accuracy": 37.43051266213712
+      },
+      "vs_lookup": {
+        "pp": 2.81578250507547,
+        "interval95": [
+          2.1458067590588334,
+          3.6062173693504227
+        ],
+        "wins": 365,
+        "losses": 46
+      },
+      "vs_cnn": {
+        "pp": -0.07061523523700239,
+        "interval95": [
+          -0.38130048027566593,
+          0.22710984322045089
+        ],
+        "wins": 130,
+        "losses": 138
+      }
+    },
+    "summary": {
+      "arch": "bilstm",
+      "device": "cpu",
+      "threads": 4,
+      "train": 48987,
+      "dev": 11329,
+      "seed": 123,
+      "torch": "2.16.0+cpu",
+      "parameters": 129245,
+      "bilstm": {
+        "accuracy": 75.37293671109542,
+        "cer": 6.312736911252952
+      },
+      "dictionary_bilstm": {
+        "accuracy": 85.22376202665725,
+        "cer": 3.8684820879397
+      },
+      "seconds": 154.93392707803287,
+      "term_counts": {
+        "schwerdt": 27,
+        "ort": 17,
+        "oberhauw": 18,
+        "hauw": 95,
+        "zornhauw": 11,
+        "winden": 1,
+        "sterck": 3
+      },
+      "changed": {
+        "schwerdt": 27,
+        "ort": 12,
+        "oberhauw": 0,
+        "hauw": 11,
+        "zornhauw": 0,
+        "winden": 0,
+        "sterck": 3
+      }
+    },
+    "unseen": 1619,
+    "transfer": {
+      "target": "anselm",
+      "n": 45996,
+      "bilstm": {
+        "accuracy": 44.077745890947035,
+        "cer": 20.738273707371402
+      },
+      "dictionary_bilstm": {
+        "accuracy": 47.223671623619445,
+        "cer": 19.81051073274566
+      }
+    },
+    "sha256": {
+      "summary.json": "b5e7725dbff8bb8f8373eb1c05ca84d6790160478a1ccf343433779c3e9bf25a",
+      "dev.json": "8fb25a183243dd222b700cca496fc326019fde8b6202e810832fe2755523444a",
+      "transfer.json": "320955edac16375db95c77c19a68bf4c77332903eb295e8c151af016b2589d71",
+      "meyer-normalized.jsonl": "54c1832561acc3b63c3ea6e7f8a81baa75d4908c77173d2321326e8e693bb476",
+      "model.pt": "01785981be17b7316fca854a22d2758956163216b9a8a1b0ba4d965fbf8cf8a2",
+      "ridges-train.tsv": "577367d79e44aa56393151e7d3af013a7b90730e2501ee424546b1cc13537bda",
+      "ridges-dev.tsv": "6d1c1df327c9c3a8f684b868d25fee50ee0eccb8d801a52bd0b7ff58132a0cee"
+    }
+  }
+}
