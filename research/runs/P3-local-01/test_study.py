@@ -41,6 +41,15 @@ class Tests(unittest.TestCase):
         with self.assertRaises(ValueError):
             partition(rows,'x','a')
 
+    def test_reject_unreviewed_or_inconsistent_annotations(self):
+        rows = [dict(id=i, family='x', group=i, sense=s, adjudicated=True)
+                for i, s in [(1, 'a'), (2, 'b')]]
+        for flag in ['false', 1, None]:
+            with self.assertRaises(ValueError):
+                partition([dict(rows[0], adjudicated=flag), rows[1]], 'x', 'a')
+        with self.assertRaises(ValueError):
+            partition(rows + [dict(rows[0], group=3)], 'x', 'a')
+
     def test_summary(self):
         s=json.loads(Path(__file__).with_name('summary.json').read_text())
         p=s['predictions']

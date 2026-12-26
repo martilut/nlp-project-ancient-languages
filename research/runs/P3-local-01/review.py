@@ -11,8 +11,13 @@ def partition(rows, family, sense):
     # Hold out the entire witness group, including passages with multiple senses.
     relevant=[r for r in rows if r['family']==family]
     if not relevant or not sense or any(not r['sense'] or not r['group'] or
-                                     not r['adjudicated'] for r in relevant):
+                                     r['adjudicated'] is not True for r in relevant):
         raise ValueError('Adjudicate every occurrence and assign witness groups first')
+    by_id = {}
+    for row in rows:
+        group = row.get('group')
+        if group and by_id.setdefault(row['id'], group) != group:
+            raise ValueError('Conflicting witness groups for a passage')
     groups={r['group'] for r in relevant if r['sense']==sense}
     held={r['id'] for r in relevant if r['group'] in groups}
     keep={r['id'] for r in relevant}-held
