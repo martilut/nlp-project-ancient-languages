@@ -440,11 +440,12 @@
     },
     "H3": {
       "owner": "martilut/senmour-mac-agent",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-26T23:45:58.355669+00:00",
-      "note": "Qwen3-4B native versus 128 bilingual Meyer-train BPE merges. One matched Meyer epoch each, seed 42, train new tied rows. One H100, 100 minutes max, stop on nonfinite loss or resource failure.",
-      "updated": "2026-12-25T23:45:58.355669+00:00"
+      "note": "H3-senmour-mac-agent-01: 128 bilingual merges reduced source tokens 14.25% but Qwen3-4B chrF fell 56.34 to 52.37 (−3.98 [−5.33, −2.05]). One seed, single retention probe.",
+      "updated": "2026-12-26T00:26:50.361162+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/33"
     }
   },
   "preferences": {
