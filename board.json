@@ -397,19 +397,19 @@
     },
     "P1": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "open",
       "approval": "",
       "until": "2026-12-27T14:01:18.750168+00:00",
-      "note": "Preparing the 26 December P1 evidence for review alongside the related sources studies. Existing development evidence only. No new training or test access.",
-      "updated": "2026-12-26T14:01:18.750168+00:00"
+      "note": "Partial. Traced 135 candidates and isolated witness and transcription issues. Leave all material quarantined pending independent translations, provenance checks and expert decisions. https://github.com/martilut/nlp-project-ancient-languages/pull/45 at fa913b0ba",
+      "updated": "2026-12-26T14:12:48.873878+00:00"
     },
     "P2": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "open",
       "approval": "",
       "until": "2026-12-27T14:01:18.750168+00:00",
-      "note": "Preparing the 26 December P2 evidence for review alongside the related sources studies. Existing development evidence only. No new training or test access.",
-      "updated": "2026-12-26T14:01:18.750168+00:00"
+      "note": "Partial. Reviewed 19 Luther signatures and 16 GHDI units against source editions. Unresolved boundaries, omission and use permissions keep all units out of training and scoring. https://github.com/martilut/nlp-project-ancient-languages/pull/45 at fa913b0ba",
+      "updated": "2026-12-26T14:12:48.873878+00:00"
     },
     "F3": {
       "owner": "martilut/local-coordinator",
@@ -460,11 +460,12 @@
     },
     "S4": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-27T14:01:18.750168+00:00",
-      "note": "Preparing the 26 December S4 evidence for review alongside the related translation studies. Existing development evidence only. No new training or test access.",
-      "updated": "2026-12-26T14:01:18.750168+00:00"
+      "note": "All five nested budgets are available for Qwen, OPUS and NLLB. Normalized absolute chrF areas were 58.31, 41.95 and 43.14 respectively. Qwen minus OPUS gain area was −0.96 [−3.44, 1.02]. Keep cap hits in the primary result. https://github.com/martilut/nlp-project-ancient-languages/pull/43 at a78b245a3",
+      "updated": "2026-12-26T14:12:48.873878+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/43"
     },
     "ASTRA": {
       "owner": "AngrySigma/AngrySigma",
@@ -477,11 +478,12 @@
     },
     "S2": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-27T14:01:18.750168+00:00",
-      "note": "Preparing the 26 December S2 evidence for review alongside the related translation studies. Existing development evidence only. No new training or test access.",
-      "updated": "2026-12-26T14:01:18.750168+00:00"
+      "note": "Extends #26 with three OPUS and NLLB seeds, matched budget checks and Qwen instruction sensitivity. Mean chrF was 47.21 and 46.53. The adapted Qwen prompt change was +0.11 [−0.09, 0.38]. No claim of Qwen seed replication. https://github.com/martilut/nlp-project-ancient-languages/pull/43 at a78b245a3",
+      "updated": "2026-12-26T14:12:48.873878+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/43"
     },
     "B3": {
       "owner": "AngrySigma/AngrySigma",
@@ -557,115 +559,127 @@
     },
     "C1": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-27T14:01:18.750168+00:00",
-      "note": "Preparing the 26 December C1 evidence for review alongside the related translation studies. Existing development evidence only. No new training or test access.",
-      "updated": "2026-12-26T14:01:18.750168+00:00"
+      "note": "Replayed both pinned direct baselines on H100. Qwen3-4B scored 44.87 and NLLB 33.73 chrF on 98 dev passages. Hardware, timing and alert differences documented. https://github.com/martilut/nlp-project-ancient-languages/pull/43 at a78b245a3",
+      "updated": "2026-12-26T14:12:48.873878+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/43"
     },
     "B1": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-27T14:01:18.750168+00:00",
-      "note": "Preparing the 26 December B1 evidence for review alongside the related translation studies. Existing development evidence only. No new training or test access.",
-      "updated": "2026-12-26T14:01:18.750168+00:00"
+      "note": "Qwen3 direct chrF was 20.52, 34.91, 44.87 and 47.26 at 0.6B, 1.7B, 4B and 8B. The paired 8B gain over 4B was 2.39 [1.20, 3.68]. See C1 for the common 4B control. https://github.com/martilut/nlp-project-ancient-languages/pull/43 at a78b245a3",
+      "updated": "2026-12-26T14:12:48.873878+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/43"
     },
     "F2": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-27T14:01:18.750168+00:00",
-      "note": "Preparing the 26 December F2 evidence for review alongside the related translation studies. Existing development evidence only. No new training or test access.",
-      "updated": "2026-12-26T14:01:18.750168+00:00"
+      "note": "NLLB-600M adaptation improved from 31.58 to 45.94 chrF, +14.35 [11.76, 16.25] on all 98 passages. Seven tuned outputs hit the cap. This control differs from C1. https://github.com/martilut/nlp-project-ancient-languages/pull/43 at a78b245a3",
+      "updated": "2026-12-26T14:12:48.873878+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/43"
     },
     "H4": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-27T14:01:18.750168+00:00",
-      "note": "Preparing the 26 December H4 evidence for review alongside the related translation studies. Existing development evidence only. No new training or test access.",
-      "updated": "2026-12-26T14:01:18.750168+00:00"
+      "note": "Synthetic letters reached 48.48 chrF, matched replay 48.97 and Meyer only 46.41. Letters minus replay was −0.49 [−1.39, 0.52]. One seed and synthetic English. Follow-up #35. https://github.com/martilut/nlp-project-ancient-languages/pull/43 at a78b245a3",
+      "updated": "2026-12-26T14:12:48.873878+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/43"
     },
     "H6": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "open",
       "approval": "",
       "until": "2026-12-27T14:01:18.750168+00:00",
-      "note": "Preparing the 26 December H6 evidence for review alongside the related translation studies. Existing development evidence only. No new training or test access.",
-      "updated": "2026-12-26T14:01:18.750168+00:00"
+      "note": "Partial. OPUS normalization gained 2.29 chrF, NLLB 0.58 and Qwen lost 1.07. Bilingual minus LLM change +3.36 [2.09, 4.27]. Blinded AI pilot only. Needs qualified error adjudication and prerequisite review. https://github.com/martilut/nlp-project-ancient-languages/pull/43 at a78b245a3",
+      "updated": "2026-12-26T14:12:48.873878+00:00"
     },
     "NORM26": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-27T14:01:18.750168+00:00",
-      "note": "Preparing the 26 December NORM26 evidence for review alongside the related normalization studies. Existing development evidence only. No new training or test access.",
-      "updated": "2026-12-26T14:01:18.750168+00:00"
+      "note": "28 normalization conditions covering matched seeds and transfer. Seed-42 hybrid accuracy on RIDGES was 85.4003% CNN and 85.1355% BiLSTM. Anselm CNN reached 85.7618%. Original review decisions unchanged. https://github.com/martilut/nlp-project-ancient-languages/pull/44 at 36a8bf25d",
+      "updated": "2026-12-26T14:12:48.873878+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/44"
     },
     "P4": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-27T14:01:18.750168+00:00",
-      "note": "Preparing the 26 December P4 evidence for review alongside the related sources studies. Existing development evidence only. No new training or test access.",
-      "updated": "2026-12-26T14:01:18.750168+00:00"
+      "note": "Desk audit complete. The 1546 list supports a count of three but does not establish which actions. Treat the triad as an interpretive parallel. Expert interpretation remains open. https://github.com/martilut/nlp-project-ancient-languages/pull/45 at fa913b0ba",
+      "updated": "2026-12-26T14:12:48.873878+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/45"
     },
     "A5": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "open",
       "approval": "",
       "until": "2026-12-27T14:01:18.750168+00:00",
-      "note": "Preparing the 26 December A5 evidence for review alongside the related sources studies. Existing development evidence only. No new training or test access.",
-      "updated": "2026-12-26T14:01:18.750168+00:00"
+      "note": "Partial. Both AI passes covered 162 notes and agreed on 153 primary labels. Seventeen notes need independent human adjudication. Keep the two readings separate. https://github.com/martilut/nlp-project-ancient-languages/pull/45 at fa913b0ba",
+      "updated": "2026-12-26T14:12:48.873878+00:00"
     },
     "A6": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-27T14:01:18.750168+00:00",
-      "note": "Preparing the 26 December A6 evidence for review alongside the related sources studies. Existing development evidence only. No new training or test access.",
-      "updated": "2026-12-26T14:01:18.750168+00:00"
+      "note": "Checked 219 supplemental passages for coverage, rights and overlap. Quarantine the draft English and all supplemental rows from training, retrieval and scoring. https://github.com/martilut/nlp-project-ancient-languages/pull/45 at fa913b0ba",
+      "updated": "2026-12-26T14:12:48.873878+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/45"
     },
     "A7": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-27T14:01:18.750168+00:00",
-      "note": "Preparing the 26 December A7 evidence for review alongside the related sources studies. Existing development evidence only. No new training or test access.",
-      "updated": "2026-12-26T14:01:18.750168+00:00"
+      "note": "Verified 71 Lund links and 177 fragments. Two printed locators conflict with linked folios. Keep parallel material in one family and preserve the borrowing warning. https://github.com/martilut/nlp-project-ancient-languages/pull/45 at fa913b0ba",
+      "updated": "2026-12-26T14:12:48.873878+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/45"
     },
     "H5": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-27T14:01:18.750168+00:00",
-      "note": "Preparing the 26 December H5 evidence for review alongside the related atlas studies. Existing development evidence only. No new training or test access.",
-      "updated": "2026-12-26T14:01:18.750168+00:00"
+      "note": "Five tokenizers round-tripped all 98 passages. Linguistic ASCII reduced split words by 10.195 percentage points versus diplomatic UTF. No translation benefit inferred. https://github.com/martilut/nlp-project-ancient-languages/pull/46 at 24a338a90",
+      "updated": "2026-12-26T14:12:48.873878+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/46"
     },
     "ATLAS": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-27T14:01:18.750168+00:00",
-      "note": "Preparing the 26 December ATLAS evidence for review alongside the related atlas studies. Existing development evidence only. No new training or test access.",
-      "updated": "2026-12-26T14:01:18.750168+00:00"
+      "note": "Shipped the offline builder and empty concordance interface, metadata, tests and aggregate coverage. 3,274,360 German words, 95 Winden hits. Populated corpus remains private. https://github.com/martilut/nlp-project-ancient-languages/pull/46 at 24a338a90",
+      "updated": "2026-12-26T14:12:48.873878+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/46"
     },
     "GEO": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-27T14:01:18.750168+00:00",
-      "note": "Preparing the 26 December GEO evidence for review alongside the related atlas studies. Existing development evidence only. No new training or test access.",
-      "updated": "2026-12-26T14:01:18.750168+00:00"
+      "note": "Across 77 held source groups the Brier loss changed from 0.999667 to 0.999779 with matching area and period. Retain descriptive filters. No support for automatic weighting. https://github.com/martilut/nlp-project-ancient-languages/pull/46 at 24a338a90",
+      "updated": "2026-12-26T14:12:48.873878+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/46"
     },
     "RECHECK26": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-27T14:01:18.750168+00:00",
-      "note": "Preparing the 26 December RECHECK26 evidence for review alongside the related verification studies. Existing development evidence only. No new training or test access.",
-      "updated": "2026-12-26T14:01:18.750168+00:00"
+      "note": "Rechecked A3, A4, B2, B4, C2, E1 and MR1 with aggregate evidence, plus timing and S1 reconstruction notes. No independent second reference admitted. Original submissions retain their own review states. https://github.com/martilut/nlp-project-ancient-languages/pull/47 at c6549be58",
+      "updated": "2026-12-26T14:12:48.873878+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/47"
     }
   },
   "preferences": {
