@@ -1,0 +1,1761 @@
+{
+  "conditions": {
+    "opus-100": {
+      "chrF": 46.40590336181994,
+      "chrFpp": 45.081264370796035,
+      "BLEU": 19.610218308146113,
+      "signatures": {
+        "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+        "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+        "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+      },
+      "n": 98,
+      "chapters": 7,
+      "flags": {
+        "repetition": 10,
+        "long": 4,
+        "hit_limit": 5
+      },
+      "rho": null,
+      "excluding_overlap": {
+        "8": {
+          "chrF": 45.30425165418619,
+          "chrFpp": 43.99381686119472,
+          "BLEU": 18.46351688252965,
+          "signatures": {
+            "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+            "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+            "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+          },
+          "n": 89,
+          "chapters": 7
+        },
+        "10": {
+          "chrF": 46.16472870766975,
+          "chrFpp": 44.84380308939112,
+          "BLEU": 19.36041825415414,
+          "signatures": {
+            "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+            "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+            "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+          },
+          "n": 97,
+          "chapters": 7
+        }
+      },
+      "any_flag": 10,
+      "chunked": 0,
+      "empty": 0,
+      "capped": 5,
+      "prediction_digest": "c5626f5a0b3cf8bc000b6610ef3e08e822a14d6866a43d9303cb7324f0d4038e",
+      "csv_sha256": "43566bddec5d78c1e9b63cbcb11ff2ff90e674d09a8ac8741a201656d687371a",
+      "screen_source": "original",
+      "seconds": 45.85638958681375,
+      "input_tokens": 20813.0,
+      "generated_tokens": 16728.0,
+      "tokens_per_sec": 364.79103895284044,
+      "chapter95": [
+        42.70112003660033,
+        49.13870172396183
+      ]
+    },
+    "opus-s7": {
+      "chrF": 47.261933350212615,
+      "chrFpp": 46.08473835131626,
+      "BLEU": 21.227399668383075,
+      "signatures": {
+        "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+        "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+        "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+      },
+      "n": 98,
+      "chapters": 7,
+      "flags": {
+        "short": 2,
+        "repetition": 5,
+        "hit_limit": 2,
+        "long": 1
+      },
+      "rho": null,
+      "excluding_overlap": {
+        "8": {
+          "chrF": 46.040979495003164,
+          "chrFpp": 44.872302624487276,
+          "BLEU": 20.046468275724816,
+          "signatures": {
+            "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+            "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+            "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+          },
+          "n": 89,
+          "chapters": 7
+        },
+        "10": {
+          "chrF": 47.04297162864173,
+          "chrFpp": 45.87356721007303,
+          "BLEU": 21.049372776634264,
+          "signatures": {
+            "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+            "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+            "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+          },
+          "n": 97,
+          "chapters": 7
+        }
+      },
+      "any_flag": 5,
+      "chunked": 0,
+      "empty": 0,
+      "capped": 2,
+      "prediction_digest": "1575264abf50446b975ab178d61e38c5694eca0e9973748421757efd606c34e4",
+      "csv_sha256": "ee50721d479bc328b249d5da15aeceec72c2d5d8513a3810ef673726c5816fe0",
+      "screen_source": "original",
+      "seconds": 39.238870702683926,
+      "input_tokens": 20813.0,
+      "generated_tokens": 14057.0,
+      "tokens_per_sec": 358.2417064576353,
+      "chapter95": [
+        43.265071803942455,
+        50.48394016086556
+      ]
+    },
+    "opus-s123": {
+      "chrF": 47.95761076578606,
+      "chrFpp": 46.51386324017054,
+      "BLEU": 21.036454271038714,
+      "signatures": {
+        "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+        "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+        "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+      },
+      "n": 98,
+      "chapters": 7,
+      "flags": {
+        "repetition": 8,
+        "long": 1,
+        "hit_limit": 1
+      },
+      "rho": null,
+      "excluding_overlap": {
+        "8": {
+          "chrF": 46.92915833911634,
+          "chrFpp": 45.47880667508104,
+          "BLEU": 19.982800978267647,
+          "signatures": {
+            "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+            "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+            "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+          },
+          "n": 89,
+          "chapters": 7
+        },
+        "10": {
+          "chrF": 47.75791988683883,
+          "chrFpp": 46.326212201320914,
+          "BLEU": 20.86154435418562,
+          "signatures": {
+            "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+            "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+            "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+          },
+          "n": 97,
+          "chapters": 7
+        }
+      },
+      "any_flag": 8,
+      "chunked": 0,
+      "empty": 0,
+      "capped": 1,
+      "prediction_digest": "4d04590613c8a1dce62f688503dc2d14fe791c9738da837c2b6d057e9f87274d",
+      "csv_sha256": "83f7143c9683832ca6debc00ebe7bfd7cb69604f79f84f2e27da51b7a7117262",
+      "screen_source": "original",
+      "seconds": 41.826837964588776,
+      "input_tokens": 20813.0,
+      "generated_tokens": 14926.0,
+      "tokens_per_sec": 356.85222040060916,
+      "chapter95": [
+        44.491758304232945,
+        50.698406201955684
+      ]
+    },
+    "nllb-100": {
+      "chrF": 45.935406978006824,
+      "chrFpp": 44.35422935375391,
+      "BLEU": 16.997860829463377,
+      "signatures": {
+        "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+        "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+        "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+      },
+      "n": 98,
+      "chapters": 7,
+      "flags": {
+        "repetition": 23,
+        "hit_limit": 7,
+        "long": 3
+      },
+      "rho": null,
+      "excluding_overlap": {
+        "8": {
+          "chrF": 44.954551007339575,
+          "chrFpp": 43.34858007421377,
+          "BLEU": 15.924290149370998,
+          "signatures": {
+            "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+            "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+            "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+          },
+          "n": 89,
+          "chapters": 7
+        },
+        "10": {
+          "chrF": 45.72458936033964,
+          "chrFpp": 44.14365230337269,
+          "BLEU": 16.73266690467509,
+          "signatures": {
+            "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+            "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+            "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+          },
+          "n": 97,
+          "chapters": 7
+        }
+      },
+      "any_flag": 23,
+      "chunked": 0,
+      "empty": 0,
+      "capped": 7,
+      "prediction_digest": "3675bc90cfb0b188775763bd28cc146f586783ec5c981895845f29d77c533061",
+      "csv_sha256": "ac82741dacf2d9bfd9e64bd384c378be560968864d69708f430f500616756bd8",
+      "screen_source": "original",
+      "seconds": 198.28872793819755,
+      "input_tokens": 20572.0,
+      "generated_tokens": 19297.0,
+      "tokens_per_sec": 97.31768517882908,
+      "chapter95": [
+        42.63139470658243,
+        48.50863262749062
+      ]
+    },
+    "nllb-s7": {
+      "chrF": 46.81740450458755,
+      "chrFpp": 45.27584218763282,
+      "BLEU": 19.30319212590337,
+      "signatures": {
+        "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+        "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+        "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+      },
+      "n": 98,
+      "chapters": 7,
+      "flags": {
+        "long": 2,
+        "repetition": 17,
+        "hit_limit": 4
+      },
+      "rho": null,
+      "excluding_overlap": {
+        "8": {
+          "chrF": 45.740881691625376,
+          "chrFpp": 44.17834685838219,
+          "BLEU": 17.962141621967593,
+          "signatures": {
+            "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+            "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+            "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+          },
+          "n": 89,
+          "chapters": 7
+        },
+        "10": {
+          "chrF": 46.57218081086178,
+          "chrFpp": 45.032657390142575,
+          "BLEU": 18.984090395727463,
+          "signatures": {
+            "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+            "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+            "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+          },
+          "n": 97,
+          "chapters": 7
+        }
+      },
+      "any_flag": 17,
+      "chunked": 0,
+      "empty": 0,
+      "capped": 4,
+      "prediction_digest": "05b6da32c417b7a8656b8a9e43ae3bf4ca85a86c9cd611791024747619a0f5ee",
+      "csv_sha256": "e16bf996391fc78e02bee771e9c6d37624a4ced9644beb00c1145c5d6146f6bd",
+      "screen_source": "original",
+      "seconds": 192.76148904266302,
+      "input_tokens": 20572.0,
+      "generated_tokens": 17504.0,
+      "tokens_per_sec": 90.80651994821393,
+      "chapter95": [
+        42.52189199635164,
+        49.8543646223517
+      ]
+    },
+    "nllb-s123": {
+      "chrF": 46.84531509920172,
+      "chrFpp": 45.26012180816586,
+      "BLEU": 19.146513697998085,
+      "signatures": {
+        "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+        "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+        "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+      },
+      "n": 98,
+      "chapters": 7,
+      "flags": {
+        "repetition": 19,
+        "hit_limit": 4,
+        "long": 1
+      },
+      "rho": null,
+      "excluding_overlap": {
+        "8": {
+          "chrF": 46.058051423141265,
+          "chrFpp": 44.44191832501248,
+          "BLEU": 18.137028982634554,
+          "signatures": {
+            "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+            "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+            "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+          },
+          "n": 89,
+          "chapters": 7
+        },
+        "10": {
+          "chrF": 46.711742398532635,
+          "chrFpp": 45.12899155403437,
+          "BLEU": 18.983170939074416,
+          "signatures": {
+            "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+            "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+            "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+          },
+          "n": 97,
+          "chapters": 7
+        }
+      },
+      "any_flag": 19,
+      "chunked": 0,
+      "empty": 0,
+      "capped": 4,
+      "prediction_digest": "4a48934dbfe30a1f86ff7cae9472bf8098e2aecfda2e0475e275a26eca8b74f6",
+      "csv_sha256": "4828df2149bce701a3a04e2aef88e78c0eb705b013c2fbeaf0ba3af2dbdc292e",
+      "screen_source": "original",
+      "seconds": 195.89078671857715,
+      "input_tokens": 20572.0,
+      "generated_tokens": 17652.0,
+      "tokens_per_sec": 90.11143553861682,
+      "chapter95": [
+        44.16610940027074,
+        49.66662864499157
+      ]
+    },
+    "orig-100": {
+      "chrF": 63.88362244361821,
+      "chrFpp": 62.63658902381961,
+      "BLEU": 37.49632452155548,
+      "signatures": {
+        "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+        "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+        "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+      },
+      "n": 98,
+      "chapters": 7,
+      "flags": {
+        "repetition": 1
+      },
+      "rho": null,
+      "excluding_overlap": {
+        "8": {
+          "chrF": 63.50067711034524,
+          "chrFpp": 62.25267009269182,
+          "BLEU": 36.87528694201603,
+          "signatures": {
+            "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+            "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+            "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+          },
+          "n": 89,
+          "chapters": 7
+        },
+        "10": {
+          "chrF": 63.8027868275087,
+          "chrFpp": 62.55373120230534,
+          "BLEU": 37.39602943833795,
+          "signatures": {
+            "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+            "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+            "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+          },
+          "n": 97,
+          "chapters": 7
+        }
+      },
+      "any_flag": 1,
+      "chunked": 0,
+      "empty": 0,
+      "capped": 0,
+      "prediction_digest": "bbab9e470b56ec8ec05172d1087c26617098760060d41e3b63d510eb6ed110f4",
+      "csv_sha256": "c6cdbe22faa7f679da2247b792ef89237099a2be592b2f0b98f0c2adb101f3e2",
+      "screen_source": "original",
+      "chapter95": [
+        60.932986275693835,
+        65.824108132523
+      ]
+    },
+    "q4fit-tuned": {
+      "chrF": 63.88362244361821,
+      "chrFpp": 62.63658902381961,
+      "BLEU": 37.49632452155548,
+      "signatures": {
+        "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+        "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+        "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+      },
+      "n": 98,
+      "chapters": 7,
+      "flags": {
+        "repetition": 1
+      },
+      "rho": null,
+      "excluding_overlap": {
+        "8": {
+          "chrF": 63.50067711034524,
+          "chrFpp": 62.25267009269182,
+          "BLEU": 36.87528694201603,
+          "signatures": {
+            "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+            "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+            "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+          },
+          "n": 89,
+          "chapters": 7
+        },
+        "10": {
+          "chrF": 63.8027868275087,
+          "chrFpp": 62.55373120230534,
+          "BLEU": 37.39602943833795,
+          "signatures": {
+            "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+            "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+            "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+          },
+          "n": 97,
+          "chapters": 7
+        }
+      },
+      "any_flag": 1,
+      "chunked": 0,
+      "empty": 0,
+      "capped": 0,
+      "prediction_digest": "bbab9e470b56ec8ec05172d1087c26617098760060d41e3b63d510eb6ed110f4",
+      "csv_sha256": "10d134b4fd053303da071fe8c1cdf91b7758ce43b50d4a31d6435bbfd0e5cfa2",
+      "screen_source": "original",
+      "seconds": 918.2394098062068,
+      "input_tokens": 24746.0,
+      "generated_tokens": 14198.0,
+      "tokens_per_sec": 15.46219847283234,
+      "chapter95": [
+        60.932986275693835,
+        65.824108132523
+      ]
+    },
+    "q4fit-alternate": {
+      "chrF": 63.989873694747516,
+      "chrFpp": 62.77393032168826,
+      "BLEU": 37.894732834454956,
+      "signatures": {
+        "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+        "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+        "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+      },
+      "n": 98,
+      "chapters": 7,
+      "flags": {
+        "repetition": 1
+      },
+      "rho": null,
+      "excluding_overlap": {
+        "8": {
+          "chrF": 63.596480508547295,
+          "chrFpp": 62.39161884183984,
+          "BLEU": 37.313579036790706,
+          "signatures": {
+            "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+            "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+            "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+          },
+          "n": 89,
+          "chapters": 7
+        },
+        "10": {
+          "chrF": 63.88451636436714,
+          "chrFpp": 62.667756083141334,
+          "BLEU": 37.77998223314998,
+          "signatures": {
+            "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+            "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+            "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+          },
+          "n": 97,
+          "chapters": 7
+        }
+      },
+      "any_flag": 1,
+      "chunked": 0,
+      "empty": 0,
+      "capped": 0,
+      "prediction_digest": "fcfbd8773521bd20d98ca3260a5abc9a55e5a07ab615f64ea347763d61b88b9b",
+      "csv_sha256": "43a9418d21540f41e3b23a0c64684455fd22d39e2d1411949ef3fee0f2b2f2eb",
+      "screen_source": "original",
+      "seconds": 914.2398501830176,
+      "input_tokens": 25954.0,
+      "generated_tokens": 14201.0,
+      "tokens_per_sec": 15.533122951441207,
+      "chapter95": [
+        61.11623202926493,
+        65.90339324652606
+      ]
+    }
+  },
+  "fits": {
+    "opus-100": {
+      "info": {
+        "case": [
+          "opus",
+          100,
+          42,
+          "standard",
+          true
+        ],
+        "trainable": 73886208,
+        "lr": 1e-05,
+        "subset": "98bd83866514c57877fd937b4c9db629d20b83267181cae411c9df893b9b2706",
+        "mode": "full",
+        "device": "cuda",
+        "smoke": false,
+        "base_seconds": 59.580235198140144,
+        "meyer_seconds": 10.571052609942853,
+        "tuned_seconds": 45.96107773203403,
+        "tuned_norm_seconds": 38.667835778556764,
+        "seconds": 161.23390366137028,
+        "peak_bytes": 2675415040
+      },
+      "training": {
+        "meyer": {
+          "n": 484,
+          "tokens": [
+            108891,
+            82077
+          ],
+          "max_sequence": [
+            1760,
+            1364
+          ],
+          "mean_loss": 2.6617779194816085
+        }
+      },
+      "weights_sha256": "ba4a5fc1fe4a76dfc7f2f318efa3a5c086e755ba5c3ec1b5ba2c7ef3d67102fe",
+      "loss_sha256": "7e64e5a4d152c4e2645af936ae47dc98adfc9b177c368a678ff33e714c02e713",
+      "manifest_sha256": "c24a8f0962df4299a24c0719450eafb7165691395479642734f82b95d9e968e7"
+    },
+    "opus-s7": {
+      "info": {
+        "case": [
+          "opus",
+          100,
+          7,
+          "standard",
+          false
+        ],
+        "trainable": 73886208,
+        "lr": 1e-05,
+        "subset": "5e34262220a55aa22e5fafbc597016379ed79f0e96a3dbc6cb640db665898056",
+        "mode": "full",
+        "device": "cuda",
+        "smoke": false,
+        "meyer_seconds": 10.581433439045213,
+        "tuned_seconds": 39.34948299196549,
+        "seconds": 54.300515020033345,
+        "peak_bytes": 2676275200
+      },
+      "training": {
+        "meyer": {
+          "n": 484,
+          "tokens": [
+            108891,
+            82077
+          ],
+          "max_sequence": [
+            1760,
+            1364
+          ],
+          "mean_loss": 2.6822862740883155
+        }
+      },
+      "weights_sha256": "177ad277bebbf75abd1569945961d3ddbe61a0421348550ec2bf014df2a4e3b8",
+      "loss_sha256": "e07af71562e8e38af675c9217e53514715b7159dfc23c36224f661cbb71b69f8",
+      "manifest_sha256": "b7a075bf666b09dd2e7b9c6cf6db59f863e225b9753097409e38b1535bad9f78"
+    },
+    "opus-s123": {
+      "info": {
+        "case": [
+          "opus",
+          100,
+          123,
+          "standard",
+          false
+        ],
+        "trainable": 73886208,
+        "lr": 1e-05,
+        "subset": "ba66427f57150d13640a5fb8062f659792a1ba158b2ae35d82bb3f86ddffd167",
+        "mode": "full",
+        "device": "cuda",
+        "smoke": false,
+        "meyer_seconds": 10.897700881003402,
+        "tuned_seconds": 41.939230585005134,
+        "seconds": 57.10352603602223,
+        "peak_bytes": 2675578880
+      },
+      "training": {
+        "meyer": {
+          "n": 484,
+          "tokens": [
+            108891,
+            82077
+          ],
+          "max_sequence": [
+            1760,
+            1364
+          ],
+          "mean_loss": 2.662800219925967
+        }
+      },
+      "weights_sha256": "60acd9bd0c45e2a40edea166d14a33bb323736d14345f97cadf760e98c64b223",
+      "loss_sha256": "bdd76eababd179394f7a991d24a92f5b988b9f827b371315fabc1da1124ee105",
+      "manifest_sha256": "3b7ed5a969c6430a0338351be953b9e7842d410b0c1c9225acffb8e4320decbc"
+    },
+    "nllb-100": {
+      "info": {
+        "case": [
+          "nllb",
+          100,
+          42,
+          "standard",
+          true
+        ],
+        "trainable": 8650752,
+        "lr": 0.0001,
+        "subset": "98bd83866514c57877fd937b4c9db629d20b83267181cae411c9df893b9b2706",
+        "mode": "LoRA16",
+        "device": "cuda",
+        "smoke": false,
+        "base_seconds": 240.786792290397,
+        "meyer_seconds": 37.73732426203787,
+        "tuned_seconds": 198.371536815539,
+        "tuned_norm_seconds": 198.34932034648955,
+        "seconds": 680.512983199209,
+        "peak_bytes": 11402037248
+      },
+      "training": {
+        "meyer": {
+          "n": 484,
+          "tokens": [
+            109111,
+            90297
+          ],
+          "max_sequence": [
+            1793,
+            1447
+          ],
+          "mean_loss": 2.489959755342854
+        }
+      },
+      "weights_sha256": "f6f99a237bb749649f9a8dfcbccfeb8ad52d6c92ede3ee078d32f9977fe54493",
+      "loss_sha256": "da3b971d8d816550036ae2dad34492ec943863883d72b4b93c57992aa1e73afe",
+      "manifest_sha256": "f7b7d1720a2c3b1ad37c60d2ce5503f9f553d6bbf928619990d048a1c2f12186"
+    },
+    "nllb-s7": {
+      "info": {
+        "case": [
+          "nllb",
+          100,
+          7,
+          "standard",
+          false
+        ],
+        "trainable": 8650752,
+        "lr": 0.0001,
+        "subset": "5e34262220a55aa22e5fafbc597016379ed79f0e96a3dbc6cb640db665898056",
+        "mode": "LoRA16",
+        "device": "cuda",
+        "smoke": false,
+        "meyer_seconds": 41.527781149954535,
+        "tuned_seconds": 192.86422624299303,
+        "seconds": 239.81509010400623,
+        "peak_bytes": 11417551872
+      },
+      "training": {
+        "meyer": {
+          "n": 484,
+          "tokens": [
+            109111,
+            90297
+          ],
+          "max_sequence": [
+            1793,
+            1447
+          ],
+          "mean_loss": 2.483651048634663
+        }
+      },
+      "weights_sha256": "cd8ba833cd8337c08786b4dd9f886b4542a8f57ba06af9233637cc3e3b226b05",
+      "loss_sha256": "b456ce23031bba5cca7a5dbc7cabff3f801a3ce7b23099ff4697bbf9b1bd0ce7",
+      "manifest_sha256": "43563c7c68f454166f2292a4a74b404ad1382fd88526bfb9761d9b6f51540f3b"
+    },
+    "nllb-s123": {
+      "info": {
+        "case": [
+          "nllb",
+          100,
+          123,
+          "standard",
+          false
+        ],
+        "trainable": 8650752,
+        "lr": 0.0001,
+        "subset": "ba66427f57150d13640a5fb8062f659792a1ba158b2ae35d82bb3f86ddffd167",
+        "mode": "LoRA16",
+        "device": "cuda",
+        "smoke": false,
+        "meyer_seconds": 41.31571569794323,
+        "tuned_seconds": 195.9918658589013,
+        "seconds": 239.6759907330852,
+        "peak_bytes": 11408244736
+      },
+      "training": {
+        "meyer": {
+          "n": 484,
+          "tokens": [
+            109111,
+            90297
+          ],
+          "max_sequence": [
+            1793,
+            1447
+          ],
+          "mean_loss": 2.489401140488869
+        }
+      },
+      "weights_sha256": "5d605203c97f21affbb59792de4624e3ee72fb2d42905fd539f9c6119a671fce",
+      "loss_sha256": "eefd04447de82e48e75df21b4043ac8d569d9ef17b04a14d7ad8f1a984966216",
+      "manifest_sha256": "c98017fdeedb7dafe4db181bf807a1d42ac1d374e1f2cea74dfe4491676d059d"
+    }
+  },
+  "diagnostics": {
+    "opus-100": {
+      "terms": {
+        "all": {
+          "gold_proxy": 140,
+          "found": 121,
+          "matched": 96,
+          "f1": 0.7356
+        },
+        "side": {
+          "gold_proxy": 93,
+          "found": 84,
+          "matched": 66,
+          "f1": 0.7458
+        },
+        "edge": {
+          "gold_proxy": 29,
+          "found": 21,
+          "matched": 21,
+          "f1": 0.84
+        },
+        "action": {
+          "gold_proxy": 2,
+          "found": 3,
+          "matched": 2,
+          "f1": 0.8
+        },
+        "negation": {
+          "gold_proxy": 3,
+          "found": 3,
+          "matched": 2,
+          "f1": 0.6667
+        },
+        "count": {
+          "gold_proxy": 13,
+          "found": 10,
+          "matched": 5,
+          "f1": 0.4348
+        },
+        "eligible": 61,
+        "rho": 0.2817
+      },
+      "strata": {
+        "length1": {
+          "n": 25,
+          "chrF": 47.14593800804865
+        },
+        "length2": {
+          "n": 25,
+          "chrF": 52.996112691526264
+        },
+        "length3": {
+          "n": 24,
+          "chrF": 52.50415972361208
+        },
+        "length4": {
+          "n": 24,
+          "chrF": 40.43774111340946
+        },
+        "Sword": {
+          "n": 35,
+          "chrF": 46.39068126984555
+        },
+        "Dusack": {
+          "n": 25,
+          "chrF": 46.171055279354825
+        },
+        "Rapier": {
+          "n": 38,
+          "chrF": 46.549751101476936
+        },
+        "lost_term_surface": {
+          "n": 49,
+          "chrF": 45.69107707448058
+        },
+        "other": {
+          "n": 49,
+          "chrF": 47.33758993929237
+        }
+      }
+    },
+    "opus-s7": {
+      "terms": {
+        "all": {
+          "gold_proxy": 140,
+          "found": 123,
+          "matched": 97,
+          "f1": 0.7376
+        },
+        "side": {
+          "gold_proxy": 93,
+          "found": 78,
+          "matched": 64,
+          "f1": 0.7485
+        },
+        "edge": {
+          "gold_proxy": 29,
+          "found": 23,
+          "matched": 23,
+          "f1": 0.8846
+        },
+        "action": {
+          "gold_proxy": 2,
+          "found": 9,
+          "matched": 2,
+          "f1": 0.3636
+        },
+        "negation": {
+          "gold_proxy": 3,
+          "found": 3,
+          "matched": 2,
+          "f1": 0.6667
+        },
+        "count": {
+          "gold_proxy": 13,
+          "found": 10,
+          "matched": 6,
+          "f1": 0.5217
+        },
+        "eligible": 61,
+        "rho": 0.2124
+      },
+      "strata": {
+        "length1": {
+          "n": 25,
+          "chrF": 49.38877385466313
+        },
+        "length2": {
+          "n": 25,
+          "chrF": 53.8331079088085
+        },
+        "length3": {
+          "n": 24,
+          "chrF": 52.44426565007486
+        },
+        "length4": {
+          "n": 24,
+          "chrF": 41.15284369496119
+        },
+        "Sword": {
+          "n": 35,
+          "chrF": 47.48125249247752
+        },
+        "Dusack": {
+          "n": 25,
+          "chrF": 45.792512822305596
+        },
+        "Rapier": {
+          "n": 38,
+          "chrF": 48.0393096672788
+        },
+        "lost_term_surface": {
+          "n": 49,
+          "chrF": 46.27946659869946
+        },
+        "other": {
+          "n": 49,
+          "chrF": 48.53592789021665
+        }
+      }
+    },
+    "opus-s123": {
+      "terms": {
+        "all": {
+          "gold_proxy": 140,
+          "found": 123,
+          "matched": 100,
+          "f1": 0.7605
+        },
+        "side": {
+          "gold_proxy": 93,
+          "found": 82,
+          "matched": 69,
+          "f1": 0.7886
+        },
+        "edge": {
+          "gold_proxy": 29,
+          "found": 22,
+          "matched": 22,
+          "f1": 0.8627
+        },
+        "action": {
+          "gold_proxy": 2,
+          "found": 5,
+          "matched": 1,
+          "f1": 0.2857
+        },
+        "negation": {
+          "gold_proxy": 3,
+          "found": 5,
+          "matched": 2,
+          "f1": 0.5
+        },
+        "count": {
+          "gold_proxy": 13,
+          "found": 9,
+          "matched": 6,
+          "f1": 0.5455
+        },
+        "eligible": 61,
+        "rho": 0.32
+      },
+      "strata": {
+        "length1": {
+          "n": 25,
+          "chrF": 47.79448548185458
+        },
+        "length2": {
+          "n": 25,
+          "chrF": 54.317784885484464
+        },
+        "length3": {
+          "n": 24,
+          "chrF": 51.47766811476524
+        },
+        "length4": {
+          "n": 24,
+          "chrF": 43.52092703441444
+        },
+        "Sword": {
+          "n": 35,
+          "chrF": 47.202632930426184
+        },
+        "Dusack": {
+          "n": 25,
+          "chrF": 46.59000939381131
+        },
+        "Rapier": {
+          "n": 38,
+          "chrF": 49.28920600795882
+        },
+        "lost_term_surface": {
+          "n": 49,
+          "chrF": 46.79036974050389
+        },
+        "other": {
+          "n": 49,
+          "chrF": 49.51056450809722
+        }
+      }
+    },
+    "nllb-100": {
+      "terms": {
+        "all": {
+          "gold_proxy": 140,
+          "found": 136,
+          "matched": 98,
+          "f1": 0.7101
+        },
+        "side": {
+          "gold_proxy": 93,
+          "found": 86,
+          "matched": 68,
+          "f1": 0.7598
+        },
+        "edge": {
+          "gold_proxy": 29,
+          "found": 23,
+          "matched": 21,
+          "f1": 0.8077
+        },
+        "action": {
+          "gold_proxy": 2,
+          "found": 13,
+          "matched": 2,
+          "f1": 0.2667
+        },
+        "negation": {
+          "gold_proxy": 3,
+          "found": 4,
+          "matched": 1,
+          "f1": 0.2857
+        },
+        "count": {
+          "gold_proxy": 13,
+          "found": 10,
+          "matched": 6,
+          "f1": 0.5217
+        },
+        "eligible": 61,
+        "rho": 0.2082
+      },
+      "strata": {
+        "length1": {
+          "n": 25,
+          "chrF": 47.01315928824748
+        },
+        "length2": {
+          "n": 25,
+          "chrF": 51.98997144081441
+        },
+        "length3": {
+          "n": 24,
+          "chrF": 53.27104163670896
+        },
+        "length4": {
+          "n": 24,
+          "chrF": 39.92446537166473
+        },
+        "Sword": {
+          "n": 35,
+          "chrF": 46.48440979811107
+        },
+        "Dusack": {
+          "n": 25,
+          "chrF": 46.523613827952616
+        },
+        "Rapier": {
+          "n": 38,
+          "chrF": 45.25486206148332
+        },
+        "lost_term_surface": {
+          "n": 49,
+          "chrF": 46.26699971415022
+        },
+        "other": {
+          "n": 49,
+          "chrF": 45.5034429674963
+        }
+      }
+    },
+    "nllb-s7": {
+      "terms": {
+        "all": {
+          "gold_proxy": 140,
+          "found": 141,
+          "matched": 106,
+          "f1": 0.7544
+        },
+        "side": {
+          "gold_proxy": 93,
+          "found": 89,
+          "matched": 74,
+          "f1": 0.8132
+        },
+        "edge": {
+          "gold_proxy": 29,
+          "found": 30,
+          "matched": 22,
+          "f1": 0.7458
+        },
+        "action": {
+          "gold_proxy": 2,
+          "found": 5,
+          "matched": 2,
+          "f1": 0.5714
+        },
+        "negation": {
+          "gold_proxy": 3,
+          "found": 4,
+          "matched": 1,
+          "f1": 0.2857
+        },
+        "count": {
+          "gold_proxy": 13,
+          "found": 13,
+          "matched": 7,
+          "f1": 0.5385
+        },
+        "eligible": 61,
+        "rho": 0.2976
+      },
+      "strata": {
+        "length1": {
+          "n": 25,
+          "chrF": 47.22090043110295
+        },
+        "length2": {
+          "n": 25,
+          "chrF": 49.67373064919164
+        },
+        "length3": {
+          "n": 24,
+          "chrF": 54.27338206725598
+        },
+        "length4": {
+          "n": 24,
+          "chrF": 41.65514298132086
+        },
+        "Sword": {
+          "n": 35,
+          "chrF": 43.78460426704497
+        },
+        "Dusack": {
+          "n": 25,
+          "chrF": 46.96671598065671
+        },
+        "Rapier": {
+          "n": 38,
+          "chrF": 48.79595016405794
+        },
+        "lost_term_surface": {
+          "n": 49,
+          "chrF": 47.3230712699989
+        },
+        "other": {
+          "n": 49,
+          "chrF": 46.163611199664636
+        }
+      }
+    },
+    "nllb-s123": {
+      "terms": {
+        "all": {
+          "gold_proxy": 140,
+          "found": 140,
+          "matched": 101,
+          "f1": 0.7214
+        },
+        "side": {
+          "gold_proxy": 93,
+          "found": 87,
+          "matched": 68,
+          "f1": 0.7556
+        },
+        "edge": {
+          "gold_proxy": 29,
+          "found": 26,
+          "matched": 22,
+          "f1": 0.8
+        },
+        "action": {
+          "gold_proxy": 2,
+          "found": 9,
+          "matched": 2,
+          "f1": 0.3636
+        },
+        "negation": {
+          "gold_proxy": 3,
+          "found": 5,
+          "matched": 2,
+          "f1": 0.5
+        },
+        "count": {
+          "gold_proxy": 13,
+          "found": 13,
+          "matched": 7,
+          "f1": 0.5385
+        },
+        "eligible": 61,
+        "rho": 0.2725
+      },
+      "strata": {
+        "length1": {
+          "n": 25,
+          "chrF": 47.696812621645016
+        },
+        "length2": {
+          "n": 25,
+          "chrF": 52.992759308040874
+        },
+        "length3": {
+          "n": 24,
+          "chrF": 52.49233741940955
+        },
+        "length4": {
+          "n": 24,
+          "chrF": 41.53044403130329
+        },
+        "Sword": {
+          "n": 35,
+          "chrF": 47.3165802048861
+        },
+        "Dusack": {
+          "n": 25,
+          "chrF": 46.06585838643005
+        },
+        "Rapier": {
+          "n": 38,
+          "chrF": 46.99344382751107
+        },
+        "lost_term_surface": {
+          "n": 49,
+          "chrF": 46.27824893864782
+        },
+        "other": {
+          "n": 49,
+          "chrF": 47.5928662262573
+        }
+      }
+    },
+    "q4fit-tuned": {
+      "terms": {
+        "all": {
+          "gold_proxy": 140,
+          "found": 136,
+          "matched": 125,
+          "f1": 0.9058
+        },
+        "side": {
+          "gold_proxy": 93,
+          "found": 91,
+          "matched": 85,
+          "f1": 0.9239
+        },
+        "edge": {
+          "gold_proxy": 29,
+          "found": 28,
+          "matched": 28,
+          "f1": 0.9825
+        },
+        "action": {
+          "gold_proxy": 2,
+          "found": 4,
+          "matched": 1,
+          "f1": 0.3333
+        },
+        "negation": {
+          "gold_proxy": 3,
+          "found": 1,
+          "matched": 1,
+          "f1": 0.5
+        },
+        "count": {
+          "gold_proxy": 13,
+          "found": 12,
+          "matched": 10,
+          "f1": 0.8
+        },
+        "eligible": 61,
+        "rho": 0.1611
+      },
+      "strata": {
+        "length1": {
+          "n": 25,
+          "chrF": 58.238226988413885
+        },
+        "length2": {
+          "n": 25,
+          "chrF": 63.626607729422446
+        },
+        "length3": {
+          "n": 24,
+          "chrF": 64.10645713893445
+        },
+        "length4": {
+          "n": 24,
+          "chrF": 65.06554877194002
+        },
+        "Sword": {
+          "n": 35,
+          "chrF": 60.31086949304084
+        },
+        "Dusack": {
+          "n": 25,
+          "chrF": 62.98141674082053
+        },
+        "Rapier": {
+          "n": 38,
+          "chrF": 66.76301346587738
+        },
+        "lost_term_surface": {
+          "n": 49,
+          "chrF": 65.53304109977631
+        },
+        "other": {
+          "n": 49,
+          "chrF": 61.69855092720993
+        }
+      }
+    },
+    "q4fit-alternate": {
+      "terms": {
+        "all": {
+          "gold_proxy": 140,
+          "found": 135,
+          "matched": 126,
+          "f1": 0.9164
+        },
+        "side": {
+          "gold_proxy": 93,
+          "found": 91,
+          "matched": 86,
+          "f1": 0.9348
+        },
+        "edge": {
+          "gold_proxy": 29,
+          "found": 28,
+          "matched": 28,
+          "f1": 0.9825
+        },
+        "action": {
+          "gold_proxy": 2,
+          "found": 2,
+          "matched": 1,
+          "f1": 0.5
+        },
+        "negation": {
+          "gold_proxy": 3,
+          "found": 1,
+          "matched": 1,
+          "f1": 0.5
+        },
+        "count": {
+          "gold_proxy": 13,
+          "found": 13,
+          "matched": 10,
+          "f1": 0.7692
+        },
+        "eligible": 61,
+        "rho": 0.1875
+      },
+      "strata": {
+        "length1": {
+          "n": 25,
+          "chrF": 58.39657210740281
+        },
+        "length2": {
+          "n": 25,
+          "chrF": 63.37852767512386
+        },
+        "length3": {
+          "n": 24,
+          "chrF": 64.37809941826906
+        },
+        "length4": {
+          "n": 24,
+          "chrF": 65.21191539473361
+        },
+        "Sword": {
+          "n": 35,
+          "chrF": 60.38408581216801
+        },
+        "Dusack": {
+          "n": 25,
+          "chrF": 63.258298827081305
+        },
+        "Rapier": {
+          "n": 38,
+          "chrF": 66.79007311681052
+        },
+        "lost_term_surface": {
+          "n": 49,
+          "chrF": 65.43018971717942
+        },
+        "other": {
+          "n": 49,
+          "chrF": 62.08577280069647
+        }
+      }
+    }
+  },
+  "contrasts": {
+    "opus-seed7": {
+      "delta_chrF": 0.8560299883926774,
+      "draws": 10000,
+      "seed": 42,
+      "interval95": [
+        0.11647844925511208,
+        1.6677666827689492
+      ],
+      "without_chapter": {
+        "Dusack_Ch2": 0.980195561867113,
+        "Dusack_Ch4": 1.1429690075543135,
+        "Rapier_Ch4": 0.8304819716396494,
+        "Rapier_Ch5": 0.5573395529212561,
+        "Sword_Ch4": 0.725854120463481,
+        "Sword_Ch6": 0.841734489496595,
+        "Sword_Ch9": 0.9064364727902472
+      },
+      "coefficients": {
+        "opus-s7": 1,
+        "opus-100": -1
+      },
+      "estimates": {
+        "full": 0.8560299883926774,
+        "minus8": 0.7367278408169753,
+        "minus10": 0.878242920971978,
+        "pp": 1.0034739805202264,
+        "bleu": 1.6171813602369625
+      },
+      "wtl": [
+        56,
+        1,
+        41
+      ],
+      "weapon": {
+        "Dusack": [
+          15,
+          0,
+          10
+        ],
+        "Rapier": [
+          21,
+          0,
+          17
+        ],
+        "Sword": [
+          20,
+          1,
+          14
+        ]
+      }
+    },
+    "opus-seed123": {
+      "delta_chrF": 1.5517074039661196,
+      "draws": 10000,
+      "seed": 42,
+      "interval95": [
+        0.40358391183355735,
+        2.6348394691550054
+      ],
+      "without_chapter": {
+        "Dusack_Ch2": 1.4748140236223861,
+        "Dusack_Ch4": 2.0337709579886365,
+        "Rapier_Ch4": 1.1491142848231348,
+        "Rapier_Ch5": 1.2858727371924843,
+        "Sword_Ch4": 1.755847731620662,
+        "Sword_Ch6": 1.5098216706077565,
+        "Sword_Ch9": 1.647408365691497
+      },
+      "coefficients": {
+        "opus-s123": 1,
+        "opus-100": -1
+      },
+      "estimates": {
+        "full": 1.5517074039661196,
+        "minus8": 1.6249066849301528,
+        "minus10": 1.5931911791690752,
+        "pp": 1.4325988693745018,
+        "bleu": 1.4262359628926013
+      },
+      "wtl": [
+        56,
+        1,
+        41
+      ],
+      "weapon": {
+        "Dusack": [
+          15,
+          0,
+          10
+        ],
+        "Rapier": [
+          20,
+          1,
+          17
+        ],
+        "Sword": [
+          21,
+          0,
+          14
+        ]
+      }
+    },
+    "nllb-seed7": {
+      "delta_chrF": 0.8819975265807258,
+      "draws": 10000,
+      "seed": 42,
+      "interval95": [
+        -1.694065269108961,
+        3.129360374222479
+      ],
+      "without_chapter": {
+        "Dusack_Ch2": 0.870366495734288,
+        "Dusack_Ch4": 1.0331772696936596,
+        "Rapier_Ch4": 0.3175286177550163,
+        "Rapier_Ch5": -0.03936064940533157,
+        "Sword_Ch4": 1.578297877502692,
+        "Sword_Ch6": 0.9132579111886656,
+        "Sword_Ch9": 1.3861563896367315
+      },
+      "coefficients": {
+        "nllb-s7": 1,
+        "nllb-100": -1
+      },
+      "estimates": {
+        "full": 0.8819975265807258,
+        "minus8": 0.7863306842858009,
+        "minus10": 0.8475914505221382,
+        "pp": 0.9216128338789105,
+        "bleu": 2.3053312964399915
+      },
+      "wtl": [
+        59,
+        0,
+        39
+      ],
+      "weapon": {
+        "Dusack": [
+          12,
+          0,
+          13
+        ],
+        "Rapier": [
+          26,
+          0,
+          12
+        ],
+        "Sword": [
+          21,
+          0,
+          14
+        ]
+      }
+    },
+    "nllb-seed123": {
+      "delta_chrF": 0.9099081211948956,
+      "draws": 10000,
+      "seed": 42,
+      "interval95": [
+        -0.9825232984990961,
+        3.5665453472590016
+      ],
+      "without_chapter": {
+        "Dusack_Ch2": 0.4864431159853666,
+        "Dusack_Ch4": 1.852573505804294,
+        "Rapier_Ch4": 1.2295742112441204,
+        "Rapier_Ch5": 0.1969389711206091,
+        "Sword_Ch4": 0.9132787864506184,
+        "Sword_Ch6": 0.9056290682360313,
+        "Sword_Ch9": 0.9325737896978694
+      },
+      "coefficients": {
+        "nllb-s123": 1,
+        "nllb-100": -1
+      },
+      "estimates": {
+        "full": 0.9099081211948956,
+        "minus8": 1.1035004158016903,
+        "minus10": 0.9871530381929929,
+        "pp": 0.9058924544119549,
+        "bleu": 2.1486528685347075
+      },
+      "wtl": [
+        52,
+        0,
+        46
+      ],
+      "weapon": {
+        "Dusack": [
+          7,
+          0,
+          18
+        ],
+        "Rapier": [
+          23,
+          0,
+          15
+        ],
+        "Sword": [
+          22,
+          0,
+          13
+        ]
+      }
+    },
+    "reload": {
+      "delta_chrF": 0.0,
+      "draws": 10000,
+      "seed": 42,
+      "interval95": [
+        0.0,
+        0.0
+      ],
+      "without_chapter": {
+        "Dusack_Ch2": 0.0,
+        "Dusack_Ch4": 0.0,
+        "Rapier_Ch4": 0.0,
+        "Rapier_Ch5": 0.0,
+        "Sword_Ch4": 0.0,
+        "Sword_Ch6": 0.0,
+        "Sword_Ch9": 0.0
+      },
+      "coefficients": {
+        "q4fit-tuned": 1,
+        "orig-100": -1
+      },
+      "estimates": {
+        "full": 0.0,
+        "minus8": 0.0,
+        "minus10": 0.0,
+        "pp": 0.0,
+        "bleu": 0.0
+      },
+      "wtl": [
+        0,
+        98,
+        0
+      ],
+      "weapon": {
+        "Dusack": [
+          0,
+          25,
+          0
+        ],
+        "Rapier": [
+          0,
+          38,
+          0
+        ],
+        "Sword": [
+          0,
+          35,
+          0
+        ]
+      }
+    },
+    "prompt": {
+      "delta_chrF": 0.10625125112930789,
+      "draws": 10000,
+      "seed": 42,
+      "interval95": [
+        -0.09377748626536686,
+        0.3845715316009546
+      ],
+      "without_chapter": {
+        "Dusack_Ch2": 0.050151817091887096,
+        "Dusack_Ch4": 0.11735322906427825,
+        "Rapier_Ch4": 0.21460175892411115,
+        "Rapier_Ch5": 0.05641372625408536,
+        "Sword_Ch4": 0.0664564949704527,
+        "Sword_Ch6": 0.11629513066957031,
+        "Sword_Ch9": 0.14130399446440833
+      },
+      "coefficients": {
+        "q4fit-alternate": 1,
+        "q4fit-tuned": -1
+      },
+      "estimates": {
+        "full": 0.10625125112930789,
+        "minus8": 0.09580339820205808,
+        "minus10": 0.08172953685843964,
+        "pp": 0.13734129786865168,
+        "bleu": 0.39840831289947687
+      },
+      "wtl": [
+        52,
+        3,
+        43
+      ],
+      "weapon": {
+        "Dusack": [
+          16,
+          0,
+          9
+        ],
+        "Rapier": [
+          19,
+          1,
+          18
+        ],
+        "Sword": [
+          17,
+          2,
+          16
+        ]
+      }
+    }
+  },
+  "jobs": {
+    "M4": {
+      "gpu_seconds": 720.607433,
+      "observations": [
+        "nllb-s123",
+        "nllb-s7"
+      ],
+      "abort": null
+    },
+    "M6": {
+      "gpu_seconds": 467.189195,
+      "observations": [
+        "opus-letters",
+        "opus-replay",
+        "opus-s123",
+        "opus-s7"
+      ],
+      "abort": null
+    },
+    "QN": {
+      "gpu_seconds": 3164.05492,
+      "observations": [
+        "q4fit-alternate",
+        "q4fit-tuned",
+        "q4fit-tuned_norm"
+      ],
+      "abort": null
+    },
+    "R1": {
+      "gpu_seconds": 953.743946,
+      "observations": [
+        "nllb-100",
+        "nllb-control",
+        "nllb-norm"
+      ],
+      "abort": null
+    },
+    "R5": {
+      "gpu_seconds": 703.536798,
+      "observations": [
+        "opus-10",
+        "opus-100",
+        "opus-25",
+        "opus-50",
+        "opus-75",
+        "opus-control",
+        "opus-norm"
+      ],
+      "abort": null
+    }
+  }
+}
