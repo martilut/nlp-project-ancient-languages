@@ -21,6 +21,12 @@
     "evidence": "research/runs/S1-AngrySigma-20261225-01/report.md"
   },
   {
+    "category": "Exploratory · H3",
+    "date": "26 Dec 2026",
+    "title": "Bilingual BPE continuation shortened inputs but reduced translation quality",
+    "text": "Adding 128 merges reduced German dev source tokens from 21,740 to 18,642 (14.25%). Qwen3-4B fell from 56.34 to 52.37 chrF, a paired change of −3.98 [−5.33, −2.05]. English nats per byte rose from 0.8070 to 0.8081 on one document. This tests one initialization and one training budget."
+  },
+  {
     "category": "Reported · QDUEL",
     "date": "24 Dec 2026",
     "title": "Qwen reaches 64.02 chrF with glossary and retrieval",
