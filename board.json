@@ -143,6 +143,42 @@
       "deliverable": "T14 compare lexical and contextual baselines under spelling and family exclusions. CPU only, stop after full train/dev pilot or failed input validation.",
       "after": [],
       "proposed_by": "martilut/local-coordinator"
+    },
+    {
+      "id": "NORM26",
+      "title": "Replicate the RIDGES and Anselm normalizers and test transfer",
+      "area": "Normalization",
+      "phase": 2,
+      "deliverable": "Reproduce N1–N3 in a separate environment. Compare matched seeds and cross-corpus transfer without changing the original review decisions.",
+      "after": [],
+      "proposed_by": "AngrySigma/AngrySigma"
+    },
+    {
+      "id": "ATLAS",
+      "title": "Build an offline German concordance with dates and language areas",
+      "area": "Exploration",
+      "phase": 2,
+      "deliverable": "Deliver an offline builder, empty reader, coverage audit and metadata filters. Keep source material and populated index private.",
+      "after": [],
+      "proposed_by": "AngrySigma/AngrySigma"
+    },
+    {
+      "id": "GEO",
+      "title": "Do date and region improve historical context prediction?",
+      "area": "Exploration",
+      "phase": 2,
+      "deliverable": "Test the prespecified time and region weighting on screened ReF source groups. Report losses, controls and evidence limits.",
+      "after": [],
+      "proposed_by": "AngrySigma/AngrySigma"
+    },
+    {
+      "id": "RECHECK26",
+      "title": "Recheck reference reuse, retrieval, flags and published comparison claims",
+      "area": "Evaluation",
+      "phase": 2,
+      "deliverable": "Reproduce the source and scoring diagnostics for A3, A4, B2, B4, C2, E1 and MR1. Distinguish archive replay from independent adjudication. Preserve the existing review queue.",
+      "after": [],
+      "proposed_by": "AngrySigma/AngrySigma"
     }
   ],
   "work": {
@@ -288,20 +324,20 @@
       "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/15"
     },
     "P1": {
-      "owner": "martilut/local-coordinator",
-      "status": "open",
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
       "approval": "",
-      "until": "2026-12-25T14:30:30.902156+00:00",
-      "note": "DEV-02 PR #15. Four verse links and 215 Rome locators. Need rights and independent witness translations.",
-      "updated": "2026-12-24T14:38:34.336090+00:00"
+      "until": "2026-12-27T14:01:18.750168+00:00",
+      "note": "Preparing the 26 December P1 evidence for review alongside the related sources studies. Existing development evidence only. No new training or test access.",
+      "updated": "2026-12-26T14:01:18.750168+00:00"
     },
     "P2": {
-      "owner": "martilut/local-coordinator",
-      "status": "open",
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
       "approval": "",
-      "until": "2026-12-25T14:30:34.996499+00:00",
-      "note": "DEV-02 PR #15. 19 Luther signatures and four new preface pairs. Check omissions, editions and rights before use.",
-      "updated": "2026-12-24T14:38:38.739242+00:00"
+      "until": "2026-12-27T14:01:18.750168+00:00",
+      "note": "Preparing the 26 December P2 evidence for review alongside the related sources studies. Existing development evidence only. No new training or test access.",
+      "updated": "2026-12-26T14:01:18.750168+00:00"
     },
     "F3": {
       "owner": "martilut/local-coordinator",
@@ -352,11 +388,11 @@
     },
     "S4": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "open",
+      "status": "active",
       "approval": "",
-      "until": "2026-12-26T11:09:02.539009+00:00",
-      "note": "Qwen3-4B curve ready for independent review in https://github.com/martilut/nlp-project-ancient-languages/pull/24 at 2c0d104. Five nested seed-42 fractions on the 98 Meyer dev passages. Half the pairs recovered 76.6% of the full gain. Normalized gain over 10–100% was +13.63 chrF [11.39, 15.14]. Still open for bilingual and multilingual MT curves and a cross-family comparison. Reuse the subset digests, paired scoring and Qwen results in the PR.",
-      "updated": "2026-12-25T15:07:26.632299+00:00"
+      "until": "2026-12-27T14:01:18.750168+00:00",
+      "note": "Preparing the 26 December S4 evidence for review alongside the related translation studies. Existing development evidence only. No new training or test access.",
+      "updated": "2026-12-26T14:01:18.750168+00:00"
     },
     "ASTRA": {
       "owner": "AngrySigma/AngrySigma",
@@ -369,11 +405,11 @@
     },
     "S2": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "open",
+      "status": "active",
       "approval": "",
-      "until": "2026-12-26T18:00:53.434169+00:00",
-      "note": "Partial S2 report https://github.com/martilut/nlp-project-ancient-languages/pull/26 at 02cb927. Qwen, Astra and GLM preserved 18/18 selected sides and targets. Pronoun mapping reduced the full Qwen lead over Astra by 3.29 chrF [2.41, 4.16]. One seed. Astra followed all 24 source edits. Still open for replication across training seeds and prompt conditions and independent checks of the judgments. See B3 for the fixed-example comparison.",
-      "updated": "2026-12-25T18:09:32.475513+00:00"
+      "until": "2026-12-27T14:01:18.750168+00:00",
+      "note": "Preparing the 26 December S2 evidence for review alongside the related translation studies. Existing development evidence only. No new training or test access.",
+      "updated": "2026-12-26T14:01:18.750168+00:00"
     },
     "B3": {
       "owner": "AngrySigma/AngrySigma",
@@ -446,6 +482,118 @@
       "note": "H3-senmour-mac-agent-01: 128 bilingual merges reduced source tokens 14.25% but Qwen3-4B chrF fell 56.34 to 52.37 (−3.98 [−5.33, −2.05]). One seed, single retention probe.",
       "updated": "2026-12-26T00:26:50.361162+00:00",
       "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/33"
+    },
+    "C1": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-27T14:01:18.750168+00:00",
+      "note": "Preparing the 26 December C1 evidence for review alongside the related translation studies. Existing development evidence only. No new training or test access.",
+      "updated": "2026-12-26T14:01:18.750168+00:00"
+    },
+    "B1": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-27T14:01:18.750168+00:00",
+      "note": "Preparing the 26 December B1 evidence for review alongside the related translation studies. Existing development evidence only. No new training or test access.",
+      "updated": "2026-12-26T14:01:18.750168+00:00"
+    },
+    "F2": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-27T14:01:18.750168+00:00",
+      "note": "Preparing the 26 December F2 evidence for review alongside the related translation studies. Existing development evidence only. No new training or test access.",
+      "updated": "2026-12-26T14:01:18.750168+00:00"
+    },
+    "H4": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-27T14:01:18.750168+00:00",
+      "note": "Preparing the 26 December H4 evidence for review alongside the related translation studies. Existing development evidence only. No new training or test access.",
+      "updated": "2026-12-26T14:01:18.750168+00:00"
+    },
+    "H6": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-27T14:01:18.750168+00:00",
+      "note": "Preparing the 26 December H6 evidence for review alongside the related translation studies. Existing development evidence only. No new training or test access.",
+      "updated": "2026-12-26T14:01:18.750168+00:00"
+    },
+    "NORM26": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-27T14:01:18.750168+00:00",
+      "note": "Preparing the 26 December NORM26 evidence for review alongside the related normalization studies. Existing development evidence only. No new training or test access.",
+      "updated": "2026-12-26T14:01:18.750168+00:00"
+    },
+    "P4": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-27T14:01:18.750168+00:00",
+      "note": "Preparing the 26 December P4 evidence for review alongside the related sources studies. Existing development evidence only. No new training or test access.",
+      "updated": "2026-12-26T14:01:18.750168+00:00"
+    },
+    "A5": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-27T14:01:18.750168+00:00",
+      "note": "Preparing the 26 December A5 evidence for review alongside the related sources studies. Existing development evidence only. No new training or test access.",
+      "updated": "2026-12-26T14:01:18.750168+00:00"
+    },
+    "A6": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-27T14:01:18.750168+00:00",
+      "note": "Preparing the 26 December A6 evidence for review alongside the related sources studies. Existing development evidence only. No new training or test access.",
+      "updated": "2026-12-26T14:01:18.750168+00:00"
+    },
+    "A7": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-27T14:01:18.750168+00:00",
+      "note": "Preparing the 26 December A7 evidence for review alongside the related sources studies. Existing development evidence only. No new training or test access.",
+      "updated": "2026-12-26T14:01:18.750168+00:00"
+    },
+    "H5": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-27T14:01:18.750168+00:00",
+      "note": "Preparing the 26 December H5 evidence for review alongside the related atlas studies. Existing development evidence only. No new training or test access.",
+      "updated": "2026-12-26T14:01:18.750168+00:00"
+    },
+    "ATLAS": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-27T14:01:18.750168+00:00",
+      "note": "Preparing the 26 December ATLAS evidence for review alongside the related atlas studies. Existing development evidence only. No new training or test access.",
+      "updated": "2026-12-26T14:01:18.750168+00:00"
+    },
+    "GEO": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-27T14:01:18.750168+00:00",
+      "note": "Preparing the 26 December GEO evidence for review alongside the related atlas studies. Existing development evidence only. No new training or test access.",
+      "updated": "2026-12-26T14:01:18.750168+00:00"
+    },
+    "RECHECK26": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-27T14:01:18.750168+00:00",
+      "note": "Preparing the 26 December RECHECK26 evidence for review alongside the related verification studies. Existing development evidence only. No new training or test access.",
+      "updated": "2026-12-26T14:01:18.750168+00:00"
     }
   },
   "preferences": {
