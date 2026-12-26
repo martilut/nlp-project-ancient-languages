@@ -1,0 +1,7 @@
+unit,source_layer,related_family,event_year,copy_date_claim,alternate_date_claim,location_claim,location_type,current_repository_city,confidence,eligible,source
+SO1546,ordinance_via_Studer_and_Jaquet,SO1546,1546,,,Solothurn,event,,event_dated_standardized_edition,false,https://www.sgg-ssh.ch/wp-content/uploads/2024/04/001_jaquet_artikel_szg_vol._73_2023_nr._2.pdf#page=13
+SO1546-HROARR,version_via_Studer,SO1546,1546,,,Solothurn,event,,shared_source,false,https://hroarr.com/article/fechtordnung-of-the-city-of-solothurn/
+GNM3227a,manuscript_catalogue,Liechtenauer,,circa 1389,pre-1400 argument,Silesia,hypothesized_origin,Nuremberg,catalogue_question_mark,false,https://www.kdih.badw.de/datenbank/handschrift/38/1/4
+GOLIATH,manuscript_catalogue,Liechtenauer,,circa 1530-1540,circa 1510-1520,Southern Germany,broad_origin,Krakow,catalogue_range_competing_dates,false,https://kdih.badw.de/datenbank/handschrift/38/1/3
+GOLIATH-ED,table_transcription,Liechtenauer,,1535-1540,,,,Krakow,table_label,false,https://www.wiktenauer.com/index.php?oldid=168409#LSKrakow0
+RAST,table_transcription,Liechtenauer,,1553,,,,Augsburg,table_label,false,https://www.wiktenauer.com/index.php?oldid=166314#LSAugsburg0

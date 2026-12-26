@@ -1,0 +1,233 @@
+{
+  "all": {
+    "binary_flag": {
+      "fraction": 0.9876543209876543,
+      "kappa": 0.949343339587242,
+      "matches": 160,
+      "total": 162
+    },
+    "code": {
+      "fraction": 0.9444444444444444,
+      "kappa": 0.9192646325931668,
+      "matches": 153,
+      "total": 162
+    },
+    "exact_shared_dimension": 22,
+    "exact_shared_span": 14,
+    "first_codes": {
+      "change": 18,
+      "citation": 19,
+      "conjecture": 6,
+      "figure": 9,
+      "figure_change": 3,
+      "import": 1,
+      "lexical": 84,
+      "mechanics": 6,
+      "policy": 3,
+      "rewording": 4,
+      "variant": 9
+    },
+    "first_only": 0,
+    "jointly_flagged": 22,
+    "overlapping_shared_span": 22,
+    "passages": 130,
+    "pending_conflicts": 17,
+    "second_codes": {
+      "change": 19,
+      "citation": 20,
+      "conjecture": 4,
+      "figure": 8,
+      "figure_change": 4,
+      "import": 1,
+      "lexical": 86,
+      "mechanics": 4,
+      "policy": 3,
+      "rewording": 4,
+      "variant": 9
+    },
+    "second_only": 2
+  },
+  "code_pairs": [
+    {
+      "first": "change",
+      "links": 18,
+      "second": "change"
+    },
+    {
+      "first": "citation",
+      "links": 19,
+      "second": "citation"
+    },
+    {
+      "first": "conjecture",
+      "links": 4,
+      "second": "conjecture"
+    },
+    {
+      "first": "conjecture",
+      "links": 1,
+      "second": "lexical"
+    },
+    {
+      "first": "conjecture",
+      "links": 1,
+      "second": "variant"
+    },
+    {
+      "first": "figure",
+      "links": 8,
+      "second": "figure"
+    },
+    {
+      "first": "figure",
+      "links": 1,
+      "second": "figure_change"
+    },
+    {
+      "first": "figure_change",
+      "links": 3,
+      "second": "figure_change"
+    },
+    {
+      "first": "import",
+      "links": 1,
+      "second": "import"
+    },
+    {
+      "first": "lexical",
+      "links": 1,
+      "second": "change"
+    },
+    {
+      "first": "lexical",
+      "links": 82,
+      "second": "lexical"
+    },
+    {
+      "first": "lexical",
+      "links": 1,
+      "second": "mechanics"
+    },
+    {
+      "first": "mechanics",
+      "links": 3,
+      "second": "lexical"
+    },
+    {
+      "first": "mechanics",
+      "links": 3,
+      "second": "mechanics"
+    },
+    {
+      "first": "policy",
+      "links": 3,
+      "second": "policy"
+    },
+    {
+      "first": "rewording",
+      "links": 4,
+      "second": "rewording"
+    },
+    {
+      "first": "variant",
+      "links": 1,
+      "second": "citation"
+    },
+    {
+      "first": "variant",
+      "links": 8,
+      "second": "variant"
+    }
+  ],
+  "dev": {
+    "binary_flag": {
+      "fraction": 1.0,
+      "kappa": 1.0,
+      "matches": 41,
+      "total": 41
+    },
+    "code": {
+      "fraction": 0.9512195121951219,
+      "kappa": 0.9055299539170507,
+      "matches": 39,
+      "total": 41
+    },
+    "exact_shared_dimension": 4,
+    "exact_shared_span": 2,
+    "first_codes": {
+      "change": 3,
+      "citation": 3,
+      "figure": 3,
+      "figure_change": 1,
+      "lexical": 27,
+      "mechanics": 2,
+      "rewording": 1,
+      "variant": 1
+    },
+    "first_only": 0,
+    "jointly_flagged": 4,
+    "overlapping_shared_span": 4,
+    "passages": 32,
+    "pending_conflicts": 4,
+    "second_codes": {
+      "change": 3,
+      "citation": 3,
+      "figure": 3,
+      "figure_change": 1,
+      "lexical": 29,
+      "rewording": 1,
+      "variant": 1
+    },
+    "second_only": 0
+  },
+  "excluded_links": 0,
+  "status": "AI comparison only. Human adjudication pending.",
+  "train": {
+    "binary_flag": {
+      "fraction": 0.9834710743801653,
+      "kappa": 0.9375966993295514,
+      "matches": 119,
+      "total": 121
+    },
+    "code": {
+      "fraction": 0.9421487603305785,
+      "kappa": 0.9209961757298759,
+      "matches": 114,
+      "total": 121
+    },
+    "exact_shared_dimension": 18,
+    "exact_shared_span": 12,
+    "first_codes": {
+      "change": 15,
+      "citation": 16,
+      "conjecture": 6,
+      "figure": 6,
+      "figure_change": 2,
+      "import": 1,
+      "lexical": 57,
+      "mechanics": 4,
+      "policy": 3,
+      "rewording": 3,
+      "variant": 8
+    },
+    "first_only": 0,
+    "jointly_flagged": 18,
+    "overlapping_shared_span": 18,
+    "passages": 98,
+    "pending_conflicts": 13,
+    "second_codes": {
+      "change": 16,
+      "citation": 17,
+      "conjecture": 4,
+      "figure": 5,
+      "figure_change": 3,
+      "import": 1,
+      "lexical": 57,
+      "mechanics": 4,
+      "policy": 3,
+      "rewording": 3,
+      "variant": 8
+    },
+    "second_only": 2
+  }
+}

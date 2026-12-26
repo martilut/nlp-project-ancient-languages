@@ -1,0 +1,43 @@
+{
+  "paired_rows": 71,
+  "lund_note_mentions": 3,
+  "pages": 63,
+  "fragments": {
+    "lund": {
+      "section": 89,
+      "part": 1,
+      "full": 3
+    },
+    "print": {
+      "section": 83,
+      "page_only": 1
+    }
+  },
+  "exceptions": {
+    "1-1": 1,
+    "5-15": 1
+  },
+  "label_disagreements": 2,
+  "a1_superscript_loss": 2,
+  "unique_top1": 70,
+  "ties_for_top1": 0,
+  "group_size_histograms": {
+    "6": {
+      "1": 34,
+      "2": 4,
+      "29": 1
+    },
+    "8": {
+      "1": 64,
+      "2": 2,
+      "3": 1
+    },
+    "10": {
+      "1": 67,
+      "2": 2
+    },
+    "12": {
+      "1": 71
+    }
+  }
+}
