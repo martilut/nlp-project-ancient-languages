@@ -1,0 +1,90 @@
+{
+  "train": {
+    "links": 121,
+    "passages": 98,
+    "codes": {
+      "change": 15,
+      "citation": 16,
+      "conjecture": 6,
+      "figure": 6,
+      "figure_change": 2,
+      "import": 1,
+      "lexical": 57,
+      "mechanics": 4,
+      "policy": 3,
+      "rewording": 3,
+      "variant": 8
+    },
+    "flagged": 18,
+    "flagged_passages": 18,
+    "dimensions": {
+      "action": 1,
+      "anatomy": 1,
+      "depicted_side": 2,
+      "height": 1,
+      "manner": 1,
+      "object": 1,
+      "ordinal": 1,
+      "ownership": 4,
+      "side": 2,
+      "term": 2,
+      "verb": 2
+    }
+  },
+  "dev": {
+    "links": 41,
+    "passages": 32,
+    "codes": {
+      "change": 3,
+      "citation": 3,
+      "figure": 3,
+      "figure_change": 1,
+      "lexical": 27,
+      "mechanics": 2,
+      "rewording": 1,
+      "variant": 1
+    },
+    "flagged": 4,
+    "flagged_passages": 4,
+    "dimensions": {
+      "anatomy": 1,
+      "depicted_side": 1,
+      "preposition": 1,
+      "syntax": 1
+    }
+  },
+  "all": {
+    "links": 162,
+    "passages": 130,
+    "codes": {
+      "change": 18,
+      "citation": 19,
+      "conjecture": 6,
+      "figure": 9,
+      "figure_change": 3,
+      "import": 1,
+      "lexical": 84,
+      "mechanics": 6,
+      "policy": 3,
+      "rewording": 4,
+      "variant": 9
+    },
+    "flagged": 22,
+    "flagged_passages": 22,
+    "dimensions": {
+      "action": 1,
+      "anatomy": 2,
+      "depicted_side": 3,
+      "height": 1,
+      "manner": 1,
+      "object": 1,
+      "ordinal": 1,
+      "ownership": 4,
+      "preposition": 1,
+      "side": 2,
+      "syntax": 1,
+      "term": 2,
+      "verb": 2
+    }
+  }
+}
