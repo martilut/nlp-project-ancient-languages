@@ -1,0 +1,294 @@
+{
+  "anselm": {
+    "dev": {
+      "delta": 0,
+      "dropped": {},
+      "physical": 45996,
+      "processed_sha256": "26fbb0fac34fa7b66c668de08366d9d5ae14eb75a384f8cca848fdda1493bba7",
+      "published": 45996,
+      "rule_sensitivity": {
+        "10": {
+          "change_drop": 0,
+          "change_keep": 0,
+          "retained": 45996
+        },
+        "11": {
+          "change_drop": 0,
+          "change_keep": 0,
+          "retained": 45996
+        },
+        "ascii": {
+          "change_drop": 0,
+          "change_keep": 0,
+          "retained": 45996
+        }
+      },
+      "short_lines": [],
+      "trailing_trimmed": 0
+    },
+    "filtered_only": {
+      "bounds": {
+        "dev_modal_correct": 43907,
+        "dev_modal_oracle": 95.458301,
+        "maximum_correct": 38473,
+        "minimum_correct": 38331,
+        "tied_tokens": 188,
+        "tied_types": 85
+      },
+      "dev": 45996,
+      "identity": {
+        "accuracy": 30.163492,
+        "correct": 13874,
+        "mean_word_cer": 28.553738
+      },
+      "majority": {
+        "accuracy": 83.409427,
+        "correct": 38365,
+        "mean_word_cer": 6.546386
+      },
+      "source_types": 24892,
+      "target_types": 6517,
+      "train": 233937,
+      "train_identity": 29.587026,
+      "train_modal": 94.35831,
+      "train_modal_correct": 220739
+    },
+    "official": {
+      "bounds": {
+        "dev_modal_correct": 43907,
+        "dev_modal_oracle": 95.458301,
+        "maximum_correct": 38473,
+        "minimum_correct": 38331,
+        "tied_tokens": 188,
+        "tied_types": 85
+      },
+      "dev": 45996,
+      "identity": {
+        "accuracy": 30.163492,
+        "correct": 13874,
+        "mean_word_cer": 28.553738
+      },
+      "majority": {
+        "accuracy": 83.409427,
+        "correct": 38365,
+        "mean_word_cer": 6.546386
+      },
+      "source_types": 24892,
+      "target_types": 6517,
+      "train": 233937,
+      "train_identity": 29.587026,
+      "train_modal": 94.35831,
+      "train_modal_correct": 220739
+    },
+    "published_train_types": {
+      "source": 24915,
+      "target": 6517
+    },
+    "raw": {
+      "bounds": {
+        "dev_modal_correct": 43907,
+        "dev_modal_oracle": 95.458301,
+        "maximum_correct": 38473,
+        "minimum_correct": 38331,
+        "tied_tokens": 188,
+        "tied_types": 85
+      },
+      "dev": 45996,
+      "identity": {
+        "accuracy": 30.163492,
+        "correct": 13874,
+        "mean_word_cer": 28.553738
+      },
+      "majority": {
+        "accuracy": 83.409427,
+        "correct": 38365,
+        "mean_word_cer": 6.546386
+      },
+      "source_types": 24892,
+      "target_types": 6517,
+      "train": 233937,
+      "train_identity": 29.587026,
+      "train_modal": 94.35831,
+      "train_modal_correct": 220739
+    },
+    "train": {
+      "delta": -10,
+      "dropped": {},
+      "physical": 233937,
+      "processed_sha256": "52a71eb74c9cfff3aa04ce2b7b4ec8055c67fc9d424bbe313557d6f561b7d740",
+      "published": 233947,
+      "rule_sensitivity": {
+        "10": {
+          "change_drop": 0,
+          "change_keep": 0,
+          "retained": 233937
+        },
+        "11": {
+          "change_drop": 0,
+          "change_keep": 0,
+          "retained": 233937
+        },
+        "ascii": {
+          "change_drop": 0,
+          "change_keep": 0,
+          "retained": 233937
+        }
+      },
+      "short_lines": [],
+      "trailing_trimmed": 0
+    }
+  },
+  "ridges": {
+    "deletion_only_modal_lower_bound": 40000,
+    "dev": {
+      "delta": 0,
+      "dropped": {
+        "both": 1596,
+        "boundary": 670,
+        "source": 1,
+        "target": 20
+      },
+      "physical": 11999,
+      "processed_sha256": "cf984d483bfade9a40ba23e07afd75a65856452accbd5a124b8abf1638233652",
+      "published": 9712,
+      "rule_sensitivity": {
+        "10": {
+          "change_drop": 0,
+          "change_keep": 0,
+          "retained": 9712
+        },
+        "11": {
+          "change_drop": 0,
+          "change_keep": 0,
+          "retained": 9712
+        },
+        "ascii": {
+          "change_drop": 0,
+          "change_keep": 50,
+          "retained": 9762
+        }
+      },
+      "short_lines": [],
+      "trailing_trimmed": 2
+    },
+    "filtered_only": {
+      "bounds": {
+        "dev_modal_correct": 9300,
+        "dev_modal_oracle": 95.757825,
+        "maximum_correct": 7778,
+        "minimum_correct": 7686,
+        "tied_tokens": 126,
+        "tied_types": 80
+      },
+      "dev": 9712,
+      "identity": {
+        "accuracy": 38.128089,
+        "correct": 3703,
+        "mean_word_cer": 21.874507
+      },
+      "majority": {
+        "accuracy": 79.540774,
+        "correct": 7725,
+        "mean_word_cer": 6.519511
+      },
+      "source_types": 10518,
+      "target_types": 7556,
+      "train": 41868,
+      "train_identity": 37.997994,
+      "train_modal": 94.695233,
+      "train_modal_correct": 39647
+    },
+    "official": {
+      "bounds": {
+        "dev_modal_correct": 9365,
+        "dev_modal_oracle": 96.4271,
+        "maximum_correct": 8044,
+        "minimum_correct": 7969,
+        "tied_tokens": 95,
+        "tied_types": 65
+      },
+      "dev": 9712,
+      "identity": {
+        "accuracy": 43.585255,
+        "correct": 4233,
+        "mean_word_cer": 19.105936
+      },
+      "majority": {
+        "accuracy": 82.382619,
+        "correct": 8001,
+        "mean_word_cer": 5.393047
+      },
+      "source_types": 9700,
+      "target_types": 7204,
+      "train": 41868,
+      "train_identity": 43.811503,
+      "train_modal": 95.564632,
+      "train_modal_correct": 40011
+    },
+    "published_modal_upper_bound": 39996,
+    "published_train_types": {
+      "source": 9698,
+      "target": 7210
+    },
+    "raw": {
+      "bounds": {
+        "dev_modal_correct": 10912,
+        "dev_modal_oracle": 96.319181,
+        "maximum_correct": 9390,
+        "minimum_correct": 9297,
+        "tied_tokens": 127,
+        "tied_types": 81
+      },
+      "dev": 11329,
+      "identity": {
+        "accuracy": 46.597228,
+        "correct": 5279,
+        "mean_word_cer": 19.107208
+      },
+      "majority": {
+        "accuracy": 82.40798,
+        "correct": 9336,
+        "mean_word_cer": 5.619658
+      },
+      "source_types": 10532,
+      "target_types": 7578,
+      "train": 48987,
+      "train_identity": 46.561333,
+      "train_modal": 95.421234,
+      "train_modal_correct": 46744
+    },
+    "train": {
+      "delta": 11,
+      "dropped": {
+        "both": 6964,
+        "boundary": 2920,
+        "source": 10,
+        "target": 145
+      },
+      "physical": 51908,
+      "processed_sha256": "642752e83fcaa2353453660fab0fe4716b056d73681795e5a2dfb4ba40ceabcd",
+      "published": 41857,
+      "rule_sensitivity": {
+        "10": {
+          "change_drop": 0,
+          "change_keep": 0,
+          "retained": 41868
+        },
+        "11": {
+          "change_drop": 0,
+          "change_keep": 0,
+          "retained": 41868
+        },
+        "ascii": {
+          "change_drop": 3,
+          "change_keep": 203,
+          "retained": 42068
+        }
+      },
+      "short_lines": [
+        16413
+      ],
+      "trailing_trimmed": 22
+    }
+  }
+}

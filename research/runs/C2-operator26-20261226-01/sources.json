@@ -1,0 +1,59 @@
+{
+  "anselm.dev": {
+    "sha256": "26fbb0fac34fa7b66c668de08366d9d5ae14eb75a384f8cca848fdda1493bba7",
+    "url": "https://raw.githubusercontent.com/coastalcph/histnorm/0eac17927d3a3fa5cc4e2472d57f3acca41c6655/datasets/historical/german/german-anselm.dev.txt"
+  },
+  "anselm.train": {
+    "sha256": "52a71eb74c9cfff3aa04ce2b7b4ec8055c67fc9d424bbe313557d6f561b7d740",
+    "url": "https://raw.githubusercontent.com/coastalcph/histnorm/0eac17927d3a3fa5cc4e2472d57f3acca41c6655/datasets/historical/german/german-anselm.train.txt"
+  },
+  "histnorm/UnicodeData-10.txt": {
+    "sha256": "52423e4d7492167b62f518f68d54db88930abbbff7f11edfcaec8f726498cab1",
+    "url": "https://www.unicode.org/Public/10.0.0/ucd/UnicodeData.txt"
+  },
+  "histnorm/UnicodeData-11.txt": {
+    "sha256": "4997a3196eb79b4d0d6b8384560f6aeb46a062693f0abd5ba736abbff7976099",
+    "url": "https://www.unicode.org/Public/11.0.0/ucd/UnicodeData.txt"
+  },
+  "histnorm/d20398e-german-ridges.dev.txt": {
+    "sha256": "6d1c1df327c9c3a8f684b868d25fee50ee0eccb8d801a52bd0b7ff58132a0cee",
+    "url": "https://raw.githubusercontent.com/coastalcph/histnorm/d20398eb726f1cfcd9c5c48d37ab70de5ad4c400/datasets/german/german-ridges.dev.txt"
+  },
+  "histnorm/d20398e-german-ridges.train.txt": {
+    "sha256": "ea2186b8bb5033a8b8e8485afe90ea4e3d54420ed019a6684706228c092ab985",
+    "url": "https://raw.githubusercontent.com/coastalcph/histnorm/d20398eb726f1cfcd9c5c48d37ab70de5ad4c400/datasets/german/german-ridges.train.txt"
+  },
+  "histnorm/evaluate.py": {
+    "sha256": "884114f75aab2a0bf388004483b8868df8ba5e2d5e599b77e021df33799f6d78",
+    "url": "https://raw.githubusercontent.com/coastalcph/histnorm/0eac17927d3a3fa5cc4e2472d57f3acca41c6655/scripts/evaluate.py"
+  },
+  "histnorm/f6e183d-german-anselm.dev.txt": {
+    "sha256": "26fbb0fac34fa7b66c668de08366d9d5ae14eb75a384f8cca848fdda1493bba7",
+    "url": "https://raw.githubusercontent.com/coastalcph/histnorm/f6e183d7c842fae1c95cf47f32e6dd2c075f55cb/datasets/historical/german/german-anselm.dev.txt"
+  },
+  "histnorm/f6e183d-german-anselm.train.txt": {
+    "sha256": "52a71eb74c9cfff3aa04ce2b7b4ec8055c67fc9d424bbe313557d6f561b7d740",
+    "url": "https://raw.githubusercontent.com/coastalcph/histnorm/f6e183d7c842fae1c95cf47f32e6dd2c075f55cb/datasets/historical/german/german-anselm.train.txt"
+  },
+  "histnorm/memorizer.py": {
+    "sha256": "b8fe77167409867530fc999b86c6ff03c54308759feb5f2c8ccd66ef8eaeb734",
+    "url": "https://raw.githubusercontent.com/coastalcph/histnorm/0eac17927d3a3fa5cc4e2472d57f3acca41c6655/scripts/memorizer.py"
+  },
+  "histnorm/preprocess.py": {
+    "sha256": "7a405de7c5d71f13cd27dd1deb4069317ffdf14b58fc3eb65d5d87bfad72bab6",
+    "url": "https://raw.githubusercontent.com/coastalcph/histnorm/0eac17927d3a3fa5cc4e2472d57f3acca41c6655/scripts/preprocess.py"
+  },
+  "histnorm/supplement-preprocess.py": {
+    "member": "scripts/preprocess.py",
+    "sha256": "7a405de7c5d71f13cd27dd1deb4069317ffdf14b58fc3eb65d5d87bfad72bab6",
+    "url": "https://aclanthology.org/attachments/N19-1389.Software.zip"
+  },
+  "ridges.dev": {
+    "sha256": "6d1c1df327c9c3a8f684b868d25fee50ee0eccb8d801a52bd0b7ff58132a0cee",
+    "url": "https://raw.githubusercontent.com/coastalcph/histnorm/0eac17927d3a3fa5cc4e2472d57f3acca41c6655/datasets/historical/german/german-ridges.dev.txt"
+  },
+  "ridges.train": {
+    "sha256": "ea2186b8bb5033a8b8e8485afe90ea4e3d54420ed019a6684706228c092ab985",
+    "url": "https://raw.githubusercontent.com/coastalcph/histnorm/0eac17927d3a3fa5cc4e2472d57f3acca41c6655/datasets/historical/german/german-ridges.train.txt"
+  }
+}

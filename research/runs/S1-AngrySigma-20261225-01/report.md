@@ -30,7 +30,7 @@ The Qwen comparison holds the raw prompt and decoding fixed. The 484-pair, one-e
 
 ## Failure and cost interpretation
 
-GLM exhausted its cap with seven empty first answers. Four were recovered in selective retries. Qwen's sole tuned repetition flag also occurs in the human reference. The [technical review](../QDUEL-01/comparison.md) identified a missed action at 1457. Automatic flags cannot adjudicate fencing semantics. No independent paired expert assessment was performed.
+GLM exhausted its cap with seven empty first answers. The first-pass comparison reconstructs those seven empty strings from the original run record because the returned file contained selective retries. Four were recovered in the retry condition. Qwen's sole tuned repetition flag also occurs in the human reference. The earlier unblinded [technical review](../QDUEL-01/comparison.md) identified a missed action at 1457. Automatic flags cannot adjudicate fencing semantics. No independent paired expert assessment was performed.
 
 [QDUEL-01](../QDUEL-01/comparison.md) used 47.17 GPU minutes including setup on one H100 for both predictions and one training epoch. It peaked at 10.40 GiB of allocated PyTorch memory. [B2](../B2-AngrySigma-20261223-01/report.md) reported 325.87 seconds of first-attempt client wall time over both batches on an eight-H100 service with concurrent reasoning requests. The latter does not measure dedicated GPU usage. No comparable inference-only cost or speed ratio is available. This rescoring consumed no GPU time or external calls.
 
