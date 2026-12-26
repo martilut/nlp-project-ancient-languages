@@ -115,5 +115,11 @@
     "date": "23 Dec 2026",
     "title": "Which adaptation actually transfers?",
     "text": "Compare tokenizer extension, synthetic supervision and linguistic boundaries in separate controlled runs. Compression alone cannot show meaning preservation."
+  },
+  {
+    "category": "Exploratory · H7",
+    "date": "26 Dec 2026",
+    "title": "Normalization beat Meyer alone, with an uncertain advantage over copying",
+    "text": "Qwen3-4B scored 57.66 chrF with auxiliary normalization, 57.17 with copying and 56.45 with Meyer alone. Normalization gained 1.21 [0.29, 2.15] over Meyer alone. The extra-update control narrowed the gain to 0.49 [−0.12, 0.90]. This one-seed study cannot separate a spelling benefit from extra training."
   }
 ]

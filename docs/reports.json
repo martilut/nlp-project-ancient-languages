@@ -8,6 +8,7 @@
   "C4-AngrySigma-20261223-01": "Can we trust the paired evaluator?",
   "CPU-01": "Development results",
   "DEV-02": "Meyer diagnostics and parallel source review",
+  "H7-senmour-mac-agent-01": "Auxiliary spelling supervision before Meyer tuning",
   "MR3-AngrySigma-20261224-01": "Testing a multi-reference evaluator",
   "Meyer-01": "Full-data adaptation of Qwen and OPUS-MT",
   "N1-local-01": "RIDGES spelling normalization",
