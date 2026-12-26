@@ -1,0 +1,45 @@
+{
+  "inputs": {
+    "meyer-train.jsonl": "9dba1e0e085f51e9d2cd086a930dffa276508e58b11a7b27a1f7b6f2901d9d4d",
+    "meyer-dev.jsonl": "f5ed761bf4e3a3ba5ff36481bf573cd3d40807624297ecca39ecbda5959e1f72",
+    "ridges-train.tsv": "577367d79e44aa56393151e7d3af013a7b90730e2501ee424546b1cc13537bda"
+  },
+  "hit5_counts": {
+    "all": {
+      "n": 426,
+      "passages": 96,
+      "families": 27,
+      "exact": 415,
+      "bm25": 417,
+      "word": 413,
+      "char": 407,
+      "normalized": 413,
+      "masked": 381,
+      "hybrid": 420
+    },
+    "seen": {
+      "n": 415,
+      "passages": 95,
+      "families": 27,
+      "exact": 415,
+      "bm25": 408,
+      "word": 405,
+      "char": 396,
+      "normalized": 403,
+      "masked": 373,
+      "hybrid": 411
+    },
+    "unseen": {
+      "n": 11,
+      "passages": 11,
+      "families": 8,
+      "exact": 0,
+      "bm25": 9,
+      "word": 8,
+      "char": 11,
+      "normalized": 10,
+      "masked": 8,
+      "hybrid": 9
+    }
+  }
+}

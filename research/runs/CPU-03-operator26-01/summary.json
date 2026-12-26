@@ -1,0 +1,836 @@
+{
+  "inputs": {
+    "meyer-train.jsonl": "9dba1e0e085f51e9d2cd086a930dffa276508e58b11a7b27a1f7b6f2901d9d4d",
+    "meyer-dev.jsonl": "f5ed761bf4e3a3ba5ff36481bf573cd3d40807624297ecca39ecbda5959e1f72",
+    "QDUEL-01/base.csv": "9d94cee1cf6605ad08f80a6cf09e1992382cae30c378a6e9e36b35f548e24982",
+    "QDUEL-01/tuned.csv": "c6cdbe22faa7f679da2247b792ef89237099a2be592b2f0b98f0c2adb101f3e2",
+    "QDUEL-02/base.csv": "593a2e8659d764eb263476f30a1b620b2b86fc34e8679a75f69330a44ef8f801",
+    "QDUEL-02/tuned.csv": "7129ead8b798b07cfd8b00caacfca378d4e8aca82a7e27112927094843bf7d51",
+    "QDUEL-03/base.csv": "58c9e53d92dc95678d62054e98b8ed23859a7f574e75cb4bd5057dbd7a750590",
+    "QDUEL-03/tuned.csv": "aa316f4515959f51b5e5b84bb0902ef19787008e0ff6ee34eafa764689d0d9fd",
+    "QDUEL-04/base.csv": "9d94cee1cf6605ad08f80a6cf09e1992382cae30c378a6e9e36b35f548e24982",
+    "QDUEL-04/tuned.csv": "1ff88f482aa1ccdbe2e5b5199baf20042e732c646c0657de2e1d2b22ebbdf897",
+    "S4-Q42-10/base.csv": "9d94cee1cf6605ad08f80a6cf09e1992382cae30c378a6e9e36b35f548e24982",
+    "S4-Q42-10/tuned.csv": "2cbbd3162c13200d8caf82ff6f65cf5c9dff5e59d82d81f3d6a60ea68dae676f",
+    "S4-Q42-25/base.csv": "9d94cee1cf6605ad08f80a6cf09e1992382cae30c378a6e9e36b35f548e24982",
+    "S4-Q42-25/tuned.csv": "8c4fecfa6a979866e806831aca14d7c2c86b30bd70964284138da78d7105e365",
+    "S4-Q42-50/base.csv": "9d94cee1cf6605ad08f80a6cf09e1992382cae30c378a6e9e36b35f548e24982",
+    "S4-Q42-50/tuned.csv": "368963cc72d34c3169541a6c5578488191ba6ddb273c0af737b3c8551acb0971",
+    "S4-Q42-75/base.csv": "9d94cee1cf6605ad08f80a6cf09e1992382cae30c378a6e9e36b35f548e24982",
+    "S4-Q42-75/tuned.csv": "4f47f5a3277666c68f3ec13bc413fd84ab85aba8ae7f63b9980bf7a5ee5549a9"
+  },
+  "chapters": 7,
+  "seed": 42,
+  "draws": 10000,
+  "ids": 98,
+  "systems": {
+    "QDUEL-01": {
+      "base": {
+        "all": {
+          "gold_proxy": 140,
+          "found": 151,
+          "matched": 92,
+          "f1": 0.6323
+        },
+        "side": {
+          "gold_proxy": 93,
+          "found": 133,
+          "matched": 84,
+          "f1": 0.7434
+        },
+        "edge": {
+          "gold_proxy": 29,
+          "found": 4,
+          "matched": 4,
+          "f1": 0.2424
+        },
+        "action": {
+          "gold_proxy": 2,
+          "found": 4,
+          "matched": 0,
+          "f1": 0.0
+        },
+        "negation": {
+          "gold_proxy": 3,
+          "found": 5,
+          "matched": 1,
+          "f1": 0.25
+        },
+        "count": {
+          "gold_proxy": 13,
+          "found": 5,
+          "matched": 3,
+          "f1": 0.3333
+        },
+        "eligible": 61,
+        "rho": 0.2712,
+        "empty": 0,
+        "limits": 0
+      },
+      "tuned": {
+        "all": {
+          "gold_proxy": 140,
+          "found": 136,
+          "matched": 125,
+          "f1": 0.9058
+        },
+        "side": {
+          "gold_proxy": 93,
+          "found": 91,
+          "matched": 85,
+          "f1": 0.9239
+        },
+        "edge": {
+          "gold_proxy": 29,
+          "found": 28,
+          "matched": 28,
+          "f1": 0.9825
+        },
+        "action": {
+          "gold_proxy": 2,
+          "found": 4,
+          "matched": 1,
+          "f1": 0.3333
+        },
+        "negation": {
+          "gold_proxy": 3,
+          "found": 1,
+          "matched": 1,
+          "f1": 0.5
+        },
+        "count": {
+          "gold_proxy": 13,
+          "found": 12,
+          "matched": 10,
+          "f1": 0.8
+        },
+        "eligible": 61,
+        "rho": 0.1611,
+        "empty": 0,
+        "limits": 0
+      },
+      "paired": {
+        "undefined_draws": 2,
+        "delta": 0.2734946959509936,
+        "loocv_range": [
+          0.25253084466940845,
+          0.28380952380952384
+        ],
+        "interval95": [
+          0.23925752080221885,
+          0.3197956577266923
+        ]
+      }
+    },
+    "QDUEL-02": {
+      "base": {
+        "all": {
+          "gold_proxy": 140,
+          "found": 146,
+          "matched": 99,
+          "f1": 0.6923
+        },
+        "side": {
+          "gold_proxy": 93,
+          "found": 107,
+          "matched": 71,
+          "f1": 0.71
+        },
+        "edge": {
+          "gold_proxy": 29,
+          "found": 19,
+          "matched": 19,
+          "f1": 0.7917
+        },
+        "action": {
+          "gold_proxy": 2,
+          "found": 5,
+          "matched": 0,
+          "f1": 0.0
+        },
+        "negation": {
+          "gold_proxy": 3,
+          "found": 6,
+          "matched": 1,
+          "f1": 0.2222
+        },
+        "count": {
+          "gold_proxy": 13,
+          "found": 9,
+          "matched": 8,
+          "f1": 0.7273
+        },
+        "eligible": 61,
+        "rho": 0.4593,
+        "empty": 0,
+        "limits": 0
+      },
+      "tuned": {
+        "all": {
+          "gold_proxy": 140,
+          "found": 140,
+          "matched": 127,
+          "f1": 0.9071
+        },
+        "side": {
+          "gold_proxy": 93,
+          "found": 92,
+          "matched": 86,
+          "f1": 0.9297
+        },
+        "edge": {
+          "gold_proxy": 29,
+          "found": 28,
+          "matched": 28,
+          "f1": 0.9825
+        },
+        "action": {
+          "gold_proxy": 2,
+          "found": 6,
+          "matched": 1,
+          "f1": 0.25
+        },
+        "negation": {
+          "gold_proxy": 3,
+          "found": 1,
+          "matched": 1,
+          "f1": 0.5
+        },
+        "count": {
+          "gold_proxy": 13,
+          "found": 13,
+          "matched": 11,
+          "f1": 0.8462
+        },
+        "eligible": 61,
+        "rho": -0.0276,
+        "empty": 0,
+        "limits": 1
+      },
+      "paired": {
+        "undefined_draws": 2,
+        "delta": 0.21483516483516485,
+        "loocv_range": [
+          0.2013907343431659,
+          0.23061613014884041
+        ],
+        "interval95": [
+          0.1787307032590052,
+          0.2508337433710568
+        ]
+      }
+    },
+    "QDUEL-03": {
+      "base": {
+        "all": {
+          "gold_proxy": 140,
+          "found": 139,
+          "matched": 111,
+          "f1": 0.7957
+        },
+        "side": {
+          "gold_proxy": 93,
+          "found": 100,
+          "matched": 80,
+          "f1": 0.829
+        },
+        "edge": {
+          "gold_proxy": 29,
+          "found": 21,
+          "matched": 21,
+          "f1": 0.84
+        },
+        "action": {
+          "gold_proxy": 2,
+          "found": 4,
+          "matched": 0,
+          "f1": 0.0
+        },
+        "negation": {
+          "gold_proxy": 3,
+          "found": 4,
+          "matched": 1,
+          "f1": 0.2857
+        },
+        "count": {
+          "gold_proxy": 13,
+          "found": 10,
+          "matched": 9,
+          "f1": 0.7826
+        },
+        "eligible": 61,
+        "rho": 0.279,
+        "empty": 0,
+        "limits": 0
+      },
+      "tuned": {
+        "all": {
+          "gold_proxy": 140,
+          "found": 139,
+          "matched": 127,
+          "f1": 0.9104
+        },
+        "side": {
+          "gold_proxy": 93,
+          "found": 93,
+          "matched": 86,
+          "f1": 0.9247
+        },
+        "edge": {
+          "gold_proxy": 29,
+          "found": 28,
+          "matched": 28,
+          "f1": 0.9825
+        },
+        "action": {
+          "gold_proxy": 2,
+          "found": 4,
+          "matched": 1,
+          "f1": 0.3333
+        },
+        "negation": {
+          "gold_proxy": 3,
+          "found": 1,
+          "matched": 1,
+          "f1": 0.5
+        },
+        "count": {
+          "gold_proxy": 13,
+          "found": 13,
+          "matched": 11,
+          "f1": 0.8462
+        },
+        "eligible": 61,
+        "rho": 0.1368,
+        "empty": 0,
+        "limits": 0
+      },
+      "paired": {
+        "undefined_draws": 2,
+        "delta": 0.1146953405017922,
+        "loocv_range": [
+          0.09716117216117215,
+          0.12355212355212353
+        ],
+        "interval95": [
+          0.07374289922154431,
+          0.14736842105263148
+        ]
+      }
+    },
+    "QDUEL-04": {
+      "base": {
+        "all": {
+          "gold_proxy": 140,
+          "found": 151,
+          "matched": 92,
+          "f1": 0.6323
+        },
+        "side": {
+          "gold_proxy": 93,
+          "found": 133,
+          "matched": 84,
+          "f1": 0.7434
+        },
+        "edge": {
+          "gold_proxy": 29,
+          "found": 4,
+          "matched": 4,
+          "f1": 0.2424
+        },
+        "action": {
+          "gold_proxy": 2,
+          "found": 4,
+          "matched": 0,
+          "f1": 0.0
+        },
+        "negation": {
+          "gold_proxy": 3,
+          "found": 5,
+          "matched": 1,
+          "f1": 0.25
+        },
+        "count": {
+          "gold_proxy": 13,
+          "found": 5,
+          "matched": 3,
+          "f1": 0.3333
+        },
+        "eligible": 61,
+        "rho": 0.2712,
+        "empty": 0,
+        "limits": 0
+      },
+      "tuned": {
+        "all": {
+          "gold_proxy": 140,
+          "found": 141,
+          "matched": 125,
+          "f1": 0.8897
+        },
+        "side": {
+          "gold_proxy": 93,
+          "found": 89,
+          "matched": 83,
+          "f1": 0.9121
+        },
+        "edge": {
+          "gold_proxy": 29,
+          "found": 28,
+          "matched": 28,
+          "f1": 0.9825
+        },
+        "action": {
+          "gold_proxy": 2,
+          "found": 5,
+          "matched": 1,
+          "f1": 0.2857
+        },
+        "negation": {
+          "gold_proxy": 3,
+          "found": 4,
+          "matched": 2,
+          "f1": 0.5714
+        },
+        "count": {
+          "gold_proxy": 13,
+          "found": 15,
+          "matched": 11,
+          "f1": 0.7857
+        },
+        "eligible": 61,
+        "rho": 0.1729,
+        "empty": 0,
+        "limits": 0
+      },
+      "paired": {
+        "undefined_draws": 2,
+        "delta": 0.25737730980420936,
+        "loocv_range": [
+          0.2413406525436833,
+          0.26669633915655944
+        ],
+        "interval95": [
+          0.22718808193668527,
+          0.29298507462686574
+        ]
+      }
+    },
+    "S4-Q42-10": {
+      "base": {
+        "all": {
+          "gold_proxy": 140,
+          "found": 151,
+          "matched": 92,
+          "f1": 0.6323
+        },
+        "side": {
+          "gold_proxy": 93,
+          "found": 133,
+          "matched": 84,
+          "f1": 0.7434
+        },
+        "edge": {
+          "gold_proxy": 29,
+          "found": 4,
+          "matched": 4,
+          "f1": 0.2424
+        },
+        "action": {
+          "gold_proxy": 2,
+          "found": 4,
+          "matched": 0,
+          "f1": 0.0
+        },
+        "negation": {
+          "gold_proxy": 3,
+          "found": 5,
+          "matched": 1,
+          "f1": 0.25
+        },
+        "count": {
+          "gold_proxy": 13,
+          "found": 5,
+          "matched": 3,
+          "f1": 0.3333
+        },
+        "eligible": 61,
+        "rho": 0.2712,
+        "empty": 0,
+        "limits": 0
+      },
+      "tuned": {
+        "all": {
+          "gold_proxy": 140,
+          "found": 131,
+          "matched": 102,
+          "f1": 0.7528
+        },
+        "side": {
+          "gold_proxy": 93,
+          "found": 100,
+          "matched": 81,
+          "f1": 0.8394
+        },
+        "edge": {
+          "gold_proxy": 29,
+          "found": 12,
+          "matched": 12,
+          "f1": 0.5854
+        },
+        "action": {
+          "gold_proxy": 2,
+          "found": 2,
+          "matched": 0,
+          "f1": 0.0
+        },
+        "negation": {
+          "gold_proxy": 3,
+          "found": 7,
+          "matched": 2,
+          "f1": 0.4
+        },
+        "count": {
+          "gold_proxy": 13,
+          "found": 10,
+          "matched": 7,
+          "f1": 0.6087
+        },
+        "eligible": 61,
+        "rho": 0.4268,
+        "empty": 0,
+        "limits": 1
+      },
+      "paired": {
+        "undefined_draws": 2,
+        "delta": 0.12046512217699501,
+        "loocv_range": [
+          0.10489952585233686,
+          0.1334283423888839
+        ],
+        "interval95": [
+          0.08287743545445825,
+          0.15905867827086456
+        ]
+      }
+    },
+    "S4-Q42-25": {
+      "base": {
+        "all": {
+          "gold_proxy": 140,
+          "found": 151,
+          "matched": 92,
+          "f1": 0.6323
+        },
+        "side": {
+          "gold_proxy": 93,
+          "found": 133,
+          "matched": 84,
+          "f1": 0.7434
+        },
+        "edge": {
+          "gold_proxy": 29,
+          "found": 4,
+          "matched": 4,
+          "f1": 0.2424
+        },
+        "action": {
+          "gold_proxy": 2,
+          "found": 4,
+          "matched": 0,
+          "f1": 0.0
+        },
+        "negation": {
+          "gold_proxy": 3,
+          "found": 5,
+          "matched": 1,
+          "f1": 0.25
+        },
+        "count": {
+          "gold_proxy": 13,
+          "found": 5,
+          "matched": 3,
+          "f1": 0.3333
+        },
+        "eligible": 61,
+        "rho": 0.2712,
+        "empty": 0,
+        "limits": 0
+      },
+      "tuned": {
+        "all": {
+          "gold_proxy": 140,
+          "found": 141,
+          "matched": 121,
+          "f1": 0.8612
+        },
+        "side": {
+          "gold_proxy": 93,
+          "found": 96,
+          "matched": 83,
+          "f1": 0.8783
+        },
+        "edge": {
+          "gold_proxy": 29,
+          "found": 25,
+          "matched": 25,
+          "f1": 0.9259
+        },
+        "action": {
+          "gold_proxy": 2,
+          "found": 2,
+          "matched": 1,
+          "f1": 0.5
+        },
+        "negation": {
+          "gold_proxy": 3,
+          "found": 6,
+          "matched": 2,
+          "f1": 0.4444
+        },
+        "count": {
+          "gold_proxy": 13,
+          "found": 12,
+          "matched": 10,
+          "f1": 0.8
+        },
+        "eligible": 61,
+        "rho": 0.2895,
+        "empty": 0,
+        "limits": 1
+      },
+      "paired": {
+        "undefined_draws": 2,
+        "delta": 0.22890755891452963,
+        "loocv_range": [
+          0.2054662130817999,
+          0.24530566749549854
+        ],
+        "interval95": [
+          0.18989723548994064,
+          0.28117534639273767
+        ]
+      }
+    },
+    "S4-Q42-50": {
+      "base": {
+        "all": {
+          "gold_proxy": 140,
+          "found": 151,
+          "matched": 92,
+          "f1": 0.6323
+        },
+        "side": {
+          "gold_proxy": 93,
+          "found": 133,
+          "matched": 84,
+          "f1": 0.7434
+        },
+        "edge": {
+          "gold_proxy": 29,
+          "found": 4,
+          "matched": 4,
+          "f1": 0.2424
+        },
+        "action": {
+          "gold_proxy": 2,
+          "found": 4,
+          "matched": 0,
+          "f1": 0.0
+        },
+        "negation": {
+          "gold_proxy": 3,
+          "found": 5,
+          "matched": 1,
+          "f1": 0.25
+        },
+        "count": {
+          "gold_proxy": 13,
+          "found": 5,
+          "matched": 3,
+          "f1": 0.3333
+        },
+        "eligible": 61,
+        "rho": 0.2712,
+        "empty": 0,
+        "limits": 0
+      },
+      "tuned": {
+        "all": {
+          "gold_proxy": 140,
+          "found": 141,
+          "matched": 127,
+          "f1": 0.9039
+        },
+        "side": {
+          "gold_proxy": 93,
+          "found": 93,
+          "matched": 86,
+          "f1": 0.9247
+        },
+        "edge": {
+          "gold_proxy": 29,
+          "found": 28,
+          "matched": 28,
+          "f1": 0.9825
+        },
+        "action": {
+          "gold_proxy": 2,
+          "found": 5,
+          "matched": 1,
+          "f1": 0.2857
+        },
+        "negation": {
+          "gold_proxy": 3,
+          "found": 1,
+          "matched": 1,
+          "f1": 0.5
+        },
+        "count": {
+          "gold_proxy": 13,
+          "found": 14,
+          "matched": 11,
+          "f1": 0.8148
+        },
+        "eligible": 61,
+        "rho": 0.123,
+        "empty": 0,
+        "limits": 0
+      },
+      "paired": {
+        "undefined_draws": 2,
+        "delta": 0.2716121852490492,
+        "loocv_range": [
+          0.25434917676296986,
+          0.27847237038617445
+        ],
+        "interval95": [
+          0.24173027989821882,
+          0.30645027049521434
+        ]
+      }
+    },
+    "S4-Q42-75": {
+      "base": {
+        "all": {
+          "gold_proxy": 140,
+          "found": 151,
+          "matched": 92,
+          "f1": 0.6323
+        },
+        "side": {
+          "gold_proxy": 93,
+          "found": 133,
+          "matched": 84,
+          "f1": 0.7434
+        },
+        "edge": {
+          "gold_proxy": 29,
+          "found": 4,
+          "matched": 4,
+          "f1": 0.2424
+        },
+        "action": {
+          "gold_proxy": 2,
+          "found": 4,
+          "matched": 0,
+          "f1": 0.0
+        },
+        "negation": {
+          "gold_proxy": 3,
+          "found": 5,
+          "matched": 1,
+          "f1": 0.25
+        },
+        "count": {
+          "gold_proxy": 13,
+          "found": 5,
+          "matched": 3,
+          "f1": 0.3333
+        },
+        "eligible": 61,
+        "rho": 0.2712,
+        "empty": 0,
+        "limits": 0
+      },
+      "tuned": {
+        "all": {
+          "gold_proxy": 140,
+          "found": 139,
+          "matched": 124,
+          "f1": 0.8889
+        },
+        "side": {
+          "gold_proxy": 93,
+          "found": 91,
+          "matched": 84,
+          "f1": 0.913
+        },
+        "edge": {
+          "gold_proxy": 29,
+          "found": 28,
+          "matched": 28,
+          "f1": 0.9825
+        },
+        "action": {
+          "gold_proxy": 2,
+          "found": 3,
+          "matched": 1,
+          "f1": 0.4
+        },
+        "negation": {
+          "gold_proxy": 3,
+          "found": 2,
+          "matched": 1,
+          "f1": 0.4
+        },
+        "count": {
+          "gold_proxy": 13,
+          "found": 15,
+          "matched": 10,
+          "f1": 0.7143
+        },
+        "eligible": 61,
+        "rho": 0.1612,
+        "empty": 0,
+        "limits": 0
+      },
+      "paired": {
+        "undefined_draws": 2,
+        "delta": 0.2565864833906071,
+        "loocv_range": [
+          0.2392930247205164,
+          0.2677394467100187
+        ],
+        "interval95": [
+          0.22445820433436525,
+          0.2947368421052632
+        ]
+      }
+    }
+  },
+  "tuned_half_minus_full": {
+    "undefined_draws": 2,
+    "delta": -0.001882510701944451,
+    "loocv_range": [
+      -0.01218161683277963,
+      0.0018516477460597258
+    ],
+    "interval95": [
+      -0.01409339812381638,
+      0.01871345029239757
+    ]
+  },
+  "tuned_03_minus_01": {
+    "undefined_draws": 2,
+    "delta": 0.004597163783699565,
+    "loocv_range": [
+      -0.0042834358623832225,
+      0.014579101782893233
+    ],
+    "interval95": [
+      -0.016480891719745205,
+      0.02376899312779779
+    ]
+  }
+}
