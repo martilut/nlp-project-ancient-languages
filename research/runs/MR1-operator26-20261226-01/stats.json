@@ -1,0 +1,57 @@
+{
+  "dev_sha256": "f5ed761bf4e3a3ba5ff36481bf573cd3d40807624297ecca39ecbda5959e1f72",
+  "coverage": {
+    "chapters": {
+      "Sword_Ch4": 26,
+      "Sword_Ch6": 4,
+      "Sword_Ch9": 5,
+      "Dusack_Ch2": 3,
+      "Dusack_Ch4": 22,
+      "Rapier_Ch4": 23,
+      "Rapier_Ch5": 15
+    },
+    "weapons": {
+      "Sword": 35,
+      "Dusack": 25,
+      "Rapier": 38
+    },
+    "sword_candidate_ceiling": 35,
+    "sword_only_uncovered": 63,
+    "thomas_heading_leads": {
+      "Krumphau": {
+        "id": 951,
+        "source_pages": "45"
+      },
+      "Kurtzhau": {
+        "id": 953,
+        "source_pages": "45 46"
+      }
+    }
+  },
+  "annotation_check": {
+    "count": 162,
+    "dev_links": 41,
+    "dev_rows": 32,
+    "mentions": [
+      {
+        "id": 1057,
+        "split": "train",
+        "note": "cite_note-318",
+        "names": [
+          "forgeng",
+          "rasmusson"
+        ]
+      },
+      {
+        "id": 1082,
+        "split": "train",
+        "note": "cite_note-329",
+        "names": [
+          "rasmusson"
+        ]
+      }
+    ]
+  },
+  "admitted_second_lineages": 0,
+  "admitted_paired_ids": 0
+}

@@ -1,0 +1,284 @@
+{
+  "archive_overlap": {
+    "QDUEL-01": {
+      "maximum": 32,
+      "share8_after_source_overlap_exclusion": 70,
+      "share8_any_in_paired_bank": 26,
+      "share8_any_outside_paired_bank": 77,
+      "share8_only_outside_paired_bank": 53,
+      "thresholds": {
+        "10": 55,
+        "12": 38,
+        "15": 25,
+        "20": 7,
+        "6": 93,
+        "8": 79
+      },
+      "whole": 0
+    },
+    "QDUEL-01-base": {
+      "maximum": 13,
+      "share8_after_source_overlap_exclusion": 15,
+      "share8_any_in_paired_bank": 1,
+      "share8_any_outside_paired_bank": 18,
+      "share8_only_outside_paired_bank": 18,
+      "thresholds": {
+        "10": 2,
+        "12": 1,
+        "15": 0,
+        "20": 0,
+        "6": 50,
+        "8": 19
+      },
+      "whole": 0
+    },
+    "QDUEL-02": {
+      "maximum": 32,
+      "share8_after_source_overlap_exclusion": 70,
+      "share8_any_in_paired_bank": 27,
+      "share8_any_outside_paired_bank": 77,
+      "share8_only_outside_paired_bank": 52,
+      "thresholds": {
+        "10": 56,
+        "12": 41,
+        "15": 28,
+        "20": 6,
+        "6": 94,
+        "8": 79
+      },
+      "whole": 0
+    },
+    "QDUEL-02-base": {
+      "maximum": 13,
+      "share8_after_source_overlap_exclusion": 15,
+      "share8_any_in_paired_bank": 0,
+      "share8_any_outside_paired_bank": 17,
+      "share8_only_outside_paired_bank": 17,
+      "thresholds": {
+        "10": 2,
+        "12": 1,
+        "15": 0,
+        "20": 0,
+        "6": 48,
+        "8": 17
+      },
+      "whole": 0
+    },
+    "QDUEL-03": {
+      "maximum": 32,
+      "share8_after_source_overlap_exclusion": 65,
+      "share8_any_in_paired_bank": 27,
+      "share8_any_outside_paired_bank": 71,
+      "share8_only_outside_paired_bank": 46,
+      "thresholds": {
+        "10": 54,
+        "12": 41,
+        "15": 26,
+        "20": 7,
+        "6": 94,
+        "8": 73
+      },
+      "whole": 0
+    },
+    "QDUEL-03-base": {
+      "maximum": 14,
+      "share8_after_source_overlap_exclusion": 23,
+      "share8_any_in_paired_bank": 4,
+      "share8_any_outside_paired_bank": 26,
+      "share8_only_outside_paired_bank": 25,
+      "thresholds": {
+        "10": 7,
+        "12": 2,
+        "15": 0,
+        "20": 0,
+        "6": 60,
+        "8": 29
+      },
+      "whole": 0
+    },
+    "QDUEL-04": {
+      "maximum": 24,
+      "share8_after_source_overlap_exclusion": 56,
+      "share8_any_in_paired_bank": 14,
+      "share8_any_outside_paired_bank": 61,
+      "share8_only_outside_paired_bank": 49,
+      "thresholds": {
+        "10": 35,
+        "12": 22,
+        "15": 9,
+        "20": 3,
+        "6": 92,
+        "8": 63
+      },
+      "whole": 0
+    },
+    "QDUEL-04-base": {
+      "maximum": 13,
+      "share8_after_source_overlap_exclusion": 15,
+      "share8_any_in_paired_bank": 1,
+      "share8_any_outside_paired_bank": 18,
+      "share8_only_outside_paired_bank": 18,
+      "thresholds": {
+        "10": 2,
+        "12": 1,
+        "15": 0,
+        "20": 0,
+        "6": 50,
+        "8": 19
+      },
+      "whole": 0
+    },
+    "S4-Q42-10": {
+      "maximum": 14,
+      "share8_after_source_overlap_exclusion": 33,
+      "share8_any_in_paired_bank": 1,
+      "share8_any_outside_paired_bank": 36,
+      "share8_only_outside_paired_bank": 35,
+      "thresholds": {
+        "10": 11,
+        "12": 4,
+        "15": 0,
+        "20": 0,
+        "6": 70,
+        "8": 36
+      },
+      "whole": 0
+    },
+    "S4-Q42-10-base": {
+      "maximum": 13,
+      "share8_after_source_overlap_exclusion": 15,
+      "share8_any_in_paired_bank": 0,
+      "share8_any_outside_paired_bank": 19,
+      "share8_only_outside_paired_bank": 19,
+      "thresholds": {
+        "10": 2,
+        "12": 1,
+        "15": 0,
+        "20": 0,
+        "6": 50,
+        "8": 19
+      },
+      "whole": 0
+    },
+    "S4-Q42-25": {
+      "maximum": 15,
+      "share8_after_source_overlap_exclusion": 45,
+      "share8_any_in_paired_bank": 4,
+      "share8_any_outside_paired_bank": 50,
+      "share8_only_outside_paired_bank": 47,
+      "thresholds": {
+        "10": 21,
+        "12": 7,
+        "15": 3,
+        "20": 0,
+        "6": 87,
+        "8": 51
+      },
+      "whole": 0
+    },
+    "S4-Q42-25-base": {
+      "maximum": 13,
+      "share8_after_source_overlap_exclusion": 15,
+      "share8_any_in_paired_bank": 0,
+      "share8_any_outside_paired_bank": 19,
+      "share8_only_outside_paired_bank": 19,
+      "thresholds": {
+        "10": 2,
+        "12": 1,
+        "15": 0,
+        "20": 0,
+        "6": 50,
+        "8": 19
+      },
+      "whole": 0
+    },
+    "S4-Q42-50": {
+      "maximum": 29,
+      "share8_after_source_overlap_exclusion": 60,
+      "share8_any_in_paired_bank": 12,
+      "share8_any_outside_paired_bank": 66,
+      "share8_only_outside_paired_bank": 55,
+      "thresholds": {
+        "10": 42,
+        "12": 30,
+        "15": 10,
+        "20": 2,
+        "6": 89,
+        "8": 67
+      },
+      "whole": 0
+    },
+    "S4-Q42-50-base": {
+      "maximum": 13,
+      "share8_after_source_overlap_exclusion": 15,
+      "share8_any_in_paired_bank": 0,
+      "share8_any_outside_paired_bank": 19,
+      "share8_only_outside_paired_bank": 19,
+      "thresholds": {
+        "10": 2,
+        "12": 1,
+        "15": 0,
+        "20": 0,
+        "6": 50,
+        "8": 19
+      },
+      "whole": 0
+    },
+    "S4-Q42-75": {
+      "maximum": 29,
+      "share8_after_source_overlap_exclusion": 64,
+      "share8_any_in_paired_bank": 21,
+      "share8_any_outside_paired_bank": 71,
+      "share8_only_outside_paired_bank": 52,
+      "thresholds": {
+        "10": 52,
+        "12": 37,
+        "15": 22,
+        "20": 7,
+        "6": 93,
+        "8": 73
+      },
+      "whole": 0
+    },
+    "S4-Q42-75-base": {
+      "maximum": 13,
+      "share8_after_source_overlap_exclusion": 15,
+      "share8_any_in_paired_bank": 0,
+      "share8_any_outside_paired_bank": 19,
+      "share8_only_outside_paired_bank": 19,
+      "thresholds": {
+        "10": 2,
+        "12": 1,
+        "15": 0,
+        "20": 0,
+        "6": 50,
+        "8": 19
+      },
+      "whole": 0
+    }
+  },
+  "initial_failure_intersection_with_checks": 0,
+  "inputs": {
+    "QDUEL-01/base.csv": "9d94cee1cf6605ad08f80a6cf09e1992382cae30c378a6e9e36b35f548e24982",
+    "QDUEL-01/tuned.csv": "c6cdbe22faa7f679da2247b792ef89237099a2be592b2f0b98f0c2adb101f3e2",
+    "QDUEL-02/base.csv": "593a2e8659d764eb263476f30a1b620b2b86fc34e8679a75f69330a44ef8f801",
+    "QDUEL-02/tuned.csv": "7129ead8b798b07cfd8b00caacfca378d4e8aca82a7e27112927094843bf7d51",
+    "QDUEL-03/base.csv": "58c9e53d92dc95678d62054e98b8ed23859a7f574e75cb4bd5057dbd7a750590",
+    "QDUEL-03/tuned.csv": "aa316f4515959f51b5e5b84bb0902ef19787008e0ff6ee34eafa764689d0d9fd",
+    "QDUEL-04/base.csv": "9d94cee1cf6605ad08f80a6cf09e1992382cae30c378a6e9e36b35f548e24982",
+    "QDUEL-04/tuned.csv": "1ff88f482aa1ccdbe2e5b5199baf20042e732c646c0657de2e1d2b22ebbdf897",
+    "S4-Q42-10/base.csv": "9d94cee1cf6605ad08f80a6cf09e1992382cae30c378a6e9e36b35f548e24982",
+    "S4-Q42-10/tuned.csv": "2cbbd3162c13200d8caf82ff6f65cf5c9dff5e59d82d81f3d6a60ea68dae676f",
+    "S4-Q42-25/base.csv": "9d94cee1cf6605ad08f80a6cf09e1992382cae30c378a6e9e36b35f548e24982",
+    "S4-Q42-25/tuned.csv": "8c4fecfa6a979866e806831aca14d7c2c86b30bd70964284138da78d7105e365",
+    "S4-Q42-50/base.csv": "9d94cee1cf6605ad08f80a6cf09e1992382cae30c378a6e9e36b35f548e24982",
+    "S4-Q42-50/tuned.csv": "368963cc72d34c3169541a6c5578488191ba6ddb273c0af737b3c8551acb0971",
+    "S4-Q42-75/base.csv": "9d94cee1cf6605ad08f80a6cf09e1992382cae30c378a6e9e36b35f548e24982",
+    "S4-Q42-75/tuned.csv": "4f47f5a3277666c68f3ec13bc413fd84ab85aba8ae7f63b9980bf7a5ee5549a9",
+    "meyer-dev.jsonl": "f5ed761bf4e3a3ba5ff36481bf573cd3d40807624297ecca39ecbda5959e1f72",
+    "meyer-train.jsonl": "9dba1e0e085f51e9d2cd086a930dffa276508e58b11a7b27a1f7b6f2901d9d4d"
+  },
+  "paired_records": 24,
+  "source_manifest_sha256": "f6f114a357685ce5215194cb3759453a7cf3bbb5416106edc13a2ed89eed432b",
+  "verified_b2_summary_rows": 56
+}

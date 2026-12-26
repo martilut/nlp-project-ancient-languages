@@ -1,0 +1,321 @@
+{
+  "controls": {
+    "chapters": {
+      "Dusack_Ch4": 3,
+      "Rapier_Ch4": 1,
+      "Rapier_Ch5": 2,
+      "Sword_Ch4": 3
+    },
+    "median": 104.0,
+    "n": 9
+  },
+  "distinct_own8": {
+    "10": 1,
+    "100": 9,
+    "25": 2,
+    "50": 4,
+    "75": 6
+  },
+  "gaps": [
+    0,
+    1,
+    1,
+    2,
+    3,
+    7,
+    8,
+    10,
+    17
+  ],
+  "inputs": {
+    "QDUEL-01/base.csv": "9d94cee1cf6605ad08f80a6cf09e1992382cae30c378a6e9e36b35f548e24982",
+    "QDUEL-01/tuned.csv": "c6cdbe22faa7f679da2247b792ef89237099a2be592b2f0b98f0c2adb101f3e2",
+    "QDUEL-02/base.csv": "593a2e8659d764eb263476f30a1b620b2b86fc34e8679a75f69330a44ef8f801",
+    "QDUEL-02/tuned.csv": "7129ead8b798b07cfd8b00caacfca378d4e8aca82a7e27112927094843bf7d51",
+    "QDUEL-03/base.csv": "58c9e53d92dc95678d62054e98b8ed23859a7f574e75cb4bd5057dbd7a750590",
+    "QDUEL-03/tuned.csv": "aa316f4515959f51b5e5b84bb0902ef19787008e0ff6ee34eafa764689d0d9fd",
+    "QDUEL-04/base.csv": "9d94cee1cf6605ad08f80a6cf09e1992382cae30c378a6e9e36b35f548e24982",
+    "QDUEL-04/tuned.csv": "1ff88f482aa1ccdbe2e5b5199baf20042e732c646c0657de2e1d2b22ebbdf897",
+    "S4-Q42-10/base.csv": "9d94cee1cf6605ad08f80a6cf09e1992382cae30c378a6e9e36b35f548e24982",
+    "S4-Q42-10/tuned.csv": "2cbbd3162c13200d8caf82ff6f65cf5c9dff5e59d82d81f3d6a60ea68dae676f",
+    "S4-Q42-25/base.csv": "9d94cee1cf6605ad08f80a6cf09e1992382cae30c378a6e9e36b35f548e24982",
+    "S4-Q42-25/tuned.csv": "8c4fecfa6a979866e806831aca14d7c2c86b30bd70964284138da78d7105e365",
+    "S4-Q42-50/base.csv": "9d94cee1cf6605ad08f80a6cf09e1992382cae30c378a6e9e36b35f548e24982",
+    "S4-Q42-50/tuned.csv": "368963cc72d34c3169541a6c5578488191ba6ddb273c0af737b3c8551acb0971",
+    "S4-Q42-75/base.csv": "9d94cee1cf6605ad08f80a6cf09e1992382cae30c378a6e9e36b35f548e24982",
+    "S4-Q42-75/tuned.csv": "4f47f5a3277666c68f3ec13bc413fd84ab85aba8ae7f63b9980bf7a5ee5549a9",
+    "audit.json": "e27a15fe0a4d2ff89b1c0241ceafb2efa04a6cb47b5c852bf4a97507349b48a9",
+    "meyer-dev.jsonl": "f5ed761bf4e3a3ba5ff36481bf573cd3d40807624297ecca39ecbda5959e1f72",
+    "meyer-train.jsonl": "9dba1e0e085f51e9d2cd086a930dffa276508e58b11a7b27a1f7b6f2901d9d4d"
+  },
+  "optimal_control_sets": 1,
+  "original_profiles": {
+    "all": {
+      "kept": {
+        "chapters": {
+          "Dusack_Ch2": 3,
+          "Dusack_Ch4": 22,
+          "Rapier_Ch4": 23,
+          "Rapier_Ch5": 15,
+          "Sword_Ch4": 26,
+          "Sword_Ch6": 4,
+          "Sword_Ch9": 5
+        },
+        "median": 97.0,
+        "n": 98,
+        "words": 11727
+      },
+      "removed": {
+        "chapters": {},
+        "median": null,
+        "n": 0,
+        "words": 0
+      }
+    },
+    "exclude10": {
+      "kept": {
+        "chapters": {
+          "Dusack_Ch2": 3,
+          "Dusack_Ch4": 22,
+          "Rapier_Ch4": 23,
+          "Rapier_Ch5": 14,
+          "Sword_Ch4": 26,
+          "Sword_Ch6": 4,
+          "Sword_Ch9": 5
+        },
+        "median": 97,
+        "n": 97,
+        "words": 11591
+      },
+      "removed": {
+        "chapters": {
+          "Rapier_Ch5": 1
+        },
+        "median": 136,
+        "n": 1,
+        "words": 136
+      }
+    },
+    "exclude8": {
+      "kept": {
+        "chapters": {
+          "Dusack_Ch2": 3,
+          "Dusack_Ch4": 19,
+          "Rapier_Ch4": 22,
+          "Rapier_Ch5": 13,
+          "Sword_Ch4": 23,
+          "Sword_Ch6": 4,
+          "Sword_Ch9": 5
+        },
+        "median": 93,
+        "n": 89,
+        "words": 10799
+      },
+      "removed": {
+        "chapters": {
+          "Dusack_Ch4": 3,
+          "Rapier_Ch4": 1,
+          "Rapier_Ch5": 2,
+          "Sword_Ch4": 3
+        },
+        "median": 112,
+        "n": 9,
+        "words": 928
+      }
+    },
+    "unflagged": {
+      "kept": {
+        "chapters": {
+          "Dusack_Ch2": 1,
+          "Dusack_Ch4": 12,
+          "Rapier_Ch4": 14,
+          "Rapier_Ch5": 7,
+          "Sword_Ch4": 24,
+          "Sword_Ch6": 2,
+          "Sword_Ch9": 2
+        },
+        "median": 81.5,
+        "n": 62,
+        "words": 5046
+      },
+      "removed": {
+        "chapters": {
+          "Dusack_Ch2": 2,
+          "Dusack_Ch4": 10,
+          "Rapier_Ch4": 9,
+          "Rapier_Ch5": 8,
+          "Sword_Ch4": 2,
+          "Sword_Ch6": 2,
+          "Sword_Ch9": 3
+        },
+        "median": 170.5,
+        "n": 36,
+        "words": 6681
+      }
+    }
+  },
+  "paired_gain": {
+    "QDUEL-01": {
+      "all": 19.197544282579926,
+      "clean_same_chapters": 19.924623473413796,
+      "exclude10": 19.126503487824728,
+      "exclude8": 18.821595965567035,
+      "exclude_own8": 18.821595965567035,
+      "matched_clean": 19.177505047979402,
+      "matched_contrast": 4.520994457995464,
+      "matched_exposed": 23.698499505974866,
+      "matched_omit_chapter": {
+        "Dusack_Ch4": 9.404274976619163,
+        "Rapier_Ch4": 4.077515343926606,
+        "Rapier_Ch5": 4.133230202657089,
+        "Sword_Ch4": 1.2875894905464023
+      },
+      "max_contrast": 4.520994457995464,
+      "min_contrast": 4.520994457995464,
+      "own_overlap_n": 9
+    },
+    "QDUEL-02": {
+      "all": 19.449829122339082,
+      "clean_same_chapters": 20.55376661167493,
+      "exclude10": 19.405058744731477,
+      "exclude8": 19.268010103653467,
+      "exclude_own8": 19.268010103653467,
+      "matched_clean": 17.136410289134226,
+      "matched_contrast": 4.535893956604632,
+      "matched_exposed": 21.672304245738857,
+      "matched_omit_chapter": {
+        "Dusack_Ch4": 7.28384187809597,
+        "Rapier_Ch4": 3.221716890227512,
+        "Rapier_Ch5": 3.7501737703075406,
+        "Sword_Ch4": 4.649741766940963
+      },
+      "max_contrast": 4.535893956604632,
+      "min_contrast": 4.535893956604632,
+      "own_overlap_n": 9
+    },
+    "QDUEL-03": {
+      "all": 17.45710998912869,
+      "clean_same_chapters": 18.248957965057485,
+      "exclude10": 17.454109921164573,
+      "exclude8": 17.328135542410152,
+      "exclude_own8": 17.328135542410152,
+      "matched_clean": 15.837081551046332,
+      "matched_contrast": 3.200885611588099,
+      "matched_exposed": 19.03796716263443,
+      "matched_omit_chapter": {
+        "Dusack_Ch4": 7.093646294703888,
+        "Rapier_Ch4": 3.3845591487261473,
+        "Rapier_Ch5": 2.0152832164699532,
+        "Sword_Ch4": 0.8663761195305497
+      },
+      "max_contrast": 3.200885611588099,
+      "min_contrast": 3.200885611588099,
+      "own_overlap_n": 9
+    },
+    "QDUEL-04": {
+      "all": 14.297092959039489,
+      "clean_same_chapters": 14.709512864930119,
+      "exclude10": 14.226579484734941,
+      "exclude8": 14.086418048597402,
+      "exclude_own8": 14.086418048597402,
+      "matched_clean": 14.557242605128884,
+      "matched_contrast": 2.2771192457687803,
+      "matched_exposed": 16.834361850897665,
+      "matched_omit_chapter": {
+        "Dusack_Ch4": 6.606065926654431,
+        "Rapier_Ch4": 1.2369284167271672,
+        "Rapier_Ch5": 1.9875664251079073,
+        "Sword_Ch4": 0.18756583435855845
+      },
+      "max_contrast": 2.2771192457687803,
+      "min_contrast": 2.2771192457687803,
+      "own_overlap_n": 9
+    },
+    "S4-Q42-10": {
+      "all": 2.2386370106960385,
+      "clean_same_chapters": 2.5173185922408763,
+      "exclude10": 2.16020952036655,
+      "exclude8": 2.016808701368511,
+      "exclude_own8": 2.211653463573434,
+      "matched_clean": 4.148200514388286,
+      "matched_contrast": 0.755532227878696,
+      "matched_exposed": 4.903732742266982,
+      "matched_omit_chapter": {
+        "Dusack_Ch4": 2.3422777206616345,
+        "Rapier_Ch4": 0.8688131203732112,
+        "Rapier_Ch5": 0.6141989626117876,
+        "Sword_Ch4": -0.5676339803672761
+      },
+      "max_contrast": 0.755532227878696,
+      "min_contrast": 0.755532227878696,
+      "own_overlap_n": 1
+    },
+    "S4-Q42-25": {
+      "all": 8.601556952305351,
+      "clean_same_chapters": 8.836205531551101,
+      "exclude10": 8.580085631661177,
+      "exclude8": 8.354089377368012,
+      "exclude_own8": 8.577501244516533,
+      "matched_clean": 10.658814826132343,
+      "matched_contrast": 0.9149716917517878,
+      "matched_exposed": 11.57378651788413,
+      "matched_omit_chapter": {
+        "Dusack_Ch4": 3.3312432038506685,
+        "Rapier_Ch4": -0.6697714597703595,
+        "Rapier_Ch5": 1.2413395758148908,
+        "Sword_Ch4": 0.4608181837118366
+      },
+      "max_contrast": 0.9149716917517878,
+      "min_contrast": 0.9149716917517878,
+      "own_overlap_n": 2
+    },
+    "S4-Q42-50": {
+      "all": 14.7120522879705,
+      "clean_same_chapters": 15.17822825961138,
+      "exclude10": 14.656562185219727,
+      "exclude8": 14.473947859979226,
+      "exclude_own8": 14.513632272066765,
+      "matched_clean": 15.193199008874942,
+      "matched_contrast": 2.38277565039526,
+      "matched_exposed": 17.5759746592702,
+      "matched_omit_chapter": {
+        "Dusack_Ch4": 7.348574004461938,
+        "Rapier_Ch4": 1.3613274474682484,
+        "Rapier_Ch5": 2.6226239509861173,
+        "Sword_Ch4": -0.8339284668781204
+      },
+      "max_contrast": 2.38277565039526,
+      "min_contrast": 2.38277565039526,
+      "own_overlap_n": 4
+    },
+    "S4-Q42-75": {
+      "all": 17.192821853979574,
+      "clean_same_chapters": 17.799791548160933,
+      "exclude10": 17.105385827308965,
+      "exclude8": 16.795859398240985,
+      "exclude_own8": 16.822055561002472,
+      "matched_clean": 17.941185316587557,
+      "matched_contrast": 3.976319669839974,
+      "matched_exposed": 21.91750498642753,
+      "matched_omit_chapter": {
+        "Dusack_Ch4": 9.07736607024443,
+        "Rapier_Ch4": 3.20984168393813,
+        "Rapier_Ch5": 3.395498815899522,
+        "Sword_Ch4": 1.1755691390257823
+      },
+      "max_contrast": 3.976319669839974,
+      "min_contrast": 3.976319669839974,
+      "own_overlap_n": 6
+    }
+  },
+  "shared_clean": {
+    "chapters": {
+      "Dusack_Ch4": 19,
+      "Rapier_Ch4": 22,
+      "Rapier_Ch5": 13,
+      "Sword_Ch4": 23
+    },
+    "median": 93.0,
+    "n": 77
+  }
+}
