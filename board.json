@@ -179,6 +179,78 @@
       "deliverable": "Reproduce the source and scoring diagnostics for A3, A4, B2, B4, C2, E1 and MR1. Distinguish archive replay from independent adjudication. Preserve the existing review queue.",
       "after": [],
       "proposed_by": "AngrySigma/AngrySigma"
+    },
+    {
+      "id": "LIMITS",
+      "title": "How much do generation limits change the MT ranking?",
+      "area": "Evaluation",
+      "phase": 2,
+      "deliverable": "Use all 98 passages for both controls and full fits. Keep the original 896-token decoding as reference. Freeze source-length groups and a sentence-aware chunking policy before running it. Report cap hits, omitted clauses, duplicate instructions and paired chapter chrF by source length. Blind readers to condition for every changed action on a fixed 12-case sample. Preserve all failed outputs. Proposed ceiling of four additional development passes. https://github.com/martilut/nlp-project-ancient-languages/issues/34",
+      "after": [],
+      "proposed_by": "AngrySigma/AngrySigma"
+    },
+    {
+      "id": "REPLAY",
+      "title": "Can extra in-domain updates explain the synthetic letter result?",
+      "area": "Training",
+      "phase": 2,
+      "deliverable": "Freeze the H4 selection and retain all three original arms. Repeat with seeds 7 and 123, matching updates and prompts. Include a random 121-example replay control at each seed, fixed before inspecting results. Report letters minus matched replay by seed with chapter intervals. Audit lengths, repeated phrases and changes to side, edge and action. Stop if reuse permission changes. Give any new matching optimum a separate run label. https://github.com/martilut/nlp-project-ancient-languages/issues/35",
+      "after": [],
+      "proposed_by": "AngrySigma/AngrySigma"
+    },
+    {
+      "id": "SPELL",
+      "title": "Can protected spellings preserve technical roles during normalization?",
+      "area": "Evaluation",
+      "phase": 2,
+      "deliverable": "Freeze a protected list from training and the original source glossary. Mark compounds, homographs and uncertainty. Compare untouched text, N1 and N1 with protected spans on the same adapted OPUS and Qwen checkpoints. Keep all passages, report overlap sensitivity and paired chapter intervals. Require blinded expert checks of actor, direction and target before recommending a policy. Proposed ceiling of two new development passes after control verification. https://github.com/martilut/nlp-project-ancient-languages/issues/36",
+      "after": [],
+      "proposed_by": "AngrySigma/AngrySigma"
+    },
+    {
+      "id": "WITNESS",
+      "title": "Which translation gains survive a change of reference lineage?",
+      "area": "Evaluation",
+      "phase": 2,
+      "deliverable": "Start with the proposed 14-ID MR2 pilot. Identify two authorized independent readings of exactly the same 1570 spans. Freeze source hashes, translator lineage and editorial repairs. Record analogues separately. Stop and document the shortfall if a second independent lineage is unavailable. Otherwise use the paired evaluator on matched IDs, keep Garber-only results separate, and report ranking reversals across translators. https://github.com/martilut/nlp-project-ancient-languages/issues/37",
+      "after": [],
+      "proposed_by": "AngrySigma/AngrySigma"
+    },
+    {
+      "id": "SENSE",
+      "title": "Can readers discriminate between plausible historical senses?",
+      "area": "Expert review",
+      "phase": 2,
+      "deliverable": "Select 30 ambiguous occurrences by stratified source sampling from the private concordance. Exclude verse copies. Compare the target form alone, one neighboring clause and a family-independent parallel at matched evidence budgets. Use separate readers. Record unsupported claims, appropriate abstentions, supported alternatives and unresolved cases at each level. Include lost coverage and report uncertainty by source family. Preserve multiple senses across genres. https://github.com/martilut/nlp-project-ancient-languages/issues/38",
+      "after": [],
+      "proposed_by": "AngrySigma/AngrySigma"
+    },
+    {
+      "id": "LAYERS",
+      "title": "Which token boundaries prevent false historical term matches?",
+      "area": "Exploration",
+      "phase": 2,
+      "deliverable": "Confirm layer alignment and provenance first. Compare diplomatic matching, aligned linguistic units and a frozen variant list. Group repeated passages before stratified sampling. Two readers classify standalone forms, separated compounds, unrelated homographs and unresolved hits. Compare paired verified precision at a fixed budget of 200 windows, plus up to 50 disjoint layer-only audit windows for missed forms. Check frequent-term and uncertain-date exclusions. Stop if alignment fails. Retain both discovery layers if gains are under five percentage points or meaningful losses occur. https://github.com/martilut/nlp-project-ancient-languages/issues/39",
+      "after": [],
+      "proposed_by": "AngrySigma/AngrySigma"
+    },
+    {
+      "id": "ATLAS-WITNESS",
+      "title": "Do family-independent fencing parallels improve action readings?",
+      "area": "Expert review",
+      "phase": 2,
+      "deliverable": "Begin only after P1 rights and witness verification. Keep unreviewed sources outside retrieval. Group shared verses, near copies and gloss families. Blind two readers to headings, explicit definitions and sibling glosses. Compare context alone with family-distinct parallels. On the first 30 eligible events compare supported actor, direction and contact claims. Record unsupported additions separately. Stop at 30 events or document insufficient distinct families. Avoid inferring a period effect where family and date coincide. https://github.com/martilut/nlp-project-ancient-languages/issues/40",
+      "after": [],
+      "proposed_by": "AngrySigma/AngrySigma"
+    },
+    {
+      "id": "GEO-SENSE",
+      "title": "Can readers agree on senses in the 28 matched historical windows?",
+      "area": "Expert review",
+      "phase": 2,
+      "deliverable": "Freeze a paired rubric before revealing source labels. Have two qualified readers mark grammatical role, candidate sense and whether more context is needed. Compare metadata-matched and unmatched outside groups under equal evidence budgets. Report agreement by category, all disagreements and unresolved cases. Stop at 28 windows or earlier if rights, pairing or reader access fail. Treat this as a feasibility check before collecting independent fencing witnesses. https://github.com/martilut/nlp-project-ancient-languages/issues/41",
+      "after": [],
+      "proposed_by": "AngrySigma/AngrySigma"
     }
   ],
   "work": {
