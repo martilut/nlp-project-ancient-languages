@@ -1,0 +1,188 @@
+{
+  "eligible": 0,
+  "luther": {
+    "de": {
+      "signatures": 19,
+      "independent": 7065,
+      "dev02": 7068,
+      "word_count_changes": {
+        "a2v": -1,
+        "a3r": -1,
+        "b4v": -1
+      },
+      "split_candidates": [
+        "a3r",
+        "b2r",
+        "c1v",
+        "c2r"
+      ],
+      "line_hyphens": 0
+    },
+    "en": {
+      "signatures": 19,
+      "independent": 7138,
+      "dev02": 7139,
+      "word_count_changes": {
+        "a2r": -1,
+        "b1v": -1,
+        "b2r": 1
+      },
+      "split_candidates": [],
+      "line_hyphens": 66
+    }
+  },
+  "twelve": {
+    "1": {
+      "de_en_words": [
+        158,
+        72
+      ],
+      "ellipses": 0,
+      "german_review_span": [
+        69,
+        158
+      ]
+    },
+    "2": {
+      "de_en_words": [
+        296,
+        182
+      ],
+      "ellipses": 0,
+      "german_review_span": [
+        131,
+        258
+      ]
+    },
+    "3": {
+      "de_en_words": [
+        195,
+        203
+      ],
+      "ellipses": 0,
+      "german_review_span": null
+    },
+    "4": {
+      "de_en_words": [
+        179,
+        189
+      ],
+      "ellipses": 0,
+      "german_review_span": null
+    },
+    "5": {
+      "de_en_words": [
+        151,
+        96
+      ],
+      "ellipses": 1,
+      "german_review_span": [
+        78,
+        151
+      ]
+    },
+    "6": {
+      "de_en_words": [
+        53,
+        68
+      ],
+      "ellipses": 0,
+      "german_review_span": null
+    },
+    "7": {
+      "de_en_words": [
+        102,
+        100
+      ],
+      "ellipses": 0,
+      "german_review_span": null
+    },
+    "8": {
+      "de_en_words": [
+        64,
+        72
+      ],
+      "ellipses": 0,
+      "german_review_span": null
+    },
+    "9": {
+      "de_en_words": [
+        56,
+        67
+      ],
+      "ellipses": 0,
+      "german_review_span": null
+    },
+    "10": {
+      "de_en_words": [
+        58,
+        66
+      ],
+      "ellipses": 0,
+      "german_review_span": null
+    },
+    "11": {
+      "de_en_words": [
+        94,
+        34
+      ],
+      "ellipses": 0,
+      "german_review_span": [
+        38,
+        94
+      ]
+    },
+    "12": {
+      "de_en_words": [
+        138,
+        159
+      ],
+      "ellipses": 0,
+      "german_review_span": null
+    },
+    "preface1": {
+      "de_en_words": [
+        9,
+        12
+      ],
+      "ellipses": 0,
+      "german_review_span": null
+    },
+    "preface2": {
+      "de_en_words": [
+        86,
+        109
+      ],
+      "ellipses": 0,
+      "german_review_span": null
+    },
+    "preface3": {
+      "de_en_words": [
+        140,
+        152
+      ],
+      "ellipses": 0,
+      "german_review_span": null
+    },
+    "preface4": {
+      "de_en_words": [
+        100,
+        123
+      ],
+      "ellipses": 0,
+      "german_review_span": null
+    }
+  },
+  "robinson": {
+    "sha256": "046b6ee051c59ef16548a19c97800cbfe630e88302c5a7507bd8ece762f5accc",
+    "printed_pages": [
+      95,
+      99
+    ],
+    "pdf_pages": [
+      133,
+      137
+    ],
+    "anchors_found": 5
+  }
+}

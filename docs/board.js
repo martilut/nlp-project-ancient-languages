@@ -219,9 +219,12 @@ function drawRuns(runs){
     $('columns').replaceChildren();$('metrics').replaceChildren();
     cells($('columns'),['Model','N',...(mt?['chrF ↑','chrF++ ↑','BLEU ↑']:['Accuracy % ↑','Mean word CER % ↓']),'Status'],'th');
     const eligible=runs.filter(r=>(r.analysis??'primary')==='primary'&&r.dataset===corpus&&r.split==='dev'&&['verified','reported','announced'].includes(r.status)&&r.n===({Meyer:98,RIDGES:11329,Anselm:45996})[corpus]);
+    const countByModel=new Map();
+    for(const r of eligible)countByModel.set(r.model,(countByModel.get(r.model)||0)+1);
     for(const r of eligible.sort((a,b)=>b[cols[0]]-a[cols[0]])){
       const row=cells($('metrics'),['',r.n,...cols.map(k=>r[k]?.toFixed(2)??'—'),r.status]);
-      row.firstChild.append(link(r.model,evidenceURL(r.evidence)));
+      const label=countByModel.get(r.model)>1?r.model+' · '+r.id:r.model;
+      row.firstChild.append(link(label,evidenceURL(r.evidence)));
     }
     $('scoreNote').textContent=mt?'Garber reference · 98 passages. Dashes indicate unreported metrics. QDUEL-03 and QDUEL-01 differ by 0.14 chrF with an interval spanning zero. Compare fine-tuned models with their matched controls. Earlier direct runs use different settings. GLM includes seven reconstructed empty responses. Selective retries appear below.':'Each normalization score compares historical words with modern German. English translation is a separate experiment.';
   }

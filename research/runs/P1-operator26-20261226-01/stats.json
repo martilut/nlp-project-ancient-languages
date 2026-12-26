@@ -1,0 +1,171 @@
+{
+  "ringeck": {
+    "revision": 166314,
+    "frozen_queue_sha256": "da12e5abbc86e262b662085d94d07e39a45f0c0ef745e920c9711542cf536743",
+    "retained": 16,
+    "sides": 4,
+    "windows": {
+      "105-121": {
+        "first": 105,
+        "last": 105,
+        "excluded": [],
+        "begin": "13r.4",
+        "end": "13v.1"
+      },
+      "106-123": {
+        "first": 106,
+        "last": 106,
+        "excluded": [],
+        "begin": "13v.2",
+        "end": "13v.2"
+      },
+      "107-124": {
+        "first": 107,
+        "last": 115,
+        "excluded": [
+          115
+        ],
+        "begin": "13v.3",
+        "end": "14r.4"
+      },
+      "116-127": {
+        "first": 116,
+        "last": 121,
+        "excluded": [],
+        "begin": "14r.5",
+        "end": "14v.3"
+      }
+    },
+    "eligible": 0,
+    "break_joins": {
+      "count": 0,
+      "rows": []
+    },
+    "dropped_sup_segments": {
+      "count": 0,
+      "rows": []
+    },
+    "dropped_sup_letters": {
+      "count": 0,
+      "rows": []
+    }
+  },
+  "danzig": {
+    "revision": 168409,
+    "frozen_queue_sha256": "422f29b21873c4007ebd7eefeff50dab41b740b30223196ef4ef6f301fe648f4",
+    "retained": 119,
+    "sides": 91,
+    "windows": {
+      "105-121": {
+        "first": 121,
+        "last": 122,
+        "excluded": [],
+        "begin": "57r",
+        "end": "58r"
+      },
+      "106-123": {
+        "first": 123,
+        "last": 123,
+        "excluded": [],
+        "begin": "59r",
+        "end": "59r"
+      },
+      "107-124": {
+        "first": 124,
+        "last": 126,
+        "excluded": [],
+        "begin": "60r",
+        "end": "61r.2"
+      },
+      "116-127": {
+        "first": 127,
+        "last": 133,
+        "excluded": [],
+        "begin": "61v",
+        "end": "70v"
+      }
+    },
+    "eligible": 0,
+    "break_joins": {
+      "count": 74,
+      "rows": [
+        6,
+        7,
+        9,
+        10,
+        14,
+        15,
+        16,
+        21,
+        23,
+        24,
+        46,
+        49,
+        53,
+        55,
+        58,
+        60,
+        63,
+        66,
+        67,
+        68,
+        77,
+        83,
+        84,
+        85,
+        92,
+        93,
+        94,
+        95,
+        96,
+        98,
+        102,
+        104,
+        115,
+        117,
+        121,
+        123,
+        124,
+        127
+      ]
+    },
+    "dropped_sup_segments": {
+      "count": 16,
+      "rows": [
+        21,
+        48,
+        50,
+        92,
+        94,
+        104,
+        115,
+        122,
+        127,
+        132
+      ]
+    },
+    "dropped_sup_letters": {
+      "count": 32,
+      "rows": [
+        21,
+        48,
+        50,
+        92,
+        94,
+        104,
+        115,
+        122,
+        127,
+        132
+      ]
+    },
+    "rasmusson": {
+      "at_least_50": 117,
+      "below_50": [
+        29,
+        122
+      ],
+      "provenance_conflict": true
+    }
+  }
+}
