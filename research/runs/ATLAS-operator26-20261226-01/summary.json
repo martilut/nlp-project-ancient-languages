@@ -1,0 +1,27 @@
+{
+  "coverage": {
+    "Meyer": {
+      "keys": 4110,
+      "rows": 484,
+      "surfaces": 4640,
+      "tokens": 63393,
+      "year_rows": 484
+    },
+    "ReF": {
+      "complex_rows": 62,
+      "keys": 276092,
+      "range_rows": 16,
+      "rows": 189,
+      "surfaces": 312180,
+      "tokens": 3210967,
+      "unplaced_rows": 65,
+      "unplaced_tokens": 1102711,
+      "year_rows": 111
+    }
+  },
+  "sha256": {
+    "meyer-train.jsonl": "9dba1e0e085f51e9d2cd086a930dffa276508e58b11a7b27a1f7b6f2901d9d4d",
+    "ref-core-train.jsonl": "f5d13da643ce94a574a521757e4ad886e0787f0d85acde238413d9d2a92050b9",
+    "ref-sources.csv": "a0975d21cb940b262e885e909cf17bb7a73027f6e3813bd321f229d8b4aea432"
+  }
+}
