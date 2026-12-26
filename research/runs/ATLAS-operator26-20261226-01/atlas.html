@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en"><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Field notes · German concordance</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f8f6f0;color:#1c302d;margin:0;font:15px/1.53 system-ui,sans-serif}
+main,header>div{max-width:1220px;margin:auto;padding:20px 4vw}header{background:#133934;color:#faf8f1;border-bottom:5px solid #cf8b32}
+h1,h2,.text{font-family:Georgia,serif}h1{font-size:clamp(29px,4vw,47px);font-weight:400;margin:4px 0}
+h2{font-size:23px;margin:0 0 7px;font-weight:400}h3{font-size:15px;margin:8px 0}
+small,label{font-size:12px;letter-spacing:.04em;color:#47665f}header small{color:#f3c98b;font-weight:700;letter-spacing:.17em}
+form,.wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:end}label{display:flex;flex-direction:column;gap:4px;flex:auto;min-width:110px}
+button,input,select{font:inherit;font-size:15px;color:inherit;padding:9px 12px;border:1px solid #c1ccc4;border-radius:6px;background:white;max-width:100%}
+select{max-width:200px}button{cursor:pointer}button:disabled{opacity:.5;cursor:default}
+button:hover:not(:disabled),button:focus-visible,summary:hover{background:#fbe2bd;color:#19352b}
+button.primary{color:white;background:#0a5d50;border-color:#0a5d50}
+#shortcuts button,.chips button{font-size:13px;border-radius:18px;margin:3px 4px 1px 0;padding:4px 10px}
+#shortcuts{margin-top:12px}#summary{padding:18px 0;font-size:17px}
+.panel,details.help{background:#fff;border:1px solid #dfe3dd;padding:16px;border-radius:10px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.grid>*{min-width:0}
+.scroll{overflow:auto}table{border-collapse:separate;width:100%;font-size:13px;text-align:right;font-variant-numeric:tabular-nums}
+th{text-align:right;font-size:12px;white-space:nowrap}th:first-child{text-align:left;padding-right:10px}
+td{min-width:90px;padding:8px;border-radius:3px;background:#f5f6f2}
+td button{font-size:13px;white-space:nowrap;padding:4px;background:none;border:0;text-align:right;width:100%}
+summary{cursor:pointer;font-weight:600;color:#125344}details[open] summary{margin-bottom:8px}
+.hit{padding:13px 0;border-top:1px solid #dce1dc}.text{font-size:19px;overflow-wrap:anywhere;line-height:1.55}
+.hit summary{font-weight:500;font-size:13px}mark{background:#ffdf92;color:#122923;border-radius:3px}
+#pager{display:flex;justify-content:space-between;align-items:center;margin:10px 0}.chips{overflow-wrap:anywhere}
+a{color:#006454}footer{padding:18px 0;color:#4e675f;font-size:13px}
+@media(max-width:750px){.grid{display:block}input,select{max-width:100%}.panel{padding:10px}label{width:45%}}
+</style>
+<header><div><small>FIELD NOTES &nbsp; / &nbsp; PRIVATE TRAINING CORPORA</small>
+<h1>Early New High German concordance</h1>
+ReF · 189 documents &nbsp; / &nbsp; Meyer · 484 passages from one fencing book</div></header>
+<main>
+<form id="search">
+<label>Word or comma-separated forms<input id="q" value="Winden" required maxlength="200"></label>
+<label>Match<select id="mode"><option value="key">Normalized word</option><option value="prefix">Normalized prefix</option><option value="surface">Exact surface</option></select></label>
+<label>Nearby word · ±6<input id="near" placeholder="Optional" maxlength="60"></label>
+<button class="primary" id="run" disabled>Find passages</button>
+<button type="button" id="reset">Clear filters</button>
+</form>
+<div id="shortcuts">Explore &nbsp;</div>
+<div class="wrap" style="margin-top:15px">
+<label>Collection<select id="corpus"></select></label><label>Period<select id="period"></select></label>
+<label>Region label<select id="region"></select></label><label>Medium<select id="medium"></select></label>
+<label>Date evidence<select id="precision"></select></label>
+<label>Layer<select id="layer"></select></label>
+<label>Document or chapter<select id="source"></select></label>
+</div>
+<div id="summary" role="status">Preparing the local word index…</div>
+<section class="panel"><h2>Occurrence and exposure</h2>
+<div class="scroll" id="matrix"></div>
+<small>Each cell shows matches per 100,000 indexed tokens and the hit count in parentheses. A dash means no coverage. Hover for denominator or choose a cell to filter. A darker tint marks a higher rate in this view.</small>
+<div id="exposure"></div></section>
+<div class="grid">
+<section class="panel"><h2>Recorded spellings</h2><div class="chips" id="forms"></div>
+<small>Choose a form to match its unmodified spelling and case.</small></section>
+<section class="panel"><h2>Nearby words</h2><div class="chips" id="neighbors"></div>
+<small>Hit windows containing a word within six tokens on either side. Choose one to filter. Frequent words can dominate.</small></section>
+</div>
+<details class="help"><summary>How to read the evidence</summary>
+<p>The local index uses runs of Unicode letters and numbers with combining marks and zero-width joiners. Normalized search uses NFC, lower case, long s → s and drops joiners. It keeps ß and accents. Enter alternate forms separated by commas. Prefix matches may include unrelated words. Diplomatic word breaks, headings and editorial material can create false hits or omissions.</p>
+<p>The timeline uses bare years and simple ranges fitting a single 50-year interval. Other dates appear as Unplaced with their original labels. A region identifies a catalogued language area. Copy date, composition date, author, writing location and dialect can differ. The Meyer region stays unassigned. Manuscript = Handschrift, print = Druck.</p>
+<p>Exposure is all indexed tokens in the selected metadata filters, including documents with zero matches. Rates with a nearby word are joint occurrence rates. Each ReF identifier is a source group of unknown family. All Meyer passages form one group. Repeated verses and copies can inflate counts. No sense, direct transmission or chronological trend follows from this map alone.</p>
+<p>Locations use zero-based token indices and half-open character offsets within the stored German field. Expand an occurrence for a larger context and original date label. The window respects row boundaries and can cross sentence boundaries.</p></details>
+<section class="panel"><h2>Read in context</h2><div id="pager"><button id="prev">Previous</button><span id="range"></span><button id="next">Next</button></div><div id="results"></div></section>
+<footer>Private local study · No requests or uploads. ReF 1.0.2, Halle and Bochum, <a href="https://zenodo.org/records/5793616" rel="noreferrer">source archive</a> (archive states CC BY-SA 4.0, metadata differs). Meyer 1570, German transcription by Michael Chidester, HEMA Bookshelf, <a href="https://www.wiktenauer.com/index.php?title=Joachim_Meyer&amp;oldid=168318" rel="noreferrer">revision 168318</a> (CC BY 4.0). Internal concordance and token spans added. Open source links only if online. Keep this file and excerpts private.</footer>
+</main>
+<script type="application/octet-stream" id="packet">DATA_PACKET</script>
+<script>
+'use strict';
+const key=s=>s.normalize('NFC').toLowerCase().replaceAll('ſ','s').replaceAll('\u200d','');
+function loadIndex(data){
+ const pattern=new RegExp(data.pattern,'gu'), dict=new Map(), types=[];
+ for(const d of data.docs){
+  d.source=d.corpus==='Meyer'?d.title:d.id;
+  d.p=new Uint32Array(d.n*3);
+  let i=0;
+  for(const match of d.text.matchAll(pattern)){
+   const raw=match[0];
+   let k=dict.get(raw);
+   if(k===undefined){k=types.length;dict.set(raw,k);types.push({raw,norm:key(raw)})}
+   d.p[i++]=k;d.p[i++]=match.index;d.p[i++]=match.index+raw.length;
+  }
+  if(i!==3*d.n)throw Error('Index mismatch at '+d.id);
+ }
+ return {docs:data.docs,types};
+}
+const inc=(m,k,n=1)=>m.set(k,(m.get(k)||0)+n);
+function lookup(db,q,mode,near='',filters={}){
+ const wanted=q.split(',').map(s=>s.trim()).filter(Boolean).map(s=>mode==='surface'?s:key(s));
+ const match=Uint8Array.from(db.types,t=>Number(mode==='prefix'?wanted.some(s=>t.norm.startsWith(s)):wanted.includes(mode==='surface'?t.raw:t.norm)));
+ const needle=key(near.trim()),forms=new Map(),neighbors=new Map(),rows=[],records=[],cells=new Map(),works=new Map();
+ let tokens=0;
+ for(const d of db.docs){
+  if(Object.entries(filters).some(([k,v])=>v && d[k]!==v))continue;
+  const n=rows.length,p=d.p;
+  for(let i=0;i<d.n;i++){
+   if(!match[p[3*i]])continue;
+   const terms=new Set();
+   for(let j=Math.max(0,i-6);j<=Math.min(d.n-1,i+6);j++)if(i!==j)terms.add(db.types[p[3*j]].norm);
+   if(needle&&!terms.has(needle))continue;
+   rows.push([d,i]);inc(forms,db.types[p[3*i]].raw);
+   for(const t of terms)inc(neighbors,t);
+  }
+  const hits=rows.length-n;tokens+=d.n;
+  records.push([d,hits]);if(hits)inc(works,d.work,hits);
+  const c=d.region+'|'+d.period;
+  if(!cells.has(c))cells.set(c,{n:0,hits:0});
+  cells.get(c).n+=d.n;cells.get(c).hits+=hits;
+ }
+ return {rows,records,cells,tokens,forms,neighbors,works};
+}
+const by=id=>document.getElementById(id);
+function el(tag,text='',cls=''){const e=document.createElement(tag);e.className=cls;e.textContent=text;return e}
+function button(text,fn){const b=el('button',text);b.type='button';b.onclick=fn;return b}
+const num=n=>n.toLocaleString('en-US');
+const mostCommon=(m,n)=>[...m].sort((a,b)=>b[1]-a[1]).slice(0,n);
+const fields=['corpus','region','period','precision','source','medium','layer'];
+let db,state,page=0;
+function search(){
+ if(!db)return;
+ state=lookup(db,by('q').value,by('mode').value,by('near').value,Object.fromEntries(fields.map(f=>[f,by(f).value])));
+ const {rows,records,cells,tokens,forms,neighbors,works}=state;
+ by('summary').textContent=num(rows.length)+' hits in '+num(records.filter(r=>r[1]).length)+' of '+records.length+' rows · '+works.size+' source groups · '+num(tokens)+' indexed tokens';
+ const regions=[...new Set(records.map(([d])=>d.region))].sort(),periods=[...new Set(records.map(([d])=>d.period))].sort();
+ const table=el('table'),head=el('tr');table.append(head);
+ for(const p of ['Language area',...periods])head.append(el('th',p));
+ const max=Math.max(...[...cells.values()].map(x=>x.hits/x.n),1e-10);
+ for(const r of regions){
+  const tr=el('tr');tr.append(el('th',r==='Unassigned'?'Meyer · unassigned':r));
+  for(const p of periods){
+   const td=el('td'),x=cells.get(r+'|'+p);tr.append(td);
+   if(!x){td.textContent='—';continue}
+   const rate=x.hits/x.n;
+   td.style.background='rgba(34,156,135,'+(0.04+Math.sqrt(rate/max)*.38)+')';
+   const b=button((rate*1e5).toFixed(1)+' ('+x.hits+')',()=>{by('region').value=r;by('period').value=p;search()});
+   b.title=r+' · '+p+' · '+x.hits+' / '+num(x.n)+' tokens';td.append(b);
+  }table.append(tr);
+ }
+ by('matrix').replaceChildren(table);
+ const box=by('exposure');box.replaceChildren();
+ for(const group of ['Meyer','ReF']){
+  const a=records.filter(([d])=>d.corpus===group);if(!a.length)continue;
+  const n=a.reduce((s,[d])=>s+d.n,0),hits=a.reduce((s,[d,h])=>s+h,0);
+  const groups=new Map();for(const [d,h] of a)if(h)inc(groups,d.work,h);
+  const big=mostCommon(groups,1)[0];
+  const info=el('details');info.append(el('summary',group+' · '+num(hits)+' / '+num(n)+' tokens · '+groups.size+' groups with hits'+(big?' · '+big[0]+' supplies '+num(big[1]):'')));
+  for(const [d,h] of a)info.append(el('div',d.id+' · '+h+'/'+num(d.n)+' · '+d.title+' · '+d.date+' · '+d.region+' · '+d.layer));
+  box.append(info);
+ }
+ for(const [name,map] of [['forms',forms],['neighbors',neighbors]]){
+  const area=by(name);area.replaceChildren();
+  for(const [word,n] of mostCommon(map,14))area.append(button(word+' · '+num(n),()=>{
+    if(name==='forms'){by('q').value=word;by('mode').value='surface'}else by('near').value=word;
+    search();
+  }));
+  if(map.size>14)area.append(el('small','Top 14 of '+num(map.size)));
+ }
+ page=0;showPage();
+}
+function showPage(){
+ const area=by('results'),rows=state.rows,start=page*24;
+ area.replaceChildren();by('prev').disabled=!page;by('next').disabled=start+24>=rows.length;
+ by('range').textContent=rows.length?(start+1)+'–'+Math.min(start+24,rows.length)+' of '+num(rows.length):'No matches';
+ for(const [d,i] of rows.slice(start,start+24)){
+  const s=d.p[3*i+1],e=d.p[3*i+2];
+  function context(radius){
+   const x=el('div','','text');x.lang='de';
+   x.append(d.text.slice(d.p[3*Math.max(0,i-radius)+1],s),el('mark',d.text.slice(s,e)),d.text.slice(e,d.p[3*Math.min(d.n-1,i+radius)+2]));
+   return x;
+  }
+  const item=el('article','','hit'),detail=el('details');
+  detail.append(el('summary',d.loc+' · '+d.title+' · '+d.date+' · '+d.region+' · '+d.medium),
+   el('small',d.id+' · '+d.layer+' · token '+i+' · characters ['+s+', '+e+')'),context(75));
+  item.append(context(9),detail);area.append(item);
+ }
+}
+async function start(){
+ try{
+  const packed=Uint8Array.from(atob(by('packet').textContent),c=>c.charCodeAt(0));
+  const stream=new Blob([packed]).stream().pipeThrough(new DecompressionStream('gzip'));
+  db=loadIndex(await new Response(stream).json());
+  for(const f of fields){
+   by(f).add(new Option('All',''));
+   for(const s of [...new Set(db.docs.map(d=>d[f]))].sort())by(f).add(new Option(s,s));
+   by(f).onchange=search;
+  }
+  by('run').disabled=false;
+  by('search').onsubmit=e=>{e.preventDefault();search()};
+  by('reset').onclick=()=>{for(const f of [...fields,'near'])by(f).value='';search()};
+  for(const q of ['Winden','Sterck','Ort','Ochs','Schiessen','wind…'])by('shortcuts').append(button(q,()=>{
+   by('q').value=q.replace('…','');by('mode').value=q.includes('…')?'prefix':'key';by('reset').onclick();
+  }));
+  by('next').onclick=()=>{page++;showPage()};
+  by('prev').onclick=()=>{page--;showPage()};
+  search();
+ }catch(e){by('summary').textContent='Cannot prepare this index. Use a current browser with local gzip support. '+e.message}
+}
+start();
+</script>
+</html>
