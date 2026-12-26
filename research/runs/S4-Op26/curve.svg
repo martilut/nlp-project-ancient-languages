@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="450" viewBox="0 0 1040 450" role="img" aria-labelledby="heading descr">
+<title id="heading">Meyer development learning curves</title>
+<desc id="descr">Qwen leads on absolute score at all five sizes. OPUS gains more at ten percent. Qwen and OPUS each gain about 19 points with all training data.</desc>
+<rect width="1040" height="450" fill="#FCFAF4" rx="14"/>
+<style>text{font-family:DejaVu Sans,sans-serif;fill:#17383b;font-size:14px}.major{font-weight:bold;font-size:21px}.note{font-size:13px}.axis{fill:#4d5e60;font-size:13px}path,line{fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}</style>
+<text x="32" y="37" class="major" text-anchor="start">Training pairs · Meyer 1570</text>
+<line x1="478" x2="512" y1="31" y2="31" stroke="#046b62" stroke-dasharray="none"/><circle cx="495" cy="31" r="5.3" fill="#046b62"/>
+<text x="523" y="36" class="" text-anchor="start">Qwen3-4B</text>
+<line x1="655" x2="689" y1="31" y2="31" stroke="#bc4b13" stroke-dasharray="10 5"/><rect x="667" y="26" width="10" height="10" fill="#bc4b13"/>
+<text x="700" y="36" class="" text-anchor="start">OPUS-MT</text>
+<line x1="832" x2="866" y1="31" y2="31" stroke="#5356a1" stroke-dasharray="3 5"/><polygon points="849,25 843,36 855,36" fill="#5356a1"/>
+<text x="877" y="36" class="" text-anchor="start">NLLB-600M</text>
+<text x="68" y="86" class="major" text-anchor="start">Absolute chrF</text>
+<line style="stroke-width:1" x1="68" y1="334.0" x2="468" y2="334.0" stroke="#cdd7cf"/>
+<text x="55" y="338.0" class="axis" text-anchor="end">30</text>
+<line style="stroke-width:1" x1="68" y1="278.5" x2="468" y2="278.5" stroke="#cdd7cf"/>
+<text x="55" y="282.5" class="axis" text-anchor="end">40</text>
+<line style="stroke-width:1" x1="68" y1="223.0" x2="468" y2="223.0" stroke="#cdd7cf"/>
+<text x="55" y="227.0" class="axis" text-anchor="end">50</text>
+<line style="stroke-width:1" x1="68" y1="167.5" x2="468" y2="167.5" stroke="#cdd7cf"/>
+<text x="55" y="171.5" class="axis" text-anchor="end">60</text>
+<line style="stroke-width:1" x1="68" y1="112.0" x2="468" y2="112.0" stroke="#cdd7cf"/>
+<text x="55" y="116.0" class="axis" text-anchor="end">70</text>
+<text x="68.0" y="359" class="axis" text-anchor="middle">48</text>
+<text x="134.66666666666666" y="359" class="axis" text-anchor="middle">121</text>
+<text x="245.77777777777777" y="359" class="axis" text-anchor="middle">242</text>
+<text x="356.88888888888886" y="359" class="axis" text-anchor="middle">363</text>
+<text x="468.0" y="359" class="axis" text-anchor="middle">484</text>
+<path d="M 68.0 240.1 L 134.7 204.8 L 245.8 170.8 L 356.9 157.1 L 468.0 145.9" stroke="#046b62" stroke-dasharray="none"/>
+<g><title>Qwen3-4B, 10% · 46.92 chrF</title><circle cx="68.0" cy="240.1" r="5.3" fill="#046b62"/></g>
+<g><title>Qwen3-4B, 25% · 53.29 chrF</title><circle cx="134.7" cy="204.8" r="5.3" fill="#046b62"/></g>
+<g><title>Qwen3-4B, 50% · 59.40 chrF</title><circle cx="245.8" cy="170.8" r="5.3" fill="#046b62"/></g>
+<g><title>Qwen3-4B, 75% · 61.88 chrF</title><circle cx="356.9" cy="157.1" r="5.3" fill="#046b62"/></g>
+<g><title>Qwen3-4B, 100% · 63.88 chrF</title><circle cx="468.0" cy="145.9" r="5.3" fill="#046b62"/></g>
+<path d="M 68.0 312.5 L 134.7 286.1 L 245.8 269.2 L 356.9 250.3 L 468.0 242.9" stroke="#bc4b13" stroke-dasharray="10 5"/>
+<g><title>OPUS-MT, 10% · 33.88 chrF</title><rect x="63.0" y="307.5" width="10" height="10" fill="#bc4b13"/></g>
+<g><title>OPUS-MT, 25% · 38.63 chrF</title><rect x="129.7" y="281.1" width="10" height="10" fill="#bc4b13"/></g>
+<g><title>OPUS-MT, 50% · 41.68 chrF</title><rect x="240.8" y="264.2" width="10" height="10" fill="#bc4b13"/></g>
+<g><title>OPUS-MT, 75% · 45.08 chrF</title><rect x="351.9" y="245.3" width="10" height="10" fill="#bc4b13"/></g>
+<g><title>OPUS-MT, 100% · 46.41 chrF</title><rect x="463.0" y="237.9" width="10" height="10" fill="#bc4b13"/></g>
+<path d="M 68.0 302.6 L 134.7 276.9 L 245.8 257.8 L 356.9 247.1 L 468.0 245.6" stroke="#5356a1" stroke-dasharray="3 5"/>
+<g><title>NLLB-600M, 10% · 35.67 chrF</title><polygon points="68.0,296.6 62.0,307.6 74.0,307.6" fill="#5356a1"/></g>
+<g><title>NLLB-600M, 25% · 40.30 chrF</title><polygon points="134.7,270.9 128.7,281.9 140.7,281.9" fill="#5356a1"/></g>
+<g><title>NLLB-600M, 50% · 43.74 chrF</title><polygon points="245.8,251.8 239.8,262.8 251.8,262.8" fill="#5356a1"/></g>
+<g><title>NLLB-600M, 75% · 45.66 chrF</title><polygon points="356.9,241.1 350.9,252.1 362.9,252.1" fill="#5356a1"/></g>
+<g><title>NLLB-600M, 100% · 45.94 chrF</title><polygon points="468.0,239.6 462.0,250.6 474.0,250.6" fill="#5356a1"/></g>
+<text x="268" y="386" class="axis" text-anchor="middle">Training pairs</text>
+<text x="576" y="86" class="major" text-anchor="start">Gain over each base</text>
+<line style="stroke-width:1" x1="576" y1="334.0" x2="976" y2="334.0" stroke="#cdd7cf"/>
+<text x="563" y="338.0" class="axis" text-anchor="end">0</text>
+<line style="stroke-width:1" x1="576" y1="278.5" x2="976" y2="278.5" stroke="#cdd7cf"/>
+<text x="563" y="282.5" class="axis" text-anchor="end">5</text>
+<line style="stroke-width:1" x1="576" y1="223.0" x2="976" y2="223.0" stroke="#cdd7cf"/>
+<text x="563" y="227.0" class="axis" text-anchor="end">10</text>
+<line style="stroke-width:1" x1="576" y1="167.5" x2="976" y2="167.5" stroke="#cdd7cf"/>
+<text x="563" y="171.5" class="axis" text-anchor="end">15</text>
+<line style="stroke-width:1" x1="576" y1="112.0" x2="976" y2="112.0" stroke="#cdd7cf"/>
+<text x="563" y="116.0" class="axis" text-anchor="end">20</text>
+<text x="576.0" y="359" class="axis" text-anchor="middle">48</text>
+<text x="642.6666666666666" y="359" class="axis" text-anchor="middle">121</text>
+<text x="753.7777777777778" y="359" class="axis" text-anchor="middle">242</text>
+<text x="864.8888888888889" y="359" class="axis" text-anchor="middle">363</text>
+<text x="976.0" y="359" class="axis" text-anchor="middle">484</text>
+<path d="M 576.0 309.2 L 642.7 238.5 L 753.8 170.7 L 864.9 143.2 L 976.0 120.9" stroke="#046b62" stroke-dasharray="none"/>
+<g><title>Qwen3-4B, 10% · 2.24 chrF</title><circle cx="576.0" cy="309.2" r="5.3" fill="#046b62"/></g>
+<g><title>Qwen3-4B, 25% · 8.60 chrF</title><circle cx="642.7" cy="238.5" r="5.3" fill="#046b62"/></g>
+<g><title>Qwen3-4B, 50% · 14.71 chrF</title><circle cx="753.8" cy="170.7" r="5.3" fill="#046b62"/></g>
+<g><title>Qwen3-4B, 75% · 17.19 chrF</title><circle cx="864.9" cy="143.2" r="5.3" fill="#046b62"/></g>
+<g><title>Qwen3-4B, 100% · 19.20 chrF</title><circle cx="976.0" cy="120.9" r="5.3" fill="#046b62"/></g>
+<path d="M 576.0 261.8 L 642.7 209.0 L 753.8 175.2 L 864.9 137.4 L 976.0 122.7" stroke="#bc4b13" stroke-dasharray="10 5"/>
+<g><title>OPUS-MT, 10% · 6.51 chrF</title><rect x="571.0" y="256.8" width="10" height="10" fill="#bc4b13"/></g>
+<g><title>OPUS-MT, 25% · 11.26 chrF</title><rect x="637.7" y="204.0" width="10" height="10" fill="#bc4b13"/></g>
+<g><title>OPUS-MT, 50% · 14.31 chrF</title><rect x="748.8" y="170.2" width="10" height="10" fill="#bc4b13"/></g>
+<g><title>OPUS-MT, 75% · 17.71 chrF</title><rect x="859.9" y="132.4" width="10" height="10" fill="#bc4b13"/></g>
+<g><title>OPUS-MT, 100% · 19.03 chrF</title><rect x="971.0" y="117.7" width="10" height="10" fill="#bc4b13"/></g>
+<path d="M 576.0 288.7 L 642.7 237.3 L 753.8 199.1 L 864.9 177.8 L 976.0 174.7" stroke="#5356a1" stroke-dasharray="3 5"/>
+<g><title>NLLB-600M, 10% · 4.08 chrF</title><polygon points="576.0,282.7 570.0,293.7 582.0,293.7" fill="#5356a1"/></g>
+<g><title>NLLB-600M, 25% · 8.71 chrF</title><polygon points="642.7,231.3 636.7,242.3 648.7,242.3" fill="#5356a1"/></g>
+<g><title>NLLB-600M, 50% · 12.16 chrF</title><polygon points="753.8,193.1 747.8,204.1 759.8,204.1" fill="#5356a1"/></g>
+<g><title>NLLB-600M, 75% · 14.08 chrF</title><polygon points="864.9,171.8 858.9,182.8 870.9,182.8" fill="#5356a1"/></g>
+<g><title>NLLB-600M, 100% · 14.35 chrF</title><polygon points="976.0,168.7 970.0,179.7 982.0,179.7" fill="#5356a1"/></g>
+<text x="776" y="386" class="axis" text-anchor="middle">Training pairs</text>
+<text x="32" y="427" class="note" text-anchor="start">98 development passages   /   Garber only   /   seed 42   /   each fit starts from its own base   /   intervals in the accompanying table</text>
+</svg>

@@ -1,0 +1,20 @@
+{
+  "augmented": 0.9997794687094007,
+  "baseline": 0.999667086679166,
+  "both_sides_deletion": {
+    "n": 77,
+    "positive": 0,
+    "range": [
+      -0.00019031532328963284,
+      -6.866898833219109e-05
+    ],
+    "scored_groups": [
+      74,
+      76
+    ]
+  },
+  "increase_sum_squared_probability": 0.00018996454063380588,
+  "sparse_primary_matches": true,
+  "twice_increase_observed_mass": 7.758251039897968e-05,
+  "weighted_neighbor_coverage": 0.480037493992189
+}
