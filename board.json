@@ -930,6 +930,14 @@
       "until": "2026-12-28T00:34:34.704236+00:00",
       "note": "QDUEL-01 Qwen3-4B NF4 one Meyer epoch each for 7, 42, 123 including matched controls. One H100 shared sequentially after REF-MEYER, 180 minutes maximum for three seeds. Stop on nonfinite loss or resource failure.",
       "updated": "2026-12-27T00:34:34.704236+00:00"
+    },
+    "TERM-ARCHIVE": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-28T00:47:00.997053+00:00",
+      "note": "Verify CPU-06/07 against archived QDUEL and S4 predictions at all nested budgets. Check per-ID digests, family exposures, gains, losses and style. CPU only. Publish aggregates only.",
+      "updated": "2026-12-27T00:47:00.997053+00:00"
     }
   },
   "preferences": {
