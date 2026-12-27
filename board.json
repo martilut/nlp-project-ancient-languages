@@ -859,6 +859,46 @@
       "until": "2026-12-28T00:29:29.764867+00:00",
       "note": "CPU pilot and private reviewer interface. Train/dev only. No spend. Stop at input mismatch or 30 CPU minutes per package.",
       "updated": "2026-12-27T00:29:29.764867+00:00"
+    },
+    "LIMITS": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "open",
+      "approval": "",
+      "until": "2026-12-28T00:31:42.580483+00:00",
+      "note": "#34 · 27 Dec CPU pilot, 1 of 4 new passes. Adapted OPUS on 98 Meyer dev passages scored 50.50 chrF with sentence packing vs 46.41 archived, paired chapter change +4.09 [1.71, 8.20]. All 23 long passages changed. The other 75 matched exactly. Cap hits fell from 5 to 3. Packing to 160 words resets context and allows 896 output tokens per segment, so the cause is unresolved. Three passes and blind action review remain. No ranking change.",
+      "updated": "2026-12-27T00:31:42.580483+00:00"
+    },
+    "SPELL": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "open",
+      "approval": "",
+      "until": "2026-12-28T00:31:42.580483+00:00",
+      "note": "#36 · 27 Dec CPU pilot, 1 of 2 new passes. Restoring training-attested whole terms changed 57 of 98 inputs and 50 predictions. Adapted OPUS scored 48.67 chrF protected vs 48.69 with ordinary N1, paired chapter change −0.019 [−0.197, +0.437]. Excluding nine German overlap cases gave −0.003. Keep the existing policy pending protected Qwen and blinded actor, direction and target checks.",
+      "updated": "2026-12-27T00:31:42.580483+00:00"
+    },
+    "REPLAY": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "open",
+      "approval": "",
+      "until": "2026-12-28T00:31:42.580483+00:00",
+      "note": "#35 · 27 Dec preparation. Verified the archived H4 control and froze the random 121-example subsets for seeds 7 and 123. Seed 42 letters minus matched replay was −0.49 chrF [−1.39, +0.52]. Six CPU smoke tests passed. No new fits or seed replication claimed. Six fits await the pinned base weights and compute allocation.",
+      "updated": "2026-12-27T00:31:42.580483+00:00"
+    },
+    "LAYERS": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "open",
+      "approval": "",
+      "until": "2026-12-28T00:31:42.580483+00:00",
+      "note": "#39 · 27 Dec Atlas pilot. Checked alignment against 3,101,257 screened XML parent tokens. Across five queries, diplomatic exact matching found 604 windows and linguistic matching 723. Switching layers added 146 and lost 27. The private viewer compares boundaries and keeps all 95 Winden windows. Froze 200 main and 50 disjoint audit windows. Two readers still need to judge precision and misses. Counts alone cannot identify the better layer.",
+      "updated": "2026-12-27T00:31:42.580483+00:00"
+    },
+    "SENSE": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "open",
+      "approval": "",
+      "until": "2026-12-28T00:31:42.580483+00:00",
+      "note": "#38 · 27 Dec Atlas pilot. Froze 30 ambiguous cases, 15 Meyer and 15 historical prose, with separate blind panels for isolated words, local clauses and candidate parallels. One occurrence lacks a parallel. Check lineage and technical suitability for the other 29 before parallel review. Independent reader judgments and uncertainty estimates remain open.",
+      "updated": "2026-12-27T00:31:42.580483+00:00"
     }
   },
   "preferences": {
