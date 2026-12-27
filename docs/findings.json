@@ -1,5 +1,11 @@
 [
   {
+    "category": "Exploratory · REF-MEYER",
+    "date": "27 Dec 2026",
+    "title": "Short ReF continuation showed no clear gain after Meyer tuning",
+    "text": "Qwen3-4B scored 56.23 chrF after ReF then Meyer versus 56.14 for Meyer alone and 56.86 after shuffled ReF. The paired change versus Meyer alone was +0.09 [−2.20, +2.39]. One seed and 64 extra updates leave longer continuation untested."
+  },
+  {
     "category": "P3 · Exploratory",
     "date": "26 Dec 2026",
     "title": "Qwen gained 10.52 chrF on the lower-overlap half",
