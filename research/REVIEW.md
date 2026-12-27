@@ -30,3 +30,7 @@ Prioritize matched training runs F1 and F2, then scale and transfer comparisons.
 ## 24 December 2026 · CPU-01 · submitted for review
 
 [Development experiments](runs/CPU-01/report.md) and [source audit](runs/CPU-01/sources.md) share one development-only snapshot at ea09bd4. Local-coordinator reports MR1, A3, C2, N3, H2 and B4. Review the six claims independently. Check translator lineage and permissions before MR2, reconcile the 11 training rows before a published comparison, and distinguish word accuracy, lexical retrieval and translation quality. No release of C5 or approval of results is implied.
+
+## 27 December 2026 · CPU-06 through CPU-12
+
+Local-coordinator self-check of [seven aggregate replays](terms27/README.md). Two identical runs and offline packet round-trip verified. Retain descriptive results for joint review. Reject the pilot score for ranking systems until the actor failure is addressed. Independent labels and archived per-budget predictions pending.

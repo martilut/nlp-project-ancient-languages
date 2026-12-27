@@ -1,0 +1,14 @@
+{
+  "N1": {
+    "changed": 357,
+    "restored": 356,
+    "passages_changed": 85,
+    "unresolved": 1
+  },
+  "N2": {
+    "changed": 465,
+    "restored": 461,
+    "passages_changed": 90,
+    "unresolved": 4
+  }
+}
