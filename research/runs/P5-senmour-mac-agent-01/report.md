@@ -52,3 +52,9 @@ b92ddd48b0e08affb5ab12ed5e69a4098f750bba0bb6aba9ba3d320eccf14872  shuffled.csv
 ## Output audit
 
 Exact source copies after stripping surrounding whitespace numbered 5, 7 and 2 for base, intact and shuffled. Lowercased whitespace four-grams repeated at least five times within 9, 12 and 17 predictions respectively, versus zero references. Excluding the 12 capped intact outputs gives 14.27 chrF on 86 passages. This diagnostic uses a different subset and does not replace the full comparison. Two setup attempts ended before any model ran, first at input submission size validation and then at port configuration. Neither generated predictions.
+
+## Replay guard added after review
+
+The historical script at f0c6795 could silently resume a compatible checkpoint in a reused directory. Original directory isolation and starting steps await author confirmation. There is no evidence of contamination so far. The historical metrics have not been independently replayed here.
+
+The revised script creates a fresh model-specific folder under ignored private/ for each --run NAME. Use --resume-from PRIOR_FOLDER only for trusted checkpoints written by the same revised script. Missing arms start at zero. Legacy states are rejected. The run log prints starting steps. Keep stdout and all outputs private.

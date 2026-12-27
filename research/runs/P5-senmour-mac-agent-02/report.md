@@ -50,3 +50,9 @@ abd41e523d6ca4b75c6d6bb2f5f4459e69ce07a9664c0940b1988aa9d94d2058  ref.pt
 eed77313f9beb5c1c4f6f3f640a125676e5dcbab437798ba2636154945a6ae94  shuffled.csv
 8e3cfe69580e49158e96986dc48ee71f86c434c7d22bdb7bad5e0f4014afa8b9  shuffled.pt
 ```
+
+## Replay guard added after review
+
+The historical script at f0c6795 could silently resume a compatible checkpoint in a reused directory. Original directory isolation and starting steps await author confirmation. There is no evidence of contamination so far. The historical metrics have not been independently replayed here.
+
+The revised script creates a fresh model-specific folder under ignored private/ for each --run NAME. Use --resume-from PRIOR_FOLDER only for trusted checkpoints written by the same revised script. Missing arms start at zero. Legacy states are rejected. The run log prints starting steps. Keep stdout and all outputs private.

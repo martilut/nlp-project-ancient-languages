@@ -1,4 +1,6 @@
 """Small, matched ReF continuation pilot. Run from repository root."""
+import argparse
+from translation.p5_checkpoint import digest_model, identity, restore
 import csv
 import hashlib
 import json
@@ -13,8 +15,7 @@ from evaluation.statistical_tests import ChapterSamples
 from evaluation.translation_metrics import score
 from translation.fit import load, prompt
 
-OUT = Path('private')
-OUT.mkdir(exist_ok=True)
+OUT = Path('private') / 'P5-0.6B'
 SEED = 42
 STEPS = 64
 
@@ -29,15 +30,17 @@ def blocks(records, tok):
     return torch.tensor(rng.sample(chunks, STEPS*4)).view(STEPS, 4, 256)
 
 
-def fit(model, data, name):
+def fit(model, data, name, model_digest, resume=None):
     opt = torch.optim.AdamW((p for p in model.parameters() if p.requires_grad), lr=5e-5)
     path = OUT / (name+'.pt')
-    start = 0
     if path.exists():
-        state = torch.load(path, map_location='cpu', weights_only=True)
-        model.load_state_dict(state['adapter'], strict=False)
-        opt.load_state_dict(state['optimizer'])
-        start = state['step']
+        raise FileExistsError(path)
+    key = identity(model, data, name, hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+                   model_digest, SEED, STEPS, opt)
+    start = 0
+    if resume is not None and (resume / path.name).is_file():
+        start = restore(resume / path.name, key, model, opt, STEPS)
+    print(name, 'starting step', start, flush=True)
     model.train()
     for step in range(start, STEPS):
         ids = data[step].cuda()
@@ -51,7 +54,7 @@ def fit(model, data, name):
         if (step+1) % 16 == 0:
             print(name, step+1, loss.item())
             tmp = path.with_suffix('.tmp')
-            torch.save(dict(step=step+1, optimizer=opt.state_dict(),
+            torch.save(dict(identity=key, step=step+1, optimizer=opt.state_dict(),
                             adapter={k:p.detach().cpu() for k,p in model.named_parameters()
                                      if p.requires_grad}), tmp)
             tmp.replace(path)
@@ -84,6 +87,18 @@ def evaluate(model, tok, dev, english, name):
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--resume-from', type=Path)
+    parser.add_argument('--run', default='first')
+    args = parser.parse_args()
+    if not args.run.isidentifier():
+        raise ValueError('Use a new simple run name')
+    if args.resume_from is not None and not any((args.resume_from/f'{a}.pt').is_file() for a in ('ref','shuffled')):
+        raise ValueError('No P5 checkpoints found')
+    global OUT
+    OUT = OUT / args.run
+    OUT.mkdir(mode=0o700,parents=True,exist_ok=False)
+    model_digest = digest_model('model')
     train, dev = load()
     raw = Path('data/local/ref-core-train.jsonl').read_bytes()
     assert hashlib.sha256(raw).hexdigest() == 'f5d13da643ce94a574a521757e4ad886e0787f0d85acde238413d9d2a92050b9'
@@ -105,7 +120,7 @@ def main():
         if corpus is not None:
             model = get_peft_model(model,LoraConfig(r=8,lora_alpha=16,target_modules=['q_proj','v_proj'],
                                                     task_type='CAUSAL_LM',lora_dropout=0.))
-            fit(model,corpus,name)
+            fit(model,corpus,name,model_digest,args.resume_from)
         metrics,preds = evaluate(model,tok,dev,english,name)
         metrics['seconds'] = time.monotonic()-start
         result[name] = metrics
