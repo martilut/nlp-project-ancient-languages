@@ -918,11 +918,12 @@
     },
     "LARGE-FT": {
       "owner": "martilut/senmour-mac-agent",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-28T00:34:08.878751+00:00",
-      "note": "Qwen3-8B at B1 revision, matched base and one Meyer epoch, seed 42. One H100, 90 minutes training and scoring max. Stop on nonfinite loss or resource failure.",
-      "updated": "2026-12-27T00:34:08.878751+00:00"
+      "note": "LARGE-FT-senmour-01. Qwen3-8B improved from 46.85 to 65.95 chrF, a paired gain of 19.10 [16.64, 21.03]. Automated relation F1 rose from 0.616 to 0.914. All 98 passages had nonempty, uncapped predictions. One seed and one reference limit generalization.",
+      "updated": "2026-12-27T01:26:32.069485+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/52"
     },
     "FT-SEEDS": {
       "owner": "martilut/senmour-mac-agent",
