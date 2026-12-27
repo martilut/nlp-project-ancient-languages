@@ -212,6 +212,8 @@ function evidenceURL(path){
   return /^issues\/6#issuecomment-\d+$/.test(path)?repo+'/'+path:base+path;
 }
 function drawRuns(runs){
+  const evidence=r=>r.pendingPR?repo+'/pull/'+r.pendingPR:evidenceURL(r.evidence);
+  const status=r=>r.status+(r.pendingPR?' · pending #'+r.pendingPR:'');
   $('registry').replaceChildren();
   function rank(){
     const corpus=$('corpus').value,mt=corpus==='Meyer';
@@ -222,16 +224,16 @@ function drawRuns(runs){
     const countByModel=new Map();
     for(const r of eligible)countByModel.set(r.model,(countByModel.get(r.model)||0)+1);
     for(const r of eligible.sort((a,b)=>b[cols[0]]-a[cols[0]])){
-      const row=cells($('metrics'),['',r.n,...cols.map(k=>r[k]?.toFixed(2)??'—'),r.status]);
+      const row=cells($('metrics'),['',r.n,...cols.map(k=>r[k]?.toFixed(2)??'—'),status(r)]);
       const label=countByModel.get(r.model)>1?r.model+' · '+r.id:r.model;
-      row.firstChild.append(link(label,evidenceURL(r.evidence)));
+      row.firstChild.append(link(label,evidence(r)));
     }
     $('scoreNote').textContent=mt?'Garber reference · 98 passages. Dashes indicate unreported metrics. QDUEL-03 and QDUEL-01 differ by 0.14 chrF with an interval spanning zero. Compare fine-tuned models with their matched controls. Earlier direct runs use different settings. GLM includes seven reconstructed empty responses. Selective retries appear below.':'Each normalization score compares historical words with modern German. English translation is a separate experiment.';
   }
   $('corpus').onchange=rank;rank();
   for(const r of runs){
-    const tr=cells($('registry'),['',r.model,r.dataset,r.n,(r.chrF??r.accuracy)?.toFixed(2)??'—',r.training,r.config,r.hardware,r.analysis==='secondary'?r.status+' · secondary':r.status]);
-    const a=el('a',r.id);a.href=evidenceURL(r.evidence);tr.firstChild.append(a);
+    const tr=cells($('registry'),['',r.model,r.dataset,r.n,(r.chrF??r.accuracy)?.toFixed(2)??'—',r.training,r.config,r.hardware,r.analysis==='secondary'?status(r)+' · secondary':status(r)]);
+    const a=el('a',r.id);a.href=evidence(r);tr.firstChild.append(a);
   }
 }
 function drawNotes(notes){
@@ -299,6 +301,16 @@ async function loadEvidence(root){
     $('notesData').href=root+'findings.json';
   }
   if(!Array.isArray(runs)||!Array.isArray(notes)||!reports||Array.isArray(reports))throw Error('Invalid board data');
+  if(root){
+    const snapshot=await get(fresh('experiments.json')).catch(()=>[]);
+    const current=new Set(runs.map(r=>r.id));
+    runs=runs.concat(snapshot.filter(r=>r.pendingPR&&!current.has(r.id)));
+  }
+  const pending=runs.filter(r=>r.pendingPR).length;
+  if(pending){
+    source+=' + '+pending+' pending records';
+    $('aggregate').href='experiments.json';
+  }
   drawRuns(runs);drawNotes(notes);drawReports(reports);
   $('dataHealth').textContent=runs.length+' model records · '+Object.keys(reports).length+' run reports · '+
     source+' · checked '+new Date().toISOString().slice(11,16)+' UTC';
