@@ -22,6 +22,7 @@
   "DEV-02": "Meyer diagnostics and parallel source review",
   "E1-check-operator26-20261226-01": "Which failure flags recur across archived outputs?",
   "F2-Op26": "Multilingual MT with low-rank adaptation",
+  "FT-SEEDS-senmour-01": "How sensitive is QDUEL-01 to the training seed?",
   "GEO-operator26-20261226-01": "Do date and language area help predict nearby words?",
   "H1-Op26": "Normalization before direct translation",
   "H2-Op26": "Fragmentation and reference mismatch on the new direct runs",
