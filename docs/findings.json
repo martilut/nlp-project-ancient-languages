@@ -35,6 +35,12 @@
     "evidence": "research/runs/QDUEL-01/comparison.md"
   },
   {
+    "category": "Exploratory · LARGE-FT",
+    "date": "27 Dec 2026",
+    "title": "Qwen3-8B reached 65.95 chrF after one Meyer epoch",
+    "text": "Qwen3-8B improved from 46.85 to 65.95 chrF, a paired gain of 19.10 [16.64, 21.03]. Automated relation F1 rose from 0.616 to 0.914. All 98 passages had nonempty, uncapped predictions. One seed and one reference limit generalization."
+  },
+  {
     "category": "F1 · F3",
     "title": "Fine-tuned Qwen leads on Meyer",
     "text": "On 98 passages Qwen rose from 44.73 to 57.73 chrF and OPUS-MT from 27.37 to 47.92. Both used 484 training pairs. Garber is the sole reference.",
