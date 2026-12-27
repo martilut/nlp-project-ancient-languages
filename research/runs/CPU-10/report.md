@@ -6,6 +6,6 @@ Board conditions: study
 
 Compare lexical similarity and typed change rules on the German edit bank with neutral controls.
 
-Against 396 spelling controls, 443 synthetic edits gave character TF-IDF AUC 0.856 and word AUC 0.433. Typed rules scored 1.0 by construction. Natural contradictions need independent labels.
+Of 443 synthetic edits, 396 had spelling controls across 77 passages. These 396 pairs gave character TF-IDF AUC 0.856 and word AUC 0.433. Typed rules scored 1.0 by construction. Natural contradictions need independent labels.
 
 [Full counts](summary.json) · [Methods, inputs, verification and limitations](../../terms27/README.md)
