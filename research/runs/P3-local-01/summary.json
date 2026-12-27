@@ -1,0 +1,985 @@
+{
+  "inputs": {
+    "meyer-train.jsonl": "9dba1e0e085f51e9d2cd086a930dffa276508e58b11a7b27a1f7b6f2901d9d4d",
+    "meyer-dev.jsonl": "f5ed761bf4e3a3ba5ff36481bf573cd3d40807624297ecca39ecbda5959e1f72",
+    "colab02/F1/base.csv": "3947012ef44c68ec8c607f077cd9aa9ce4799f1bdcb10cfa7b5d6b0994962836",
+    "colab02/F1/tuned.csv": "e6380cdbb043dc107d3f3961cf2af19e2a8d0082c34af8524c4974804741e835",
+    "colab02/F3/base.csv": "d1345413916649c79b520f705752597eb1db4cfb30c0daa7f520f19129c0fdf1",
+    "colab02/F3/tuned.csv": "f73db27b7d789819f58d881bdbe72cbcefb1e8551b4945318eee42ba89aa12a1",
+    "ref-core-train.jsonl": "f5d13da643ce94a574a521757e4ad886e0787f0d85acde238413d9d2a92050b9",
+    "ringeck-review.jsonl": "da12e5abbc86e262b662085d94d07e39a45f0c0ef745e920c9711542cf536743",
+    "danzig-review.jsonl": "422f29b21873c4007ebd7eefeff50dab41b740b30223196ef4ef6f301fe648f4"
+  },
+  "sacrebleu": "2.5.1",
+  "sterck": {
+    "force": {
+      "n": 4,
+      "ids": [
+        1138,
+        1377,
+        1389,
+        1584
+      ],
+      "strong_of": 0,
+      "manner": 4
+    },
+    "blade": {
+      "n": 10,
+      "ids": [
+        910,
+        975,
+        1006,
+        1075,
+        1084,
+        1100,
+        1121,
+        1129,
+        1518,
+        1597
+      ],
+      "strong_of": 10,
+      "manner": 1
+    },
+    "dev_blade": {
+      "ids": [
+        1038,
+        1427,
+        1428,
+        1439,
+        1449
+      ],
+      "markers": {
+        "Garber": 5,
+        "F1_base": 0,
+        "F1_tuned": 2,
+        "F3_base": 0,
+        "F3_tuned": 0
+      }
+    },
+    "dev_manner": {
+      "ids": [
+        956,
+        1251,
+        1451
+      ],
+      "markers": {
+        "Garber": 3,
+        "F1_base": 0,
+        "F1_tuned": 3,
+        "F3_base": 0,
+        "F3_tuned": 1
+      }
+    }
+  },
+  "predictions": {
+    "median": 0.02125688985271528,
+    "all": {
+      "n": 98,
+      "terms": 768,
+      "novel_forms": 16,
+      "Garber": {
+        "copy5": 0.11843,
+        "median_longest": 7.0,
+        "missing": 0,
+        "cues": 355,
+        "third": 0.04441,
+        "male": 0.0,
+        "archaic": 0.0
+      },
+      "F1_base": {
+        "copy5": 0.01667,
+        "median_longest": 5.0,
+        "missing": 96,
+        "cues": 355,
+        "third": 0.00729,
+        "male": 0.0377,
+        "archaic": 0.0,
+        "chrF": 44.7311,
+        "chrFpp": 42.9732,
+        "BLEU": 14.928,
+        "limits": 0,
+        "empty": 0
+      },
+      "F1_tuned": {
+        "copy5": 0.0736,
+        "median_longest": 6.0,
+        "missing": 17,
+        "cues": 355,
+        "third": 0.04656,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 57.7341,
+        "chrFpp": 56.466,
+        "BLEU": 30.1744,
+        "limits": 0,
+        "empty": 0
+      },
+      "F3_base": {
+        "copy5": 0.00359,
+        "median_longest": 4.0,
+        "missing": 187,
+        "cues": 355,
+        "third": 0.00288,
+        "male": 0.03983,
+        "archaic": 0.00587,
+        "chrF": 27.3661,
+        "chrFpp": 25.5271,
+        "BLEU": 3.6853,
+        "limits": 11,
+        "empty": 0
+      },
+      "F3_tuned": {
+        "copy5": 0.06268,
+        "median_longest": 6.0,
+        "missing": 38,
+        "cues": 355,
+        "third": 0.04816,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 47.9186,
+        "chrFpp": 46.6635,
+        "BLEU": 20.7224,
+        "limits": 1,
+        "empty": 0
+      }
+    },
+    "low": {
+      "n": 49,
+      "terms": 353,
+      "novel_forms": 10,
+      "Garber": {
+        "copy5": 0.07215,
+        "median_longest": 6,
+        "missing": 0,
+        "cues": 143,
+        "third": 0.03665,
+        "male": 0.0,
+        "archaic": 0.0
+      },
+      "F1_base": {
+        "copy5": 0.01211,
+        "median_longest": 5,
+        "missing": 36,
+        "cues": 143,
+        "third": 0.00829,
+        "male": 0.02621,
+        "archaic": 0.0,
+        "chrF": 45.1241,
+        "chrFpp": 43.4805,
+        "BLEU": 15.0162,
+        "limits": 0,
+        "empty": 0
+      },
+      "F1_tuned": {
+        "copy5": 0.03889,
+        "median_longest": 5,
+        "missing": 11,
+        "cues": 143,
+        "third": 0.0388,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 55.649,
+        "chrFpp": 54.3983,
+        "BLEU": 26.9679,
+        "limits": 0,
+        "empty": 0
+      },
+      "F3_base": {
+        "copy5": 0.00155,
+        "median_longest": 3,
+        "missing": 84,
+        "cues": 143,
+        "third": 0.00356,
+        "male": 0.01443,
+        "archaic": 0.00569,
+        "chrF": 25.4538,
+        "chrFpp": 23.7908,
+        "BLEU": 3.1892,
+        "limits": 7,
+        "empty": 0
+      },
+      "F3_tuned": {
+        "copy5": 0.02834,
+        "median_longest": 5,
+        "missing": 21,
+        "cues": 143,
+        "third": 0.03964,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 44.2207,
+        "chrFpp": 42.9364,
+        "BLEU": 16.2878,
+        "limits": 0,
+        "empty": 0
+      }
+    },
+    "high": {
+      "n": 49,
+      "terms": 415,
+      "novel_forms": 6,
+      "Garber": {
+        "copy5": 0.17002,
+        "median_longest": 8,
+        "missing": 0,
+        "cues": 212,
+        "third": 0.05303,
+        "male": 0.0,
+        "archaic": 0.0
+      },
+      "F1_base": {
+        "copy5": 0.02175,
+        "median_longest": 5,
+        "missing": 60,
+        "cues": 212,
+        "third": 0.00618,
+        "male": 0.05043,
+        "archaic": 0.0,
+        "chrF": 44.2863,
+        "chrFpp": 42.4042,
+        "BLEU": 14.8271,
+        "limits": 0,
+        "empty": 0
+      },
+      "F1_tuned": {
+        "copy5": 0.11188,
+        "median_longest": 7,
+        "missing": 6,
+        "cues": 212,
+        "third": 0.05509,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 60.0822,
+        "chrFpp": 58.784,
+        "BLEU": 33.5684,
+        "limits": 0,
+        "empty": 0
+      },
+      "F3_base": {
+        "copy5": 0.00627,
+        "median_longest": 4,
+        "missing": 103,
+        "cues": 212,
+        "third": 0.00199,
+        "male": 0.07306,
+        "archaic": 0.00611,
+        "chrF": 29.5821,
+        "chrFpp": 27.5343,
+        "BLEU": 4.3039,
+        "limits": 4,
+        "empty": 0
+      },
+      "F3_tuned": {
+        "copy5": 0.09652,
+        "median_longest": 7,
+        "missing": 17,
+        "cues": 212,
+        "third": 0.05657,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 52.0081,
+        "chrFpp": 50.7569,
+        "BLEU": 25.3439,
+        "limits": 1,
+        "empty": 0
+      }
+    },
+    "F1_tuned_leave_one_chapter_out": [
+      13.222,
+      12.539,
+      12.274,
+      12.821,
+      13.733,
+      13.13,
+      13.123
+    ],
+    "F3_tuned_leave_one_chapter_out": [
+      20.659,
+      19.42,
+      20.565,
+      19.129,
+      21.839,
+      20.754,
+      21.314
+    ]
+  },
+  "stress": {
+    "direction": {
+      "n": 53,
+      "chrF": [
+        99.1301,
+        99.0263
+      ],
+      "BLEU": [
+        98.5811,
+        98.6134
+      ],
+      "TER": [
+        0.6373,
+        0.6373
+      ],
+      "technical_scores_higher": 30
+    },
+    "target": {
+      "n": 35,
+      "chrF": [
+        99.4094,
+        98.9748
+      ],
+      "BLEU": [
+        98.6434,
+        98.6672
+      ],
+      "TER": [
+        0.6196,
+        0.6196
+      ],
+      "technical_scores_higher": 29
+    },
+    "count": {
+      "n": 31,
+      "chrF": [
+        99.3271,
+        99.1971
+      ],
+      "BLEU": [
+        98.7057,
+        98.7732
+      ],
+      "TER": [
+        0.5887,
+        0.5887
+      ],
+      "technical_scores_higher": 25
+    },
+    "action": {
+      "n": 79,
+      "chrF": [
+        99.2065,
+        98.9627
+      ],
+      "BLEU": [
+        98.6952,
+        98.509
+      ],
+      "TER": [
+        0.6955,
+        0.6955
+      ],
+      "technical_scores_higher": 60
+    },
+    "edge": {
+      "n": 21,
+      "chrF": [
+        99.0859,
+        98.9326
+      ],
+      "BLEU": [
+        98.6564,
+        98.6499
+      ],
+      "TER": [
+        0.6064,
+        0.6064
+      ],
+      "technical_scores_higher": 13
+    },
+    "negation": {
+      "n": 20,
+      "chrF": [
+        99.4742,
+        99.2984
+      ],
+      "BLEU": [
+        98.901,
+        98.9323
+      ],
+      "TER": [
+        0.4949,
+        0.4949
+      ],
+      "technical_scores_higher": 17
+    },
+    "timing": {
+      "n": 29,
+      "chrF": [
+        99.1513,
+        99.2564
+      ],
+      "BLEU": [
+        98.8678,
+        98.9592
+      ],
+      "TER": [
+        0.513,
+        0.513
+      ],
+      "technical_scores_higher": 9
+    },
+    "actor": {
+      "n": 76,
+      "chrF": [
+        99.1233,
+        98.9917
+      ],
+      "BLEU": [
+        98.5079,
+        98.5712
+      ],
+      "TER": [
+        0.6695,
+        0.6695
+      ],
+      "technical_scores_higher": 49
+    }
+  },
+  "challenge": {
+    "direction_candidates": 272,
+    "passages": 62,
+    "frames": 98,
+    "witnesses": 135
+  },
+  "inventory": {
+    "corpora": {
+      "train": {
+        "rows": 484,
+        "tokens": 63384,
+        "hits": 4668,
+        "by_term": {
+          "fechten": 155,
+          "stueck": 248,
+          "nach": 365,
+          "hau": 1018,
+          "winden": 94,
+          "zufechten": 101,
+          "bloss": 193,
+          "ort": 135,
+          "hut": 79,
+          "schwert": 286,
+          "vor": 192,
+          "schneide": 328,
+          "sterck": 155,
+          "schwach": 31,
+          "binden": 34,
+          "klinge": 439,
+          "versetzen": 170,
+          "oberhau": 53,
+          "zwerch": 116,
+          "unterhau": 44,
+          "zucken": 136,
+          "ochs": 36,
+          "stoss": 65,
+          "schlag": 86,
+          "pflug": 15,
+          "abnehmen": 4,
+          "schnitt": 6,
+          "dolch": 68,
+          "alber": 4,
+          "indes": 1,
+          "stange": 11
+        }
+      },
+      "dev": {
+        "rows": 98,
+        "tokens": 11721,
+        "hits": 768,
+        "by_term": {
+          "fechten": 31,
+          "schwert": 33,
+          "ort": 18,
+          "hau": 204,
+          "schneide": 51,
+          "unterhau": 3,
+          "zwerch": 43,
+          "winden": 10,
+          "stueck": 45,
+          "nach": 60,
+          "oberhau": 21,
+          "sterck": 15,
+          "ochs": 17,
+          "hut": 13,
+          "vor": 55,
+          "schlag": 9,
+          "klinge": 67,
+          "zufechten": 17,
+          "versetzen": 6,
+          "bloss": 10,
+          "zucken": 26,
+          "binden": 1,
+          "schwach": 5,
+          "pflug": 1,
+          "stoss": 4,
+          "indes": 1,
+          "abnehmen": 2
+        }
+      },
+      "ref": {
+        "rows": 189,
+        "tokens": 3386191,
+        "hits": 22690,
+        "by_term": {
+          "alber": 73,
+          "nach": 8287,
+          "hau": 1565,
+          "stueck": 595,
+          "vor": 6579,
+          "schneide": 99,
+          "abnehmen": 68,
+          "winden": 506,
+          "ochs": 115,
+          "sterck": 1333,
+          "ort": 588,
+          "hut": 561,
+          "fechten": 115,
+          "stoss": 409,
+          "pflug": 13,
+          "zwerch": 108,
+          "schlag": 321,
+          "stange": 52,
+          "klinge": 29,
+          "zucken": 196,
+          "schnitt": 34,
+          "schwach": 228,
+          "binden": 293,
+          "indes": 8,
+          "schwert": 322,
+          "bloss": 160,
+          "versetzen": 27,
+          "oberhau": 2,
+          "dolch": 4
+        }
+      },
+      "ringeck": {
+        "rows": 16,
+        "tokens": 1028,
+        "hits": 90,
+        "by_term": {
+          "schneide": 5,
+          "ort": 14,
+          "schwert": 24,
+          "hau": 9,
+          "stoss": 1,
+          "vor": 3,
+          "schlag": 1,
+          "sterck": 5,
+          "oberhau": 1,
+          "zucken": 1,
+          "nach": 1,
+          "winden": 22,
+          "stueck": 3
+        }
+      },
+      "danzig": {
+        "rows": 119,
+        "tokens": 10049,
+        "hits": 969,
+        "by_term": {
+          "hau": 139,
+          "sterck": 46,
+          "fechten": 19,
+          "schwert": 247,
+          "vor": 54,
+          "nach": 26,
+          "ort": 61,
+          "versetzen": 37,
+          "schwach": 12,
+          "zufechten": 23,
+          "indes": 9,
+          "stueck": 36,
+          "klinge": 15,
+          "alber": 8,
+          "zucken": 11,
+          "winden": 58,
+          "stoss": 2,
+          "oberhau": 4,
+          "schlag": 22,
+          "abnehmen": 2,
+          "schneide": 54,
+          "hut": 34,
+          "ochs": 22,
+          "pflug": 18,
+          "unterhau": 3,
+          "binden": 7
+        }
+      }
+    },
+    "terms": {
+      "fechten": {
+        "forms": 12,
+        "passages": 105,
+        "chapters": 21
+      },
+      "stueck": {
+        "forms": 6,
+        "passages": 168,
+        "chapters": 23
+      },
+      "nach": {
+        "forms": 1,
+        "passages": 231,
+        "chapters": 23
+      },
+      "hau": {
+        "forms": 14,
+        "passages": 303,
+        "chapters": 21
+      },
+      "winden": {
+        "forms": 10,
+        "passages": 54,
+        "chapters": 10
+      },
+      "zufechten": {
+        "forms": 2,
+        "passages": 95,
+        "chapters": 16
+      },
+      "bloss": {
+        "forms": 12,
+        "passages": 120,
+        "chapters": 19
+      },
+      "ort": {
+        "forms": 3,
+        "passages": 92,
+        "chapters": 18
+      },
+      "hut": {
+        "forms": 5,
+        "passages": 65,
+        "chapters": 17
+      },
+      "schwert": {
+        "forms": 8,
+        "passages": 128,
+        "chapters": 10
+      },
+      "vor": {
+        "forms": 1,
+        "passages": 138,
+        "chapters": 19
+      },
+      "schneide": {
+        "forms": 7,
+        "passages": 196,
+        "chapters": 16
+      },
+      "sterck": {
+        "forms": 12,
+        "passages": 126,
+        "chapters": 15
+      },
+      "schwach": {
+        "forms": 9,
+        "passages": 25,
+        "chapters": 9
+      },
+      "binden": {
+        "forms": 7,
+        "passages": 31,
+        "chapters": 7
+      },
+      "klinge": {
+        "forms": 3,
+        "passages": 197,
+        "chapters": 16
+      },
+      "versetzen": {
+        "forms": 8,
+        "passages": 123,
+        "chapters": 19
+      },
+      "oberhau": {
+        "forms": 3,
+        "passages": 42,
+        "chapters": 13
+      },
+      "zwerch": {
+        "forms": 9,
+        "passages": 86,
+        "chapters": 16
+      },
+      "unterhau": {
+        "forms": 5,
+        "passages": 32,
+        "chapters": 9
+      },
+      "zucken": {
+        "forms": 4,
+        "passages": 98,
+        "chapters": 16
+      },
+      "ochs": {
+        "forms": 4,
+        "passages": 31,
+        "chapters": 5
+      },
+      "stoss": {
+        "forms": 4,
+        "passages": 52,
+        "chapters": 12
+      },
+      "schlag": {
+        "forms": 4,
+        "passages": 70,
+        "chapters": 12
+      },
+      "pflug": {
+        "forms": 2,
+        "passages": 10,
+        "chapters": 3
+      },
+      "abnehmen": {
+        "forms": 2,
+        "passages": 4,
+        "chapters": 3
+      },
+      "schnitt": {
+        "forms": 2,
+        "passages": 5,
+        "chapters": 3
+      },
+      "dolch": {
+        "forms": 2,
+        "passages": 26,
+        "chapters": 3
+      },
+      "alber": {
+        "forms": 3,
+        "passages": 3,
+        "chapters": 2
+      },
+      "indes": {
+        "forms": 1,
+        "passages": 1,
+        "chapters": 1
+      },
+      "stange": {
+        "forms": 1,
+        "passages": 4,
+        "chapters": 1
+      }
+    },
+    "candidate_pairs": 30,
+    "keyword_candidates": 1026,
+    "eligible_splits": 27
+  },
+  "alignment": {
+    "fechten": {
+      "n": 155,
+      "distinct": 29,
+      "null": 0,
+      "top_share": 0.38065,
+      "entropy_bits": 2.827
+    },
+    "stueck": {
+      "n": 248,
+      "distinct": 18,
+      "null": 0,
+      "top_share": 0.42742,
+      "entropy_bits": 2.222
+    },
+    "nach": {
+      "n": 365,
+      "distinct": 26,
+      "null": 0,
+      "top_share": 0.41644,
+      "entropy_bits": 2.923
+    },
+    "hau": {
+      "n": 1018,
+      "distinct": 84,
+      "null": 0,
+      "top_share": 0.63949,
+      "entropy_bits": 2.956
+    },
+    "winden": {
+      "n": 94,
+      "distinct": 22,
+      "null": 0,
+      "top_share": 0.38298,
+      "entropy_bits": 2.776
+    },
+    "zufechten": {
+      "n": 101,
+      "distinct": 11,
+      "null": 0,
+      "top_share": 0.86139,
+      "entropy_bits": 1.029
+    },
+    "bloss": {
+      "n": 193,
+      "distinct": 36,
+      "null": 0,
+      "top_share": 0.61658,
+      "entropy_bits": 2.629
+    },
+    "ort": {
+      "n": 135,
+      "distinct": 10,
+      "null": 0,
+      "top_share": 0.55556,
+      "entropy_bits": 1.821
+    },
+    "hut": {
+      "n": 79,
+      "distinct": 12,
+      "null": 0,
+      "top_share": 0.6962,
+      "entropy_bits": 1.82
+    },
+    "schwert": {
+      "n": 286,
+      "distinct": 22,
+      "null": 0,
+      "top_share": 0.83916,
+      "entropy_bits": 1.217
+    },
+    "vor": {
+      "n": 192,
+      "distinct": 8,
+      "null": 0,
+      "top_share": 0.61458,
+      "entropy_bits": 1.648
+    },
+    "schneide": {
+      "n": 328,
+      "distinct": 28,
+      "null": 0,
+      "top_share": 0.8628,
+      "entropy_bits": 1.187
+    },
+    "sterck": {
+      "n": 155,
+      "distinct": 39,
+      "null": 0,
+      "top_share": 0.43226,
+      "entropy_bits": 3.041
+    },
+    "schwach": {
+      "n": 31,
+      "distinct": 7,
+      "null": 0,
+      "top_share": 0.54839,
+      "entropy_bits": 1.792
+    },
+    "binden": {
+      "n": 34,
+      "distinct": 25,
+      "null": 0,
+      "top_share": 0.11765,
+      "entropy_bits": 4.477
+    },
+    "klinge": {
+      "n": 439,
+      "distinct": 34,
+      "null": 0,
+      "top_share": 0.8656,
+      "entropy_bits": 1.188
+    },
+    "versetzen": {
+      "n": 170,
+      "distinct": 40,
+      "null": 0,
+      "top_share": 0.58235,
+      "entropy_bits": 3.019
+    },
+    "oberhau": {
+      "n": 53,
+      "distinct": 5,
+      "null": 0,
+      "top_share": 0.90566,
+      "entropy_bits": 0.632
+    },
+    "zwerch": {
+      "n": 116,
+      "distinct": 21,
+      "null": 0,
+      "top_share": 0.71552,
+      "entropy_bits": 2.031
+    },
+    "unterhau": {
+      "n": 44,
+      "distinct": 7,
+      "null": 0,
+      "top_share": 0.84091,
+      "entropy_bits": 1.033
+    },
+    "zucken": {
+      "n": 136,
+      "distinct": 12,
+      "null": 0,
+      "top_share": 0.82353,
+      "entropy_bits": 1.205
+    },
+    "ochs": {
+      "n": 36,
+      "distinct": 7,
+      "null": 0,
+      "top_share": 0.77778,
+      "entropy_bits": 1.32
+    },
+    "stoss": {
+      "n": 65,
+      "distinct": 20,
+      "null": 0,
+      "top_share": 0.15385,
+      "entropy_bits": 3.851
+    },
+    "schlag": {
+      "n": 86,
+      "distinct": 27,
+      "null": 0,
+      "top_share": 0.34884,
+      "entropy_bits": 3.572
+    },
+    "pflug": {
+      "n": 15,
+      "distinct": 2,
+      "null": 0,
+      "top_share": 0.93333,
+      "entropy_bits": 0.353
+    },
+    "abnehmen": {
+      "n": 4,
+      "distinct": 2,
+      "null": 0,
+      "top_share": 0.75,
+      "entropy_bits": 0.811
+    },
+    "schnitt": {
+      "n": 6,
+      "distinct": 4,
+      "null": 0,
+      "top_share": 0.33333,
+      "entropy_bits": 1.918
+    },
+    "dolch": {
+      "n": 68,
+      "distinct": 3,
+      "null": 0,
+      "top_share": 0.97059,
+      "entropy_bits": 0.221
+    },
+    "alber": {
+      "n": 4,
+      "distinct": 3,
+      "null": 0,
+      "top_share": 0.5,
+      "entropy_bits": 1.5
+    },
+    "indes": {
+      "n": 1,
+      "distinct": 1,
+      "null": 0,
+      "top_share": 1.0,
+      "entropy_bits": -0.0
+    },
+    "stange": {
+      "n": 11,
+      "distinct": 1,
+      "null": 0,
+      "top_share": 1.0,
+      "entropy_bits": -0.0
+    }
+  }
+}

@@ -1,5 +1,12 @@
 [
   {
+    "category": "P3 · Exploratory",
+    "date": "26 Dec 2026",
+    "title": "Qwen gained 10.52 chrF on the lower-overlap half",
+    "text": "F1 reused more training phrases after tuning, yet improved on both halves. Of 768 candidate term occurrences, only 16 had unseen spellings. Context and meaning still need expert review.",
+    "evidence": "research/runs/P3-local-01/report.md"
+  },
+  {
     "category": "S4 · Qwen arm · Reported",
     "date": "25 Dec 2026",
     "title": "242 Meyer pairs recovered 76.6% of the full Qwen gain",

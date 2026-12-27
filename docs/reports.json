@@ -39,6 +39,7 @@
   "N3-Op26": "Independent BiLSTM reproduction on RIDGES",
   "P1-operator26-20261226-01": "Witness boundaries and transcription losses",
   "P2-operator26-20261226-01": "Interrupted words and omissions across editions",
+  "P3-local-01": "Contextual terminology, phrase reuse and metric sensitivity",
   "P4-operator26-20261226-01": "Does the Solothurn list identify three actions?",
   "QDUEL-01": "Original LoRA",
   "QDUEL-02": "Weapon + glossary",
