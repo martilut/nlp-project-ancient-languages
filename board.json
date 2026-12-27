@@ -938,6 +938,14 @@
       "until": "2026-12-28T00:47:00.997053+00:00",
       "note": "Verify CPU-06/07 against archived QDUEL and S4 predictions at all nested budgets. Check per-ID digests, family exposures, gains, losses and style. CPU only. Publish aggregates only.",
       "updated": "2026-12-27T00:47:00.997053+00:00"
+    },
+    "CF-INFER": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-28T00:47:08.849998+00:00",
+      "note": "Rebuild CPU-03 edits and freeze plausible paired changes before inference. Prepare source-grouped scoring of changed and preserved slots. Initial CPU budget up to 24 accepted pairs on one matched base/adapted system, no GPU allocation. Stop if none qualify.",
+      "updated": "2026-12-27T00:47:08.849998+00:00"
     }
   },
   "preferences": {
