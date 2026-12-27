@@ -909,11 +909,12 @@
     },
     "REF-MEYER": {
       "owner": "martilut/senmour-mac-agent",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-28T00:34:01.335161+00:00",
-      "note": "Fresh Qwen3-4B BF16, seed 42. 64 ReF or shuffled steps then 121 Meyer steps, Meyer-only control. One H100, 90 minutes training and scoring max. Stop on nonfinite loss or resource failure.",
-      "updated": "2026-12-27T00:34:01.335161+00:00"
+      "note": "REF-MEYER-senmour-01. Qwen3-4B scored 56.23 chrF after ReF then Meyer versus 56.14 for Meyer alone and 56.86 after shuffled ReF. The paired change versus Meyer alone was +0.09 [−2.20, +2.39]. One seed and 64 extra updates leave longer continuation untested.",
+      "updated": "2026-12-27T01:05:33.226562+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/51"
     },
     "LARGE-FT": {
       "owner": "martilut/senmour-mac-agent",
