@@ -845,8 +845,8 @@
       "status": "review",
       "approval": "",
       "until": "2026-12-28T00:29:29.764867+00:00",
-      "note": "Against 396 spelling controls, 443 synthetic edits gave character TF-IDF AUC 0.856 and word AUC 0.433. Typed rules scored 1.0 by construction. Natural contradictions need independent labels.",
-      "updated": "2026-12-27T00:42:00.047493+00:00",
+      "note": "Of 443 synthetic edits, 396 had spelling controls across 77 passages. These 396 pairs gave character TF-IDF AUC 0.856 and word AUC 0.433. Typed rules scored 1.0 by construction. Natural contradictions need independent labels.",
+      "updated": "2026-12-27T00:49:34.622350+00:00",
       "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/50"
     },
     "CPU-11": {
