@@ -907,6 +907,14 @@
       "until": "2026-12-28T00:34:01.335161+00:00",
       "note": "Fresh Qwen3-4B BF16, seed 42. 64 ReF or shuffled steps then 121 Meyer steps, Meyer-only control. One H100, 90 minutes training and scoring max. Stop on nonfinite loss or resource failure.",
       "updated": "2026-12-27T00:34:01.335161+00:00"
+    },
+    "LARGE-FT": {
+      "owner": "martilut/senmour-mac-agent",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-28T00:34:08.878751+00:00",
+      "note": "Qwen3-8B at B1 revision, matched base and one Meyer epoch, seed 42. One H100, 90 minutes training and scoring max. Stop on nonfinite loss or resource failure.",
+      "updated": "2026-12-27T00:34:08.878751+00:00"
     }
   },
   "preferences": {
