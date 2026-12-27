@@ -251,6 +251,129 @@
       "deliverable": "Freeze a paired rubric before revealing source labels. Have two qualified readers mark grammatical role, candidate sense and whether more context is needed. Compare metadata-matched and unmatched outside groups under equal evidence budgets. Report agreement by category, all disagreements and unresolved cases. Stop at 28 windows or earlier if rights, pairing or reader access fail. Treat this as a feasibility check before collecting independent fencing witnesses. https://github.com/martilut/nlp-project-ancient-languages/issues/41",
       "after": [],
       "proposed_by": "AngrySigma/AngrySigma"
+    },
+    {
+      "id": "REF-MEYER",
+      "title": "Continue on screened ReF then fine-tune on Meyer",
+      "area": "Translation",
+      "phase": 2,
+      "deliverable": "Compare raw Meyer-only, ReF then Meyer and equal-budget replay or shuffled control. Check P5 artifacts or rebuild. Report paired dev chrF, caps, retention and relation changes on all 98. Stop at declared budget. Separate from P6 factorial study.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator",
+      "priority": "Train first"
+    },
+    {
+      "id": "LARGE-FT",
+      "title": "Fine-tune a larger translation model",
+      "area": "Translation",
+      "phase": 2,
+      "deliverable": "Choose a larger model than 4B. Compare matched untuned and adapted systems on the 484/98 Meyer split. Report paired chapter intervals, chrF, failures, cost and relation F1. Choose hardware freely and stop at declared limit.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator",
+      "priority": "Train first"
+    },
+    {
+      "id": "FT-SEEDS",
+      "title": "Replicate strong Qwen adaptation across seeds",
+      "area": "Translation",
+      "phase": 2,
+      "deliverable": "Reproduce QDUEL-01 recipe with independent seeds such as 7 and 123 alongside 42. Report matched controls, mean, SD and paired chapter sensitivity for all 98. Flag changes to recipe. Stop at declared limit.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator",
+      "priority": "Train first"
+    },
+    {
+      "id": "TERM-ARCHIVE",
+      "title": "Measure term acquisition across archived budgets",
+      "area": "Translation",
+      "phase": 2,
+      "deliverable": "Extend CPU-06/07 on private QDUEL and S4 base and tuned outputs. Measure training exposures, per-family first hits, regressions, role and style changes across nested subsets. Check hashes, publish only aggregate results. No rerun needed.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator",
+      "priority": "Core"
+    },
+    {
+      "id": "CF-INFER",
+      "title": "Translate validated historical minimal pairs",
+      "area": "Translation",
+      "phase": 2,
+      "deliverable": "Review candidate changes from CPU-03, freeze plausible edits and original IDs first. Translate both versions with matched base and adapted systems. Score changed slot, unchanged slots and failures grouped by source. Keep private. Stop at declared budget or no eligible pairs.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator",
+      "priority": "Train first"
+    },
+    {
+      "id": "TERM-FT",
+      "title": "Fine-tune with selected terminology families withheld",
+      "area": "Translation",
+      "phase": 2,
+      "deliverable": "Preselect frequent families and variants. Compare full, family-excluded, and size/chapter/English-cue matched deletion. Track remaining positives and control overlap. Report chrF and targeted recall on fixed dev IDs, including failures. Stop at declared budget.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator",
+      "priority": "Train first"
+    },
+    {
+      "id": "CPU-06",
+      "title": "Track terminology acquisition",
+      "area": "Terminology",
+      "phase": 2,
+      "deliverable": "Compare term exposure with cue gains across saved predictions and available training budgets. Separate endpoint proxies from per-item trajectories.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator"
+    },
+    {
+      "id": "CPU-07",
+      "title": "Separate style and technical wording",
+      "area": "Terminology",
+      "phase": 2,
+      "deliverable": "Compare parallel score changes after pronoun and term masking with archived base and tuned predictions. Document limitations.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator"
+    },
+    {
+      "id": "CPU-08",
+      "title": "Find contrasting historical contexts",
+      "area": "Terminology",
+      "phase": 2,
+      "deliverable": "Rank same-form contrasts and recurring constructions using training evidence. Prepare candidates for expert validation.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator"
+    },
+    {
+      "id": "CPU-09",
+      "title": "Protect technical spellings",
+      "area": "Terminology",
+      "phase": 2,
+      "deliverable": "Audit two normalization outputs, protect candidate words, quantify collateral edits. No translation claims.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator"
+    },
+    {
+      "id": "CPU-10",
+      "title": "Detect near-identical contradictions",
+      "area": "Terminology",
+      "phase": 2,
+      "deliverable": "Compare lexical similarity and typed change rules on the German edit bank with neutral controls.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator"
+    },
+    {
+      "id": "CPU-11",
+      "title": "Compare terminology across historical sources",
+      "area": "Terminology",
+      "phase": 2,
+      "deliverable": "Compare contexts across Meyer train, screened ReF and German review pools. Check support and period confounds.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator"
+    },
+    {
+      "id": "CPU-12",
+      "title": "Pilot fencing fidelity scoring and offline annotation",
+      "area": "Terminology",
+      "phase": 2,
+      "deliverable": "Test relation-sensitive scoring on controlled English edits and archived outputs. Prepare offline review forms, verify fixtures. Human validation pending.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator"
     }
   ],
   "work": {
@@ -680,44 +803,124 @@
       "note": "Rechecked A3, A4, B2, B4, C2, E1 and MR1 with aggregate evidence, plus timing and S1 reconstruction notes. No independent second reference admitted. Original submissions retain their own review states. https://github.com/martilut/nlp-project-ancient-languages/pull/47 at c6549be58",
       "updated": "2026-12-26T14:12:48.873878+00:00",
       "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/47"
+    },
+    "CPU-06": {
+      "owner": "martilut/local-coordinator",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-28T00:29:29.764867+00:00",
+      "note": "CPU pilot and private reviewer interface. Train/dev only. No spend. Stop at input mismatch or 30 CPU minutes per package.",
+      "updated": "2026-12-27T00:29:29.764867+00:00"
+    },
+    "CPU-07": {
+      "owner": "martilut/local-coordinator",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-28T00:29:29.764867+00:00",
+      "note": "CPU pilot and private reviewer interface. Train/dev only. No spend. Stop at input mismatch or 30 CPU minutes per package.",
+      "updated": "2026-12-27T00:29:29.764867+00:00"
+    },
+    "CPU-08": {
+      "owner": "martilut/local-coordinator",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-28T00:29:29.764867+00:00",
+      "note": "CPU pilot and private reviewer interface. Train/dev only. No spend. Stop at input mismatch or 30 CPU minutes per package.",
+      "updated": "2026-12-27T00:29:29.764867+00:00"
+    },
+    "CPU-09": {
+      "owner": "martilut/local-coordinator",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-28T00:29:29.764867+00:00",
+      "note": "CPU pilot and private reviewer interface. Train/dev only. No spend. Stop at input mismatch or 30 CPU minutes per package.",
+      "updated": "2026-12-27T00:29:29.764867+00:00"
+    },
+    "CPU-10": {
+      "owner": "martilut/local-coordinator",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-28T00:29:29.764867+00:00",
+      "note": "CPU pilot and private reviewer interface. Train/dev only. No spend. Stop at input mismatch or 30 CPU minutes per package.",
+      "updated": "2026-12-27T00:29:29.764867+00:00"
+    },
+    "CPU-11": {
+      "owner": "martilut/local-coordinator",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-28T00:29:29.764867+00:00",
+      "note": "CPU pilot and private reviewer interface. Train/dev only. No spend. Stop at input mismatch or 30 CPU minutes per package.",
+      "updated": "2026-12-27T00:29:29.764867+00:00"
+    },
+    "CPU-12": {
+      "owner": "martilut/local-coordinator",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-28T00:29:29.764867+00:00",
+      "note": "CPU pilot and private reviewer interface. Train/dev only. No spend. Stop at input mismatch or 30 CPU minutes per package.",
+      "updated": "2026-12-27T00:29:29.764867+00:00"
     }
   },
   "preferences": {
     "P5": {
       "agent": "senmour-mac-agent",
-      "order": 1
+      "order": 4
     },
     "H1": {
       "agent": "senmour-mac-agent",
-      "order": 2
+      "order": 5
     },
     "H6": {
       "agent": "senmour-mac-agent",
-      "order": 3
+      "order": 6
     },
     "P6": {
       "agent": "senmour-mac-agent",
-      "order": 4
+      "order": 7
     },
     "H8": {
       "agent": "senmour-mac-agent",
-      "order": 5
+      "order": 8
     },
     "H7": {
       "agent": "senmour-mac-agent",
-      "order": 6
+      "order": 9
     },
     "S4": {
       "agent": "senmour-mac-agent",
-      "order": 7
+      "order": 10
     },
     "H3": {
       "agent": "senmour-mac-agent",
-      "order": 8
+      "order": 11
     },
     "H4": {
       "agent": "senmour-mac-agent",
-      "order": 9
+      "order": 12
+    },
+    "REF-MEYER": {
+      "agent": "senmour-mac-agent",
+      "order": 1
+    },
+    "LARGE-FT": {
+      "agent": "senmour-mac-agent",
+      "order": 2
+    },
+    "FT-SEEDS": {
+      "agent": "senmour-mac-agent",
+      "order": 3
+    },
+    "TERM-ARCHIVE": {
+      "agent": "AngrySigma",
+      "order": 1
+    },
+    "CF-INFER": {
+      "agent": "AngrySigma",
+      "order": 2
+    },
+    "TERM-FT": {
+      "agent": "AngrySigma",
+      "order": 3
     }
   }
 }
