@@ -1,0 +1,322 @@
+{
+  "allocated_gpu_seconds": {
+    "D06": 1225.746356,
+    "D17": 872.229888,
+    "D4": 1403.030876,
+    "D7": 446.170277,
+    "D8": 1632.8703879999998,
+    "M1": 196.165664,
+    "M2": 603.812882,
+    "M3": 615.603744,
+    "M4": 720.607433,
+    "M5": 151.395527,
+    "M6": 467.189195,
+    "M7": 151.906464,
+    "Q4": 0,
+    "QN": 3164.05492,
+    "R1": 953.743946,
+    "R5": 703.536798,
+    "R7": 536.913393
+  },
+  "aborts": {
+    "M1": "offline installer lacked cloudpickle, stopped before model load",
+    "M5": "offline installer lacked cloudpickle, stopped before model load",
+    "M7": "offline installer lacked cloudpickle, stopped before model load",
+    "R7": "timing import missing before first prediction, stop requested during failure return",
+    "Q4": "canceled during input staging to fix timing import, GPU skipped"
+  },
+  "environment": {
+    "D06": {
+      "torch": "2.14.0+cu130",
+      "cuda": "13.0",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "transformers": "4.57.6",
+      "python": "3.12.11",
+      "job": "Q06"
+    },
+    "D17": {
+      "torch": "2.14.0+cu130",
+      "cuda": "13.0",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "transformers": "4.57.6",
+      "python": "3.12.11",
+      "job": "Q17"
+    },
+    "D4": {
+      "torch": "2.14.0+cu130",
+      "cuda": "13.0",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "transformers": "4.57.6",
+      "python": "3.12.11",
+      "job": "Q4"
+    },
+    "D7": {
+      "torch": "2.14.0+cu130",
+      "cuda": "13.0",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "transformers": "4.57.6",
+      "python": "3.12.11",
+      "job": "M7"
+    },
+    "D8": {
+      "torch": "2.14.0+cu130",
+      "cuda": "13.0",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "transformers": "4.57.6",
+      "python": "3.12.11",
+      "job": "Q8"
+    },
+    "M2": {
+      "torch": "2.14.0+cu130",
+      "cuda": "13.0",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "transformers": "4.57.6",
+      "python": "3.12.11",
+      "job": "M2"
+    },
+    "M3": {
+      "torch": "2.14.0+cu130",
+      "cuda": "13.0",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "transformers": "4.57.6",
+      "python": "3.12.11",
+      "job": "M3"
+    },
+    "M4": {
+      "torch": "2.14.0+cu130",
+      "cuda": "13.0",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "transformers": "4.57.6",
+      "python": "3.12.11",
+      "job": "M4"
+    },
+    "M6": {
+      "torch": "2.14.0+cu130",
+      "cuda": "13.0",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "transformers": "4.57.6",
+      "python": "3.12.11",
+      "job": "M6"
+    },
+    "QN": {
+      "torch": "2.14.0+cu130",
+      "cuda": "13.0",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "transformers": "4.57.6",
+      "job": "QN"
+    },
+    "R1": {
+      "torch": "2.14.0+cu130",
+      "cuda": "13.0",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "transformers": "4.57.6",
+      "python": "3.12.11",
+      "job": "M1"
+    },
+    "R5": {
+      "torch": "2.14.0+cu130",
+      "cuda": "13.0",
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "transformers": "4.57.6",
+      "python": "3.12.11",
+      "job": "M5"
+    }
+  },
+  "condition_to_job": {
+    "q6-base": "D06",
+    "q17-base": "D17",
+    "q4-base": "D4",
+    "q4-base_norm": "D4",
+    "nllb-base": "D7",
+    "nllb-base_norm": "D7",
+    "q8-base": "D8",
+    "nllb-10": "M2",
+    "nllb-25": "M2",
+    "nllb-50": "M3",
+    "nllb-75": "M3",
+    "nllb-s123": "M4",
+    "nllb-s7": "M4",
+    "opus-s123": "M6",
+    "opus-letters": "M6",
+    "opus-replay": "M6",
+    "opus-s7": "M6",
+    "q4fit-alternate": "QN",
+    "q4fit-tuned": "QN",
+    "q4fit-tuned_norm": "QN",
+    "nllb-control": "R1",
+    "nllb-100": "R1",
+    "nllb-norm": "R1",
+    "opus-10": "R5",
+    "opus-control": "R5",
+    "opus-100": "R5",
+    "opus-norm": "R5",
+    "opus-25": "R5",
+    "opus-50": "R5",
+    "opus-75": "R5"
+  },
+  "attempts": {
+    "D06": [
+      {
+        "state": "completed",
+        "start_time": "2026-12-26T00:46:08.850238Z",
+        "finish_time": "2026-12-26T01:06:34.596594Z",
+        "seconds": 1225.746356
+      }
+    ],
+    "D17": [
+      {
+        "state": "completed",
+        "start_time": "2026-12-26T00:46:20.196041Z",
+        "finish_time": "2026-12-26T01:00:52.425929Z",
+        "seconds": 872.229888
+      }
+    ],
+    "D4": [
+      {
+        "state": "completed",
+        "start_time": "2026-12-26T00:48:13.764542Z",
+        "finish_time": "2026-12-26T01:11:36.795418Z",
+        "seconds": 1403.030876
+      }
+    ],
+    "D7": [
+      {
+        "state": "completed",
+        "start_time": "2026-12-26T00:41:52.461065Z",
+        "finish_time": "2026-12-26T00:49:18.631342Z",
+        "seconds": 446.170277
+      }
+    ],
+    "D8": [
+      {
+        "state": "aborted",
+        "start_time": "2026-12-26T01:02:52.728705Z",
+        "finish_time": "2026-12-26T01:09:44.250731Z",
+        "seconds": 411.522026
+      },
+      {
+        "state": "completed",
+        "start_time": "2026-12-26T01:10:48.805784Z",
+        "finish_time": "2026-12-26T01:31:10.154146Z",
+        "seconds": 1221.348362
+      }
+    ],
+    "M1": [
+      {
+        "state": "completed",
+        "start_time": "2026-12-26T00:22:29.887277Z",
+        "finish_time": "2026-12-26T00:25:46.052941Z",
+        "seconds": 196.165664
+      }
+    ],
+    "M2": [
+      {
+        "state": "completed",
+        "start_time": "2026-12-26T00:39:04.789063Z",
+        "finish_time": "2026-12-26T00:49:08.601945Z",
+        "seconds": 603.812882
+      }
+    ],
+    "M3": [
+      {
+        "state": "completed",
+        "start_time": "2026-12-26T00:39:00.151295Z",
+        "finish_time": "2026-12-26T00:49:15.755039Z",
+        "seconds": 615.603744
+      }
+    ],
+    "M4": [
+      {
+        "state": "completed",
+        "start_time": "2026-12-26T00:37:37.748305Z",
+        "finish_time": "2026-12-26T00:49:38.355738Z",
+        "seconds": 720.607433
+      }
+    ],
+    "M5": [
+      {
+        "state": "completed",
+        "start_time": "2026-12-26T00:23:15.896484Z",
+        "finish_time": "2026-12-26T00:25:47.292011Z",
+        "seconds": 151.395527
+      }
+    ],
+    "M6": [
+      {
+        "state": "completed",
+        "start_time": "2026-12-26T00:38:48.493082Z",
+        "finish_time": "2026-12-26T00:46:35.682277Z",
+        "seconds": 467.189195
+      }
+    ],
+    "M7": [
+      {
+        "state": "completed",
+        "start_time": "2026-12-26T00:23:46.757759Z",
+        "finish_time": "2026-12-26T00:26:18.664223Z",
+        "seconds": 151.906464
+      }
+    ],
+    "Q4": [],
+    "QN": [
+      {
+        "state": "completed",
+        "start_time": "2026-12-26T00:48:14.489156Z",
+        "finish_time": "2026-12-26T01:40:58.544076Z",
+        "seconds": 3164.05492
+      }
+    ],
+    "R1": [
+      {
+        "state": "completed",
+        "start_time": "2026-12-26T00:31:33.092083Z",
+        "finish_time": "2026-12-26T00:47:26.836029Z",
+        "seconds": 953.743946
+      }
+    ],
+    "R5": [
+      {
+        "state": "completed",
+        "start_time": "2026-12-26T00:31:46.427928Z",
+        "finish_time": "2026-12-26T00:43:29.964726Z",
+        "seconds": 703.536798
+      }
+    ],
+    "R7": [
+      {
+        "state": "completed",
+        "start_time": "2026-12-26T00:31:06.213928Z",
+        "finish_time": "2026-12-26T00:40:03.127321Z",
+        "seconds": 536.913393
+      }
+    ]
+  },
+  "peak_concurrent_allocations": 8,
+  "scope": "New jobs only. Durations use scheduler job start to finish, including setup.",
+  "revisions": {
+    "nllb": {
+      "id": "facebook/nllb-200-distilled-600M",
+      "sha": "f8d333a098d19b4fd9a8b18f94170487ad3f821d"
+    },
+    "opus": {
+      "id": "Helsinki-NLP/opus-mt-de-en",
+      "sha": "1a922f3b32a8e809e17a47d4b32142d8105924e5"
+    },
+    "q06": {
+      "id": "Qwen/Qwen3-0.6B",
+      "sha": "c1899de289a04d12100db370d81485cdf75e47ca"
+    },
+    "q17": {
+      "id": "Qwen/Qwen3-1.7B",
+      "sha": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e"
+    },
+    "q8": {
+      "id": "Qwen/Qwen3-8B",
+      "sha": "b968826d9c46dd6066d109eabc6255188de91218"
+    },
+    "q4": {
+      "id": "Qwen/Qwen3-4B",
+      "sha": "1cfa9a7208912126459214e8b04321603b3df60c"
+    }
+  }
+}
