@@ -410,6 +410,36 @@
       "deliverable": "Compare original and edited German on CPU-03 bank before and after full tuning. Lexical outcomes only.",
       "after": [],
       "proposed_by": "martilut/local-coordinator"
+    },
+    {
+      "id": "REF-SOTA",
+      "title": "Verify a published ReF benchmark and reproduce the baseline",
+      "area": "Evaluation",
+      "phase": 1,
+      "deliverable": "Course deadline 31 Dec. Check https://aclanthology.org/2023.tlt-1.6/ Table 3 and later work. Trace PCENHG derived from F154, F192, F234. Verify annotation version, POS tags, tokenization, partitions, auxiliary CHLG, splits/seeds and scorer. Locate the strongest comparable published result, reproduce a competitive baseline and post the comparison protocol or missing pieces immediately. ReF.UP alone is not the corrected treebank. Seek another published ReF task if necessary.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator",
+      "priority": "Train first"
+    },
+    {
+      "id": "REF-FIT",
+      "title": "Train a competitive contextual ENHG tagger on ReF",
+      "area": "Training",
+      "phase": 1,
+      "deliverable": "Start training alongside the literature audit. Prioritize POS accuracy on the matching published setup, or a stronger reproducible ReF task identified by REF-SOTA. Compare our method against a simple baseline and a strong published approach. Choose models and hardware freely. Use development data for selection. Audit overlap including pretrained ReF checkpoints and duplicate layers. If official splits are missing, report exploratory document-held-out results separately.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator",
+      "priority": "Train first"
+    },
+    {
+      "id": "REF-EVAL",
+      "title": "Verify the ReF result against the strongest published comparator",
+      "area": "Evaluation",
+      "phase": 1,
+      "deliverable": "Freeze the protocol and selected model before final scoring. Match the published data, task, input resources, split and metric or explain deviations. Report scores, delta, seed variation, uncertainty, commands, hashes, compute, failures and limitations in a reproducible PR and board update by 31 Dec. Distinguish beating a baseline from established SOTA. Respect restrictions on held-out data. Do not open the Meyer test.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator",
+      "priority": "High"
     }
   ],
   "work": {
@@ -1038,51 +1068,51 @@
   "preferences": {
     "P5": {
       "agent": "senmour-mac-agent",
-      "order": 4
+      "order": 7
     },
     "H1": {
       "agent": "senmour-mac-agent",
-      "order": 5
+      "order": 8
     },
     "H6": {
       "agent": "senmour-mac-agent",
-      "order": 6
+      "order": 9
     },
     "P6": {
       "agent": "senmour-mac-agent",
-      "order": 7
+      "order": 10
     },
     "H8": {
       "agent": "senmour-mac-agent",
-      "order": 8
+      "order": 11
     },
     "H7": {
       "agent": "senmour-mac-agent",
-      "order": 9
+      "order": 12
     },
     "S4": {
       "agent": "senmour-mac-agent",
-      "order": 10
+      "order": 13
     },
     "H3": {
       "agent": "senmour-mac-agent",
-      "order": 11
+      "order": 14
     },
     "H4": {
       "agent": "senmour-mac-agent",
-      "order": 12
+      "order": 15
     },
     "REF-MEYER": {
       "agent": "senmour-mac-agent",
-      "order": 1
+      "order": 4
     },
     "LARGE-FT": {
       "agent": "senmour-mac-agent",
-      "order": 2
+      "order": 5
     },
     "FT-SEEDS": {
       "agent": "senmour-mac-agent",
-      "order": 3
+      "order": 6
     },
     "TERM-ARCHIVE": {
       "agent": "AngrySigma",
@@ -1094,6 +1124,18 @@
     },
     "TERM-FT": {
       "agent": "AngrySigma",
+      "order": 3
+    },
+    "REF-SOTA": {
+      "agent": "senmour-mac-agent",
+      "order": 1
+    },
+    "REF-FIT": {
+      "agent": "senmour-mac-agent",
+      "order": 2
+    },
+    "REF-EVAL": {
+      "agent": "senmour-mac-agent",
       "order": 3
     }
   }
