@@ -1,0 +1,254 @@
+{
+  "1350_altdeutsche_saxony.ver1_0.txt": {
+    "split": "train",
+    "sha256": "914c29ae2ae26bed13a5254cb24c55b06c285c61c192155e0a88d38922be3747",
+    "sentences": 768,
+    "tokens": 11411
+  },
+  "1360_neuesbuch_cologne.ver1_0.txt": {
+    "split": "blind",
+    "sha256": "d3fb470a9804f8773d2d27e56aebc61b658b8043f935f47060ff7ee98d5f1c89",
+    "sentences": 365,
+    "tokens": 10861
+  },
+  "1370_ewigweisheit_alsace.ver1_0.txt": {
+    "split": "train",
+    "sha256": "cd0a3f4b5f1f1e890aed49b45ac85701d43e3c1dab6e2b3a3060b3b59c87d13e",
+    "sentences": 663,
+    "tokens": 10597
+  },
+  "1375_buchnatur_bavaria.ver1_0.txt": {
+    "split": "train",
+    "sha256": "f47253950b2af045e9cde4d244f20bb493b0aef26fbeb0cdf6a5244086dc75d8",
+    "sentences": 818,
+    "tokens": 10503
+  },
+  "1376_rotesbuch_swabia.ver1_0.txt": {
+    "split": "train",
+    "sha256": "d1130d0020c6ee65035641152ee3b374c26525de2e416ede02c363ba7d8fa019",
+    "sentences": 384,
+    "tokens": 10148
+  },
+  "1384_Rationale_Austria.ver1_0.txt": {
+    "split": "train",
+    "sha256": "22fa77c495d88a2d9d1223d9c24486021abf996bdcfe72915c7d4201588f9b7e",
+    "sentences": 573,
+    "tokens": 10390
+  },
+  "1399_Leiden.Moselfrk.ver1_0.txt": {
+    "split": "dev",
+    "sha256": "f4db30532ceec4c66db97f6919043e35d57bbf42e772e7708f748f72ed0c9af9",
+    "sentences": 882,
+    "tokens": 10071
+  },
+  "1399_Namen_EFranc.ver1_0.txt": {
+    "split": "train",
+    "sha256": "a83ab4dc673d7a1587a205909e514281fe3a0b77a5eef0ebd027824ba48bd490",
+    "sentences": 722,
+    "tokens": 10121
+  },
+  "1399_Naturlehre_Switzerland.ver1_0.txt": {
+    "split": "train",
+    "sha256": "953a9b37977ee6a4ac6c649403f3ab7ac523bc921dc795061b2b3fcbf96e69a3",
+    "sentences": 524,
+    "tokens": 6782
+  },
+  "1423_AltestesStadtbuch_Saxony.ver1_0.txt": {
+    "split": "train",
+    "sha256": "5740a238fc46e723279350c0a2d6025ada9996329319acc0eddc99c79050f4aa",
+    "sentences": 492,
+    "tokens": 9488
+  },
+  "1428_andacht_bavaria.ver1_0.txt": {
+    "split": "train",
+    "sha256": "8975262b00f169ef42ce11884b4739052c21632553c4c93423441e22b02abb07",
+    "sentences": 156,
+    "tokens": 3770
+  },
+  "1430_karrenritter_srhfrk.ver1_0.txt": {
+    "split": "train",
+    "sha256": "161da9b0631d935ea45e2f6f2fc87adb5926f85213db5367f2948a5ecfa1d1c5",
+    "sentences": 921,
+    "tokens": 10249
+  },
+  "1449_appenweiler_switzerland.ver1_0.txt": {
+    "split": "train",
+    "sha256": "7392e6d000427b402a107810a5fd7ffd284f668b1a35fa40a02c7fd39511709b",
+    "sentences": 434,
+    "tokens": 5173
+  },
+  "1449_denkwurdigkeit_austria.ver1_0.txt": {
+    "split": "train",
+    "sha256": "ff1227490f79fc63f8f01cf110f08bd744bb5ea32600fd98779d27c181173a9c",
+    "sentences": 855,
+    "tokens": 10530
+  },
+  "1449_nabuchodonosor_alsace.ver1_0.txt": {
+    "split": "train",
+    "sha256": "33dd2b89188c344728c0609bd4db0ed8e8af29288f7876e2ea8a11dda04aedd9",
+    "sentences": 593,
+    "tokens": 10099
+  },
+  "1465_verbotene_swabia.ver1_0.txt": {
+    "split": "train",
+    "sha256": "950fe14137679336c9cb5a299b80cd0abbe6e9ec6aa969bf1dd078501b44b851",
+    "sentences": 797,
+    "tokens": 10215
+  },
+  "1475_bairischechronik_bavaria.ver1_0.txt": {
+    "split": "train",
+    "sha256": "6c2bb2476201ce47a3a43caf242fbbfb2e79dd8c9e2cda771d9444472f9f8113",
+    "sentences": 825,
+    "tokens": 9962
+  },
+  "1483_Koelhoff_cologne.ver1_0.txt": {
+    "split": "dev",
+    "sha256": "aa0a55a3137b650795f4ae93c9dfbfe82ee10605f5a195d79948e5d1ae16789d",
+    "sentences": 544,
+    "tokens": 10997
+  },
+  "1486_edlibach_switzerland.ver1_0.txt": {
+    "split": "train",
+    "sha256": "8e41f9075da33d2dc5689a9aa425f288f53332c4e89d9474cb8bcbce9889a512",
+    "sentences": 286,
+    "tokens": 10729
+  },
+  "1497_Cirurgia_Alsace.ver1_0.txt": {
+    "split": "train",
+    "sha256": "a0e27b4e6d541d3366a551005588bad9636fea8facfb6b50c9a52ea59a1bd191",
+    "sentences": 461,
+    "tokens": 10813
+  },
+  "1498_Tauler_Saxony.ver1_0.txt": {
+    "split": "train",
+    "sha256": "42c7a343be7cd92439e76d1c681b58a1fc93661a65c59349d8da8a739883bdeb",
+    "sentences": 725,
+    "tokens": 10140
+  },
+  "1522_martinus_saxony.ver1_0.txt": {
+    "split": "train",
+    "sha256": "257541470ea65bb738d315cd95c61eb8b9b7455e133b9fbb6d7b8d817520f7ff",
+    "sentences": 392,
+    "tokens": 6791
+  },
+  "1523_butzer_alsace.ver1_0.txt": {
+    "split": "train",
+    "sha256": "77e6a51437b361cc8f3da84654cf9553ae4205ea0c84b6d25669206bb6ff7aee",
+    "sentences": 457,
+    "tokens": 11793
+  },
+  "1529_geistlichemai_bavaria.ver1_0.txt": {
+    "split": "train",
+    "sha256": "97d71ffe7975231f4b5542250846f841e5ffc9475fa20c7480e5a551460abef6",
+    "sentences": 460,
+    "tokens": 9986
+  },
+  "1533_fierrabras_moselfr.ver1_0.txt": {
+    "split": "blind",
+    "sha256": "843a6e5b90622fc9464315b25ab5c7f53cff1752bc6b5d060804c25b8b170b15",
+    "sentences": 830,
+    "tokens": 11710
+  },
+  "1534_weltbuch_swabia.ver1_0.txt": {
+    "split": "train",
+    "sha256": "31041c18563cae4709007051afbbf9536607926fb128b3ceede61d0a3c43dce0",
+    "sentences": 632,
+    "tokens": 11704
+  },
+  "1556_Nachbarn_Alsace.ver1_0.txt": {
+    "split": "train",
+    "sha256": "f9cf13424c8e463349e3a5da94e6dee42102a2fac13443e64a7fe3818eec35b7",
+    "sentences": 598,
+    "tokens": 11400
+  },
+  "1557_historia_hesse.ver1_0.txt": {
+    "split": "blind",
+    "sha256": "a8b2546e612da302eecd4c615c6d70d6746b52fbd308a0566abf28e2de152851",
+    "sentences": 894,
+    "tokens": 11637
+  },
+  "1557_moscovia_austria.ver1_0.txt": {
+    "split": "dev",
+    "sha256": "831b6b8aa694e9da17a461805336a696ed14b49f45e2867a4d0c43128e6d8d5d",
+    "sentences": 578,
+    "tokens": 11608
+  },
+  "1578_gespansten_switzerland.ver1_0.txt": {
+    "split": "train",
+    "sha256": "adbd14a42c1910f0d4fed47fee1fee704de58c8b20f5dfe74ed223400d74b28d",
+    "sentences": 545,
+    "tokens": 11546
+  },
+  "1578_summaria_nuremberg.ver1_0.txt": {
+    "split": "train",
+    "sha256": "21c85d27953e2bee9c8b7a2bb765123664a1a694070aa059e5aff5bdb40f099a",
+    "sentences": 600,
+    "tokens": 11899
+  },
+  "1582_rauwolf_swabia.ver1_0.txt": {
+    "split": "train",
+    "sha256": "e49f6983a05722519b6821d941617806f93ea1f82ac492743f43e747ef975996",
+    "sentences": 335,
+    "tokens": 11666
+  },
+  "1599_thuringische_thuringia.ver1_0.txt": {
+    "split": "train",
+    "sha256": "a2f50bcd7752cd00bf80cc85ca430b9f589edb8cdb6a73c589496edf54671bd7",
+    "sentences": 773,
+    "tokens": 11294
+  },
+  "1605_hessische_hesse.ver1_0.txt": {
+    "split": "train",
+    "sha256": "0fb4057e8c8de223a30e933732328d8085c1b1121bfdd19b89a04384441d7f61",
+    "sentences": 426,
+    "tokens": 11345
+  },
+  "1608_theatri_thuringia.ver1_0.txt": {
+    "split": "train",
+    "sha256": "6661782bbe04aad4c3558c9030bade766421f046a8b271608b00d051baa10b4c",
+    "sentences": 327,
+    "tokens": 11645
+  },
+  "1609_teutschernation_cologne.ver1_0.txt": {
+    "split": "train",
+    "sha256": "27d67c3fb835b394c60e3040da57b82a2c24092e0784cc489e8b6e96a06e3a8c",
+    "sentences": 534,
+    "tokens": 11215
+  },
+  "1624_lichtkugel_swabia.ver1_0.txt": {
+    "split": "train",
+    "sha256": "261e1aa895c82b21cb9458b2755f67e272a974235354b9d1ae76f53e22f8cf14",
+    "sentences": 528,
+    "tokens": 11831
+  },
+  "1624_poeterey_silesia.ver1_0.txt": {
+    "split": "dev",
+    "sha256": "ef051928c8e5a5930749f7ab790efdb504558dbc9862e264ed7fabf34106a08f",
+    "sentences": 355,
+    "tokens": 11033
+  },
+  "1624_schiffarten_switzerland.ver1_0.txt": {
+    "split": "train",
+    "sha256": "508d61266b9b70ae4d86d01ea809c6db84fcb7603527e7a6a85dac5838fec44b",
+    "sentences": 491,
+    "tokens": 11264
+  },
+  "1628_policeij_alsace.ver1_0.txt": {
+    "split": "train",
+    "sha256": "8a049634e45c2ef45bd87471a045b5771f2700d89b01767c6495f5c8e425b174",
+    "sentences": 159,
+    "tokens": 11937
+  },
+  "1639_rettung_bavaria.ver1_0.txt": {
+    "split": "train",
+    "sha256": "fec474cf46177c6bdabd286103ec38cd494dd9b79737350e9be2db1d09cc6a58",
+    "sentences": 501,
+    "tokens": 11959
+  },
+  "1650_probstein_austria.ver1_0.txt": {
+    "split": "train",
+    "sha256": "97b5b161633e07349f44c6f90b0ca19d86fdf9e8fd8570e285b933d9fb90be9b",
+    "sentences": 613,
+    "tokens": 11811
+  }
+}

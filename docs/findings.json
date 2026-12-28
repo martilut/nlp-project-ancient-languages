@@ -269,5 +269,12 @@
     "date": "26 Dec 2026",
     "title": "Normalization beat Meyer alone, with an uncertain advantage over copying",
     "text": "Qwen3-4B scored 57.66 chrF with auxiliary normalization, 57.17 with copying and 56.45 with Meyer alone. Normalization gained 1.21 [0.29, 2.15] over Meyer alone. The extra-update control narrowed the gain to 0.49 [−0.12, 0.90]. This one-seed study cannot separate a spelling benefit from extra training."
+  },
+  {
+    "category": "ReF · Exploratory",
+    "date": "28 Dec 2026",
+    "title": "Qwen features improved POS tagging on three held-out ReF works",
+    "text": "Accuracy averaged 85.01% versus 80.93% for the character CNN–BiLSTM across three seeds. The gain fell to 2.25 points without Neues Buch Köln. The published 90.88% used different partitions and resources.",
+    "evidence": "research/runs/REF-POS-senmour-01/report.md"
   }
 ]
