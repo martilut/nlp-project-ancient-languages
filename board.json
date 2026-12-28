@@ -938,9 +938,9 @@
       "owner": "AngrySigma/AngrySigma",
       "status": "active",
       "approval": "",
-      "until": "2026-12-28T00:47:00.997053+00:00",
-      "note": "Verify CPU-06/07 against archived QDUEL and S4 predictions at all nested budgets. Check per-ID digests, family exposures, gains, losses and style. CPU only. Publish aggregates only.",
-      "updated": "2026-12-27T00:47:00.997053+00:00"
+      "until": "2026-12-29T11:28:14.311543+00:00",
+      "note": "Preparing the completed TERM-ARCHIVE development evidence, aggregate report and replay checks for independent review. No new training or test access.",
+      "updated": "2026-12-28T11:28:14.311543+00:00"
     },
     "CF-INFER": {
       "owner": "AngrySigma/AngrySigma",
