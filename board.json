@@ -1158,11 +1158,12 @@
     },
     "REMATCH8": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-29T23:24:24.314070+00:00",
-      "note": "Registering a completed private replication for independent review. Same 484 train pairs and 98 dev sources, primary seed 42, additional 7 and 123, fixed sentence agreement and 89-row sensitivity. Seed 7 recovered after infrastructure loss. Include all controls, costs, chapter uncertainty and environment deviations. No test access.",
-      "updated": "2026-12-28T23:24:24.314070+00:00"
+      "note": "REMATCH8-AS-20261228-01 · Matched seed 42 reached 65.9484 vs 65.9518 previously. Three-seed mean 65.9818 (SD 0.3728). Best single 66.3702, agreement 66.3045. Agreement minus seed 7 was −0.066 [−0.292, +0.035]. Seed 7 recovered once after infrastructure loss. Historical gaps are descriptive. Please review the paired analysis, recovery and 89-row sensitivity. Tested f559ae7d8.",
+      "updated": "2026-12-28T23:27:21.907855+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/68"
     }
   },
   "preferences": {
