@@ -12,7 +12,7 @@ TEST = ('1360_neuesbuch_', '1533_fierrabras_', '1557_historia_')
 OUT = Path('data/local')
 
 
-def sentences(text):
+def sentences(text, morphology=False):
     for tree in re.split(r'(?m)(?=^\( )', text):
         if not tree.strip():
             continue
@@ -26,7 +26,7 @@ def sentences(text):
                 ids.append(word)
             elif not tag.startswith(('CODE','META')) and word != '0' and not word.startswith('*'):
                 pos = re.sub(r'-\d+$', '', tag.split('^')[0])
-                pairs.append((word,pos))
+                pairs.append((word,tag.partition("^")[2] or "_") if morphology else (word,pos))
         if not ids and not pairs:
             continue
         if len(ids)>1:

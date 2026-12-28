@@ -69,6 +69,7 @@
   "QDUEL-02": "Weapon + glossary",
   "QDUEL-03": "Glossary + retrieval",
   "QDUEL-04": "Weighted loss + accumulation",
+  "REF-ADAPT-senmour-01": "Larger POS taggers and CHLG transfer",
   "REF-MEYER-senmour-01": "Does historical continuation help after Meyer supervision?",
   "REF-POS-senmour-01": "POS tagging on three held-out ReF works",
   "S1-AngrySigma-20261225-01": "Adapted Qwen3-4B versus the served GLM baseline",

@@ -1,0 +1,27 @@
+{
+  "split": "IPCHG v1.0 document development",
+  "tokens": 43709,
+  "seed": 42,
+  "held_out_accuracy": null,
+  "models": {
+    "de0": {
+      "correct_by_epoch": [38678, 39167, 39429, 39456, 39514],
+      "freeze_sha256": "05c842557f5b7bd018d5510f0df998129c584e50b11ed5080eafaa151fa32204",
+      "seconds": 85.59648544993252,
+      "peak_allocated_bytes": 2506245120
+    },
+    "de1": {
+      "correct_by_epoch": [38684, 39239, 39474, 39554, 39637],
+      "freeze_sha256": "00e5aa595c20b0371c2905edbdcde0b1f7e522f055ff60a78b536e4c73fbc01a",
+      "seconds": 87.82470717490651,
+      "peak_allocated_bytes": 2506374144
+    },
+    "eight1": {
+      "correct_by_epoch": [39436, 39927, 40033],
+      "freeze_sha256": "121f3d97d3d0194b55fceef817681d3bd5198376e2c91130639b81a2bf90f68b",
+      "seconds": 723.1426124991849,
+      "peak_allocated_bytes": 16401114624
+    }
+  },
+  "fourteen": "not launched"
+}
