@@ -64,6 +64,13 @@
     "evidence": "research/runs/CPU-09/report.md"
   },
   {
+    "category": "Reported · REMATCH8",
+    "date": "28 Dec 2026",
+    "title": "Qwen3-8B reproduced the earlier Meyer score across three seeds",
+    "text": "The matched seed scored 65.948 chrF against 65.952 previously. The three-seed mean was 65.982 (SD 0.373). Seed 7 led at 66.370, while sentence agreement reached 66.305. These are exploratory development results on one reference.",
+    "evidence": "research/runs/REMATCH8-AS-20261228-01/report.md"
+  },
+  {
     "category": "CPU-10 · Exploratory",
     "date": "27 Dec 2026",
     "title": "Detect near-identical contradictions",
