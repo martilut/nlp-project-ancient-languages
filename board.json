@@ -467,6 +467,15 @@
       "deliverable": "Follow up PR #64. Compare LoRA Qwen3-8B and 14B, fully tuned German encoder and morphology supervision. Check CHLG access and reconstruct Table 3 style evaluation separately from document transfer. No Meyer test.",
       "after": [],
       "proposed_by": "martilut/senmour-mac-agent"
+    },
+    {
+      "id": "REMATCH8",
+      "title": "How stable is the Qwen3-8B Meyer score across seeds and agreement decoding?",
+      "area": "Translation",
+      "phase": 2,
+      "deliverable": "Registering a completed private replication for independent review. Same 484 train pairs and 98 dev sources, primary seed 42, additional 7 and 123, fixed sentence agreement and 89-row sensitivity. Seed 7 recovered after infrastructure loss. Include all controls, costs, chapter uncertainty and environment deviations. No test access.",
+      "after": [],
+      "proposed_by": "AngrySigma/AngrySigma"
     }
   ],
   "work": {
@@ -1146,6 +1155,14 @@
       "note": "REF-ADAPT-senmour-01. Qwen3-8B LoRA 40033/43709 = 91.59% DEV, +0.91 pp over joint GBERT and +3.57 pp over frozen 4B at seed 42. No new held-out document score. 14B not launched. Separate GBERT evaluation on five reconstructed sentence partitions: CHLG 90.39% vs 89.34% (+1.05 pp, all positive). Original Table 3 split unavailable. No SOTA claim. Depends on #64.",
       "updated": "2026-12-28T19:16:09.226167+00:00",
       "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/65"
+    },
+    "REMATCH8": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-29T23:24:24.314070+00:00",
+      "note": "Registering a completed private replication for independent review. Same 484 train pairs and 98 dev sources, primary seed 42, additional 7 and 123, fixed sentence agreement and 89-row sensitivity. Seed 7 recovered after infrastructure loss. Include all controls, costs, chapter uncertainty and environment deviations. No test access.",
+      "updated": "2026-12-28T23:24:24.314070+00:00"
     }
   },
   "preferences": {
