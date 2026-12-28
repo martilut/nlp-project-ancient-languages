@@ -383,6 +383,33 @@
       "deliverable": "Compare plain adapted Qwen3-4B, glossary, Meyer training examples and German ReF concordance evidence on the same 98 development sources. Freeze retrieval and cap added evidence at 384 tokens. Primary contrast is ReF minus plain chrF with paired chapter resampling. Use the same 896-token decoding limit and plain fallback. Keep a sensitivity analysis excluding the two post-freeze reference overlaps. Stop after four passes including the archived control. Require independent human judgments before any claim about actions.",
       "after": [],
       "proposed_by": "AngrySigma/AngrySigma"
+    },
+    {
+      "id": "Q4-HOLD",
+      "title": "Oberhau holdout with Qwen3-4B",
+      "area": "Translation",
+      "phase": 2,
+      "deliverable": "Compare full, excluded and chapter-matched deletion with seed 42 on 98 dev passages.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator"
+    },
+    {
+      "id": "OP-HOLD",
+      "title": "Multi-family OPUS holdouts",
+      "area": "Translation",
+      "phase": 2,
+      "deliverable": "Full anchor plus excluded and matched for Oberhau, Ochs, Sterck, Winden and Schwach. Report cue counts and dev scores.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator"
+    },
+    {
+      "id": "Q4-CF",
+      "title": "Qwen3-4B counterfactual translation",
+      "area": "Translation",
+      "phase": 2,
+      "deliverable": "Compare original and edited German on CPU-03 bank before and after full tuning. Lexical outcomes only.",
+      "after": [],
+      "proposed_by": "martilut/local-coordinator"
     }
   ],
   "work": {
@@ -977,6 +1004,30 @@
       "until": "2026-12-29T12:17:50.407866+00:00",
       "note": "Verify frozen source-only prompts, stock weights, adapter and plain control. Run three evidence arms with greedy Qwen3-4B on existing quota. Preserve all fallbacks and the overlap sensitivity.",
       "updated": "2026-12-28T12:17:50.407866+00:00"
+    },
+    "Q4-HOLD": {
+      "owner": "martilut/local-coordinator",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-29T12:18:19.525170+00:00",
+      "note": "Approved Colab experiments. One shared runtime, ceiling 30 existing units total. Stop at input mismatch, nonfinite training or budget. Train/dev only.",
+      "updated": "2026-12-28T12:18:19.525170+00:00"
+    },
+    "OP-HOLD": {
+      "owner": "martilut/local-coordinator",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-29T12:18:19.525170+00:00",
+      "note": "Approved Colab experiments. One shared runtime, ceiling 30 existing units total. Stop at input mismatch, nonfinite training or budget. Train/dev only.",
+      "updated": "2026-12-28T12:18:19.525170+00:00"
+    },
+    "Q4-CF": {
+      "owner": "martilut/local-coordinator",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-29T12:18:19.525170+00:00",
+      "note": "Approved Colab experiments. One shared runtime, ceiling 30 existing units total. Stop at input mismatch, nonfinite training or budget. Train/dev only.",
+      "updated": "2026-12-28T12:18:19.525170+00:00"
     }
   },
   "preferences": {
