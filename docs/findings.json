@@ -155,6 +155,13 @@
     "evidence": "research/runs/QDUEL-01/comparison.md"
   },
   {
+    "category": "Reported · ENSEMBLE",
+    "date": "28 Dec 2026",
+    "title": "Agreement among four Qwen adapters improved Meyer development chrF",
+    "text": "Selecting one existing translation per passage gave 64.465 chrF, up 0.581 [0.275, 0.825] over plain QDUEL-01. The gain held on 89 passages without eight-word overlap. Shared errors and the single reference limit interpretation.",
+    "evidence": "research/runs/ENSEMBLE-AS-20261228-01/report.md"
+  },
+  {
     "category": "F1 · F3",
     "title": "Fine-tuned Qwen leads on Meyer",
     "text": "On 98 passages Qwen rose from 44.73 to 57.73 chrF and OPUS-MT from 27.37 to 47.92. Both used 484 training pairs. Garber is the sole reference.",
