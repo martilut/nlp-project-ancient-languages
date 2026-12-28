@@ -18,7 +18,12 @@
   "C2-operator26-20261226-01": "What can the published counts establish?",
   "C3-AngrySigma-20261223-01": "Can German parallels help readers interpret a fencing action?",
   "C4-AngrySigma-20261223-01": "Can we trust the paired evaluator?",
+  "CF-INFER-AngrySigma-20261227-01": "Does adapted OPUS respond to an edited cue while retaining another?",
   "CPU-01": "Development results",
+  "CPU-02": "Spelling and context predict different English renderings",
+  "CPU-03": "What changed in archived translations after tuning?",
+  "CPU-04": "Retrieval coverage and cross-text vocabulary shift",
+  "CPU-05": "Removing a terminology family hurts lexical prediction",
   "DEV-02": "Meyer diagnostics and parallel source review",
   "E1-check-operator26-20261226-01": "Which failure flags recur across archived outputs?",
   "F2-Op26": "Multilingual MT with low-rank adaptation",
@@ -51,5 +56,6 @@
   "S2-Op26": "Seed, instruction and reproduction sensitivity",
   "S4-AngrySigma-20261225-01": "How much Meyer training data does Qwen3-4B need?",
   "S4-Op26": "Matched data budgets across three translation recipes",
-  "TERM-ARCHIVE-AngrySigma-20261227-01": "When does a terminology cue stay in the translation?"
+  "TERM-ARCHIVE-AngrySigma-20261227-01": "When does a terminology cue stay in the translation?",
+  "TERM-FT-AngrySigma-20261227-01": "Removing a fencing term family from OPUS training"
 }

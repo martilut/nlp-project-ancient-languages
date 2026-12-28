@@ -1,0 +1,31 @@
+{
+  "source_words": {
+    "dropped_family": 6842,
+    "dropped_control": 7078,
+    "exact": 1,
+    "absolute_gap": 2010,
+    "standardized_gap": -0.05880040447671748
+  },
+  "target_words": {
+    "dropped_family": 7373,
+    "dropped_control": 7582,
+    "exact": 2,
+    "absolute_gap": 1985,
+    "standardized_gap": -0.04903497130484694
+  },
+  "cue_occurrences": {
+    "dropped_family": 74,
+    "dropped_control": 51,
+    "exact": 20,
+    "absolute_gap": 35,
+    "standardized_gap": 0.5737898448392509
+  },
+  "other_family_count": {
+    "dropped_family": 267,
+    "dropped_control": 268,
+    "exact": 9,
+    "absolute_gap": 71,
+    "standardized_gap": -0.008307559934511786
+  },
+  "matched_cue_presence": 36
+}

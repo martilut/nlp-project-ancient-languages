@@ -1,0 +1,6 @@
+26 December 2026 · local-coordinator · exploratory CPU-02 to CPU-05 · base 3b654b2
+Stop at full coverage or invalid hashes, 30 CPU minutes per package maximum, no network inference, no GPU, no spend. No test access. Use 484 Meyer train, 98 dev, single Garber reference, P3 family rules at 9101f14, screened ReF and German-only comparison pools. Freeze private input digests before runs. Save individual outputs privately. No semantic gold labels.
+* 02: compare majority, spelling and masked context on English rendering proxies across held chapters. Evaluate unsupervised clusters against proxies. Leave one rendering out to assess novel-class limits.
+* 03: compare reference-side directional relations with F1/F3 before and after tuning. Probe opposite-direction German substitutions with sparse retrieval and rules. No new LLM outputs.
+* 04: compare training passage retrieval by raw, normalized, character and masked context methods. Primary hit@5 on family presence, secondary reciprocal rank. Compare corpus shift and vocabulary coverage.
+* 05: predict English cue presence from German under full, surface and family exclusions, using fresh fits. Compare to prevalence and matched-size deletion controls. Target-balanced accuracy where supported. No English development features.
