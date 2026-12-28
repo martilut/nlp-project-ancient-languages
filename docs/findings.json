@@ -1,5 +1,11 @@
 [
   {
+    "category": "Exploratory · FT-SEEDS",
+    "date": "27 Dec 2026",
+    "title": "Qwen3-4B tuning gains persisted across three seeds",
+    "text": "Mean tuned chrF was 63.78 (sample SD 0.91) versus 44.72 for the matched base. The mean paired gain was 19.06 [16.34, 20.95] across seven chapters. All three seeds improved. The chapter interval holds the three training seeds fixed."
+  },
+  {
     "category": "CPU-02 · Exploratory",
     "date": "26 Dec 2026",
     "title": "Spelling beat masked context for six rendering probes",
