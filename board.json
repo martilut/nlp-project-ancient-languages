@@ -1138,11 +1138,12 @@
     },
     "REF-ADAPT": {
       "owner": "martilut/senmour-mac-agent",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-29T19:13:39.506031+00:00",
-      "note": "Publish completed runs only. 8B joint LoRA reached 40033/43709 dev. No new compute. Report missing final document scores and separate CHLG proxy.",
-      "updated": "2026-12-28T19:13:39.506031+00:00"
+      "note": "REF-ADAPT-senmour-01. Qwen3-8B LoRA 40033/43709 = 91.59% DEV, +0.91 pp over joint GBERT and +3.57 pp over frozen 4B at seed 42. No new held-out document score. 14B not launched. Separate GBERT evaluation on five reconstructed sentence partitions: CHLG 90.39% vs 89.34% (+1.05 pp, all positive). Original Table 3 split unavailable. No SOTA claim. Depends on #64.",
+      "updated": "2026-12-28T19:16:09.226167+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/65"
     }
   },
   "preferences": {
