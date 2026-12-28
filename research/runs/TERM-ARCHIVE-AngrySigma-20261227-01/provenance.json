@@ -1,0 +1,233 @@
+{
+  "design_sha256": "7ad7e998e6c4c3786378109d8d4c728589f5729fb7746a6a2bb24ba84117fa0e",
+  "development_ids": "d35a10d99dd57109cddba138de58e8fc58426e45929ec7c53f5e30a4deb1c943",
+  "methods": {
+    "pr30": "e0769f81b0997e788eb7e8648dae35e529c237739f5fa11f02c2c9401a34642f",
+    "pr49": "01199d6168a29c2f213c0282a699b490d91a9786a771d3ecd56319ae1bef4130",
+    "pr50": "b3507173f4bcbd6dfc66063226aac1020572fcb06ca18bd03ef028a369659aa1"
+  },
+  "plan_sha256": "7ec33d6cb339ba3da24eccf472a2c93f0ee15fe17d6dc175393e54ffc5944921",
+  "revisions": {
+    "main": "f355991b018d5f43a838e28e725399a778a6b57e",
+    "pr30": "86a8ce391a3fe352d9b68e53ccb08f2e6fd48d22",
+    "pr49": "ebf6164e0977711a8f261e663ad125ac405d4c0e",
+    "pr50": "b4c2e74f89b89dd2edc8822064b03eb32bbb0634",
+    "term50": "bd77243aac718d56ec711f2ad56cf3e7fff741bc"
+  },
+  "training": {
+    "QDUEL-01": {
+      "cfg_hash": "512bb185a15cebab4fe322156359f6e49fe823d211823d17675f4b7969844d29",
+      "digest": "98bd83866514c57877fd937b4c9db629d20b83267181cae411c9df893b9b2706",
+      "loss_hash": "7f26d7744227a7e7efecdaa5225b39f7aebfa35eaba541da5dba7a33ec6f6738",
+      "rows": 484,
+      "tokens": {
+        "dev_prompt": 24746,
+        "max_sequence": 3292,
+        "supervised": 80186,
+        "training_input": 210441
+      },
+      "updates": 484
+    },
+    "QDUEL-02": {
+      "cfg_hash": "37087390c8cc1a813bb591341300bc1b03e7ca19b10c193b04ca92fa3ee1281a",
+      "digest": "98bd83866514c57877fd937b4c9db629d20b83267181cae411c9df893b9b2706",
+      "loss_hash": "0a9bc43277d76268534554f9d1c117d157c150aac925dc53ac9a8c095d4e9d8a",
+      "rows": 484,
+      "tokens": {
+        "dev_prompt": 28099,
+        "max_sequence": 3350,
+        "supervised": 80186,
+        "training_input": 228000
+      },
+      "updates": 484
+    },
+    "QDUEL-03": {
+      "cfg_hash": "b32e1ad47ca3a9bb004f8a2af10fafb2208d2976324ae27793ad96917bcf5d32",
+      "digest": "98bd83866514c57877fd937b4c9db629d20b83267181cae411c9df893b9b2706",
+      "loss_hash": "dd5890f321093147ee53e6466932a6ac7d9480168508284d0766c064683bd7f6",
+      "rows": 484,
+      "tokens": {
+        "dev_prompt": 47441,
+        "max_sequence": 3566,
+        "supervised": 80186,
+        "training_input": 319238
+      },
+      "updates": 484
+    },
+    "QDUEL-04": {
+      "cfg_hash": "f0cc604dd7d857d1fd76f39ce90dd6b9bef49b9cbff184543a4d16a30bb5c1c6",
+      "digest": "98bd83866514c57877fd937b4c9db629d20b83267181cae411c9df893b9b2706",
+      "loss_hash": "6f57eb5df49e6409b4eb5b0d9b8545d7169113a38bc7738f6d61de88413c4722",
+      "rows": 484,
+      "tokens": {
+        "dev_prompt": 24746,
+        "max_sequence": 3292,
+        "supervised": 80186,
+        "training_input": 210441
+      },
+      "updates": 121
+    },
+    "S4-Q42-10": {
+      "cfg_hash": "4be73560d5511748444cb019cd73a231aae150c2f017d55feb1c7090b1e90a01",
+      "digest": "bbc2aebe7b3416714837f2a9d42df575ba484ef995ac18090cbbe8d67c0e2a88",
+      "loss_hash": "ea35c38eaa6111c6038d7822bfaa408320bba3f8333f0890855a05cb59b030ab",
+      "rows": 48,
+      "tokens": {
+        "dev_prompt": 24746,
+        "max_sequence": 1090,
+        "supervised": 7566,
+        "training_input": 19998
+      },
+      "updates": 48
+    },
+    "S4-Q42-25": {
+      "cfg_hash": "f6d2d8c11a59187b69774cf79ae735038612dac6ea7c3ac56e1420349f0a552b",
+      "digest": "0ee164a9b5f74fcfb1937a094e4ddde27525164da48024fc2be417895cb4764a",
+      "loss_hash": "7db57a5dae0492a0f467eace23fdfcf930eee758be4d7c9c82ca3554c840b9a6",
+      "rows": 121,
+      "tokens": {
+        "dev_prompt": 24746,
+        "max_sequence": 1455,
+        "supervised": 18732,
+        "training_input": 49506
+      },
+      "updates": 121
+    },
+    "S4-Q42-50": {
+      "cfg_hash": "473e08f8fc818970c2f6370baeb247bcd795663d0aeb1f83f982acb947f6d3bc",
+      "digest": "23a323693d4cf22f00e22aa4f274276250f53d2d57edb8823afa0bbc2b95991d",
+      "loss_hash": "8e47637a5ddfc5492ae48397a2bc0f148cfa715b9764c9c15d9b9fdeadd82922",
+      "rows": 242,
+      "tokens": {
+        "dev_prompt": 24746,
+        "max_sequence": 1920,
+        "supervised": 38514,
+        "training_input": 101294
+      },
+      "updates": 242
+    },
+    "S4-Q42-75": {
+      "cfg_hash": "68fd78f2ad6ba24729d81c53b4d00b2b29e4b3f38fa39175ce5114e77aacaf3b",
+      "digest": "875d7430129b941c4a1a0d0abe82b3cc85991d7aa56a5e96dedd4ceb52374fd4",
+      "loss_hash": "c418cef64844c5d49da8771740ac14fb86d28b0c220ba01638c124fe541f7dab",
+      "rows": 363,
+      "tokens": {
+        "dev_prompt": 24746,
+        "max_sequence": 1920,
+        "supervised": 58232,
+        "training_input": 153181
+      },
+      "updates": 363
+    },
+    "nllb-10": {
+      "cfg_hash": "fc180325fc852d5020b9b4ec0d24a5eba1ce7734894c488699ddfd744dc4c4e7",
+      "digest": "bbc2aebe7b3416714837f2a9d42df575ba484ef995ac18090cbbe8d67c0e2a88",
+      "loss_hash": "3c66356b36cdf53d265bd41477e7534b2cf1ed3104e380a86d8651dc5b7bcddd",
+      "rows": 48,
+      "tokens": {
+        "source": 10346,
+        "target": 8486
+      },
+      "updates": 48
+    },
+    "nllb-100": {
+      "cfg_hash": "172af8ceee7edac8d6849b56b855cd1d50666fd3995f8c734df95101e924ae02",
+      "digest": "98bd83866514c57877fd937b4c9db629d20b83267181cae411c9df893b9b2706",
+      "loss_hash": "da3b971d8d816550036ae2dad34492ec943863883d72b4b93c57992aa1e73afe",
+      "rows": 484,
+      "tokens": {
+        "source": 109111,
+        "target": 90297
+      },
+      "updates": 484
+    },
+    "nllb-25": {
+      "cfg_hash": "d42b10603188979e1f9997249d7f1d13046e8763332fb6590913e871d3a0aa6d",
+      "digest": "0ee164a9b5f74fcfb1937a094e4ddde27525164da48024fc2be417895cb4764a",
+      "loss_hash": "d82c2a80412355417e681a1acb952a1d14cd9443e823284c722e055036774015",
+      "rows": 121,
+      "tokens": {
+        "source": 25610,
+        "target": 21093
+      },
+      "updates": 121
+    },
+    "nllb-50": {
+      "cfg_hash": "e78eeb8e9f4132d1a903dbb47ac974f2bdaeb53ca85ca7c99b55a712a0a6d053",
+      "digest": "23a323693d4cf22f00e22aa4f274276250f53d2d57edb8823afa0bbc2b95991d",
+      "loss_hash": "8db0b6ec63441b0e5c18ccae7965697ab1480d52d4d857b10b06277b569b5beb",
+      "rows": 242,
+      "tokens": {
+        "source": 52367,
+        "target": 43367
+      },
+      "updates": 242
+    },
+    "nllb-75": {
+      "cfg_hash": "b6e9d876bd2299a56928a71b7af52e426ca413c0b8ce570aeda03798d529b45e",
+      "digest": "875d7430129b941c4a1a0d0abe82b3cc85991d7aa56a5e96dedd4ceb52374fd4",
+      "loss_hash": "45ea295291807a5dcc411a11f02f414a26e0547d5ccfe66048e9b0f51b98c210",
+      "rows": 363,
+      "tokens": {
+        "source": 79228,
+        "target": 65599
+      },
+      "updates": 363
+    },
+    "opus-10": {
+      "cfg_hash": "1cd59003a3c60ea139606fc44ef7d8d4014367b4df4e7f808f3b1fe2a2f36fd0",
+      "digest": "bbc2aebe7b3416714837f2a9d42df575ba484ef995ac18090cbbe8d67c0e2a88",
+      "loss_hash": "f11e801bbeff4403e8acba9f5165ae69515c8b949b01376aadf9bf7a96f99d31",
+      "rows": 48,
+      "tokens": {
+        "source": 10352,
+        "target": 7698
+      },
+      "updates": 48
+    },
+    "opus-100": {
+      "cfg_hash": "e11cdd10a937a3af130c96b131be15ebcf299f8edb8a9e328ac21da168df0c89",
+      "digest": "98bd83866514c57877fd937b4c9db629d20b83267181cae411c9df893b9b2706",
+      "loss_hash": "7e64e5a4d152c4e2645af936ae47dc98adfc9b177c368a678ff33e714c02e713",
+      "rows": 484,
+      "tokens": {
+        "source": 108891,
+        "target": 82077
+      },
+      "updates": 484
+    },
+    "opus-25": {
+      "cfg_hash": "b46a471a998aa758181eb9646454a8a24d14752119c7fa236d71b64e40d17138",
+      "digest": "0ee164a9b5f74fcfb1937a094e4ddde27525164da48024fc2be417895cb4764a",
+      "loss_hash": "0765b3078dcb8ce98b100184de82ce7b04f53dc3fda0bac53dab03a05af92d1a",
+      "rows": 121,
+      "tokens": {
+        "source": 25578,
+        "target": 19111
+      },
+      "updates": 121
+    },
+    "opus-50": {
+      "cfg_hash": "74ef7470766607987de167808e2306ce47a4430097d74769f3f7bf6b595ed925",
+      "digest": "23a323693d4cf22f00e22aa4f274276250f53d2d57edb8823afa0bbc2b95991d",
+      "loss_hash": "ba1315c2a0255d85260b0dbc53a46f587db7e4fdcf4913fdecc4bcb91f2cda2d",
+      "rows": 242,
+      "tokens": {
+        "source": 52335,
+        "target": 39372
+      },
+      "updates": 242
+    },
+    "opus-75": {
+      "cfg_hash": "4c5fc4ade3ea337292456789c5d2f03b31756e625296752c45537e7646c59f1f",
+      "digest": "875d7430129b941c4a1a0d0abe82b3cc85991d7aa56a5e96dedd4ceb52374fd4",
+      "loss_hash": "436d822ee80b26460953018f6ef89b942a55117ad90bb4363620acffb4b3ff8c",
+      "rows": 363,
+      "tokens": {
+        "source": 79054,
+        "target": 59523
+      },
+      "updates": 363
+    }
+  }
+}

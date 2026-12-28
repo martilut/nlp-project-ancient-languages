@@ -1,0 +1,38 @@
+{
+  "utc_start": "2026-12-27T01:46:16.069613Z",
+  "utc_end": "2026-12-27T01:53:38.365370Z",
+  "gpu_seconds": 442.295757,
+  "gpu_minutes": 7.37159595,
+  "weight": 1,
+  "scheduler_limit_s": 3600,
+  "jobs": {
+    "total": 1,
+    "running": 0,
+    "completed": 1,
+    "failed": 0,
+    "pending": 0,
+    "suspended": 0,
+    "aborted": 0,
+    "lost": 0,
+    "invalidated": 0,
+    "blocked": 0
+  },
+  "device": {
+    "cuda": "13.0",
+    "hf": "4.57.6",
+    "name": "NVIDIA H100 80GB HBM3",
+    "tf32": false,
+    "torch": "2.14.0+cu130"
+  },
+  "ledger": {
+    "arms": [
+      86.5463192621246,
+      70.59910788200796,
+      68.31830355711281
+    ],
+    "cpu": 239.910065929,
+    "elapsed": 239.13386821839958,
+    "peak_gpu": 4097766400,
+    "peak_kib": 2374624
+  }
+}
