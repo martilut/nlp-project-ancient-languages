@@ -1,0 +1,513 @@
+{
+  "env": {
+    "device": "Tesla T4",
+    "versions": {
+      "torch": "2.14.1+cu130",
+      "transformers": "4.57.6",
+      "peft": "0.18.0",
+      "sentencepiece": "0.2.3"
+    }
+  },
+  "paired": {
+    "oberhau": {
+      "paired": {
+        "lost": 7,
+        "both": 5
+      },
+      "review_ids": [
+        "945",
+        "946",
+        "961",
+        "1242",
+        "1421",
+        "1425",
+        "1435"
+      ]
+    },
+    "ochs": {
+      "paired": {
+        "both": 12,
+        "gained": 1
+      },
+      "review_ids": [
+        "1437"
+      ]
+    },
+    "sterck": {
+      "paired": {
+        "neither": 9,
+        "lost": 3
+      },
+      "review_ids": [
+        "956",
+        "1251",
+        "1438"
+      ]
+    },
+    "winden": {
+      "paired": {
+        "both": 3,
+        "lost": 3
+      },
+      "review_ids": [
+        "957",
+        "1241",
+        "1249"
+      ]
+    },
+    "schwach": {
+      "paired": {
+        "neither": 3,
+        "lost": 1
+      },
+      "review_ids": [
+        "1451"
+      ]
+    }
+  },
+  "metrics": {
+    "opus-full": {
+      "n": 98,
+      "empty": 0,
+      "capped": 0,
+      "BLEU": 20.722431032638333,
+      "chrF": 47.91862989722222,
+      "chrFpp": 46.66346788284426,
+      "oberhau": {
+        "n": 12,
+        "hits": 11,
+        "outside": 86,
+        "other_hits": 21
+      },
+      "ochs": {
+        "n": 13,
+        "hits": 13,
+        "outside": 85,
+        "other_hits": 0
+      },
+      "sterck": {
+        "n": 12,
+        "hits": 4,
+        "outside": 85,
+        "other_hits": 2
+      },
+      "winden": {
+        "n": 6,
+        "hits": 6,
+        "outside": 92,
+        "other_hits": 1
+      },
+      "schwach": {
+        "n": 4,
+        "hits": 0,
+        "outside": 93,
+        "other_hits": 0
+      }
+    },
+    "opus-oberhau-excluded": {
+      "n": 98,
+      "empty": 0,
+      "capped": 0,
+      "BLEU": 19.48980903732602,
+      "chrF": 46.272515626902624,
+      "chrFpp": 44.98109649141339,
+      "oberhau": {
+        "n": 12,
+        "hits": 5,
+        "outside": 86,
+        "other_hits": 18
+      },
+      "ochs": {
+        "n": 13,
+        "hits": 13,
+        "outside": 85,
+        "other_hits": 0
+      },
+      "sterck": {
+        "n": 12,
+        "hits": 4,
+        "outside": 85,
+        "other_hits": 2
+      },
+      "winden": {
+        "n": 6,
+        "hits": 6,
+        "outside": 92,
+        "other_hits": 0
+      },
+      "schwach": {
+        "n": 4,
+        "hits": 0,
+        "outside": 93,
+        "other_hits": 0
+      }
+    },
+    "opus-oberhau-matched": {
+      "n": 98,
+      "empty": 0,
+      "capped": 0,
+      "BLEU": 20.127214263473917,
+      "chrF": 46.11779048408719,
+      "chrFpp": 44.95115634278278,
+      "oberhau": {
+        "n": 12,
+        "hits": 12,
+        "outside": 86,
+        "other_hits": 21
+      },
+      "ochs": {
+        "n": 13,
+        "hits": 13,
+        "outside": 85,
+        "other_hits": 0
+      },
+      "sterck": {
+        "n": 12,
+        "hits": 4,
+        "outside": 85,
+        "other_hits": 2
+      },
+      "winden": {
+        "n": 6,
+        "hits": 6,
+        "outside": 92,
+        "other_hits": 0
+      },
+      "schwach": {
+        "n": 4,
+        "hits": 0,
+        "outside": 93,
+        "other_hits": 0
+      }
+    },
+    "opus-ochs-excluded": {
+      "n": 98,
+      "empty": 0,
+      "capped": 0,
+      "BLEU": 19.253691973125783,
+      "chrF": 45.77129033689252,
+      "chrFpp": 44.49010448634807,
+      "oberhau": {
+        "n": 12,
+        "hits": 12,
+        "outside": 86,
+        "other_hits": 17
+      },
+      "ochs": {
+        "n": 13,
+        "hits": 13,
+        "outside": 85,
+        "other_hits": 0
+      },
+      "sterck": {
+        "n": 12,
+        "hits": 4,
+        "outside": 85,
+        "other_hits": 2
+      },
+      "winden": {
+        "n": 6,
+        "hits": 6,
+        "outside": 92,
+        "other_hits": 1
+      },
+      "schwach": {
+        "n": 4,
+        "hits": 1,
+        "outside": 93,
+        "other_hits": 0
+      }
+    },
+    "opus-ochs-matched": {
+      "n": 98,
+      "empty": 0,
+      "capped": 0,
+      "BLEU": 19.790241666235858,
+      "chrF": 46.61411779629351,
+      "chrFpp": 45.308363718516034,
+      "oberhau": {
+        "n": 12,
+        "hits": 11,
+        "outside": 86,
+        "other_hits": 18
+      },
+      "ochs": {
+        "n": 13,
+        "hits": 12,
+        "outside": 85,
+        "other_hits": 0
+      },
+      "sterck": {
+        "n": 12,
+        "hits": 2,
+        "outside": 85,
+        "other_hits": 2
+      },
+      "winden": {
+        "n": 6,
+        "hits": 6,
+        "outside": 92,
+        "other_hits": 1
+      },
+      "schwach": {
+        "n": 4,
+        "hits": 0,
+        "outside": 93,
+        "other_hits": 0
+      }
+    },
+    "opus-sterck-excluded": {
+      "n": 98,
+      "empty": 0,
+      "capped": 0,
+      "BLEU": 17.964075768789996,
+      "chrF": 43.49653318176327,
+      "chrFpp": 42.163952084775225,
+      "oberhau": {
+        "n": 12,
+        "hits": 11,
+        "outside": 86,
+        "other_hits": 17
+      },
+      "ochs": {
+        "n": 13,
+        "hits": 13,
+        "outside": 85,
+        "other_hits": 0
+      },
+      "sterck": {
+        "n": 12,
+        "hits": 0,
+        "outside": 85,
+        "other_hits": 0
+      },
+      "winden": {
+        "n": 6,
+        "hits": 6,
+        "outside": 92,
+        "other_hits": 0
+      },
+      "schwach": {
+        "n": 4,
+        "hits": 0,
+        "outside": 93,
+        "other_hits": 0
+      }
+    },
+    "opus-sterck-matched": {
+      "n": 98,
+      "empty": 0,
+      "capped": 0,
+      "BLEU": 18.09579719225624,
+      "chrF": 44.497606989571395,
+      "chrFpp": 43.27951481783595,
+      "oberhau": {
+        "n": 12,
+        "hits": 10,
+        "outside": 86,
+        "other_hits": 20
+      },
+      "ochs": {
+        "n": 13,
+        "hits": 12,
+        "outside": 85,
+        "other_hits": 0
+      },
+      "sterck": {
+        "n": 12,
+        "hits": 3,
+        "outside": 85,
+        "other_hits": 3
+      },
+      "winden": {
+        "n": 6,
+        "hits": 5,
+        "outside": 92,
+        "other_hits": 0
+      },
+      "schwach": {
+        "n": 4,
+        "hits": 0,
+        "outside": 93,
+        "other_hits": 0
+      }
+    },
+    "opus-winden-excluded": {
+      "n": 98,
+      "empty": 0,
+      "capped": 0,
+      "BLEU": 20.387211798638596,
+      "chrF": 47.19722741898206,
+      "chrFpp": 45.891356554527626,
+      "oberhau": {
+        "n": 12,
+        "hits": 12,
+        "outside": 86,
+        "other_hits": 22
+      },
+      "ochs": {
+        "n": 13,
+        "hits": 13,
+        "outside": 85,
+        "other_hits": 0
+      },
+      "sterck": {
+        "n": 12,
+        "hits": 5,
+        "outside": 85,
+        "other_hits": 2
+      },
+      "winden": {
+        "n": 6,
+        "hits": 3,
+        "outside": 92,
+        "other_hits": 0
+      },
+      "schwach": {
+        "n": 4,
+        "hits": 0,
+        "outside": 93,
+        "other_hits": 0
+      }
+    },
+    "opus-winden-matched": {
+      "n": 98,
+      "empty": 0,
+      "capped": 0,
+      "BLEU": 20.529904945418856,
+      "chrF": 47.90197342640881,
+      "chrFpp": 46.69865454869499,
+      "oberhau": {
+        "n": 12,
+        "hits": 11,
+        "outside": 86,
+        "other_hits": 18
+      },
+      "ochs": {
+        "n": 13,
+        "hits": 13,
+        "outside": 85,
+        "other_hits": 0
+      },
+      "sterck": {
+        "n": 12,
+        "hits": 4,
+        "outside": 85,
+        "other_hits": 4
+      },
+      "winden": {
+        "n": 6,
+        "hits": 6,
+        "outside": 92,
+        "other_hits": 1
+      },
+      "schwach": {
+        "n": 4,
+        "hits": 1,
+        "outside": 93,
+        "other_hits": 0
+      }
+    },
+    "opus-schwach-excluded": {
+      "n": 98,
+      "empty": 0,
+      "capped": 0,
+      "BLEU": 20.865248928624165,
+      "chrF": 46.54740164275326,
+      "chrFpp": 45.213341703889434,
+      "oberhau": {
+        "n": 12,
+        "hits": 12,
+        "outside": 86,
+        "other_hits": 17
+      },
+      "ochs": {
+        "n": 13,
+        "hits": 13,
+        "outside": 85,
+        "other_hits": 0
+      },
+      "sterck": {
+        "n": 12,
+        "hits": 4,
+        "outside": 85,
+        "other_hits": 1
+      },
+      "winden": {
+        "n": 6,
+        "hits": 6,
+        "outside": 92,
+        "other_hits": 0
+      },
+      "schwach": {
+        "n": 4,
+        "hits": 0,
+        "outside": 93,
+        "other_hits": 0
+      }
+    },
+    "opus-schwach-matched": {
+      "n": 98,
+      "empty": 0,
+      "capped": 0,
+      "BLEU": 20.212494532440505,
+      "chrF": 44.63884866939356,
+      "chrFpp": 43.506114153701134,
+      "oberhau": {
+        "n": 12,
+        "hits": 11,
+        "outside": 86,
+        "other_hits": 25
+      },
+      "ochs": {
+        "n": 13,
+        "hits": 12,
+        "outside": 85,
+        "other_hits": 0
+      },
+      "sterck": {
+        "n": 12,
+        "hits": 4,
+        "outside": 85,
+        "other_hits": 3
+      },
+      "winden": {
+        "n": 6,
+        "hits": 6,
+        "outside": 92,
+        "other_hits": 0
+      },
+      "schwach": {
+        "n": 4,
+        "hits": 1,
+        "outside": 93,
+        "other_hits": 0
+      }
+    }
+  },
+  "sha256": {
+    "input.json": "35e1910691e1f5b799339d106f9cbb0db9e1a2e3859d42eea6c507b1367283ac",
+    "opus-full.json": "a3b5a77015e85a9127322ed2019d24729624cfa71310754cd0856107e122f29a",
+    "opus-full-loss.json": "a8503fbf28483aae6ac9a56b8a79f42b509c4d76ef0e56b4608ae8423fee5a7a",
+    "opus-oberhau-excluded.json": "d741aa3fef5c121501b2b6ddc48efed1d010ae00a7c7da38486d697ddfbda433",
+    "opus-oberhau-excluded-loss.json": "619ba9e75022321ff567e74e37581ea0dd82095f11544f28e2c93c5092a834be",
+    "opus-oberhau-matched.json": "0c0d66b5405bde5fd3d239a357b76533d343b05638ce583955003312a5cc9d78",
+    "opus-oberhau-matched-loss.json": "bf7754e2c20ea304be1bc13f7fe2799976c58e7e8f2e8da38ff3a50a36bba1b8",
+    "opus-ochs-excluded.json": "5ae745d6d7c3b705c5310e74606de1152340b4251685c76ccfd05fd9e625b064",
+    "opus-ochs-excluded-loss.json": "dbfb7f3585fb420d1264d5db43d0cfb5dd3b1e65dd7edb1b15346a4b756b1f70",
+    "opus-ochs-matched.json": "482f7d042b64e4b6a9a0580d61b0c8b1fbea905203f0907c38725f3ca24c2c2c",
+    "opus-ochs-matched-loss.json": "36d67a8f48843f1f86b727cd2c64349bba9e73201a16e399df2c58a0c9101566",
+    "opus-sterck-excluded.json": "4cf99bd80d3972be2b3debbd8326f00ae2490610486a753d3a6d75dba44478d4",
+    "opus-sterck-excluded-loss.json": "6085997ab0dc05cfb2de2dcddc073b42eba21bc42c1855f45d60604273c87222",
+    "opus-sterck-matched.json": "65492fc45b20ade95ace46c4ba706def71c50285fb9d004cedb9b227350cad05",
+    "opus-sterck-matched-loss.json": "caadbf7650bfd86f9ecd1d0b614cd8bf85836322c5615ab9ad077b871a5be184",
+    "opus-winden-excluded.json": "a599fa26982dabd5898fc959fb83b42a2f3ea1cdf6448a58430386abb0eec809",
+    "opus-winden-excluded-loss.json": "7958f95f6535c39c2bd795f3228c0057081d69a9efa1c67712123310df94b45a",
+    "opus-winden-matched.json": "c6c00352303d7ca5d9522db8701e95c9c0208f50daf845e937104176bcc0b331",
+    "opus-winden-matched-loss.json": "3d933c223bb4c388072355f9a9394ac2f2f29959c1d3e227eb6e26779909d762",
+    "opus-schwach-excluded.json": "15e3a4add379c5b6196c293b06f110d22cf97027e28cff752019b0453319b46f",
+    "opus-schwach-excluded-loss.json": "f41baa22d5dd29970e503ecaabf20d98ce9032901d748810bb75d6737ca14f0a",
+    "opus-schwach-matched.json": "dddc52566f547f0f8fa2dd483ea6cdf1067b7296a66fc520cd4e378327383c6c",
+    "opus-schwach-matched-loss.json": "f3e8729557ceab22efe6c256fbcc3128fb20baada054d036244f45f81db541f9"
+  }
+}

@@ -49,6 +49,7 @@
   "N2-Op26": "Independent CNN reproduction on Anselm",
   "N2-local-01": "Anselm spelling normalization",
   "N3-Op26": "Independent BiLSTM reproduction on RIDGES",
+  "OP-HOLD-local-01": "OPUS and five terminology families",
   "P1-operator26-20261226-01": "Witness boundaries and transcription losses",
   "P2-operator26-20261226-01": "Interrupted words and omissions across editions",
   "P3-local-01": "Contextual terminology, phrase reuse and metric sensitivity",
