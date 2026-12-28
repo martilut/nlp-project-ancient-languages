@@ -1009,11 +1009,12 @@
     },
     "Q4-HOLD": {
       "owner": "martilut/local-coordinator",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-29T12:18:19.525170+00:00",
-      "note": "Approved Colab experiments. One shared runtime, ceiling 30 existing units total. Stop at input mismatch, nonfinite training or budget. Train/dev only.",
-      "updated": "2026-12-28T12:18:19.525170+00:00"
+      "note": "Oberhau exclusion lost four Qwen cue hits (5/12 vs 9/12 matched) despite +0.69 corpus chrF. Full tuning improved 45.93 to 56.68. T4 fallback, one failed fit restarted. Base and full cap counts unknown.",
+      "updated": "2026-12-28T14:04:41.094987+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/59"
     },
     "OP-HOLD": {
       "owner": "martilut/local-coordinator",
@@ -1026,11 +1027,12 @@
     },
     "Q4-CF": {
       "owner": "martilut/local-coordinator",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-29T12:18:19.525170+00:00",
-      "note": "Approved Colab experiments. One shared runtime, ceiling 30 existing units total. Stop at input mismatch, nonfinite training or budget. Train/dev only.",
-      "updated": "2026-12-28T12:18:19.525170+00:00"
+      "note": "All 443 edits translated twice. Qwen direction shift 231/272 to 232/272 across 62 sources, with 19 gains and 18 losses. Lexical diagnostic only. Cap counts unknown.",
+      "updated": "2026-12-28T14:04:41.094987+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/59"
     }
   },
   "preferences": {
