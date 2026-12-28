@@ -1,0 +1,17 @@
+{
+  "excluded": {
+    "caps": 1,
+    "flagged": 4,
+    "rows": 98
+  },
+  "full": {
+    "caps": 5,
+    "flagged": 10,
+    "rows": 98
+  },
+  "matched": {
+    "caps": 0,
+    "flagged": 7,
+    "rows": 98
+  }
+}
