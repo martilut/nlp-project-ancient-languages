@@ -1084,9 +1084,9 @@
       "owner": "martilut/senmour-mac-agent",
       "status": "active",
       "approval": "",
-      "until": "2026-12-29T14:39:34.250205+00:00",
-      "note": "Freeze model and partitions before scoring. Paired accuracy, seed and document uncertainty. No Meyer access.",
-      "updated": "2026-12-28T14:39:34.250205+00:00"
+      "until": "2026-12-29T16:38:27.028031+00:00",
+      "note": "Predeclared v1.0 IPCHG ENHG split, blind 3 complete works F154/192/234. Primary micro accuracy mean across 7,42,123 Qwen3-4B frozen layer 24 + char CNN BiLSTM. Earliest max dev, 12 epochs, patience 3. Compare char CNN BiLSTM and word majority. Freeze six hashes before blind decoding. Local labels only, no Meyer.",
+      "updated": "2026-12-28T16:38:27.028031+00:00"
     }
   },
   "preferences": {
