@@ -1,0 +1,753 @@
+{
+  "all": {
+    "n": 426,
+    "positive": 325,
+    "F1": {
+      "before": 156,
+      "after": 282,
+      "gained": 138,
+      "lost": 12,
+      "unmatched": 20
+    },
+    "F3": {
+      "before": 94,
+      "after": 257,
+      "gained": 171,
+      "lost": 8,
+      "unmatched": 19
+    }
+  },
+  "families": {
+    "abnehmen": {
+      "exposure": {
+        "48": 2,
+        "121": 2,
+        "242": 4,
+        "363": 4,
+        "484": 4
+      },
+      "n": 2,
+      "positive": 0,
+      "F1": {
+        "before": 0,
+        "after": 0,
+        "gained": 0,
+        "lost": 0,
+        "unmatched": 0
+      },
+      "F3": {
+        "before": 0,
+        "after": 0,
+        "gained": 0,
+        "lost": 0,
+        "unmatched": 1
+      }
+    },
+    "binden": {
+      "exposure": {
+        "48": 1,
+        "121": 3,
+        "242": 10,
+        "363": 22,
+        "484": 34
+      },
+      "n": 1,
+      "positive": 1,
+      "F1": {
+        "before": 1,
+        "after": 1,
+        "gained": 0,
+        "lost": 0,
+        "unmatched": 0
+      },
+      "F3": {
+        "before": 0,
+        "after": 1,
+        "gained": 1,
+        "lost": 0,
+        "unmatched": 0
+      }
+    },
+    "bloss": {
+      "exposure": {
+        "48": 14,
+        "121": 38,
+        "242": 82,
+        "363": 122,
+        "484": 193
+      },
+      "n": 9,
+      "positive": 8,
+      "F1": {
+        "before": 0,
+        "after": 3,
+        "gained": 3,
+        "lost": 0,
+        "unmatched": 0
+      },
+      "F3": {
+        "before": 0,
+        "after": 5,
+        "gained": 5,
+        "lost": 0,
+        "unmatched": 0
+      }
+    },
+    "fechten": {
+      "exposure": {
+        "48": 20,
+        "121": 44,
+        "242": 89,
+        "363": 125,
+        "484": 155
+      },
+      "n": 19,
+      "positive": 17,
+      "F1": {
+        "before": 16,
+        "after": 16,
+        "gained": 0,
+        "lost": 0,
+        "unmatched": 0
+      },
+      "F3": {
+        "before": 9,
+        "after": 12,
+        "gained": 4,
+        "lost": 1,
+        "unmatched": 0
+      }
+    },
+    "hau": {
+      "exposure": {
+        "48": 103,
+        "121": 263,
+        "242": 543,
+        "363": 758,
+        "484": 1018
+      },
+      "n": 63,
+      "positive": 63,
+      "F1": {
+        "before": 31,
+        "after": 63,
+        "gained": 32,
+        "lost": 0,
+        "unmatched": 0
+      },
+      "F3": {
+        "before": 38,
+        "after": 63,
+        "gained": 25,
+        "lost": 0,
+        "unmatched": 0
+      }
+    },
+    "hut": {
+      "exposure": {
+        "48": 11,
+        "121": 20,
+        "242": 39,
+        "363": 60,
+        "484": 79
+      },
+      "n": 11,
+      "positive": 11,
+      "F1": {
+        "before": 0,
+        "after": 9,
+        "gained": 9,
+        "lost": 0,
+        "unmatched": 0
+      },
+      "F3": {
+        "before": 0,
+        "after": 9,
+        "gained": 9,
+        "lost": 0,
+        "unmatched": 0
+      }
+    },
+    "indes": {
+      "exposure": {
+        "48": 1,
+        "121": 1,
+        "242": 1,
+        "363": 1,
+        "484": 1
+      },
+      "n": 1,
+      "positive": 0,
+      "F1": {
+        "before": 0,
+        "after": 0,
+        "gained": 0,
+        "lost": 0,
+        "unmatched": 0
+      },
+      "F3": {
+        "before": 0,
+        "after": 0,
+        "gained": 0,
+        "lost": 0,
+        "unmatched": 0
+      }
+    },
+    "klinge": {
+      "exposure": {
+        "48": 50,
+        "121": 98,
+        "242": 217,
+        "363": 340,
+        "484": 439
+      },
+      "n": 25,
+      "positive": 25,
+      "F1": {
+        "before": 20,
+        "after": 22,
+        "gained": 5,
+        "lost": 3,
+        "unmatched": 0
+      },
+      "F3": {
+        "before": 5,
+        "after": 22,
+        "gained": 17,
+        "lost": 0,
+        "unmatched": 0
+      }
+    },
+    "nach": {
+      "exposure": {
+        "48": 43,
+        "121": 107,
+        "242": 189,
+        "363": 282,
+        "484": 365
+      },
+      "n": 39,
+      "positive": 17,
+      "F1": {
+        "before": 13,
+        "after": 11,
+        "gained": 2,
+        "lost": 4,
+        "unmatched": 6
+      },
+      "F3": {
+        "before": 9,
+        "after": 8,
+        "gained": 1,
+        "lost": 2,
+        "unmatched": 3
+      }
+    },
+    "oberhau": {
+      "exposure": {
+        "48": 7,
+        "121": 21,
+        "242": 29,
+        "363": 37,
+        "484": 53
+      },
+      "n": 12,
+      "positive": 12,
+      "F1": {
+        "before": 2,
+        "after": 10,
+        "gained": 8,
+        "lost": 0,
+        "unmatched": 0
+      },
+      "F3": {
+        "before": 1,
+        "after": 11,
+        "gained": 10,
+        "lost": 0,
+        "unmatched": 0
+      }
+    },
+    "ochs": {
+      "exposure": {
+        "48": 6,
+        "121": 7,
+        "242": 17,
+        "363": 27,
+        "484": 36
+      },
+      "n": 13,
+      "positive": 13,
+      "F1": {
+        "before": 11,
+        "after": 13,
+        "gained": 2,
+        "lost": 0,
+        "unmatched": 0
+      },
+      "F3": {
+        "before": 9,
+        "after": 13,
+        "gained": 4,
+        "lost": 0,
+        "unmatched": 0
+      }
+    },
+    "ort": {
+      "exposure": {
+        "48": 10,
+        "121": 21,
+        "242": 52,
+        "363": 91,
+        "484": 135
+      },
+      "n": 15,
+      "positive": 9,
+      "F1": {
+        "before": 2,
+        "after": 5,
+        "gained": 3,
+        "lost": 0,
+        "unmatched": 2
+      },
+      "F3": {
+        "before": 0,
+        "after": 7,
+        "gained": 7,
+        "lost": 0,
+        "unmatched": 3
+      }
+    },
+    "pflug": {
+      "exposure": {
+        "48": 0,
+        "121": 0,
+        "242": 7,
+        "363": 11,
+        "484": 15
+      },
+      "n": 1,
+      "positive": 1,
+      "F1": {
+        "before": 1,
+        "after": 1,
+        "gained": 0,
+        "lost": 0,
+        "unmatched": 0
+      },
+      "F3": {
+        "before": 1,
+        "after": 1,
+        "gained": 0,
+        "lost": 0,
+        "unmatched": 0
+      }
+    },
+    "schlag": {
+      "exposure": {
+        "48": 6,
+        "121": 28,
+        "242": 48,
+        "363": 59,
+        "484": 86
+      },
+      "n": 7,
+      "positive": 6,
+      "F1": {
+        "before": 6,
+        "after": 6,
+        "gained": 0,
+        "lost": 0,
+        "unmatched": 1
+      },
+      "F3": {
+        "before": 3,
+        "after": 6,
+        "gained": 3,
+        "lost": 0,
+        "unmatched": 1
+      }
+    },
+    "schneide": {
+      "exposure": {
+        "48": 33,
+        "121": 71,
+        "242": 141,
+        "363": 240,
+        "484": 328
+      },
+      "n": 31,
+      "positive": 31,
+      "F1": {
+        "before": 6,
+        "after": 30,
+        "gained": 24,
+        "lost": 0,
+        "unmatched": 0
+      },
+      "F3": {
+        "before": 2,
+        "after": 27,
+        "gained": 25,
+        "lost": 0,
+        "unmatched": 0
+      }
+    },
+    "schwach": {
+      "exposure": {
+        "48": 1,
+        "121": 5,
+        "242": 13,
+        "363": 23,
+        "484": 31
+      },
+      "n": 5,
+      "positive": 4,
+      "F1": {
+        "before": 2,
+        "after": 4,
+        "gained": 2,
+        "lost": 0,
+        "unmatched": 0
+      },
+      "F3": {
+        "before": 0,
+        "after": 0,
+        "gained": 0,
+        "lost": 0,
+        "unmatched": 0
+      }
+    },
+    "schwert": {
+      "exposure": {
+        "48": 23,
+        "121": 68,
+        "242": 138,
+        "363": 203,
+        "484": 286
+      },
+      "n": 21,
+      "positive": 21,
+      "F1": {
+        "before": 17,
+        "after": 20,
+        "gained": 4,
+        "lost": 1,
+        "unmatched": 0
+      },
+      "F3": {
+        "before": 1,
+        "after": 20,
+        "gained": 19,
+        "lost": 0,
+        "unmatched": 0
+      }
+    },
+    "sterck": {
+      "exposure": {
+        "48": 18,
+        "121": 42,
+        "242": 85,
+        "363": 126,
+        "484": 155
+      },
+      "n": 13,
+      "positive": 12,
+      "F1": {
+        "before": 9,
+        "after": 12,
+        "gained": 3,
+        "lost": 0,
+        "unmatched": 1
+      },
+      "F3": {
+        "before": 1,
+        "after": 4,
+        "gained": 3,
+        "lost": 0,
+        "unmatched": 1
+      }
+    },
+    "stoss": {
+      "exposure": {
+        "48": 3,
+        "121": 15,
+        "242": 30,
+        "363": 48,
+        "484": 65
+      },
+      "n": 3,
+      "positive": 2,
+      "F1": {
+        "before": 1,
+        "after": 2,
+        "gained": 1,
+        "lost": 0,
+        "unmatched": 1
+      },
+      "F3": {
+        "before": 0,
+        "after": 2,
+        "gained": 2,
+        "lost": 0,
+        "unmatched": 1
+      }
+    },
+    "stueck": {
+      "exposure": {
+        "48": 25,
+        "121": 60,
+        "242": 131,
+        "363": 190,
+        "484": 248
+      },
+      "n": 22,
+      "positive": 6,
+      "F1": {
+        "before": 2,
+        "after": 1,
+        "gained": 0,
+        "lost": 1,
+        "unmatched": 2
+      },
+      "F3": {
+        "before": 2,
+        "after": 1,
+        "gained": 0,
+        "lost": 1,
+        "unmatched": 0
+      }
+    },
+    "unterhau": {
+      "exposure": {
+        "48": 5,
+        "121": 9,
+        "242": 18,
+        "363": 28,
+        "484": 44
+      },
+      "n": 3,
+      "positive": 3,
+      "F1": {
+        "before": 0,
+        "after": 2,
+        "gained": 2,
+        "lost": 0,
+        "unmatched": 0
+      },
+      "F3": {
+        "before": 0,
+        "after": 0,
+        "gained": 0,
+        "lost": 0,
+        "unmatched": 0
+      }
+    },
+    "versetzen": {
+      "exposure": {
+        "48": 12,
+        "121": 29,
+        "242": 81,
+        "363": 129,
+        "484": 170
+      },
+      "n": 5,
+      "positive": 0,
+      "F1": {
+        "before": 0,
+        "after": 0,
+        "gained": 0,
+        "lost": 0,
+        "unmatched": 0
+      },
+      "F3": {
+        "before": 0,
+        "after": 0,
+        "gained": 0,
+        "lost": 0,
+        "unmatched": 0
+      }
+    },
+    "vor": {
+      "exposure": {
+        "48": 17,
+        "121": 40,
+        "242": 94,
+        "363": 144,
+        "484": 192
+      },
+      "n": 36,
+      "positive": 17,
+      "F1": {
+        "before": 9,
+        "after": 11,
+        "gained": 4,
+        "lost": 2,
+        "unmatched": 3
+      },
+      "F3": {
+        "before": 8,
+        "after": 10,
+        "gained": 6,
+        "lost": 4,
+        "unmatched": 2
+      }
+    },
+    "winden": {
+      "exposure": {
+        "48": 6,
+        "121": 27,
+        "242": 47,
+        "363": 58,
+        "484": 94
+      },
+      "n": 6,
+      "positive": 6,
+      "F1": {
+        "before": 4,
+        "after": 4,
+        "gained": 1,
+        "lost": 1,
+        "unmatched": 0
+      },
+      "F3": {
+        "before": 3,
+        "after": 6,
+        "gained": 3,
+        "lost": 0,
+        "unmatched": 0
+      }
+    },
+    "zucken": {
+      "exposure": {
+        "48": 9,
+        "121": 25,
+        "242": 64,
+        "363": 101,
+        "484": 136
+      },
+      "n": 22,
+      "positive": 21,
+      "F1": {
+        "before": 3,
+        "after": 21,
+        "gained": 18,
+        "lost": 0,
+        "unmatched": 0
+      },
+      "F3": {
+        "before": 2,
+        "after": 16,
+        "gained": 14,
+        "lost": 0,
+        "unmatched": 1
+      }
+    },
+    "zufechten": {
+      "exposure": {
+        "48": 14,
+        "121": 26,
+        "242": 47,
+        "363": 78,
+        "484": 101
+      },
+      "n": 16,
+      "positive": 14,
+      "F1": {
+        "before": 0,
+        "after": 12,
+        "gained": 12,
+        "lost": 0,
+        "unmatched": 0
+      },
+      "F3": {
+        "before": 0,
+        "after": 11,
+        "gained": 11,
+        "lost": 0,
+        "unmatched": 0
+      }
+    },
+    "zwerch": {
+      "exposure": {
+        "48": 9,
+        "121": 26,
+        "242": 54,
+        "363": 79,
+        "484": 116
+      },
+      "n": 25,
+      "positive": 5,
+      "F1": {
+        "before": 0,
+        "after": 3,
+        "gained": 3,
+        "lost": 0,
+        "unmatched": 4
+      },
+      "F3": {
+        "before": 0,
+        "after": 2,
+        "gained": 2,
+        "lost": 0,
+        "unmatched": 6
+      }
+    }
+  },
+  "by_exposure": {
+    "0": {
+      "n": 26,
+      "positive": 22,
+      "F1": {
+        "before": 15,
+        "after": 21,
+        "gained": 6,
+        "lost": 0,
+        "unmatched": 0
+      },
+      "F3": {
+        "before": 10,
+        "after": 15,
+        "gained": 5,
+        "lost": 0,
+        "unmatched": 1
+      }
+    },
+    "50": {
+      "n": 117,
+      "positive": 86,
+      "F1": {
+        "before": 18,
+        "after": 72,
+        "gained": 55,
+        "lost": 1,
+        "unmatched": 8
+      },
+      "F3": {
+        "before": 9,
+        "after": 70,
+        "gained": 61,
+        "lost": 0,
+        "unmatched": 12
+      }
+    },
+    "150": {
+      "n": 283,
+      "positive": 217,
+      "F1": {
+        "before": 123,
+        "after": 189,
+        "gained": 77,
+        "lost": 11,
+        "unmatched": 12
+      },
+      "F3": {
+        "before": 75,
+        "after": 172,
+        "gained": 105,
+        "lost": 8,
+        "unmatched": 6
+      }
+    }
+  }
+}

@@ -36,6 +36,55 @@
     "text": "Adding 128 merges reduced German dev source tokens from 21,740 to 18,642 (14.25%). Qwen3-4B fell from 56.34 to 52.37 chrF, a paired change of −3.98 [−5.33, −2.05]. English nats per byte rose from 0.8070 to 0.8081 on one document. This tests one initialization and one training budget."
   },
   {
+    "category": "CPU-06 · Exploratory",
+    "date": "27 Dec 2026",
+    "title": "Track terminology acquisition",
+    "text": "Qwen recovered 282 of 325 reference cues after tuning, up from 156. It gained 138 and lost 12. OPUS rose from 94 to 257. These are endpoint matches. TERM-ARCHIVE needs intermediate predictions to track acquisition.",
+    "evidence": "research/runs/CPU-06/report.md"
+  },
+  {
+    "category": "CPU-07 · Exploratory",
+    "date": "27 Dec 2026",
+    "title": "Separate style and technical wording",
+    "text": "Qwen gained 13.00 chrF. Pronoun mapping reduced the gap to 10.69, and removing terminology as well left 8.82. OPUS retained 16.84 of 20.55. Pronouns can encode roles, so this cannot isolate style causally.",
+    "evidence": "research/runs/CPU-07/report.md"
+  },
+  {
+    "category": "CPU-08 · Exploratory",
+    "date": "27 Dec 2026",
+    "title": "Find contrasting historical contexts",
+    "text": "Training passages yielded 12 same-spelling contrasts across nine families. Eight had recurring contexts on both sides. Different English cues suggest candidates for expert review, with senses still unconfirmed.",
+    "evidence": "research/runs/CPU-08/report.md"
+  },
+  {
+    "category": "CPU-09 · Exploratory",
+    "date": "27 Dec 2026",
+    "title": "Protect technical spellings",
+    "text": "Aligned protection restored 356 of 357 changed candidate tokens for N1 and 461 of 465 for N2. Five tokens in unequal spans remain unresolved. Translation effects are untested.",
+    "evidence": "research/runs/CPU-09/report.md"
+  },
+  {
+    "category": "CPU-10 · Exploratory",
+    "date": "27 Dec 2026",
+    "title": "Detect near-identical contradictions",
+    "text": "Of 443 synthetic edits, 396 had spelling controls across 77 passages. These 396 pairs gave character TF-IDF AUC 0.856 and word AUC 0.433. Typed rules scored 1.0 by construction. Natural contradictions need independent labels.",
+    "evidence": "research/runs/CPU-10/report.md"
+  },
+  {
+    "category": "CPU-11 · Exploratory",
+    "date": "27 Dec 2026",
+    "title": "Compare terminology across historical sources",
+    "text": "Mean masked context cosine with Meyer was 0.443 for Augsburg, 0.541 for Kraków and 0.348 for ReF. Only 6, 23 and 27 families qualified respectively. Unequal support confounds source comparisons.",
+    "evidence": "research/runs/CPU-11/report.md"
+  },
+  {
+    "category": "CPU-12 · Exploratory",
+    "date": "27 Dec 2026",
+    "title": "Pilot fencing fidelity scoring and offline annotation",
+    "text": "The lexical score preferred the style edit on 268 of 344 pairs, versus 112 for chrF. It missed all 76 actor substitutions. The 107-item offline packet is ready for human review.",
+    "evidence": "research/runs/CPU-12/report.md"
+  },
+  {
     "category": "CPU-02 · Exploratory",
     "date": "26 Dec 2026",
     "title": "Spelling beat masked context for six rendering probes",

@@ -1,0 +1,28 @@
+{
+  "edit": {
+    "n": 443,
+    "passages": 90,
+    "word": 0.011669,
+    "char": 0.003389,
+    "flag": 1.0
+  },
+  "case": {
+    "n": 443,
+    "passages": 90,
+    "word": 0.022378,
+    "char": 0.027395,
+    "flag": 0.0
+  },
+  "spelling": {
+    "n": 396,
+    "passages": 77,
+    "word": 0.012274,
+    "char": 0.000735,
+    "flag": 0.0
+  },
+  "spelling_auc": {
+    "word": 0.43286,
+    "char": 0.85635,
+    "flag": 1.0
+  }
+}
