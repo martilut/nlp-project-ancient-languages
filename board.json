@@ -458,6 +458,15 @@
       "deliverable": "For each of 98 dev sources select one of QDUEL-01 through 04 maximizing mean symmetric sentence chrF agreement with the other three. Equal weights, ties to lowest run number, retain every row. Select without references. Primary is corpus chrF minus 01 with 10000 paired chapter draws, seed 42. Also compare with 03, test the fixed 89-row subset and leave-one-model-out sensitivity. CPU only. Stop after this fixed replay, no tuning or test access.",
       "after": [],
       "proposed_by": "AngrySigma/AngrySigma"
+    },
+    {
+      "id": "REF-ADAPT",
+      "title": "Adapt larger taggers on ReF and audit PCENHG comparability",
+      "area": "Training",
+      "phase": 1,
+      "deliverable": "Follow up PR #64. Compare LoRA Qwen3-8B and 14B, fully tuned German encoder and morphology supervision. Check CHLG access and reconstruct Table 3 style evaluation separately from document transfer. No Meyer test.",
+      "after": [],
+      "proposed_by": "martilut/senmour-mac-agent"
     }
   ],
   "work": {
