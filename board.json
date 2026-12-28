@@ -440,6 +440,24 @@
       "after": [],
       "proposed_by": "martilut/local-coordinator",
       "priority": "High"
+    },
+    {
+      "id": "CONTRAST-FT",
+      "title": "Can contrastive tuning make adapted Qwen follow an edited direction?",
+      "area": "Translation",
+      "phase": 2,
+      "deliverable": "Two Qwen3-4B LoRA fits on the same 484 train pairs, identical order, updates and seed 42. Add a first-divergent-token preference loss against deterministic English training corruptions in one fit. Primary endpoint is the average within-source change in directional success on the existing 272 edits from 62 dev sources. Report all 443 edits, all 98 original passages, paired uncertainty, chrF, caps, failures and overlap sensitivity. One GPU at a time on existing quota. Stop after the two fixed conditions, no 8B run without evaluating the 4B result. Keep test sealed.",
+      "after": [],
+      "proposed_by": "AngrySigma/AngrySigma"
+    },
+    {
+      "id": "ENSEMBLE",
+      "title": "Can consensus among four archived Qwen translations beat plain QDUEL-01?",
+      "area": "Translation",
+      "phase": 2,
+      "deliverable": "For each of 98 dev sources select one of QDUEL-01 through 04 maximizing mean symmetric sentence chrF agreement with the other three. Equal weights, ties to lowest run number, retain every row. Select without references. Primary is corpus chrF minus 01 with 10000 paired chapter draws, seed 42. Also compare with 03, test the fixed 89-row subset and leave-one-model-out sensitivity. CPU only. Stop after this fixed replay, no tuning or test access.",
+      "after": [],
+      "proposed_by": "AngrySigma/AngrySigma"
     }
   ],
   "work": {
@@ -1089,6 +1107,22 @@
       "until": "2026-12-29T16:38:27.028031+00:00",
       "note": "Predeclared v1.0 IPCHG ENHG split, blind 3 complete works F154/192/234. Primary micro accuracy mean across 7,42,123 Qwen3-4B frozen layer 24 + char CNN BiLSTM. Earliest max dev, 12 epochs, patience 3. Compare char CNN BiLSTM and word majority. Freeze six hashes before blind decoding. Local labels only, no Meyer.",
       "updated": "2026-12-28T16:38:27.028031+00:00"
+    },
+    "CONTRAST-FT": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-29T17:14:19.480531+00:00",
+      "note": "Two Qwen3-4B LoRA fits on the same 484 train pairs, identical order, updates and seed 42. Add a first-divergent-token preference loss against deterministic English training corruptions in one fit. Primary endpoint is the average within-source change in directional success on the existing 272 edits from 62 dev sources. Report all 443 edits, all 98 original passages, paired uncertainty, chrF, caps, failures and overlap sensitivity. One GPU at a time on existing quota. Stop after the two fixed conditions, no 8B run without evaluating the 4B result. Keep test sealed.",
+      "updated": "2026-12-28T17:14:19.480531+00:00"
+    },
+    "ENSEMBLE": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-29T17:14:19.480531+00:00",
+      "note": "For each of 98 dev sources select one of QDUEL-01 through 04 maximizing mean symmetric sentence chrF agreement with the other three. Equal weights, ties to lowest run number, retain every row. Select without references. Primary is corpus chrF minus 01 with 10000 paired chapter draws, seed 42. Also compare with 03, test the fixed 89-row subset and leave-one-model-out sensitivity. CPU only. Stop after this fixed replay, no tuning or test access.",
+      "updated": "2026-12-28T17:14:19.480531+00:00"
     }
   },
   "preferences": {
