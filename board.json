@@ -954,9 +954,9 @@
       "owner": "AngrySigma/AngrySigma",
       "status": "active",
       "approval": "",
-      "until": "2026-12-28T00:47:14.594515+00:00",
-      "note": "Freeze frequent families and variants using training data. Build and verify matched deletion controls, fixed evaluation IDs and a training harness. CPU preparation and smoke tests first. No new GPU runs without allocation.",
-      "updated": "2026-12-27T00:47:14.594515+00:00"
+      "until": "2026-12-29T11:28:21.674934+00:00",
+      "note": "Preparing the completed TERM-FT development evidence, aggregate report and replay checks for independent review. No new training or test access.",
+      "updated": "2026-12-28T11:28:21.674934+00:00"
     }
   },
   "preferences": {
