@@ -1,0 +1,12 @@
+{
+  "de": {
+    "synthetic_dev_overlap": 0,
+    "synthetic_meyer_overlap": 0,
+    "training_rows": 9
+  },
+  "en": {
+    "synthetic_dev_overlap": 0,
+    "synthetic_meyer_overlap": 0,
+    "training_rows": 46
+  }
+}

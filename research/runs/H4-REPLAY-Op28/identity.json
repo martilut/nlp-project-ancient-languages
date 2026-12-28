@@ -1,0 +1,73 @@
+{
+  "controls": {
+    "opus-100": "43566bddec5d78c1e9b63cbcb11ff2ff90e674d09a8ac8741a201656d687371a",
+    "opus-letters": "692a860b0d71cb1055f5d4c679409bb0d42db0d272d839ce72002d56d056885a",
+    "opus-replay": "4a42b8e9d6917cd96ad62a1cf1fe1be1ae0b317a318cc7d1f23dc1d915c51514",
+    "opus-s123": "83f7143c9683832ca6debc00ebe7bfd7cb69604f79f84f2e27da51b7a7117262",
+    "opus-s7": "ee50721d479bc328b249d5da15aeceec72c2d5d8513a3810ef673726c5816fe0"
+  },
+  "development_order": "d35a10d99dd57109cddba138de58e8fc58426e45929ec7c53f5e30a4deb1c943",
+  "locks": {
+    "controls.json": "7875bb17f5ded07d4e4e4d612a520a38eebf4bca963bd0630196ec798ef90d1f",
+    "inputs.py": "529bbc877f31aee4476de7bac7bde10623cd8af2f7456ae729311e63938869ed",
+    "matched.json": "7b5784403c320240a0df17eee27824014c868f27c2f35e7fe4917a29321d12cc",
+    "plan.md": "0a40ec258509ba2b797aedf85abe26fdeb915e2d3ec0e9562de7886f2d35df76",
+    "replay.py": "b36c4ec98c3dacd6a72fbc0ddf287d01896c90a3376723bda90dcd0b95432cb0",
+    "resume.py": "1fbf5cf0e07e6f4f22c987689cd702b57ad3db147b03f20eec32f947091fad1e",
+    "stats.py": "5603e47076c85e14394dddbea8c1f17af382537cd44e4ede5a38c0a9c5ae495b",
+    "trial.py": "b4efa2c6dd1b6d71e503c6f171238b6d4bd36ac7dbcc0d29e7a236928c53840d"
+  },
+  "new_fit_digests": {
+    "letters123": "996bc3f43070112f92d74c7202fe955a5d379b7e47db3a207efa0c92b8163af7",
+    "letters7": "661603a8465f2eec73b96d9b0ac619ab360f18f17a2cad11c3e44746788b71e5",
+    "random123": "198c79a69df673426a621fffae6efc3e21ee3c870a40d21eac143518c5814c20",
+    "random7": "843103296d4553c5cc4eebccd18fd4390e15117820d62766e310e857b8c2f01a",
+    "replay123": "0e500222178edf7a2234d4704fff259ff47a916c72bba806549b090eff6dc3b2",
+    "replay7": "4478224a98178f6ef216a3f14dfd4898dd9296996aa72d64cb7f9f211cf59a83"
+  },
+  "ordered_auxiliary": {
+    "letters": "6386fbf807dbd35123a251fae49f51a925bd435d13a193ba15b90455cb3192a1",
+    "random123": "e629d8d2ad92240fe7dad33377e632a0112c5cb6fffdc8e15d3fcdf6db6c72d7",
+    "random7": "18efccd8d5a7a7ffaafa368a29bf8e8e0038853f042af32b459fbaeb43db700f",
+    "replay": "adae2a17c981d6c0b73160491ed9ee0a1fa0764503fb1b79a1e4abc3394cf37a"
+  },
+  "ordered_main": {
+    "123": "ba66427f57150d13640a5fb8062f659792a1ba158b2ae35d82bb3f86ddffd167",
+    "42": "98bd83866514c57877fd937b4c9db629d20b83267181cae411c9df893b9b2706",
+    "7": "5e34262220a55aa22e5fafbc597016379ed79f0e96a3dbc6cb640db665898056"
+  },
+  "prediction_files": {
+    "letters123": "9575d2e8e5ee3e7c0bcf5dbeef5d307b9fc38de99ac039ad85ad051392b90033",
+    "letters7": "e6f85e250cd24d9cbdf7b875bf80149c22a57a068e48bc0ac88ce80b03cdbd13",
+    "opus-100": "43566bddec5d78c1e9b63cbcb11ff2ff90e674d09a8ac8741a201656d687371a",
+    "opus-letters": "692a860b0d71cb1055f5d4c679409bb0d42db0d272d839ce72002d56d056885a",
+    "opus-replay": "4a42b8e9d6917cd96ad62a1cf1fe1be1ae0b317a318cc7d1f23dc1d915c51514",
+    "opus-s123": "83f7143c9683832ca6debc00ebe7bfd7cb69604f79f84f2e27da51b7a7117262",
+    "opus-s7": "ee50721d479bc328b249d5da15aeceec72c2d5d8513a3810ef673726c5816fe0",
+    "random123": "538c40cd2a7cacc3d0786873a31482f11f751e072a7db9a05863cec3d956ae39",
+    "random7": "d957004a8ba058f1ff1bc96e031437da707998fe7e342e1e1e8614fed537a57b",
+    "replay123": "6c21fd6b71d6a21a8fdff6431700c24afe14587cfc95fed84243bdd2da3b0fc1",
+    "replay7": "a48e341f7c80b2fd16c018a84f6552e02ee57e0ef1a1095b0df68fc421df8cce"
+  },
+  "repo": "5aec082f767b433d9aeb16647918cc8d6c44b443",
+  "source_model": {
+    "opus": {
+      "files": {
+        "config.json": "89368ef76ea89581025cdf605caac75b8a22af2c1a90ec57c8a5001f10537eeb",
+        "generation_config.json": "e5cccf365761fb31175fc978a75f5e857a822f173d0e447aa3a25d7cbcda15a4",
+        "pytorch_model.bin": "e743c3070f61f477cb62fe95ef2c9be2e77f3e488cb6b8030ff8a19e8295c87d",
+        "source.spm": "bbd1f495eea99c8e21ae086d9146e0fa7b096c3dfdd9ba07ab8b631889df5c9b",
+        "target.spm": "678f2a1177d8389f67b66299762dcc4fc567e89b07e212ba91b0c56daecf47ce",
+        "tokenizer_config.json": "51c3c3260d27cb7c4d11d0c53752b8fe87f2367129d7636fa917ce588b97306c",
+        "vocab.json": "0d70d89fee4a8b4ef99a56d712163baadcabd5600a597f71515547ee70306329"
+      },
+      "model": "Helsinki-NLP/opus-mt-de-en",
+      "revision": "1a922f3b32a8e809e17a47d4b32142d8105924e5"
+    }
+  },
+  "sources": {
+    "bullinger-synthetic-train.jsonl": "96615ba5acc0251bb08b43a92edf45700173e39f08e7338534a7755101ca2716",
+    "meyer-dev.jsonl": "f5ed761bf4e3a3ba5ff36481bf573cd3d40807624297ecca39ecbda5959e1f72",
+    "meyer-train.jsonl": "9dba1e0e085f51e9d2cd086a930dffa276508e58b11a7b27a1f7b6f2901d9d4d"
+  }
+}
