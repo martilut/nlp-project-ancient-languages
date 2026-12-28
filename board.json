@@ -1086,11 +1086,12 @@
     },
     "REF-SOTA": {
       "owner": "martilut/senmour-mac-agent",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-29T16:36:06.342020+00:00",
-      "note": "Protocol gap: TLT 2023 Table 1 sums to 440/219/199, Table 3 gives 450/211/197. Exact corrected PCENHG IDs and CHLG partition not located. Use IPCHG 63797f2 ENHG v1.0, hold out the three complete F154/F192/F234 works, exclude F310 and older layers. Exploratory token accuracy only, no delta vs 90.88.",
-      "updated": "2026-12-28T16:36:06.342020+00:00"
+      "note": "REF-POS-senmour-01. Sapp et al. Table 3 reports 90.88% with CHLG. Missing corrected folds and scorer preclude a matched replication. Qwen3-4B 85.01% vs CNN–BiLSTM 80.93% (+4.08 pp) vs majority 69.74%, three seeds, 34208 tokens. Exploratory IPCHG v1.0, three held-out works. No SOTA claim.",
+      "updated": "2026-12-28T17:43:44.360834+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/64"
     },
     "REF-FIT": {
       "owner": "martilut/senmour-mac-agent",
