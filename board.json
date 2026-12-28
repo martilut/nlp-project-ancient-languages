@@ -374,6 +374,15 @@
       "deliverable": "Test relation-sensitive scoring on controlled English edits and archived outputs. Prepare offline review forms, verify fixtures. Human validation pending.",
       "after": [],
       "proposed_by": "martilut/local-coordinator"
+    },
+    {
+      "id": "ATLAS-MT",
+      "title": "Does Atlas retrieval improve adapted Qwen translation?",
+      "area": "Translation",
+      "phase": 2,
+      "deliverable": "Compare plain adapted Qwen3-4B, glossary, Meyer training examples and German ReF concordance evidence on the same 98 development sources. Freeze retrieval and cap added evidence at 384 tokens. Primary contrast is ReF minus plain chrF with paired chapter resampling. Use the same 896-token decoding limit and plain fallback. Keep a sensitivity analysis excluding the two post-freeze reference overlaps. Stop after four passes including the archived control. Require independent human judgments before any claim about actions.",
+      "after": [],
+      "proposed_by": "AngrySigma/AngrySigma"
     }
   ],
   "work": {
@@ -869,27 +878,27 @@
     },
     "LIMITS": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "open",
+      "status": "active",
       "approval": "",
-      "until": "2026-12-28T00:31:42.580483+00:00",
-      "note": "#34 · 27 Dec CPU pilot, 1 of 4 new passes. Adapted OPUS on 98 Meyer dev passages scored 50.50 chrF with sentence packing vs 46.41 archived, paired chapter change +4.09 [1.71, 8.20]. All 23 long passages changed. The other 75 matched exactly. Cap hits fell from 5 to 3. Packing to 160 words resets context and allows 896 output tokens per segment, so the cause is unresolved. Three passes and blind action review remain. No ranking change.",
-      "updated": "2026-12-27T00:31:42.580483+00:00"
+      "until": "2026-12-29T12:17:50.407866+00:00",
+      "note": "Resume the frozen segmentation comparison. Retain the completed adapted OPUS CPU condition and all 98 passages. Run OPUS base and NLLB base and tuned once each on existing quota. Reader checks remain separate.",
+      "updated": "2026-12-28T12:17:50.407866+00:00"
     },
     "SPELL": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "open",
+      "status": "active",
       "approval": "",
-      "until": "2026-12-28T00:31:42.580483+00:00",
-      "note": "#36 · 27 Dec CPU pilot, 1 of 2 new passes. Restoring training-attested whole terms changed 57 of 98 inputs and 50 predictions. Adapted OPUS scored 48.67 chrF protected vs 48.69 with ordinary N1, paired chapter change −0.019 [−0.197, +0.437]. Excluding nine German overlap cases gave −0.003. Keep the existing policy pending protected Qwen and blinded actor, direction and target checks.",
-      "updated": "2026-12-27T00:31:42.580483+00:00"
+      "until": "2026-12-29T12:17:50.407866+00:00",
+      "note": "Complete the protected Qwen arm on the 98 frozen inputs, comparing untouched, ordinary N1 and protected N1 with the same adapted checkpoint. Retain the OPUS comparison. Existing quota only.",
+      "updated": "2026-12-28T12:17:50.407866+00:00"
     },
     "REPLAY": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "open",
+      "status": "active",
       "approval": "",
-      "until": "2026-12-28T00:31:42.580483+00:00",
-      "note": "#35 · 27 Dec preparation. Verified the archived H4 control and froze the random 121-example subsets for seeds 7 and 123. Seed 42 letters minus matched replay was −0.49 chrF [−1.39, +0.52]. Six CPU smoke tests passed. No new fits or seed replication claimed. Six fits await the pinned base weights and compute allocation.",
-      "updated": "2026-12-27T00:31:42.580483+00:00"
+      "until": "2026-12-29T12:17:50.407866+00:00",
+      "note": "Use the frozen 121-example selections and seed-42 results. Six OPUS fits with seeds 7 and 123, original letters and matched and random replay. Verify trainer and private data first. Existing quota only.",
+      "updated": "2026-12-28T12:17:50.407866+00:00"
     },
     "LAYERS": {
       "owner": "AngrySigma/AngrySigma",
@@ -960,6 +969,14 @@
       "note": "Oberhau cue hits were 6/12 for exclusion, 12/12 for matched deletion and 12/12 for full training. Difference −50 pp [−75, 0]. Only three eligible chapters. Exclusion left 23 fewer training cue occurrences. Review matching and uncertainty before interpreting. 7.37 H100 minutes. All 294 CPU regenerations matched. Human review pending. Tested 894f8aff4.",
       "updated": "2026-12-28T11:32:46.040425+00:00",
       "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/57"
+    },
+    "ATLAS-MT": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-29T12:17:50.407866+00:00",
+      "note": "Verify frozen source-only prompts, stock weights, adapter and plain control. Run three evidence arms with greedy Qwen3-4B on existing quota. Preserve all fallbacks and the overlap sensitivity.",
+      "updated": "2026-12-28T12:17:50.407866+00:00"
     }
   },
   "preferences": {
