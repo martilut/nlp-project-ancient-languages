@@ -30,6 +30,12 @@
     "text": "Qwen3-0.6B moved from 14.14 to 15.09 chrF on 98 Meyer dev passages after 64 ReF updates. The paired chapter interval for the gain includes zero (−0.58 to +3.20). The shuffled control scored 11.41. BLEU fell and more generations reached the cap. This small pilot cannot establish transfer to the larger leaderboard models."
   },
   {
+    "category": "Exploratory · H3",
+    "date": "26 Dec 2026",
+    "title": "Bilingual BPE continuation shortened inputs but reduced translation quality",
+    "text": "Adding 128 merges reduced German dev source tokens from 21,740 to 18,642 (14.25%). Qwen3-4B fell from 56.34 to 52.37 chrF, a paired change of −3.98 [−5.33, −2.05]. English nats per byte rose from 0.8070 to 0.8081 on one document. This tests one initialization and one training budget."
+  },
+  {
     "category": "CPU-02 · Exploratory",
     "date": "26 Dec 2026",
     "title": "Spelling beat masked context for six rendering probes",

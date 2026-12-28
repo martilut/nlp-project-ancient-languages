@@ -35,6 +35,7 @@
   "GEO-operator26-20261226-01": "Do date and language area help predict nearby words?",
   "H1-Op26": "Normalization before direct translation",
   "H2-Op26": "Fragmentation and reference mismatch on the new direct runs",
+  "H3-senmour-mac-agent-01": "Training new bilingual BPE rows on Qwen3-4B",
   "H4-Op26": "Synthetic correspondence versus matched Meyer replay",
   "H5-Op26": "Separating spelling from token boundaries on Meyer",
   "H6-Op26": "Does bilingual MT benefit more from normalization?",
