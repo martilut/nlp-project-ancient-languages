@@ -1,0 +1,16 @@
+{
+  "cases.json": "5147b1e9de83f6b7bc82a5516629e40e62141cf67fdf607a67f56f715b9a0e55",
+  "excluded.json": "a16450f0207b36384cac0af12e9fd731235285cebd5fa7435774bad697e7ab30",
+  "generations.jsonl": "c4b2dba16fb46c102151c9f747911e055eb836507548614236e3a96c90db5b5f",
+  "meyer-dev.jsonl": "f5ed761bf4e3a3ba5ff36481bf573cd3d40807624297ecca39ecbda5959e1f72",
+  "meyer-train.jsonl": "9dba1e0e085f51e9d2cd086a930dffa276508e58b11a7b27a1f7b6f2901d9d4d",
+  "public/PLAN.md": "c2bc0150046f803c57e1a74a2e58c9c2247791b60f840b2d7828758383beb8e3",
+  "public/freeze.py": "088f5c47a07170d36adc98ead83ec57292694735099d6bf1d7aaa31a2a8d9bf7",
+  "public/measure.py": "c994d873c588d5a9fb8a366e7f1c92b7c4c4f891bec4cbe165e9767191bbe431",
+  "public/translate.py": "1139ad4f9e8567ac90d5057a5d632f8ed9762be93ebe043783fe03eb122be599",
+  "rebuilt/counterfactuals.json": "3e86094a65774a35869456f3d4c23e5b8c596c8f7d43750a6f23620c4e99eb15",
+  "rebuilt/minimal_pairs.json": "41a6aaaef1109b079df0054c32652a9fc81d27e73132dcfc15203814190c9a53",
+  "recovery/generations.jsonl": "04a7c2a0045d5b07efaa3451ae743c30a38c59478e67e29d5acbd19a91000127",
+  "recovery/paired.py": "a2a64802860b4fc1a7a3a790aced904c95add0912f0e287ab40d3f0fd77ff6bf",
+  "recovery/remaining.jsonl": "9231793bba91700a7b1c0e95d0921bc4bd2fca43c9987eeea2a686d3c6eb9705"
+}
