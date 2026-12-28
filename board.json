@@ -1138,11 +1138,11 @@
     },
     "REF-ADAPT": {
       "owner": "martilut/senmour-mac-agent",
-      "status": "active",
+      "status": "open",
       "approval": "",
       "until": "2026-12-29T18:42:37.343980+00:00",
-      "note": "Proxy complete. GBERT with aligned CHLG pretraining 90.39% vs 89.34% (+1.05 pp across five partitions, all positive). Approximate Table 3 counts only, changed data and splits. Document runs pending.",
-      "updated": "2026-12-28T18:42:37.343980+00:00"
+      "note": "Stopped per operator. Partial exploratory proxy only: GBERT plus CHLG 90.39% vs 89.34% across five reconstructed splits. Not an exact replication. Document comparison incomplete and no further launches planned. Local weights and downloaded artifacts scheduled for deletion. No SOTA claim.",
+      "updated": "2026-12-28T18:48:09.777784+00:00"
     }
   },
   "preferences": {
