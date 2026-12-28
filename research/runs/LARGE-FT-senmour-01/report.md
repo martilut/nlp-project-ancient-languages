@@ -32,6 +32,8 @@ python -m translation.qduel_repeat 42 8
 PYTHONPATH=. python research/runs/LARGE-FT-senmour-01/analyze.py results LARGE-FT
 ```
 
+Each fresh trial writes environment.txt with the eight package versions below before training. Replay uses that file from the original trial directory.
+
 Recorded environment
 
 ```

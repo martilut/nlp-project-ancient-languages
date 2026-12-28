@@ -13,6 +13,7 @@ import transformers as hf
 from peft import prepare_model_for_kbit_training
 
 from translation import h7
+from translation.run_environment import create_trial
 
 
 def replay(folder):
@@ -34,7 +35,7 @@ def main(seed, size):
     if hashlib.sha256(Path('model/config.json').read_bytes()).hexdigest() != expected[size]:
         raise ValueError('Model mismatch')
     folder = Path('results') / f'q{size}-{seed}'
-    folder.mkdir(parents=True, exist_ok=False)
+    create_trial(folder)
     h7.OUT = folder
     q = replay(folder)
     train, dev = q.load()
