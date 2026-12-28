@@ -66,6 +66,8 @@
   "P4-operator26-20261226-01": "Does the Solothurn list identify three actions?",
   "P5-senmour-mac-agent-01": "Does short ReF continuation improve translation?",
   "P5-senmour-mac-agent-02": "Qwen3-4B continuation on historical German",
+  "Q4-CF-local-01": "Does Qwen change direction when the German changes?",
+  "Q4-HOLD-local-01": "Qwen3-4B and Oberhau",
   "QDUEL-01": "Original LoRA",
   "QDUEL-02": "Weapon + glossary",
   "QDUEL-03": "Glossary + retrieval",
