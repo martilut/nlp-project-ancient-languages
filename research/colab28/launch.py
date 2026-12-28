@@ -12,6 +12,7 @@ with zipfile.ZipFile("trial.zip") as z:
         "setup.py",
         "run.py",
         "lengths.py",
+        "trial.py",
         "models.py",
         "input.json",
         "modes.txt",

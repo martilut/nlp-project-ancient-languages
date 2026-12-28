@@ -21,7 +21,7 @@ With a fresh, authorized Colab GPU session, set SESSION to its name and MODEL to
 (
   cd research/colab28
   echo "$MODEL" > "$D/colab28/modes.txt"
-  python -m zipfile -c "$D/colab28/trial.zip" setup.py models.py run.py lengths.py "$D/colab28/input.json" "$D/colab28/modes.txt"
+  python -m zipfile -c "$D/colab28/trial.zip" setup.py models.py run.py lengths.py trial.py "$D/colab28/input.json" "$D/colab28/modes.txt"
   colab upload -s "$SESSION" "$D/colab28/trial.zip" /content/trial.zip
   colab exec -s "$SESSION" -f launch.py
 )

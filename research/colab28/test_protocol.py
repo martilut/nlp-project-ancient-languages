@@ -61,3 +61,18 @@ class MaskedProjection(unittest.TestCase):
         torch.testing.assert_close(
             torch.autograd.grad(full, z)[0], torch.autograd.grad(tail, z)[0]
         )
+
+
+class Restart(unittest.TestCase):
+    def test_existing_predictions_rejected_before_refit(self):
+        from tempfile import TemporaryDirectory
+        from research.colab28.trial import require_fresh
+
+        for suffix in (".json", "-cf.json", "-loss.json", "-adapter"):
+            with self.subTest(suffix=suffix), TemporaryDirectory() as name:
+                root = Path(name)
+                require_fresh("qwen-full", root)
+                (root / ("qwen-full" + suffix)).touch()
+                with self.assertRaises(FileExistsError):
+                    require_fresh("qwen-full", root)
+                require_fresh("qwen-oberhau-excluded", root)

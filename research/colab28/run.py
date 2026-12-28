@@ -8,6 +8,7 @@ from pathlib import Path
 
 os.environ.update(HF_HUB_OFFLINE="1", TOKENIZERS_PARALLELISM="false", USE_TF="0")
 from lengths import generated_length
+from trial import require_fresh
 import torch
 import transformers as hf
 from peft import get_peft_model, LoraConfig
@@ -66,8 +67,8 @@ def text(x):
 def predict(m, src, name):
     m.eval()
     file = name + ".json"
-    preds = json.loads(Path(file).read_text()) if Path(file).exists() else {}
-    rows = sorted((k for k in src if k not in preds), key=lambda k: len(src[k]))
+    preds = {}
+    rows = sorted(src, key=lambda k: len(src[k]))
     width = 8 if q else 16
     for i in range(0, len(rows), width):
         keys = rows[i : i + width]
@@ -211,16 +212,7 @@ for mode in sys.argv[1:]:
     for arm in arms:
         name = mode + "-" + arm
         cf = q and arm in ("base", "full")
-        if (
-            Path(name + ".json").exists()
-            and len(json.load(open(name + ".json"))) == 98
-            and (
-                not cf
-                or Path(name + "-cf.json").exists()
-                and len(json.load(open(name + "-cf.json"))) == 443
-            )
-        ):
-            continue
+        require_fresh(name)
         log("starting", name)
         model = fresh()
         if arm != "base":
