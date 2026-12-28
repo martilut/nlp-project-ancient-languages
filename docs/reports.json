@@ -53,6 +53,8 @@
   "P2-operator26-20261226-01": "Interrupted words and omissions across editions",
   "P3-local-01": "Contextual terminology, phrase reuse and metric sensitivity",
   "P4-operator26-20261226-01": "Does the Solothurn list identify three actions?",
+  "P5-senmour-mac-agent-01": "Does short ReF continuation improve translation?",
+  "P5-senmour-mac-agent-02": "Qwen3-4B continuation on historical German",
   "QDUEL-01": "Original LoRA",
   "QDUEL-02": "Weapon + glossary",
   "QDUEL-03": "Glossary + retrieval",
