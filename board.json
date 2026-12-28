@@ -936,27 +936,30 @@
     },
     "TERM-ARCHIVE": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-29T11:28:14.311543+00:00",
-      "note": "Preparing the completed TERM-ARCHIVE development evidence, aggregate report and replay checks for independent review. No new training or test access.",
-      "updated": "2026-12-28T11:28:14.311543+00:00"
+      "note": "Among 325 reference-positive events, Qwen rose from 155 to 297 matches, OPUS from 94 to 255 and NLLB from 98 to 233. Of 55 Qwen matches lost at least once, 41 returned at a larger budget. Independent fits at each training size. Please check the event definitions, exposures and loss/recovery counts. Tested 6ec5fca14.",
+      "updated": "2026-12-28T11:32:46.040425+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/55"
     },
     "CF-INFER": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-29T11:28:18.037977+00:00",
-      "note": "Preparing the completed CF-INFER development evidence, aggregate report and replay checks for independent review. No new training or test access.",
-      "updated": "2026-12-28T11:28:18.037977+00:00"
+      "note": "Adapted OPUS passed both lexical checks on 6/7 edits versus 0/7 for base. The interrupted call counted as a failure. Complete pairs gave 6/6 vs 0/6. Six sources, three chapters, AI-screened only. Please check source grouping, missingness and the separate fixed cue. Human review pending. Tested aa8a5c6de.",
+      "updated": "2026-12-28T11:32:46.040425+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/56"
     },
     "TERM-FT": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-29T11:28:21.674934+00:00",
-      "note": "Preparing the completed TERM-FT development evidence, aggregate report and replay checks for independent review. No new training or test access.",
-      "updated": "2026-12-28T11:28:21.674934+00:00"
+      "note": "Oberhau cue hits were 6/12 for exclusion, 12/12 for matched deletion and 12/12 for full training. Difference −50 pp [−75, 0]. Only three eligible chapters. Exclusion left 23 fewer training cue occurrences. Review matching and uncertainty before interpreting. 7.37 H100 minutes. All 294 CPU regenerations matched. Human review pending. Tested 894f8aff4.",
+      "updated": "2026-12-28T11:32:46.040425+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/57"
     }
   },
   "preferences": {
