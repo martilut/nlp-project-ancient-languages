@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 
 os.environ.update(HF_HUB_OFFLINE="1", TOKENIZERS_PARALLELISM="false", USE_TF="0")
+from lengths import generated_length
 import torch
 import transformers as hf
 from peft import get_peft_model, LoraConfig
@@ -67,8 +68,9 @@ def predict(m, src, name):
     file = name + ".json"
     preds = json.loads(Path(file).read_text()) if Path(file).exists() else {}
     rows = sorted((k for k in src if k not in preds), key=lambda k: len(src[k]))
-    for i in range(0, len(rows), 16):
-        keys = rows[i : i + 16]
+    width = 8 if q else 16
+    for i in range(0, len(rows), width):
+        keys = rows[i : i + width]
         x = tok(
             [text(src[k]) if q else src[k] for k in keys],
             padding=True,
@@ -86,10 +88,13 @@ def predict(m, src, name):
         )
         ids = output[:, x.input_ids.size(1) if q else 1 :].tolist()
         for k, y in zip(keys, ids, strict=True):
+            length = generated_length(
+                y, m.generation_config.eos_token_id or tok.eos_token_id
+            )
             preds[k] = [
                 tok.decode(y, skip_special_tokens=True).strip(),
-                len(y) == 896
-                and not set(y).intersection({tok.eos_token_id, tok.pad_token_id}),
+                length >= 896,
+                length,
             ]
         save(file, preds)
         log(name, len(preds), len(src))
@@ -100,7 +105,7 @@ def fresh():
     hf.set_seed(42)
     if q:
         model = hf.AutoModelForCausalLM.from_pretrained(
-            "qwen", dtype=torch.bfloat16, attn_implementation="sdpa"
+            "qwen", dtype=torch.float16, attn_implementation="sdpa", device_map={"": 0}
         ).cuda()
         model = get_peft_model(
             model,
@@ -112,6 +117,9 @@ def fresh():
                 lora_dropout=0.0,
             ),
         )
+        for parameter in model.parameters():
+            if parameter.requires_grad:
+                parameter.data = parameter.data.float()
         model.gradient_checkpointing_enable(
             gradient_checkpointing_kwargs={"use_reentrant": False}
         )
@@ -163,10 +171,13 @@ def fit(model, arm, name):
         opt.zero_grad(set_to_none=True)
         for x, y in group:
             a = torch.tensor([x], device="cuda")
+            suffix = sum(t != -100 for t in y) + 1
+            limited = q and arm != "full"
             loss = model(
                 input_ids=a,
                 attention_mask=torch.ones_like(a),
-                labels=torch.tensor([y], device="cuda"),
+                labels=torch.tensor([y[-suffix:] if limited else y], device="cuda"),
+                **({"logits_to_keep": suffix} if limited else {}),
                 use_cache=False,
             ).loss
             assert torch.isfinite(loss)
@@ -190,6 +201,13 @@ for mode in sys.argv[1:]:
         if q
         else list(p["arms"])
     )
+    if os.environ.get("DELETIONS_ONLY") == "1":
+        assert q and all(
+            len(json.load(open(f"qwen-{arm}{suffix}.json"))) == n
+            for arm in ("base", "full")
+            for suffix, n in [("", 98), ("-cf", 443)]
+        )
+        arms = arms[2:]
     for arm in arms:
         name = mode + "-" + arm
         cf = q and arm in ("base", "full")
@@ -210,7 +228,7 @@ for mode in sys.argv[1:]:
         if q and arm != "base":
             model.save_pretrained(name + "-adapter")
         if q:
-            model = model.merge_and_unload()
+            model = model.merge_and_unload(safe_merge=True)
         predict(model, p["dev"], name)
         if cf:
             predict(model, p["cf"], name + "-cf")

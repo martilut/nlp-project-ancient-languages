@@ -28,7 +28,12 @@ def evaluate(key):
     out = dict(
         n=len(rows),
         empty=preds.count(""),
-        capped=sum(v[1] for v in rows.values()),
+        capped=sum(v[2] >= 896 for v in rows.values())
+        if all(len(v) == 3 for v in rows.values())
+        else None,
+        legacy_flags=sum(v[1] for v in rows.values())
+        if all(len(v) == 2 for v in rows.values())
+        else None,
         BLEU=BLEU().corpus_score(preds, refs).score,
         chrF=CHRF().corpus_score(preds, refs).score,
         chrFpp=CHRF(word_order=2).corpus_score(preds, refs).score,
@@ -51,12 +56,16 @@ def contrast(key):
     assert set(edits) == set(a["cf"])
     counts = collections.defaultdict(collections.Counter)
     for i, e in enumerate(bank):
-        before, cap = src[str(e["id"])]
-        after, cap2 = edits[str(i)]
+        before, cap, *prev = src[str(e["id"])]
+        after, cap2, *post = edits[str(i)]
         c = counts[e["category"]]
         c["n"] += 1
         c["changed"] += before != after
-        c["capped"] += cap or cap2
+        if prev and post:
+            c["capped"] += prev[0] >= 896 or post[0] >= 896
+        else:
+            c["capped"] = None
+            c["legacy_flags"] += cap or cap2
         c["empty"] += not before or not after
         if e["category"] == "direction":
             original = e["original"][e["offset"] :].lower()

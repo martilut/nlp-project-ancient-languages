@@ -2,7 +2,7 @@
 
 [Design](PLAN.md) · [matched deletion code](../runs/TERM-FT-AngrySigma-20261227-01/design.py) · [edit generator](../cpu26/cpu03.py)
 
-The runner uses the stock model revisions in models.py. OPUS uses FP32, 2,048 sinusoidal positions, AdamW at 1e-5 and one update per pair. Qwen uses BF16 with rank-8 Q/V LoRA, alpha 16, no dropout, and AdamW at 1e-4. Accumulate four pairs with target-token weighting, including the final short group. The German-only prompt follows H7 with thinking disabled. Merge adapters for generation. Both train for one epoch from scratch with respect to the adapter or task updates. Gradient norm cap 1. No test access. Generated synthetic inputs are scored separately from normal development passages.
+The runner uses the stock model revisions in models.py. OPUS uses FP32, 2,048 sinusoidal positions, AdamW at 1e-5 and one update per pair. Qwen uses FP16 frozen weights on a T4, FP32 trainable parameters with rank-8 Q/V LoRA, alpha 16, no dropout, and AdamW at 1e-4. Accumulate four pairs with target-token weighting, including the final short group. The German-only prompt follows H7 with thinking disabled. Merge adapters for generation. Both train for one epoch from scratch with respect to the adapter or task updates. Gradient norm cap 1. No test access. Generated synthetic inputs are scored separately from normal development passages.
 
 ## Replay
 
@@ -21,7 +21,7 @@ With a fresh, authorized Colab GPU session, set SESSION to its name and MODEL to
 (
   cd research/colab28
   echo "$MODEL" > "$D/colab28/modes.txt"
-  python -m zipfile -c "$D/colab28/trial.zip" setup.py models.py run.py "$D/colab28/input.json" "$D/colab28/modes.txt"
+  python -m zipfile -c "$D/colab28/trial.zip" setup.py models.py run.py lengths.py "$D/colab28/input.json" "$D/colab28/modes.txt"
   colab upload -s "$SESSION" "$D/colab28/trial.zip" /content/trial.zip
   colab exec -s "$SESSION" -f launch.py
 )
@@ -42,3 +42,15 @@ colab stop -s "$SESSION"
 ```
 
 Only publish aggregate measures. The archive, raw predictions, adapters, training losses, edits, logs and trial zip remain private. Report uncertainty at the source or chapter level. A cue anywhere in a passage can match the wrong action.
+
+## Actual run history
+
+A T4 ran each model separately. OPUS, the Qwen baseline and full fit predate the corrected length tracking. Those original private rows contain decoded output and a legacy flag only. A forced EOS in the last slot can hide a boundary hit. Their true counts are unknown. Updated generation saves an additional token count through the first generated EOS inclusive, omitting the decoder start and later padding. Treat a length of 896 as reaching the boundary, even if it ended naturally. Retain all outputs.
+
+The initial Qwen exclusion fit ran out of memory during backward propagation after the 200-passage checkpoint. No predictions from this attempt were used. Both deletion arms start fresh with expandable CUDA segments and target-only output projection. Set PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True for those arms. DELETIONS_ONLY=1 requires completed base and full files. Input context, training targets, loss normalization and optimization schedule are unchanged. The last masked position is retained to predict the first English token. A synthetic loss and gradient test checks this alignment. Floating-point results need not be bit-identical.
+
+Run the fixture tests from the repository root with PyTorch and SciPy installed.
+
+```bash
+python -m unittest research.colab28.test_protocol
+```

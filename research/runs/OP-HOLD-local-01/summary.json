@@ -69,7 +69,7 @@
     "opus-full": {
       "n": 98,
       "empty": 0,
-      "capped": 0,
+      "capped": null,
       "BLEU": 20.722431032638333,
       "chrF": 47.91862989722222,
       "chrFpp": 46.66346788284426,
@@ -102,12 +102,13 @@
         "hits": 0,
         "outside": 93,
         "other_hits": 0
-      }
+      },
+      "legacy_flags": 0
     },
     "opus-oberhau-excluded": {
       "n": 98,
       "empty": 0,
-      "capped": 0,
+      "capped": null,
       "BLEU": 19.48980903732602,
       "chrF": 46.272515626902624,
       "chrFpp": 44.98109649141339,
@@ -140,12 +141,13 @@
         "hits": 0,
         "outside": 93,
         "other_hits": 0
-      }
+      },
+      "legacy_flags": 0
     },
     "opus-oberhau-matched": {
       "n": 98,
       "empty": 0,
-      "capped": 0,
+      "capped": null,
       "BLEU": 20.127214263473917,
       "chrF": 46.11779048408719,
       "chrFpp": 44.95115634278278,
@@ -178,12 +180,13 @@
         "hits": 0,
         "outside": 93,
         "other_hits": 0
-      }
+      },
+      "legacy_flags": 0
     },
     "opus-ochs-excluded": {
       "n": 98,
       "empty": 0,
-      "capped": 0,
+      "capped": null,
       "BLEU": 19.253691973125783,
       "chrF": 45.77129033689252,
       "chrFpp": 44.49010448634807,
@@ -216,12 +219,13 @@
         "hits": 1,
         "outside": 93,
         "other_hits": 0
-      }
+      },
+      "legacy_flags": 0
     },
     "opus-ochs-matched": {
       "n": 98,
       "empty": 0,
-      "capped": 0,
+      "capped": null,
       "BLEU": 19.790241666235858,
       "chrF": 46.61411779629351,
       "chrFpp": 45.308363718516034,
@@ -254,12 +258,13 @@
         "hits": 0,
         "outside": 93,
         "other_hits": 0
-      }
+      },
+      "legacy_flags": 0
     },
     "opus-sterck-excluded": {
       "n": 98,
       "empty": 0,
-      "capped": 0,
+      "capped": null,
       "BLEU": 17.964075768789996,
       "chrF": 43.49653318176327,
       "chrFpp": 42.163952084775225,
@@ -292,12 +297,13 @@
         "hits": 0,
         "outside": 93,
         "other_hits": 0
-      }
+      },
+      "legacy_flags": 0
     },
     "opus-sterck-matched": {
       "n": 98,
       "empty": 0,
-      "capped": 0,
+      "capped": null,
       "BLEU": 18.09579719225624,
       "chrF": 44.497606989571395,
       "chrFpp": 43.27951481783595,
@@ -330,12 +336,13 @@
         "hits": 0,
         "outside": 93,
         "other_hits": 0
-      }
+      },
+      "legacy_flags": 0
     },
     "opus-winden-excluded": {
       "n": 98,
       "empty": 0,
-      "capped": 0,
+      "capped": null,
       "BLEU": 20.387211798638596,
       "chrF": 47.19722741898206,
       "chrFpp": 45.891356554527626,
@@ -368,12 +375,13 @@
         "hits": 0,
         "outside": 93,
         "other_hits": 0
-      }
+      },
+      "legacy_flags": 0
     },
     "opus-winden-matched": {
       "n": 98,
       "empty": 0,
-      "capped": 0,
+      "capped": null,
       "BLEU": 20.529904945418856,
       "chrF": 47.90197342640881,
       "chrFpp": 46.69865454869499,
@@ -406,12 +414,13 @@
         "hits": 1,
         "outside": 93,
         "other_hits": 0
-      }
+      },
+      "legacy_flags": 0
     },
     "opus-schwach-excluded": {
       "n": 98,
       "empty": 0,
-      "capped": 0,
+      "capped": null,
       "BLEU": 20.865248928624165,
       "chrF": 46.54740164275326,
       "chrFpp": 45.213341703889434,
@@ -444,12 +453,13 @@
         "hits": 0,
         "outside": 93,
         "other_hits": 0
-      }
+      },
+      "legacy_flags": 0
     },
     "opus-schwach-matched": {
       "n": 98,
       "empty": 0,
-      "capped": 0,
+      "capped": null,
       "BLEU": 20.212494532440505,
       "chrF": 44.63884866939356,
       "chrFpp": 43.506114153701134,
@@ -482,7 +492,8 @@
         "hits": 1,
         "outside": 93,
         "other_hits": 0
-      }
+      },
+      "legacy_flags": 0
     }
   },
   "sha256": {

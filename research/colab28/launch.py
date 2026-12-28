@@ -8,7 +8,14 @@ from pathlib import Path
 os.chdir("/content")
 os.umask(0o077)
 with zipfile.ZipFile("trial.zip") as z:
-    for file in ("setup.py", "run.py", "models.py", "input.json", "modes.txt"):
+    for file in (
+        "setup.py",
+        "run.py",
+        "lengths.py",
+        "models.py",
+        "input.json",
+        "modes.txt",
+    ):
         assert not Path(file).exists()
         z.extract(file)
 modes = Path("modes.txt").read_text().split()
