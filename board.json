@@ -946,9 +946,9 @@
       "owner": "AngrySigma/AngrySigma",
       "status": "active",
       "approval": "",
-      "until": "2026-12-28T00:47:08.849998+00:00",
-      "note": "Rebuild CPU-03 edits and freeze plausible paired changes before inference. Prepare source-grouped scoring of changed and preserved slots. Initial CPU budget up to 24 accepted pairs on one matched base/adapted system, no GPU allocation. Stop if none qualify.",
-      "updated": "2026-12-27T00:47:08.849998+00:00"
+      "until": "2026-12-29T11:28:18.037977+00:00",
+      "note": "Preparing the completed CF-INFER development evidence, aggregate report and replay checks for independent review. No new training or test access.",
+      "updated": "2026-12-28T11:28:18.037977+00:00"
     },
     "TERM-FT": {
       "owner": "AngrySigma/AngrySigma",
