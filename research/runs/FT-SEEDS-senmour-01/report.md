@@ -48,6 +48,8 @@ python -m translation.qduel_repeat 123 4
 PYTHONPATH=. python research/runs/FT-SEEDS-senmour-01/analyze.py results FT-SEEDS
 ```
 
+Each fresh trial writes environment.txt with the eight package versions below before training. Replay uses that file from the original trial directory.
+
 Recorded environment
 
 ```
