@@ -1063,6 +1063,14 @@
       "note": "All 443 edits translated twice. Qwen direction shift 231/272 to 232/272 across 62 sources, with 19 gains and 18 losses. Lexical diagnostic only. Cap counts unknown.",
       "updated": "2026-12-28T14:04:41.094987+00:00",
       "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/59"
+    },
+    "REF-SOTA": {
+      "owner": "martilut/senmour-mac-agent",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-29T14:39:18.241299+00:00",
+      "note": "Audit corrected PCENHG, CHLG and later ReF POS work. Establish a reproducible baseline and split contract.",
+      "updated": "2026-12-28T14:39:18.241299+00:00"
     }
   },
   "preferences": {
