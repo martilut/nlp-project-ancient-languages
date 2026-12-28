@@ -1076,9 +1076,9 @@
       "owner": "martilut/senmour-mac-agent",
       "status": "active",
       "approval": "",
-      "until": "2026-12-29T14:39:28.990816+00:00",
-      "note": "Train contextual POS tagging on train/dev only. Up to two cloud-ru H100s for 3 hours each. Stop on nonfinite loss or budget.",
-      "updated": "2026-12-28T14:39:28.990816+00:00"
+      "until": "2026-12-29T16:36:16.839285+00:00",
+      "note": "Train on IPCHG v1.0 ENHG only, four development works. Frozen Qwen3-4B features with contextual BiLSTM classifier vs lexical and published-style baselines. Seeds 7/42/123, 12 epochs maximum per fit, best dev only. One cloud-ru H100 up to 3 hours. No Meyer inputs.",
+      "updated": "2026-12-28T16:36:16.839285+00:00"
     },
     "REF-EVAL": {
       "owner": "martilut/senmour-mac-agent",
