@@ -1140,9 +1140,9 @@
       "owner": "martilut/senmour-mac-agent",
       "status": "active",
       "approval": "",
-      "until": "2026-12-29T17:47:04.070722+00:00",
-      "note": "Freeze same document split as #64 for follow-up, dev selection only. Separate reconstructed sentence split, never label it an exact replication.",
-      "updated": "2026-12-28T17:47:04.070722+00:00"
+      "until": "2026-12-29T18:03:04.953577+00:00",
+      "note": "Protocol before scoring. Follow-up to #64 on same 3 works, single seed 42. Select highest dev correct count across German BERT POS and joint morphology, Qwen3 8B/14B joint LoRA. Freeze all before local scoring. Separately compare GBERT with vs without 9997 CHLG 0.9 aligned auxiliary sentences on five v0.7b random proxy splits of 450/211/197 (first 268 Historia). No exact SOTA inference.",
+      "updated": "2026-12-28T18:03:04.953577+00:00"
     }
   },
   "preferences": {
