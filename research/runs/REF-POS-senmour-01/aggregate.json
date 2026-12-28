@@ -1,0 +1,172 @@
+{
+  "docs": [
+    "1360_neuesbuch_cologne.ver1_0.txt",
+    "1533_fierrabras_moselfr.ver1_0.txt",
+    "1557_historia_hesse.ver1_0.txt"
+  ],
+  "tokens": [
+    10861,
+    11710,
+    11637
+  ],
+  "unseen": 7247,
+  "lexical": 30079,
+  "unseen_labels": 0,
+  "models": {
+    "qwen-7": {
+      "epoch": 6,
+      "dev_correct": 38644,
+      "seconds": 145.3116486479994,
+      "checkpoint": "d80087559043750f0af50ed0920705690fe5bda7e328f0041fe1504b1bff99ff",
+      "prediction": "c12c6789c9764edcd268262c5831b4f5887afbe6fd38c2c064470892355089fe"
+    },
+    "qwen-42": {
+      "epoch": 12,
+      "dev_correct": 38474,
+      "seconds": 194.61117532197386,
+      "checkpoint": "914c7ad8725ca425da9f7a341d178de4e9e7c1fb35303438ab1d0343cac7f93b",
+      "prediction": "8ae3feb990757e67cca622d417fbc0988649b391215407ad86e8a17ff7f9a569"
+    },
+    "qwen-123": {
+      "epoch": 9,
+      "dev_correct": 38733,
+      "seconds": 190.84367430000566,
+      "checkpoint": "8e52169f296c32dd22716522e5be81530424cc9539f8f3ab5f9577009868fe6b",
+      "prediction": "76a5f83315d870ff5ce7152dae82fb70ec6ba4c1a0f4067a117861b3a40d3c4f"
+    },
+    "char-7": {
+      "epoch": 10,
+      "dev_correct": 35642,
+      "seconds": 191.89174764510244,
+      "checkpoint": "3ff7cac2d54a216b671e35827e9fbb58a6a12897960ee7e257b87fba02caef52",
+      "prediction": "1894649d8ba5c902f6b446f92860d8b255e5b8190d73d248770beeb82bbd3339"
+    },
+    "char-42": {
+      "epoch": 9,
+      "dev_correct": 35492,
+      "seconds": 192.38962803198956,
+      "checkpoint": "ab0349d98037aff629308e230a43b0158f64811d2d1ee26eba73efcacdc5f559",
+      "prediction": "71af6288e3f4c0297b5ec04880fd71931cb10101e926b47f1f385cef291e1f11"
+    },
+    "char-123": {
+      "epoch": 11,
+      "dev_correct": 35623,
+      "seconds": 191.7864302918315,
+      "checkpoint": "6bdf3200a26aefe15527f6a618ab7183e4a465380f4b54df7f3d013aae6bb192",
+      "prediction": "d8bc3050c90d4a3fa61d23791aa1a78238969ffaf7ad7302555c60dc0d6a9197"
+    }
+  },
+  "results": {
+    "majority": {
+      "correct": 23858,
+      "accuracy": 69.74391955098223,
+      "lexical": 68.1472123408358,
+      "unseen": 28.20477438940251,
+      "by_doc": [
+        5821,
+        8900,
+        9137
+      ]
+    },
+    "qwen-7": {
+      "correct": 28956,
+      "accuracy": 84.6468662301216,
+      "lexical": 85.0892649356694,
+      "unseen": 71.98840899682627,
+      "by_doc": [
+        8067,
+        10503,
+        10386
+      ]
+    },
+    "qwen-42": {
+      "correct": 29234,
+      "accuracy": 85.45954162768943,
+      "lexical": 85.85724259450114,
+      "unseen": 71.94701255692011,
+      "by_doc": [
+        8136,
+        10608,
+        10490
+      ]
+    },
+    "qwen-123": {
+      "correct": 29053,
+      "accuracy": 84.93042563143123,
+      "lexical": 85.36852953888095,
+      "unseen": 71.9746101835242,
+      "by_doc": [
+        8147,
+        10508,
+        10398
+      ]
+    },
+    "char-7": {
+      "correct": 27850,
+      "accuracy": 81.41370439663237,
+      "lexical": 81.3856843645068,
+      "unseen": 60.521595142817716,
+      "by_doc": [
+        7332,
+        10283,
+        10235
+      ]
+    },
+    "char-42": {
+      "correct": 27617,
+      "accuracy": 80.73257717492984,
+      "lexical": 80.64430333455235,
+      "unseen": 55.73340692700428,
+      "by_doc": [
+        7306,
+        10229,
+        10082
+      ]
+    },
+    "char-123": {
+      "correct": 27591,
+      "accuracy": 80.65657156220767,
+      "lexical": 80.51132019016589,
+      "unseen": 57.12708707051194,
+      "by_doc": [
+        7105,
+        10337,
+        10149
+      ]
+    }
+  },
+  "summaries": {
+    "qwen": {
+      "mean": 85.01227782974742,
+      "sd": 0.41247443827454583,
+      "by_doc": [
+        8116.666666666667,
+        10539.666666666666,
+        10424.666666666666
+      ]
+    },
+    "char": {
+      "mean": 80.93428437792329,
+      "sd": 0.4169255077895502,
+      "by_doc": [
+        7247.666666666667,
+        10283.0,
+        10155.333333333334
+      ]
+    }
+  },
+  "sensitivity": {
+    "delta": 4.077993451824129,
+    "interval": [
+      2.218311074556699,
+      6.711675012726153
+    ],
+    "leave_one_out": [
+      2.2529661198440833,
+      5.059709011171358,
+      4.987225495842745
+    ]
+  },
+  "seconds_to_freeze": 1152.7720011288766,
+  "freeze_sha256": "d73c1d73db85384b40d35164f8294cf238dc2324776aac2a9edf9eb68db9de8e"
+}

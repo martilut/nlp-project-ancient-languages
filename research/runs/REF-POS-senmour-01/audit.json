@@ -1,0 +1,22 @@
+{
+  "dev": {
+    "sentences": 2359,
+    "tokens": 43709,
+    "unseen": 14124,
+    "same_sentence": 4,
+    "shared_12grams": 0,
+    "majority_correct": 29334
+  },
+  "blind": {
+    "sentences": 2089,
+    "tokens": 34208,
+    "unseen": 7247,
+    "same_sentence": 10,
+    "shared_12grams": 0
+  },
+  "train": {
+    "sentences": 19368,
+    "tokens": 362206,
+    "tags": 158
+  }
+}
