@@ -1104,11 +1104,12 @@
     },
     "REF-EVAL": {
       "owner": "martilut/senmour-mac-agent",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-29T16:38:27.028031+00:00",
-      "note": "Predeclared v1.0 IPCHG ENHG split, blind 3 complete works F154/192/234. Primary micro accuracy mean across 7,42,123 Qwen3-4B frozen layer 24 + char CNN BiLSTM. Earliest max dev, 12 epochs, patience 3. Compare char CNN BiLSTM and word majority. Freeze six hashes before blind decoding. Local labels only, no Meyer.",
-      "updated": "2026-12-28T16:38:27.028031+00:00"
+      "note": "REF-POS-senmour-01. Verified six checkpoint hashes and dev predictions before scoring. Paired document sensitivity +2.22 to +6.71 points. Qwen3-4B 85.01% vs CNN–BiLSTM 80.93% (+4.08 pp) vs majority 69.74%, three seeds, 34208 tokens. Exploratory IPCHG v1.0, three held-out works. No SOTA claim.",
+      "updated": "2026-12-28T17:43:57.165590+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/64"
     },
     "CONTRAST-FT": {
       "owner": "AngrySigma/AngrySigma",
