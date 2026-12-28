@@ -232,6 +232,13 @@
     "text": "Compare matched raw and normalized translations. A changed historical spelling can help readability or change a technical term. Assess both."
   },
   {
+    "category": "SPELL · Exploratory",
+    "date": "28 Dec 2026",
+    "title": "Protecting eight spellings barely changed translation scores",
+    "text": "Compared with N1 alone, protecting selected spellings changed Qwen by +0.003 chrF and OPUS by −0.019. Both chapter intervals include zero. Technical readings still need human review.",
+    "evidence": "research/runs/SPELL-AS-20261228-01/report.md"
+  },
+  {
     "category": "Open question · RQ4",
     "date": "23 Dec 2026",
     "title": "What should an accurate translation preserve?",
