@@ -6,6 +6,18 @@
     "text": "Mean tuned chrF was 63.78 (sample SD 0.91) versus 44.72 for the matched base. The mean paired gain was 19.06 [16.34, 20.95] across seven chapters. All three seeds improved. The chapter interval holds the three training seeds fixed."
   },
   {
+    "category": "Exploratory · LARGE-FT",
+    "date": "27 Dec 2026",
+    "title": "Qwen3-8B reached 65.95 chrF after one Meyer epoch",
+    "text": "Qwen3-8B improved from 46.85 to 65.95 chrF, a paired gain of 19.10 [16.64, 21.03]. Automated relation F1 rose from 0.616 to 0.914. All 98 passages had nonempty, uncapped predictions. One seed and one reference limit generalization."
+  },
+  {
+    "category": "Exploratory · REF-MEYER",
+    "date": "27 Dec 2026",
+    "title": "Short ReF continuation showed no clear gain after Meyer tuning",
+    "text": "Qwen3-4B scored 56.23 chrF after ReF then Meyer versus 56.14 for Meyer alone and 56.86 after shuffled ReF. The paired change versus Meyer alone was +0.09 [−2.20, +2.39]. One seed and 64 extra updates leave longer continuation untested."
+  },
+  {
     "category": "CPU-02 · Exploratory",
     "date": "26 Dec 2026",
     "title": "Spelling beat masked context for six rendering probes",
@@ -67,12 +79,6 @@
     "title": "Qwen reaches 64.02 chrF with glossary and retrieval",
     "text": "LoRA alone reached 63.88. The reported difference of +0.14 has a paired chapter interval of −0.28 to +0.41. Retrieval used 52% more training tokens. All four omitted the deliberate miss in one sequence. Independent review pending.",
     "evidence": "research/runs/QDUEL-01/comparison.md"
-  },
-  {
-    "category": "Exploratory · LARGE-FT",
-    "date": "27 Dec 2026",
-    "title": "Qwen3-8B reached 65.95 chrF after one Meyer epoch",
-    "text": "Qwen3-8B improved from 46.85 to 65.95 chrF, a paired gain of 19.10 [16.64, 21.03]. Automated relation F1 rose from 0.616 to 0.914. All 98 passages had nonempty, uncapped predictions. One seed and one reference limit generalization."
   },
   {
     "category": "F1 · F3",
