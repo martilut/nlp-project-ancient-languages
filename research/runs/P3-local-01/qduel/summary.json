@@ -1,0 +1,1433 @@
+{
+  "inputs": {
+    "meyer-train.jsonl": "9dba1e0e085f51e9d2cd086a930dffa276508e58b11a7b27a1f7b6f2901d9d4d",
+    "meyer-dev.jsonl": "f5ed761bf4e3a3ba5ff36481bf573cd3d40807624297ecca39ecbda5959e1f72",
+    "QDUEL-01/base.csv": "9d94cee1cf6605ad08f80a6cf09e1992382cae30c378a6e9e36b35f548e24982",
+    "QDUEL-01/tuned.csv": "c6cdbe22faa7f679da2247b792ef89237099a2be592b2f0b98f0c2adb101f3e2",
+    "QDUEL-02/base.csv": "593a2e8659d764eb263476f30a1b620b2b86fc34e8679a75f69330a44ef8f801",
+    "QDUEL-02/tuned.csv": "7129ead8b798b07cfd8b00caacfca378d4e8aca82a7e27112927094843bf7d51",
+    "QDUEL-03/base.csv": "58c9e53d92dc95678d62054e98b8ed23859a7f574e75cb4bd5057dbd7a750590",
+    "QDUEL-03/tuned.csv": "aa316f4515959f51b5e5b84bb0902ef19787008e0ff6ee34eafa764689d0d9fd",
+    "QDUEL-04/base.csv": "9d94cee1cf6605ad08f80a6cf09e1992382cae30c378a6e9e36b35f548e24982",
+    "QDUEL-04/tuned.csv": "1ff88f482aa1ccdbe2e5b5199baf20042e732c646c0657de2e1d2b22ebbdf897",
+    "S4-Q42-10/base.csv": "9d94cee1cf6605ad08f80a6cf09e1992382cae30c378a6e9e36b35f548e24982",
+    "S4-Q42-10/tuned.csv": "2cbbd3162c13200d8caf82ff6f65cf5c9dff5e59d82d81f3d6a60ea68dae676f",
+    "S4-Q42-25/base.csv": "9d94cee1cf6605ad08f80a6cf09e1992382cae30c378a6e9e36b35f548e24982",
+    "S4-Q42-25/tuned.csv": "8c4fecfa6a979866e806831aca14d7c2c86b30bd70964284138da78d7105e365",
+    "S4-Q42-50/base.csv": "9d94cee1cf6605ad08f80a6cf09e1992382cae30c378a6e9e36b35f548e24982",
+    "S4-Q42-50/tuned.csv": "368963cc72d34c3169541a6c5578488191ba6ddb273c0af737b3c8551acb0971",
+    "S4-Q42-75/base.csv": "9d94cee1cf6605ad08f80a6cf09e1992382cae30c378a6e9e36b35f548e24982",
+    "S4-Q42-75/tuned.csv": "4f47f5a3277666c68f3ec13bc413fd84ab85aba8ae7f63b9980bf7a5ee5549a9"
+  },
+  "sacrebleu": "2.5.1",
+  "sterck": {
+    "force": {
+      "n": 4,
+      "strong_of": 0,
+      "manner": 4
+    },
+    "blade": {
+      "n": 10,
+      "strong_of": 10,
+      "manner": 1
+    },
+    "dev_blade": {
+      "markers": {
+        "Garber": 5,
+        "QDUEL-01_base": 0,
+        "QDUEL-01_tuned": 5,
+        "QDUEL-02_base": 0,
+        "QDUEL-02_tuned": 5,
+        "QDUEL-03_base": 0,
+        "QDUEL-03_tuned": 2,
+        "QDUEL-04_base": 0,
+        "QDUEL-04_tuned": 1,
+        "S4-Q42-10_base": 0,
+        "S4-Q42-10_tuned": 0,
+        "S4-Q42-25_base": 0,
+        "S4-Q42-25_tuned": 1,
+        "S4-Q42-50_base": 0,
+        "S4-Q42-50_tuned": 1,
+        "S4-Q42-75_base": 0,
+        "S4-Q42-75_tuned": 4
+      },
+      "n": 5
+    },
+    "dev_manner": {
+      "markers": {
+        "Garber": 3,
+        "QDUEL-01_base": 0,
+        "QDUEL-01_tuned": 3,
+        "QDUEL-02_base": 0,
+        "QDUEL-02_tuned": 3,
+        "QDUEL-03_base": 2,
+        "QDUEL-03_tuned": 3,
+        "QDUEL-04_base": 0,
+        "QDUEL-04_tuned": 3,
+        "S4-Q42-10_base": 0,
+        "S4-Q42-10_tuned": 3,
+        "S4-Q42-25_base": 0,
+        "S4-Q42-25_tuned": 2,
+        "S4-Q42-50_base": 0,
+        "S4-Q42-50_tuned": 3,
+        "S4-Q42-75_base": 0,
+        "S4-Q42-75_tuned": 3
+      },
+      "n": 3
+    }
+  },
+  "predictions": {
+    "median": 0.02125688985271528,
+    "all": {
+      "n": 98,
+      "terms": 768,
+      "novel_forms": 16,
+      "Garber": {
+        "copy5": 0.11843,
+        "median_longest": 7.0,
+        "missing": 0,
+        "cues": 355,
+        "third": 0.04441,
+        "male": 0.0,
+        "archaic": 0.0
+      },
+      "QDUEL-01_base": {
+        "copy5": 0.01692,
+        "median_longest": 5.0,
+        "missing": 97,
+        "cues": 355,
+        "third": 0.00713,
+        "male": 0.03739,
+        "archaic": 0.0,
+        "chrF": 44.6861,
+        "chrFpp": 42.933,
+        "BLEU": 14.8251,
+        "limits": 0,
+        "empty": 0
+      },
+      "QDUEL-01_tuned": {
+        "copy5": 0.10651,
+        "median_longest": 7.0,
+        "missing": 16,
+        "cues": 355,
+        "third": 0.04531,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 63.8836,
+        "chrFpp": 62.6366,
+        "BLEU": 37.4963,
+        "limits": 0,
+        "empty": 0
+      },
+      "QDUEL-02_base": {
+        "copy5": 0.01578,
+        "median_longest": 5.0,
+        "missing": 43,
+        "cues": 355,
+        "third": 0.00531,
+        "male": 0.03162,
+        "archaic": 0.0,
+        "chrF": 43.7218,
+        "chrFpp": 41.5861,
+        "BLEU": 13.5437,
+        "limits": 0,
+        "empty": 0
+      },
+      "QDUEL-02_tuned": {
+        "copy5": 0.10358,
+        "median_longest": 7.0,
+        "missing": 13,
+        "cues": 355,
+        "third": 0.04261,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 63.1716,
+        "chrFpp": 61.953,
+        "BLEU": 37.7096,
+        "limits": 1,
+        "empty": 0
+      },
+      "QDUEL-03_base": {
+        "copy5": 0.05391,
+        "median_longest": 5.0,
+        "missing": 32,
+        "cues": 355,
+        "third": 0.01029,
+        "male": 0.03446,
+        "archaic": 0.0,
+        "chrF": 46.5668,
+        "chrFpp": 44.8118,
+        "BLEU": 16.9162,
+        "limits": 0,
+        "empty": 0
+      },
+      "QDUEL-03_tuned": {
+        "copy5": 0.10613,
+        "median_longest": 7.0,
+        "missing": 14,
+        "cues": 355,
+        "third": 0.04526,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 64.0239,
+        "chrFpp": 62.8474,
+        "BLEU": 38.0407,
+        "limits": 0,
+        "empty": 0
+      },
+      "QDUEL-04_base": {
+        "copy5": 0.01692,
+        "median_longest": 5.0,
+        "missing": 97,
+        "cues": 355,
+        "third": 0.00713,
+        "male": 0.03739,
+        "archaic": 0.0,
+        "chrF": 44.6861,
+        "chrFpp": 42.933,
+        "BLEU": 14.8251,
+        "limits": 0,
+        "empty": 0
+      },
+      "QDUEL-04_tuned": {
+        "copy5": 0.08264,
+        "median_longest": 6.0,
+        "missing": 14,
+        "cues": 355,
+        "third": 0.04603,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 58.9832,
+        "chrFpp": 57.7583,
+        "BLEU": 31.5151,
+        "limits": 0,
+        "empty": 0
+      },
+      "S4-Q42-10_base": {
+        "copy5": 0.01692,
+        "median_longest": 5.0,
+        "missing": 97,
+        "cues": 355,
+        "third": 0.00713,
+        "male": 0.03739,
+        "archaic": 0.0,
+        "chrF": 44.6861,
+        "chrFpp": 42.933,
+        "BLEU": 14.8251,
+        "limits": 0,
+        "empty": 0
+      },
+      "S4-Q42-10_tuned": {
+        "copy5": 0.02954,
+        "median_longest": 5.0,
+        "missing": 51,
+        "cues": 355,
+        "third": 0.02699,
+        "male": 0.01836,
+        "archaic": 0.0,
+        "chrF": 46.9247,
+        "chrFpp": 45.5602,
+        "BLEU": 18.7102,
+        "limits": 1,
+        "empty": 0
+      },
+      "S4-Q42-25_base": {
+        "copy5": 0.01692,
+        "median_longest": 5.0,
+        "missing": 97,
+        "cues": 355,
+        "third": 0.00713,
+        "male": 0.03739,
+        "archaic": 0.0,
+        "chrF": 44.6861,
+        "chrFpp": 42.933,
+        "BLEU": 14.8251,
+        "limits": 0,
+        "empty": 0
+      },
+      "S4-Q42-25_tuned": {
+        "copy5": 0.05445,
+        "median_longest": 6.0,
+        "missing": 21,
+        "cues": 355,
+        "third": 0.04437,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 53.2876,
+        "chrFpp": 52.0842,
+        "BLEU": 25.2429,
+        "limits": 1,
+        "empty": 0
+      },
+      "S4-Q42-50_base": {
+        "copy5": 0.01692,
+        "median_longest": 5.0,
+        "missing": 97,
+        "cues": 355,
+        "third": 0.00713,
+        "male": 0.03739,
+        "archaic": 0.0,
+        "chrF": 44.6861,
+        "chrFpp": 42.933,
+        "BLEU": 14.8251,
+        "limits": 0,
+        "empty": 0
+      },
+      "S4-Q42-50_tuned": {
+        "copy5": 0.08188,
+        "median_longest": 6.0,
+        "missing": 20,
+        "cues": 355,
+        "third": 0.04608,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 59.3981,
+        "chrFpp": 58.1343,
+        "BLEU": 31.9432,
+        "limits": 0,
+        "empty": 0
+      },
+      "S4-Q42-75_base": {
+        "copy5": 0.01692,
+        "median_longest": 5.0,
+        "missing": 97,
+        "cues": 355,
+        "third": 0.00713,
+        "male": 0.03739,
+        "archaic": 0.0,
+        "chrF": 44.6861,
+        "chrFpp": 42.933,
+        "BLEU": 14.8251,
+        "limits": 0,
+        "empty": 0
+      },
+      "S4-Q42-75_tuned": {
+        "copy5": 0.10075,
+        "median_longest": 7.0,
+        "missing": 16,
+        "cues": 355,
+        "third": 0.04599,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 61.8789,
+        "chrFpp": 60.6697,
+        "BLEU": 35.2717,
+        "limits": 0,
+        "empty": 0
+      }
+    },
+    "low": {
+      "n": 49,
+      "terms": 353,
+      "novel_forms": 10,
+      "Garber": {
+        "copy5": 0.07215,
+        "median_longest": 6,
+        "missing": 0,
+        "cues": 143,
+        "third": 0.03665,
+        "male": 0.0,
+        "archaic": 0.0
+      },
+      "QDUEL-01_base": {
+        "copy5": 0.01197,
+        "median_longest": 5,
+        "missing": 38,
+        "cues": 143,
+        "third": 0.00784,
+        "male": 0.0264,
+        "archaic": 0.0,
+        "chrF": 45.0635,
+        "chrFpp": 43.4363,
+        "BLEU": 14.9417,
+        "limits": 0,
+        "empty": 0
+      },
+      "QDUEL-01_tuned": {
+        "copy5": 0.06378,
+        "median_longest": 6,
+        "missing": 14,
+        "cues": 143,
+        "third": 0.0376,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 61.3968,
+        "chrFpp": 60.0966,
+        "BLEU": 33.7308,
+        "limits": 0,
+        "empty": 0
+      },
+      "QDUEL-02_base": {
+        "copy5": 0.01037,
+        "median_longest": 4,
+        "missing": 27,
+        "cues": 143,
+        "third": 0.0054,
+        "male": 0.02043,
+        "archaic": 0.0,
+        "chrF": 42.8254,
+        "chrFpp": 40.7157,
+        "BLEU": 13.2818,
+        "limits": 0,
+        "empty": 0
+      },
+      "QDUEL-02_tuned": {
+        "copy5": 0.05746,
+        "median_longest": 6,
+        "missing": 10,
+        "cues": 143,
+        "third": 0.03308,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 59.7783,
+        "chrFpp": 58.4696,
+        "BLEU": 33.3639,
+        "limits": 1,
+        "empty": 0
+      },
+      "QDUEL-03_base": {
+        "copy5": 0.05414,
+        "median_longest": 5,
+        "missing": 11,
+        "cues": 143,
+        "third": 0.00908,
+        "male": 0.0261,
+        "archaic": 0.0,
+        "chrF": 45.9759,
+        "chrFpp": 44.204,
+        "BLEU": 15.4196,
+        "limits": 0,
+        "empty": 0
+      },
+      "QDUEL-03_tuned": {
+        "copy5": 0.06276,
+        "median_longest": 6,
+        "missing": 12,
+        "cues": 143,
+        "third": 0.03797,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 61.197,
+        "chrFpp": 59.9855,
+        "BLEU": 34.1862,
+        "limits": 0,
+        "empty": 0
+      },
+      "QDUEL-04_base": {
+        "copy5": 0.01197,
+        "median_longest": 5,
+        "missing": 38,
+        "cues": 143,
+        "third": 0.00784,
+        "male": 0.0264,
+        "archaic": 0.0,
+        "chrF": 45.0635,
+        "chrFpp": 43.4363,
+        "BLEU": 14.9417,
+        "limits": 0,
+        "empty": 0
+      },
+      "QDUEL-04_tuned": {
+        "copy5": 0.04645,
+        "median_longest": 5,
+        "missing": 11,
+        "cues": 143,
+        "third": 0.03831,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 56.923,
+        "chrFpp": 55.6896,
+        "BLEU": 28.5394,
+        "limits": 0,
+        "empty": 0
+      },
+      "S4-Q42-10_base": {
+        "copy5": 0.01197,
+        "median_longest": 5,
+        "missing": 38,
+        "cues": 143,
+        "third": 0.00784,
+        "male": 0.0264,
+        "archaic": 0.0,
+        "chrF": 45.0635,
+        "chrFpp": 43.4363,
+        "BLEU": 14.9417,
+        "limits": 0,
+        "empty": 0
+      },
+      "S4-Q42-10_tuned": {
+        "copy5": 0.01546,
+        "median_longest": 5,
+        "missing": 23,
+        "cues": 143,
+        "third": 0.03179,
+        "male": 0.01503,
+        "archaic": 0.0,
+        "chrF": 45.6366,
+        "chrFpp": 44.4468,
+        "BLEU": 17.8089,
+        "limits": 1,
+        "empty": 0
+      },
+      "S4-Q42-25_base": {
+        "copy5": 0.01197,
+        "median_longest": 5,
+        "missing": 38,
+        "cues": 143,
+        "third": 0.00784,
+        "male": 0.0264,
+        "archaic": 0.0,
+        "chrF": 45.0635,
+        "chrFpp": 43.4363,
+        "BLEU": 14.9417,
+        "limits": 0,
+        "empty": 0
+      },
+      "S4-Q42-25_tuned": {
+        "copy5": 0.03554,
+        "median_longest": 5,
+        "missing": 12,
+        "cues": 143,
+        "third": 0.03663,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 52.3937,
+        "chrFpp": 51.0729,
+        "BLEU": 23.215,
+        "limits": 0,
+        "empty": 0
+      },
+      "S4-Q42-50_base": {
+        "copy5": 0.01197,
+        "median_longest": 5,
+        "missing": 38,
+        "cues": 143,
+        "third": 0.00784,
+        "male": 0.0264,
+        "archaic": 0.0,
+        "chrF": 45.0635,
+        "chrFpp": 43.4363,
+        "BLEU": 14.9417,
+        "limits": 0,
+        "empty": 0
+      },
+      "S4-Q42-50_tuned": {
+        "copy5": 0.04534,
+        "median_longest": 5,
+        "missing": 13,
+        "cues": 143,
+        "third": 0.03772,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 57.2799,
+        "chrFpp": 55.986,
+        "BLEU": 28.5137,
+        "limits": 0,
+        "empty": 0
+      },
+      "S4-Q42-75_base": {
+        "copy5": 0.01197,
+        "median_longest": 5,
+        "missing": 38,
+        "cues": 143,
+        "third": 0.00784,
+        "male": 0.0264,
+        "archaic": 0.0,
+        "chrF": 45.0635,
+        "chrFpp": 43.4363,
+        "BLEU": 14.9417,
+        "limits": 0,
+        "empty": 0
+      },
+      "S4-Q42-75_tuned": {
+        "copy5": 0.05505,
+        "median_longest": 6,
+        "missing": 15,
+        "cues": 143,
+        "third": 0.03861,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 59.6678,
+        "chrFpp": 58.4318,
+        "BLEU": 31.9356,
+        "limits": 0,
+        "empty": 0
+      }
+    },
+    "high": {
+      "n": 49,
+      "terms": 415,
+      "novel_forms": 6,
+      "Garber": {
+        "copy5": 0.17002,
+        "median_longest": 8,
+        "missing": 0,
+        "cues": 212,
+        "third": 0.05303,
+        "male": 0.0,
+        "archaic": 0.0
+      },
+      "QDUEL-01_base": {
+        "copy5": 0.02242,
+        "median_longest": 5,
+        "missing": 59,
+        "cues": 212,
+        "third": 0.00634,
+        "male": 0.04955,
+        "archaic": 0.0,
+        "chrF": 44.2592,
+        "chrFpp": 42.3691,
+        "BLEU": 14.6938,
+        "limits": 0,
+        "empty": 0
+      },
+      "QDUEL-01_tuned": {
+        "copy5": 0.15397,
+        "median_longest": 8,
+        "missing": 2,
+        "cues": 212,
+        "third": 0.05384,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 66.6913,
+        "chrFpp": 65.4893,
+        "BLEU": 41.5251,
+        "limits": 0,
+        "empty": 0
+      },
+      "QDUEL-02_base": {
+        "copy5": 0.02166,
+        "median_longest": 5,
+        "missing": 16,
+        "cues": 212,
+        "third": 0.00521,
+        "male": 0.04372,
+        "archaic": 0.0,
+        "chrF": 44.7326,
+        "chrFpp": 42.5621,
+        "BLEU": 13.8244,
+        "limits": 0,
+        "empty": 0
+      },
+      "QDUEL-02_tuned": {
+        "copy5": 0.15892,
+        "median_longest": 8,
+        "missing": 3,
+        "cues": 212,
+        "third": 0.05399,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 67.0471,
+        "chrFpp": 65.9114,
+        "BLEU": 42.2539,
+        "limits": 0,
+        "empty": 0
+      },
+      "QDUEL-03_base": {
+        "copy5": 0.05364,
+        "median_longest": 6,
+        "missing": 21,
+        "cues": 212,
+        "third": 0.0117,
+        "male": 0.04416,
+        "archaic": 0.0,
+        "chrF": 47.244,
+        "chrFpp": 45.5043,
+        "BLEU": 18.3552,
+        "limits": 0,
+        "empty": 0
+      },
+      "QDUEL-03_tuned": {
+        "copy5": 0.15347,
+        "median_longest": 8,
+        "missing": 2,
+        "cues": 212,
+        "third": 0.05318,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 67.2037,
+        "chrFpp": 66.0509,
+        "BLEU": 42.1847,
+        "limits": 0,
+        "empty": 0
+      },
+      "QDUEL-04_base": {
+        "copy5": 0.02242,
+        "median_longest": 5,
+        "missing": 59,
+        "cues": 212,
+        "third": 0.00634,
+        "male": 0.04955,
+        "archaic": 0.0,
+        "chrF": 44.2592,
+        "chrFpp": 42.3691,
+        "BLEU": 14.6938,
+        "limits": 0,
+        "empty": 0
+      },
+      "QDUEL-04_tuned": {
+        "copy5": 0.12289,
+        "median_longest": 7,
+        "missing": 3,
+        "cues": 212,
+        "third": 0.05459,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 61.3059,
+        "chrFpp": 60.0801,
+        "BLEU": 34.6841,
+        "limits": 0,
+        "empty": 0
+      },
+      "S4-Q42-10_base": {
+        "copy5": 0.02242,
+        "median_longest": 5,
+        "missing": 59,
+        "cues": 212,
+        "third": 0.00634,
+        "male": 0.04955,
+        "archaic": 0.0,
+        "chrF": 44.2592,
+        "chrFpp": 42.3691,
+        "BLEU": 14.6938,
+        "limits": 0,
+        "empty": 0
+      },
+      "S4-Q42-10_tuned": {
+        "copy5": 0.04636,
+        "median_longest": 6,
+        "missing": 28,
+        "cues": 212,
+        "third": 0.02128,
+        "male": 0.02231,
+        "archaic": 0.0,
+        "chrF": 48.3995,
+        "chrFpp": 46.8322,
+        "BLEU": 19.3269,
+        "limits": 0,
+        "empty": 0
+      },
+      "S4-Q42-25_base": {
+        "copy5": 0.02242,
+        "median_longest": 5,
+        "missing": 59,
+        "cues": 212,
+        "third": 0.00634,
+        "male": 0.04955,
+        "archaic": 0.0,
+        "chrF": 44.2592,
+        "chrFpp": 42.3691,
+        "BLEU": 14.6938,
+        "limits": 0,
+        "empty": 0
+      },
+      "S4-Q42-25_tuned": {
+        "copy5": 0.07463,
+        "median_longest": 6,
+        "missing": 9,
+        "cues": 212,
+        "third": 0.05261,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 54.2753,
+        "chrFpp": 53.2253,
+        "BLEU": 27.366,
+        "limits": 1,
+        "empty": 0
+      },
+      "S4-Q42-50_base": {
+        "copy5": 0.02242,
+        "median_longest": 5,
+        "missing": 59,
+        "cues": 212,
+        "third": 0.00634,
+        "male": 0.04955,
+        "archaic": 0.0,
+        "chrF": 44.2592,
+        "chrFpp": 42.3691,
+        "BLEU": 14.6938,
+        "limits": 0,
+        "empty": 0
+      },
+      "S4-Q42-50_tuned": {
+        "copy5": 0.12288,
+        "median_longest": 7,
+        "missing": 7,
+        "cues": 212,
+        "third": 0.05542,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 61.7921,
+        "chrFpp": 60.5498,
+        "BLEU": 35.5663,
+        "limits": 0,
+        "empty": 0
+      },
+      "S4-Q42-75_base": {
+        "copy5": 0.02242,
+        "median_longest": 5,
+        "missing": 59,
+        "cues": 212,
+        "third": 0.00634,
+        "male": 0.04955,
+        "archaic": 0.0,
+        "chrF": 44.2592,
+        "chrFpp": 42.3691,
+        "BLEU": 14.6938,
+        "limits": 0,
+        "empty": 0
+      },
+      "S4-Q42-75_tuned": {
+        "copy5": 0.15127,
+        "median_longest": 8,
+        "missing": 1,
+        "cues": 212,
+        "third": 0.05413,
+        "male": 0.0,
+        "archaic": 0.0,
+        "chrF": 64.3713,
+        "chrFpp": 63.1795,
+        "BLEU": 38.8375,
+        "limits": 0,
+        "empty": 0
+      }
+    },
+    "QDUEL-01_tuned_leave_one_chapter_out": [
+      19.531,
+      18.612,
+      18.42,
+      18.525,
+      20.033,
+      19.48,
+      19.534
+    ],
+    "QDUEL-02_tuned_leave_one_chapter_out": [
+      19.962,
+      18.379,
+      18.504,
+      19.672,
+      19.857,
+      19.549,
+      19.91
+    ],
+    "QDUEL-03_tuned_leave_one_chapter_out": [
+      17.665,
+      15.788,
+      17.158,
+      17.735,
+      18.159,
+      17.643,
+      17.829
+    ],
+    "QDUEL-04_tuned_leave_one_chapter_out": [
+      14.553,
+      13.618,
+      14.043,
+      13.74,
+      15.127,
+      14.479,
+      14.394
+    ],
+    "S4-Q42-10_tuned_leave_one_chapter_out": [
+      2.327,
+      1.909,
+      1.671,
+      2.592,
+      2.187,
+      2.43,
+      2.397
+    ],
+    "S4-Q42-25_tuned_leave_one_chapter_out": [
+      8.871,
+      7.894,
+      9.192,
+      7.916,
+      8.982,
+      8.635,
+      8.731
+    ],
+    "S4-Q42-50_tuned_leave_one_chapter_out": [
+      14.975,
+      14.16,
+      14.019,
+      14.281,
+      15.591,
+      14.861,
+      14.909
+    ],
+    "S4-Q42-75_tuned_leave_one_chapter_out": [
+      17.433,
+      16.352,
+      16.492,
+      16.751,
+      18.06,
+      17.443,
+      17.581
+    ]
+  },
+  "source_summary_sha256": "7d5cd7195b19a2adffac540d44ac7cf9815a8a0bac1403ff64cf491d661972af",
+  "paired_chapters": {
+    "draws": 10000,
+    "seed": 42,
+    "groups": {
+      "all": {
+        "n": 98,
+        "chapter_count": 7,
+        "paired": {
+          "QDUEL-01": {
+            "delta_chrF": 19.197544,
+            "interval95": [
+              16.292509,
+              21.109237
+            ],
+            "leave_one_out_range": [
+              18.420107,
+              20.03274
+            ]
+          },
+          "QDUEL-02": {
+            "delta_chrF": 19.449829,
+            "interval95": [
+              15.876454,
+              21.576455
+            ],
+            "leave_one_out_range": [
+              18.378816,
+              19.962
+            ]
+          },
+          "QDUEL-03": {
+            "delta_chrF": 17.45711,
+            "interval95": [
+              14.06355,
+              20.375708
+            ],
+            "leave_one_out_range": [
+              15.78759,
+              18.158724
+            ]
+          },
+          "QDUEL-04": {
+            "delta_chrF": 14.297093,
+            "interval95": [
+              11.7587,
+              15.98055
+            ],
+            "leave_one_out_range": [
+              13.617811,
+              15.126561
+            ]
+          },
+          "S4-Q42-10": {
+            "delta_chrF": 2.238637,
+            "interval95": [
+              0.466464,
+              3.158023
+            ],
+            "leave_one_out_range": [
+              1.67057,
+              2.592219
+            ]
+          },
+          "S4-Q42-25": {
+            "delta_chrF": 8.601557,
+            "interval95": [
+              6.60974,
+              10.598757
+            ],
+            "leave_one_out_range": [
+              7.894065,
+              9.192154
+            ]
+          },
+          "S4-Q42-50": {
+            "delta_chrF": 14.712052,
+            "interval95": [
+              11.972083,
+              16.311157
+            ],
+            "leave_one_out_range": [
+              14.018755,
+              15.590824
+            ]
+          },
+          "S4-Q42-75": {
+            "delta_chrF": 17.192822,
+            "interval95": [
+              14.1738,
+              19.100019
+            ],
+            "leave_one_out_range": [
+              16.352065,
+              18.060028
+            ]
+          }
+        }
+      },
+      "low": {
+        "n": 49,
+        "chapter_count": 7,
+        "paired": {
+          "QDUEL-01": {
+            "delta_chrF": 16.333248,
+            "interval95": [
+              13.351557,
+              19.053883
+            ],
+            "leave_one_out_range": [
+              14.70434,
+              17.011069
+            ]
+          },
+          "QDUEL-02": {
+            "delta_chrF": 16.952897,
+            "interval95": [
+              13.283415,
+              20.967813
+            ],
+            "leave_one_out_range": [
+              14.450725,
+              17.648557
+            ]
+          },
+          "QDUEL-03": {
+            "delta_chrF": 15.221032,
+            "interval95": [
+              13.135705,
+              18.288187
+            ],
+            "leave_one_out_range": [
+              13.552501,
+              15.558973
+            ]
+          },
+          "QDUEL-04": {
+            "delta_chrF": 11.85952,
+            "interval95": [
+              9.40854,
+              13.953919
+            ],
+            "leave_one_out_range": [
+              10.657545,
+              12.594379
+            ]
+          },
+          "S4-Q42-10": {
+            "delta_chrF": 0.573115,
+            "interval95": [
+              -2.474654,
+              2.953306
+            ],
+            "leave_one_out_range": [
+              -0.749938,
+              1.639712
+            ]
+          },
+          "S4-Q42-25": {
+            "delta_chrF": 7.330222,
+            "interval95": [
+              5.756071,
+              8.76911
+            ],
+            "leave_one_out_range": [
+              6.45902,
+              7.728224
+            ]
+          },
+          "S4-Q42-50": {
+            "delta_chrF": 12.216341,
+            "interval95": [
+              9.63735,
+              14.701749
+            ],
+            "leave_one_out_range": [
+              10.746585,
+              12.986878
+            ]
+          },
+          "S4-Q42-75": {
+            "delta_chrF": 14.604269,
+            "interval95": [
+              11.40173,
+              17.467854
+            ],
+            "leave_one_out_range": [
+              12.920318,
+              15.523995
+            ]
+          }
+        }
+      },
+      "high": {
+        "n": 49,
+        "chapter_count": 4,
+        "paired": {
+          "QDUEL-01": {
+            "delta_chrF": 22.432174,
+            "interval95": [
+              19.557576,
+              26.123554
+            ],
+            "leave_one_out_range": [
+              21.15715,
+              23.740463
+            ]
+          },
+          "QDUEL-02": {
+            "delta_chrF": 22.314425,
+            "interval95": [
+              19.546761,
+              26.726295
+            ],
+            "leave_one_out_range": [
+              20.312956,
+              23.911465
+            ]
+          },
+          "QDUEL-03": {
+            "delta_chrF": 19.959724,
+            "interval95": [
+              16.262251,
+              23.159418
+            ],
+            "leave_one_out_range": [
+              18.501799,
+              21.384771
+            ]
+          },
+          "QDUEL-04": {
+            "delta_chrF": 17.046732,
+            "interval95": [
+              13.701114,
+              21.361923
+            ],
+            "leave_one_out_range": [
+              15.520177,
+              18.512262
+            ]
+          },
+          "S4-Q42-10": {
+            "delta_chrF": 4.140329,
+            "interval95": [
+              3.190213,
+              5.37511
+            ],
+            "leave_one_out_range": [
+              3.756055,
+              4.887108
+            ]
+          },
+          "S4-Q42-25": {
+            "delta_chrF": 10.016127,
+            "interval95": [
+              5.982432,
+              15.291161
+            ],
+            "leave_one_out_range": [
+              8.421937,
+              12.806629
+            ]
+          },
+          "S4-Q42-50": {
+            "delta_chrF": 17.532986,
+            "interval95": [
+              14.565465,
+              21.003201
+            ],
+            "leave_one_out_range": [
+              16.119542,
+              18.787047
+            ]
+          },
+          "S4-Q42-75": {
+            "delta_chrF": 20.112171,
+            "interval95": [
+              17.377298,
+              23.643632
+            ],
+            "leave_one_out_range": [
+              18.697724,
+              21.206387
+            ]
+          }
+        }
+      },
+      "common_low": {
+        "n": 37,
+        "chapter_count": 4,
+        "paired": {
+          "QDUEL-01": {
+            "delta_chrF": 17.498703,
+            "interval95": [
+              13.841689,
+              20.601832
+            ],
+            "leave_one_out_range": [
+              15.368262,
+              18.885824
+            ]
+          },
+          "QDUEL-02": {
+            "delta_chrF": 18.519463,
+            "interval95": [
+              13.532149,
+              23.464368
+            ],
+            "leave_one_out_range": [
+              15.102184,
+              20.026527
+            ]
+          },
+          "QDUEL-03": {
+            "delta_chrF": 16.165943,
+            "interval95": [
+              13.467082,
+              20.614992
+            ],
+            "leave_one_out_range": [
+              13.841071,
+              17.112936
+            ]
+          },
+          "QDUEL-04": {
+            "delta_chrF": 12.144197,
+            "interval95": [
+              8.701375,
+              14.771075
+            ],
+            "leave_one_out_range": [
+              10.274862,
+              13.38019
+            ]
+          },
+          "S4-Q42-10": {
+            "delta_chrF": 0.972704,
+            "interval95": [
+              -3.773931,
+              4.138352
+            ],
+            "leave_one_out_range": [
+              -1.020708,
+              2.698613
+            ]
+          },
+          "S4-Q42-25": {
+            "delta_chrF": 7.865184,
+            "interval95": [
+              6.115234,
+              9.463937
+            ],
+            "leave_one_out_range": [
+              6.68557,
+              8.471006
+            ]
+          },
+          "S4-Q42-50": {
+            "delta_chrF": 12.656545,
+            "interval95": [
+              8.998831,
+              15.689984
+            ],
+            "leave_one_out_range": [
+              10.417307,
+              13.990765
+            ]
+          },
+          "S4-Q42-75": {
+            "delta_chrF": 15.697752,
+            "interval95": [
+              11.085381,
+              19.108446
+            ],
+            "leave_one_out_range": [
+              13.436944,
+              17.446718
+            ]
+          }
+        }
+      },
+      "common_high_minus_low": {
+        "QDUEL-01": {
+          "delta_chrF": 4.933471,
+          "interval95": [
+            0.361032,
+            9.638757
+          ],
+          "leave_one_out_range": [
+            2.928759,
+            7.96296
+          ]
+        },
+        "QDUEL-02": {
+          "delta_chrF": 3.794962,
+          "interval95": [
+            -3.469205,
+            10.116163
+          ],
+          "leave_one_out_range": [
+            1.437754,
+            8.809281
+          ]
+        },
+        "QDUEL-03": {
+          "delta_chrF": 3.793781,
+          "interval95": [
+            1.475055,
+            6.02146
+          ],
+          "leave_one_out_range": [
+            2.203871,
+            4.660728
+          ]
+        },
+        "QDUEL-04": {
+          "delta_chrF": 4.902535,
+          "interval95": [
+            0.071312,
+            9.806949
+          ],
+          "leave_one_out_range": [
+            2.952068,
+            8.2374
+          ]
+        },
+        "S4-Q42-10": {
+          "delta_chrF": 3.167625,
+          "interval95": [
+            -1.013473,
+            9.318499
+          ],
+          "leave_one_out_range": [
+            1.057443,
+            5.907816
+          ]
+        },
+        "S4-Q42-25": {
+          "delta_chrF": 2.150943,
+          "interval95": [
+            -3.275854,
+            8.107745
+          ],
+          "leave_one_out_range": [
+            0.190614,
+            6.12106
+          ]
+        },
+        "S4-Q42-50": {
+          "delta_chrF": 4.876441,
+          "interval95": [
+            0.199426,
+            9.868699
+          ],
+          "leave_one_out_range": [
+            2.753673,
+            7.930527
+          ]
+        },
+        "S4-Q42-75": {
+          "delta_chrF": 4.414418,
+          "interval95": [
+            -0.438408,
+            8.555947
+          ],
+          "leave_one_out_range": [
+            2.8934,
+            7.769442
+          ]
+        }
+      }
+    }
+  },
+  "copy5_own_seed42_bank": {
+    "10": {
+      "n": 48,
+      "base": {
+        "matches": 34,
+        "windows": 12232,
+        "share": 0.00278
+      },
+      "tuned": {
+        "matches": 60,
+        "windows": 12355,
+        "share": 0.00486
+      },
+      "Garber": {
+        "matches": 424,
+        "windows": 12623,
+        "share": 0.03359
+      }
+    },
+    "25": {
+      "n": 121,
+      "base": {
+        "matches": 77,
+        "windows": 12232,
+        "share": 0.00629
+      },
+      "tuned": {
+        "matches": 329,
+        "windows": 12048,
+        "share": 0.02731
+      },
+      "Garber": {
+        "matches": 740,
+        "windows": 12623,
+        "share": 0.05862
+      }
+    },
+    "50": {
+      "n": 242,
+      "base": {
+        "matches": 131,
+        "windows": 12232,
+        "share": 0.01071
+      },
+      "tuned": {
+        "matches": 692,
+        "windows": 11761,
+        "share": 0.05884
+      },
+      "Garber": {
+        "matches": 1081,
+        "windows": 12623,
+        "share": 0.08564
+      }
+    },
+    "75": {
+      "n": 363,
+      "base": {
+        "matches": 167,
+        "windows": 12232,
+        "share": 0.01365
+      },
+      "tuned": {
+        "matches": 1018,
+        "windows": 11762,
+        "share": 0.08655
+      },
+      "Garber": {
+        "matches": 1310,
+        "windows": 12623,
+        "share": 0.10378
+      }
+    },
+    "100": {
+      "n": 484,
+      "base": {
+        "matches": 207,
+        "windows": 12232,
+        "share": 0.01692
+      },
+      "tuned": {
+        "matches": 1263,
+        "windows": 11858,
+        "share": 0.10651
+      },
+      "Garber": {
+        "matches": 1495,
+        "windows": 12623,
+        "share": 0.11843
+      }
+    }
+  }
+}

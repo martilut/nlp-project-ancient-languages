@@ -1,0 +1,30 @@
+{
+  "dev_digest": "d35a10d99dd57109cddba138de58e8fc58426e45929ec7c53f5e30a4deb1c943",
+  "freeze_sha256": "2323d80fa979deeef1c81619c33121b3ad6966b2335e1960288c1039e9ff0dab",
+  "frozen_components": {
+    "adapted/config.json": "f1f502534bd2e98ee1e972496f4649952ceb7b6ea168cf81dc11d18ad4b37cc5",
+    "adapted/generation_config.json": "97ef5c82d2f731275f0045540df704599a1b78ea960fffd62c5bb8b0ba08b3b9",
+    "adapted/model.safetensors": "ba4a5fc1fe4a76dfc7f2f318efa3a5c086e755ba5c3ec1b5ba2c7ef3d67102fe",
+    "adapted/source.spm": "bbd1f495eea99c8e21ae086d9146e0fa7b096c3dfdd9ba07ab8b631889df5c9b",
+    "adapted/target.spm": "678f2a1177d8389f67b66299762dcc4fc567e89b07e212ba91b0c56daecf47ce",
+    "adapted/tokenizer_config.json": "b7853f1369b81580c6b5ab2dadaeef7ad863c52d794bf7154a438c5d0b091620",
+    "adapted/vocab.json": "d5acea957b265a78554999144459c5e391e0df525864edc8287bc090290baa44",
+    "base/config.json": "c5f8313d02676aacd1c99292b1af62273b3bb70a13f8ad415be92b21abfe1d80",
+    "base/generation_config.json": "e5cccf365761fb31175fc978a75f5e857a822f173d0e447aa3a25d7cbcda15a4",
+    "base/model.safetensors": "406799a8255d51d5597e8ccbf2d31423ff9ef70240f452e6081a0070d2184e6e",
+    "base/pytorch_model.bin": "e743c3070f61f477cb62fe95ef2c9be2e77f3e488cb6b8030ff8a19e8295c87d",
+    "base/source.spm": "bbd1f495eea99c8e21ae086d9146e0fa7b096c3dfdd9ba07ab8b631889df5c9b",
+    "base/target.spm": "678f2a1177d8389f67b66299762dcc4fc567e89b07e212ba91b0c56daecf47ce",
+    "base/tokenizer_config.json": "51c3c3260d27cb7c4d11d0c53752b8fe87f2367129d7636fa917ce588b97306c",
+    "base/vocab.json": "0d70d89fee4a8b4ef99a56d712163baadcabd5600a597f71515547ee70306329"
+  },
+  "pin_count": 32,
+  "plan_sha256": "c2bc0150046f803c57e1a74a2e58c9c2247791b60f840b2d7828758383beb8e3",
+  "revisions": {
+    "main": "f355991b018d5f43a838e28e725399a778a6b57e",
+    "pr30": "86a8ce391a3fe352d9b68e53ccb08f2e6fd48d22",
+    "pr49": "ebf6164e0977711a8f261e663ad125ac405d4c0e",
+    "pr50": "b4c2e74f89b89dd2edc8822064b03eb32bbb0634",
+    "term50": "bd77243aac718d56ec711f2ad56cf3e7fff741bc"
+  }
+}

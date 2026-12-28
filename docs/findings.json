@@ -1,5 +1,39 @@
 [
   {
+    "category": "Exploratory · FT-SEEDS",
+    "date": "27 Dec 2026",
+    "title": "Qwen3-4B tuning gains persisted across three seeds",
+    "text": "Mean tuned chrF was 63.78 (sample SD 0.91) versus 44.72 for the matched base. The mean paired gain was 19.06 [16.34, 20.95] across seven chapters. All three seeds improved. The chapter interval holds the three training seeds fixed."
+  },
+  {
+    "category": "CPU-02 · Exploratory",
+    "date": "26 Dec 2026",
+    "title": "Spelling beat masked context for six rendering probes",
+    "text": "Across 369 examples spelling scored 71.70% balanced accuracy versus 58.72% for nearby words. English inflections can drive the gap. Senses await review.",
+    "evidence": "research/runs/CPU-02/report.md"
+  },
+  {
+    "category": "CPU-03 · Exploratory",
+    "date": "26 Dec 2026",
+    "title": "Qwen gained 23 edge matches after tuning",
+    "text": "Exact reference tuple F1 rose from 64.14 to 88.03 on archived F1 predictions. Side matches stayed at 84 of 93. This is a lexical proxy.",
+    "evidence": "research/runs/CPU-03/report.md"
+  },
+  {
+    "category": "CPU-04 · Exploratory",
+    "date": "26 Dec 2026",
+    "title": "Retrieval found the same family for 420 of 426 queries",
+    "text": "Hybrid hit@5 was 98.59% versus 76.67% expected at random. Historical relevance needs human judgment.",
+    "evidence": "research/runs/CPU-04/report.md"
+  },
+  {
+    "category": "CPU-05 · Exploratory",
+    "date": "26 Dec 2026",
+    "title": "Removing entire families reduced English cue prediction",
+    "text": "Character SVM scored 60.36% balanced accuracy after family removal versus 75.58% after removing the same number of random passages.",
+    "evidence": "research/runs/CPU-05/report.md"
+  },
+  {
     "category": "P3 · Exploratory",
     "date": "26 Dec 2026",
     "title": "Qwen gained 10.52 chrF on the lower-overlap half",
@@ -128,11 +162,5 @@
     "date": "26 Dec 2026",
     "title": "Normalization beat Meyer alone, with an uncertain advantage over copying",
     "text": "Qwen3-4B scored 57.66 chrF with auxiliary normalization, 57.17 with copying and 56.45 with Meyer alone. Normalization gained 1.21 [0.29, 2.15] over Meyer alone. The extra-update control narrowed the gain to 0.49 [−0.12, 0.90]. This one-seed study cannot separate a spelling benefit from extra training."
-  },
-  {
-    "category": "Exploratory · FT-SEEDS",
-    "date": "27 Dec 2026",
-    "title": "Qwen3-4B tuning gains persisted across three seeds",
-    "text": "Mean tuned chrF was 63.78 (sample SD 0.91) versus 44.72 for the matched base. The mean paired gain was 19.06 [16.34, 20.95] across seven chapters. All three seeds improved. The chapter interval holds the three training seeds fixed."
   }
 ]

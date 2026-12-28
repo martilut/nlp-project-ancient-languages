@@ -1,0 +1,29 @@
+{
+  "eligible": 369,
+  "selected": 335,
+  "forms": 14,
+  "families": 6,
+  "inputs": {
+    "meyer-train.jsonl": "9dba1e0e085f51e9d2cd086a930dffa276508e58b11a7b27a1f7b6f2901d9d4d",
+    "meyer-dev.jsonl": "f5ed761bf4e3a3ba5ff36481bf573cd3d40807624297ecca39ecbda5959e1f72"
+  },
+  "form": {
+    "macro_balanced": 0.4722222222222222,
+    "pooled_correct": 276
+  },
+  "context": {
+    "macro_balanced": 0.5610502416791237,
+    "pooled_correct": 268
+  },
+  "without_singleton_classes": {
+    "forms": 10,
+    "selected": 277,
+    "form": 0.4666666666666667,
+    "context": 0.5568989097793445
+  },
+  "context_outcomes": {
+    "wins": 8,
+    "ties": 4,
+    "losses": 2
+  }
+}
