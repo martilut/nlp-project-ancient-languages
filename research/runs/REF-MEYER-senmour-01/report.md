@@ -47,6 +47,8 @@ python -m translation.ref_meyer
 PYTHONPATH=. python research/runs/REF-MEYER-senmour-01/analyze.py results REF-MEYER
 ```
 
+Each fresh trial writes environment.txt with the eight package versions below before training. Replay uses that file from the original trial directory.
+
 Recorded environment
 
 ```

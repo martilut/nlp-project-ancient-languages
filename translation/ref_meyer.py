@@ -10,6 +10,7 @@ from peft import LoraConfig, get_peft_model
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
 from translation import h7
+from translation.run_environment import create_trial
 from translation.fit import load, prompt
 
 SEED = 42
@@ -63,7 +64,7 @@ def main():
     if hashlib.sha256(Path('model/config.json').read_bytes()).hexdigest() != '8ba006f74fecfaaeb392872a60f4a480e7ec9860153d2e1b769ec81f9a147f8a':
         raise ValueError('Expected pinned Qwen3-4B')
     h7.OUT = Path('results/ref')
-    h7.OUT.mkdir(parents=True, exist_ok=False)
+    create_trial(h7.OUT)
     train, dev = load()
     random.Random(SEED).shuffle(train)
     pairs = [(prompt(r['de']).removesuffix('\nEnglish:'), r['en']) for r in train]
