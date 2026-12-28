@@ -183,6 +183,13 @@
     "evidence": "research/runs/C3-AngrySigma-20261223-01/report.md"
   },
   {
+    "category": "LIMITS · Exploratory",
+    "date": "28 Dec 2026",
+    "evidence": "research/runs/LIMITS-Op28/report.md",
+    "text": "Adapted OPUS gained 4.09 chrF and adapted NLLB gained 3.75. The whole and packed rankings agree on point estimates. Budget and context changed together. Reader checks remain open.",
+    "title": "Sentence packing raised all four development scores"
+  },
+  {
     "category": "Decision",
     "date": "23 Dec 2026",
     "title": "Train before adding more audits",

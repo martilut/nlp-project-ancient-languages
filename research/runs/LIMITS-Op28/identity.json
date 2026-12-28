@@ -1,0 +1,69 @@
+{
+  "adapter": {
+    "adapter_config.json": "e342eaab44b4b9990b907ecac2a7b934052bd53fc3cf4539fbda6d1bff15318d",
+    "adapter_model.safetensors": "f6f99a237bb749649f9a8dfcbccfeb8ad52d6c92ede3ee078d32f9977fe54493"
+  },
+  "adapter_cpu_sha": "69c6007859ff8bc5c5a35563a4de54798e7b128c7fa04aa12c464d5d9feb9cd6",
+  "controls": {
+    "nllb-100": "ac82741dacf2d9bfd9e64bd384c378be560968864d69708f430f500616756bd8",
+    "nllb-control": "ac89770cb8672b43f0ed37e346a432d612b2453882609939be271e89e6b75bb3",
+    "opus-100": "43566bddec5d78c1e9b63cbcb11ff2ff90e674d09a8ac8741a201656d687371a",
+    "opus-control": "86935aee9b7cbf2c70b73f0d3cbadcd7d10059a81eee2280c046ba896b80d85a"
+  },
+  "development_order": "d35a10d99dd57109cddba138de58e8fc58426e45929ec7c53f5e30a4deb1c943",
+  "frozen_cpu_weights_digest": "ba4a5fc1fe4a76dfc7f2f318efa3a5c086e755ba5c3ec1b5ba2c7ef3d67102fe",
+  "locks": {
+    "controls.json": "7875bb17f5ded07d4e4e4d612a520a38eebf4bca963bd0630196ec798ef90d1f",
+    "inputs.json": "dd072ec0bc0d0fcc659dfa2c7efb89df3197fed0bb1500c00e9251c16fa6f28a",
+    "inputs.py": "529bbc877f31aee4476de7bac7bde10623cd8af2f7456ae729311e63938869ed",
+    "plan.md": "0a40ec258509ba2b797aedf85abe26fdeb915e2d3ec0e9562de7886f2d35df76",
+    "replay.py": "b36c4ec98c3dacd6a72fbc0ddf287d01896c90a3376723bda90dcd0b95432cb0",
+    "resume.py": "1fbf5cf0e07e6f4f22c987689cd702b57ad3db147b03f20eec32f947091fad1e",
+    "sample.json": "0ed3506b6069c78f794612e0dc7f092fa6963bce5998f47b9ef0ed87b64bbbb4",
+    "stats.py": "5603e47076c85e14394dddbea8c1f17af382537cd44e4ede5a38c0a9c5ae495b",
+    "trial.py": "b4efa2c6dd1b6d71e503c6f171238b6d4bd36ac7dbcc0d29e7a236928c53840d"
+  },
+  "prediction_files": {
+    "nllb-100": "ac82741dacf2d9bfd9e64bd384c378be560968864d69708f430f500616756bd8",
+    "nllb-100-new": "0a71286fd02313a0e4ed062ad57ee900a96dcf554f003d7922466f01adeebb43",
+    "nllb-control": "ac89770cb8672b43f0ed37e346a432d612b2453882609939be271e89e6b75bb3",
+    "nllb-control-new": "75e613fe1284cc134967807d092304af8879ab5a1e318d76139340d4212df74f",
+    "opus-100": "43566bddec5d78c1e9b63cbcb11ff2ff90e674d09a8ac8741a201656d687371a",
+    "opus-100-new": "69c6007859ff8bc5c5a35563a4de54798e7b128c7fa04aa12c464d5d9feb9cd6",
+    "opus-control": "86935aee9b7cbf2c70b73f0d3cbadcd7d10059a81eee2280c046ba896b80d85a",
+    "opus-control-new": "9bb6c5ac9d22d22f8f3b9f7ea8add5c9b68f1088959359034a67618a092aa697"
+  },
+  "repo": "5aec082f767b433d9aeb16647918cc8d6c44b443",
+  "source_model": {
+    "nllb": {
+      "files": {
+        "config.json": "f9b4081d3d108e9d06532ea8d92b932c04ed3a15ff2f87e6982f8e14db51fbc5",
+        "generation_config.json": "0bb604cdb8392649176935a447ce994128f170a6908c135a17d0e3dfb8113cb2",
+        "pytorch_model.bin": "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42",
+        "sentencepiece.bpe.model": "14bb8dfb35c0ffdea7bc01e56cea38b9e3d5efcdcb9c251d6b40538e1aab555a",
+        "special_tokens_map.json": "992bd4ed610d644d6823081937bcc91bb8878dd556cea4ae5327f2480361330e",
+        "tokenizer.json": "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665",
+        "tokenizer_config.json": "d1aa8c3697d3e35674f97b5b7e9c99d22b010f528e80140257d97316be90d044"
+      },
+      "model": "facebook/nllb-200-distilled-600M",
+      "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d"
+    },
+    "opus": {
+      "files": {
+        "config.json": "89368ef76ea89581025cdf605caac75b8a22af2c1a90ec57c8a5001f10537eeb",
+        "generation_config.json": "e5cccf365761fb31175fc978a75f5e857a822f173d0e447aa3a25d7cbcda15a4",
+        "pytorch_model.bin": "e743c3070f61f477cb62fe95ef2c9be2e77f3e488cb6b8030ff8a19e8295c87d",
+        "source.spm": "bbd1f495eea99c8e21ae086d9146e0fa7b096c3dfdd9ba07ab8b631889df5c9b",
+        "target.spm": "678f2a1177d8389f67b66299762dcc4fc567e89b07e212ba91b0c56daecf47ce",
+        "tokenizer_config.json": "51c3c3260d27cb7c4d11d0c53752b8fe87f2367129d7636fa917ce588b97306c",
+        "vocab.json": "0d70d89fee4a8b4ef99a56d712163baadcabd5600a597f71515547ee70306329"
+      },
+      "model": "Helsinki-NLP/opus-mt-de-en",
+      "revision": "1a922f3b32a8e809e17a47d4b32142d8105924e5"
+    }
+  },
+  "sources": {
+    "meyer-dev.jsonl": "f5ed761bf4e3a3ba5ff36481bf573cd3d40807624297ecca39ecbda5959e1f72",
+    "meyer-train.jsonl": "9dba1e0e085f51e9d2cd086a930dffa276508e58b11a7b27a1f7b6f2901d9d4d"
+  }
+}

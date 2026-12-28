@@ -1,0 +1,74 @@
+{
+  "nllb-100": {
+    "any": 23,
+    "copy": 0,
+    "empty": 0,
+    "long": 3,
+    "possible_german": 0,
+    "repetition": 23,
+    "short": 0
+  },
+  "nllb-100-new": {
+    "any": 18,
+    "copy": 0,
+    "empty": 0,
+    "long": 2,
+    "possible_german": 0,
+    "repetition": 18,
+    "short": 0
+  },
+  "nllb-control": {
+    "any": 33,
+    "copy": 0,
+    "empty": 0,
+    "long": 12,
+    "possible_german": 0,
+    "repetition": 33,
+    "short": 0
+  },
+  "nllb-control-new": {
+    "any": 29,
+    "copy": 0,
+    "empty": 0,
+    "long": 8,
+    "possible_german": 0,
+    "repetition": 29,
+    "short": 0
+  },
+  "opus-100": {
+    "any": 10,
+    "copy": 0,
+    "empty": 0,
+    "long": 4,
+    "possible_german": 0,
+    "repetition": 10,
+    "short": 0
+  },
+  "opus-100-new": {
+    "any": 6,
+    "copy": 0,
+    "empty": 0,
+    "long": 3,
+    "possible_german": 0,
+    "repetition": 6,
+    "short": 0
+  },
+  "opus-control": {
+    "any": 16,
+    "copy": 0,
+    "empty": 0,
+    "long": 9,
+    "possible_german": 0,
+    "repetition": 16,
+    "short": 0
+  },
+  "opus-control-new": {
+    "any": 16,
+    "copy": 0,
+    "empty": 0,
+    "long": 7,
+    "possible_german": 0,
+    "repetition": 16,
+    "short": 0
+  }
+}
