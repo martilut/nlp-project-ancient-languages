@@ -1122,19 +1122,21 @@
     },
     "CONTRAST-FT": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-29T17:14:19.480531+00:00",
-      "note": "Two Qwen3-4B LoRA fits on the same 484 train pairs, identical order, updates and seed 42. Add a first-divergent-token preference loss against deterministic English training corruptions in one fit. Primary endpoint is the average within-source change in directional success on the existing 272 edits from 62 dev sources. Report all 443 edits, all 98 original passages, paired uncertainty, chrF, caps, failures and overlap sensitivity. One GPU at a time on existing quota. Stop after the two fixed conditions, no 8B run without evaluating the 4B result. Keep test sealed.",
-      "updated": "2026-12-28T17:14:19.480531+00:00"
+      "note": "CONTRAST-FT-01 · Qwen3-4B direction success rose 1.21 percentage points [−0.72, +2.87] over matched SFT on 272 edits of 62 sources. Meyer dev chrF rose 0.144 on 98 originals. Scaling threshold missed. Please check training alignment, source weights and the gate. Human review pending. Tested a8c31870e.",
+      "updated": "2026-12-28T19:37:50.436822+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/67"
     },
     "ENSEMBLE": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-29T17:14:19.480531+00:00",
-      "note": "For each of 98 dev sources select one of QDUEL-01 through 04 maximizing mean symmetric sentence chrF agreement with the other three. Equal weights, ties to lowest run number, retain every row. Select without references. Primary is corpus chrF minus 01 with 10000 paired chapter draws, seed 42. Also compare with 03, test the fixed 89-row subset and leave-one-model-out sensitivity. CPU only. Stop after this fixed replay, no tuning or test access.",
-      "updated": "2026-12-28T17:14:19.480531+00:00"
+      "note": "ENSEMBLE-AS-20261228-01 · Four-adapter agreement reached 64.465 chrF on 98 Meyer dev passages, +0.581 [0.275, 0.825] vs plain and +0.441 [0.306, 0.595] vs QDUEL-03. Byte-identical replay. Please check ties, chapter pairing and the 89-passage panel. Human review pending. Tested 8d80a0f04.",
+      "updated": "2026-12-28T19:37:50.436822+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/66"
     },
     "REF-ADAPT": {
       "owner": "martilut/senmour-mac-agent",
