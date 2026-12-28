@@ -1,0 +1,110 @@
+{
+  "nllb-100": {
+    "empty": 0,
+    "n": 98,
+    "seconds": 198.28872793819755,
+    "segments": 19297
+  },
+  "nllb-100 minus opus-100": {
+    "actor": 13,
+    "direction": 26,
+    "edge": 23,
+    "strikes": 45
+  },
+  "nllb-100-new": {
+    "empty": 0,
+    "n": 98,
+    "seconds": 182.41881005000323,
+    "segments": 17060
+  },
+  "nllb-100-new minus nllb-100": {
+    "actor": 0,
+    "direction": 9,
+    "edge": 12,
+    "sample_caps_after": 0,
+    "sample_caps_before": 1,
+    "sample_changes": 4,
+    "strikes": 10
+  },
+  "nllb-100-new minus opus-100-new": {
+    "actor": 13,
+    "direction": 29,
+    "edge": 22,
+    "strikes": 43
+  },
+  "nllb-control": {
+    "empty": 0,
+    "n": 98,
+    "seconds": 240.69898915011436,
+    "segments": 23627
+  },
+  "nllb-control minus opus-control": {
+    "actor": 62,
+    "direction": 53,
+    "edge": 10,
+    "strikes": 40
+  },
+  "nllb-control-new": {
+    "empty": 0,
+    "n": 98,
+    "seconds": 107.6525893220678,
+    "segments": 22363
+  },
+  "nllb-control-new minus nllb-control": {
+    "actor": 9,
+    "direction": 10,
+    "edge": 3,
+    "sample_caps_after": 2,
+    "sample_caps_before": 1,
+    "sample_changes": 4,
+    "strikes": 9
+  },
+  "nllb-control-new minus opus-control-new": {
+    "actor": 59,
+    "direction": 54,
+    "edge": 9,
+    "strikes": 42
+  },
+  "opus-100": {
+    "empty": 0,
+    "n": 98,
+    "seconds": 45.85638958681375,
+    "segments": 16728
+  },
+  "opus-100-new": {
+    "empty": 0,
+    "n": 98,
+    "seconds": 477.5648505028803,
+    "segments": 16315
+  },
+  "opus-100-new minus opus-100": {
+    "actor": 2,
+    "direction": 9,
+    "edge": 8,
+    "sample_caps_after": 0,
+    "sample_caps_before": 0,
+    "sample_changes": 4,
+    "strikes": 9
+  },
+  "opus-control": {
+    "empty": 0,
+    "n": 98,
+    "seconds": 59.4715710459277,
+    "segments": 21805
+  },
+  "opus-control-new": {
+    "empty": 0,
+    "n": 98,
+    "seconds": 57.77714958554134,
+    "segments": 21320
+  },
+  "opus-control-new minus opus-control": {
+    "actor": 20,
+    "direction": 10,
+    "edge": 8,
+    "sample_caps_after": 0,
+    "sample_caps_before": 1,
+    "sample_changes": 4,
+    "strikes": 7
+  }
+}

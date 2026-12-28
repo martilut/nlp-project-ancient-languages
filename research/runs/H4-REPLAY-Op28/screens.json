@@ -1,0 +1,158 @@
+{
+  "letters123": {
+    "empty": 0,
+    "n": 98,
+    "seconds": 42.22165025072172,
+    "segments": 15664
+  },
+  "letters123 minus opus-s123": {
+    "actor": 7,
+    "direction": 10,
+    "edge": 5,
+    "strikes": 10
+  },
+  "letters123 minus random123": {
+    "actor": 9,
+    "direction": 7,
+    "edge": 10,
+    "strikes": 11
+  },
+  "letters123 minus replay123": {
+    "actor": 8,
+    "direction": 6,
+    "edge": 7,
+    "strikes": 8
+  },
+  "letters7": {
+    "empty": 0,
+    "n": 98,
+    "seconds": 35.62981534283608,
+    "segments": 12980
+  },
+  "letters7 minus opus-s7": {
+    "actor": 6,
+    "direction": 14,
+    "edge": 9,
+    "strikes": 6
+  },
+  "letters7 minus random7": {
+    "actor": 7,
+    "direction": 13,
+    "edge": 6,
+    "strikes": 7
+  },
+  "letters7 minus replay7": {
+    "actor": 5,
+    "direction": 12,
+    "edge": 6,
+    "strikes": 10
+  },
+  "opus-100": {
+    "empty": 0,
+    "n": 98,
+    "seconds": 45.85638958681375,
+    "segments": 16728
+  },
+  "opus-letters": {
+    "empty": 0,
+    "n": 98,
+    "seconds": 39.74964889057446,
+    "segments": 14320
+  },
+  "opus-letters minus opus-100": {
+    "actor": 8,
+    "direction": 8,
+    "edge": 10,
+    "strikes": 10
+  },
+  "opus-letters minus opus-replay": {
+    "actor": 5,
+    "direction": 9,
+    "edge": 8,
+    "strikes": 6
+  },
+  "opus-replay": {
+    "empty": 0,
+    "n": 98,
+    "seconds": 41.86402597010601,
+    "segments": 14862
+  },
+  "opus-replay minus opus-100": {
+    "actor": 8,
+    "direction": 7,
+    "edge": 11,
+    "strikes": 7
+  },
+  "opus-s123": {
+    "empty": 0,
+    "n": 98,
+    "seconds": 41.826837964588776,
+    "segments": 14926
+  },
+  "opus-s7": {
+    "empty": 0,
+    "n": 98,
+    "seconds": 39.238870702683926,
+    "segments": 14057
+  },
+  "random123": {
+    "empty": 0,
+    "n": 98,
+    "seconds": 43.768284514546394,
+    "segments": 15980
+  },
+  "random123 minus opus-s123": {
+    "actor": 7,
+    "direction": 11,
+    "edge": 9,
+    "strikes": 10
+  },
+  "random7": {
+    "empty": 0,
+    "n": 98,
+    "seconds": 36.528422410134226,
+    "segments": 13502
+  },
+  "random7 minus opus-s7": {
+    "actor": 6,
+    "direction": 15,
+    "edge": 7,
+    "strikes": 7
+  },
+  "replay123": {
+    "empty": 0,
+    "n": 98,
+    "seconds": 43.3099059346132,
+    "segments": 16277
+  },
+  "replay123 minus opus-s123": {
+    "actor": 7,
+    "direction": 13,
+    "edge": 8,
+    "strikes": 13
+  },
+  "replay123 minus random123": {
+    "actor": 4,
+    "direction": 11,
+    "edge": 6,
+    "strikes": 10
+  },
+  "replay7": {
+    "empty": 0,
+    "n": 98,
+    "seconds": 36.3705709152855,
+    "segments": 13681
+  },
+  "replay7 minus opus-s7": {
+    "actor": 6,
+    "direction": 12,
+    "edge": 10,
+    "strikes": 10
+  },
+  "replay7 minus random7": {
+    "actor": 6,
+    "direction": 7,
+    "edge": 6,
+    "strikes": 5
+  }
+}

@@ -6,6 +6,85 @@
     "text": "Mean tuned chrF was 63.78 (sample SD 0.91) versus 44.72 for the matched base. The mean paired gain was 19.06 [16.34, 20.95] across seven chapters. All three seeds improved. The chapter interval holds the three training seeds fixed."
   },
   {
+    "category": "Exploratory · LARGE-FT",
+    "date": "27 Dec 2026",
+    "title": "Qwen3-8B reached 65.95 chrF after one Meyer epoch",
+    "text": "Qwen3-8B improved from 46.85 to 65.95 chrF, a paired gain of 19.10 [16.64, 21.03]. Automated relation F1 rose from 0.616 to 0.914. All 98 passages had nonempty, uncapped predictions. One seed and one reference limit generalization."
+  },
+  {
+    "category": "Exploratory · REF-MEYER",
+    "date": "27 Dec 2026",
+    "title": "Short ReF continuation showed no clear gain after Meyer tuning",
+    "text": "Qwen3-4B scored 56.23 chrF after ReF then Meyer versus 56.14 for Meyer alone and 56.86 after shuffled ReF. The paired change versus Meyer alone was +0.09 [−2.20, +2.39]. One seed and 64 extra updates leave longer continuation untested."
+  },
+  {
+    "category": "Exploratory · P5",
+    "date": "25 Dec 2026",
+    "title": "Short ReF continuation reduced Qwen3-4B transfer",
+    "text": "Qwen3-4B scored 45.89 chrF untuned, 45.37 after 64 ReF updates and 45.07 with shuffled tokens. The ReF difference versus base was −0.52 [−0.81, −0.22] across seven Meyer dev chapters. ReF beat shuffling by 0.30 [0.02, 0.61]. The English proxy improved in both arms. One seed and a short budget leave longer adaptation untested."
+  },
+  {
+    "category": "Exploratory · P5",
+    "date": "25 Dec 2026",
+    "title": "Short ReF continuation gives uncertain transfer",
+    "text": "Qwen3-0.6B moved from 14.14 to 15.09 chrF on 98 Meyer dev passages after 64 ReF updates. The paired chapter interval for the gain includes zero (−0.58 to +3.20). The shuffled control scored 11.41. BLEU fell and more generations reached the cap. This small pilot cannot establish transfer to the larger leaderboard models."
+  },
+  {
+    "category": "Exploratory · H3",
+    "date": "26 Dec 2026",
+    "title": "Bilingual BPE continuation shortened inputs but reduced translation quality",
+    "text": "Adding 128 merges reduced German dev source tokens from 21,740 to 18,642 (14.25%). Qwen3-4B fell from 56.34 to 52.37 chrF, a paired change of −3.98 [−5.33, −2.05]. English nats per byte rose from 0.8070 to 0.8081 on one document. This tests one initialization and one training budget."
+  },
+  {
+    "category": "CPU-06 · Exploratory",
+    "date": "27 Dec 2026",
+    "title": "Track terminology acquisition",
+    "text": "Qwen recovered 282 of 325 reference cues after tuning, up from 156. It gained 138 and lost 12. OPUS rose from 94 to 257. These are endpoint matches. TERM-ARCHIVE needs intermediate predictions to track acquisition.",
+    "evidence": "research/runs/CPU-06/report.md"
+  },
+  {
+    "category": "CPU-07 · Exploratory",
+    "date": "27 Dec 2026",
+    "title": "Separate style and technical wording",
+    "text": "Qwen gained 13.00 chrF. Pronoun mapping reduced the gap to 10.69, and removing terminology as well left 8.82. OPUS retained 16.84 of 20.55. Pronouns can encode roles, so this cannot isolate style causally.",
+    "evidence": "research/runs/CPU-07/report.md"
+  },
+  {
+    "category": "CPU-08 · Exploratory",
+    "date": "27 Dec 2026",
+    "title": "Find contrasting historical contexts",
+    "text": "Training passages yielded 12 same-spelling contrasts across nine families. Eight had recurring contexts on both sides. Different English cues suggest candidates for expert review, with senses still unconfirmed.",
+    "evidence": "research/runs/CPU-08/report.md"
+  },
+  {
+    "category": "CPU-09 · Exploratory",
+    "date": "27 Dec 2026",
+    "title": "Protect technical spellings",
+    "text": "Aligned protection restored 356 of 357 changed candidate tokens for N1 and 461 of 465 for N2. Five tokens in unequal spans remain unresolved. Translation effects are untested.",
+    "evidence": "research/runs/CPU-09/report.md"
+  },
+  {
+    "category": "CPU-10 · Exploratory",
+    "date": "27 Dec 2026",
+    "title": "Detect near-identical contradictions",
+    "text": "Of 443 synthetic edits, 396 had spelling controls across 77 passages. These 396 pairs gave character TF-IDF AUC 0.856 and word AUC 0.433. Typed rules scored 1.0 by construction. Natural contradictions need independent labels.",
+    "evidence": "research/runs/CPU-10/report.md"
+  },
+  {
+    "category": "CPU-11 · Exploratory",
+    "date": "27 Dec 2026",
+    "title": "Compare terminology across historical sources",
+    "text": "Mean masked context cosine with Meyer was 0.443 for Augsburg, 0.541 for Kraków and 0.348 for ReF. Only 6, 23 and 27 families qualified respectively. Unequal support confounds source comparisons.",
+    "evidence": "research/runs/CPU-11/report.md"
+  },
+  {
+    "category": "CPU-12 · Exploratory",
+    "date": "27 Dec 2026",
+    "title": "Pilot fencing fidelity scoring and offline annotation",
+    "text": "The lexical score preferred the style edit on 268 of 344 pairs, versus 112 for chrF. It missed all 76 actor substitutions. The 107-item offline packet is ready for human review.",
+    "evidence": "research/runs/CPU-12/report.md"
+  },
+  {
     "category": "CPU-02 · Exploratory",
     "date": "26 Dec 2026",
     "title": "Spelling beat masked context for six rendering probes",
@@ -69,12 +148,6 @@
     "evidence": "research/runs/QDUEL-01/comparison.md"
   },
   {
-    "category": "Exploratory · LARGE-FT",
-    "date": "27 Dec 2026",
-    "title": "Qwen3-8B reached 65.95 chrF after one Meyer epoch",
-    "text": "Qwen3-8B improved from 46.85 to 65.95 chrF, a paired gain of 19.10 [16.64, 21.03]. Automated relation F1 rose from 0.616 to 0.914. All 98 passages had nonempty, uncapped predictions. One seed and one reference limit generalization."
-  },
-  {
     "category": "F1 · F3",
     "title": "Fine-tuned Qwen leads on Meyer",
     "text": "On 98 passages Qwen rose from 44.73 to 57.73 chrF and OPUS-MT from 27.37 to 47.92. Both used 484 training pairs. Garber is the sole reference.",
@@ -108,6 +181,13 @@
     "text": "The annotation pilot found mixed effects of adding German parallels. Score technical meaning and quotation accuracy separately.",
     "date": "23 Dec 2026",
     "evidence": "research/runs/C3-AngrySigma-20261223-01/report.md"
+  },
+  {
+    "category": "LIMITS · Exploratory",
+    "date": "28 Dec 2026",
+    "evidence": "research/runs/LIMITS-Op28/report.md",
+    "text": "Adapted OPUS gained 4.09 chrF and adapted NLLB gained 3.75. The whole and packed rankings agree on point estimates. Budget and context changed together. Reader checks remain open.",
+    "title": "Sentence packing raised all four development scores"
   },
   {
     "category": "Decision",
@@ -162,6 +242,13 @@
     "date": "23 Dec 2026",
     "title": "Which adaptation actually transfers?",
     "text": "Compare tokenizer extension, synthetic supervision and linguistic boundaries in separate controlled runs. Compression alone cannot show meaning preservation."
+  },
+  {
+    "category": "REPLAY · Exploratory",
+    "date": "28 Dec 2026",
+    "evidence": "research/runs/H4-REPLAY-Op28/report.md",
+    "text": "Letters minus matched replay was −0.49, −1.34 and −0.70 chrF at 42, 7 and 123. Two paired chapter intervals include zero. Random replay led letters in both new fits. Human review remains open.",
+    "title": "Matched Meyer replay led synthetic correspondence at three seeds"
   },
   {
     "category": "Exploratory · H7",

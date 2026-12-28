@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Meyer · Reading desk</title>
+<style>
+:root{color-scheme:dark;--bg:#11151b;--panel:#1a222d;--rule:#3b4959;--muted:#b3bfce;--accent:#92dfc6;--warm:#ffab87}
+*{box-sizing:border-box}body{margin:0 auto;background:var(--bg);color:#f0eee7;font:16px/1.5 system-ui;max-width:1280px;padding:24px 4vw}
+header,nav,footer,.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}header,footer{justify-content:space-between}
+h1,h2{font:normal 36px Georgia;margin:6px 0}h2{font-size:26px}small,.tag{font:600 12px monospace;letter-spacing:.07em;color:var(--accent);text-transform:uppercase}
+p{margin:8px 0 16px}.note{font-size:14px;color:var(--muted)}
+nav{margin:18px 0;border-block:1px solid var(--rule);padding:14px 0}
+button,select,textarea,input{background:var(--panel);color:inherit;border:1px solid #718193;border-radius:6px;font:inherit;padding:9px 13px;max-width:100%}button{cursor:pointer}button:disabled{opacity:.5;cursor:default}
+button:hover:enabled,button[aria-pressed=true],.primary{background:var(--accent);color:var(--bg)}
+:focus-visible{outline:3px solid var(--warm);outline-offset:2px}
+main{display:grid;grid-template-columns:1.55fr 1fr;gap:22px;margin:18px 0}
+article,aside{background:var(--panel);padding:19px;border-radius:7px;border-top:2px solid var(--rule);margin-bottom:14px;min-width:0}
+article p{font:20px/1.65 Georgia;white-space:pre-wrap;overflow-wrap:anywhere;margin:10px 0 0}
+section{min-width:0}aside{align-self:start;border-color:var(--accent)}
+label{display:block;margin:10px 0;font-size:14px}label>*{margin-top:5px;width:100%;background:var(--bg)}
+textarea{resize:vertical;min-height:84px}mark{background:#63422d;color:#ffddad;border-radius:3px;padding:1px 2px}
+footer{padding:16px 0;border-top:1px solid var(--rule)}#status{color:var(--warm)}progress{accent-color:var(--accent);flex:1;min-width:90px}
+@media(max-width:780px){main{grid-template-columns:1fr;gap:0}body{padding:14px}nav{gap:6px}button{font-size:14px}article p{font-size:18px}}
+</style>
+<header><div><small>ENHG / Private · Offline</small><h1>Meyer reading desk</h1></div>
+<div class="row"><button id="load">Import answers</button><input id="file" type="file" accept=".json" hidden><button class="primary" id="save">Export answers</button></div></header>
+<p class="note">Work independently. Record disputed readings and cite the words that support your choice. Keep this file and your answers private. Nothing is sent online.</p>
+<nav id="tabs" aria-label="Review section"></nav>
+<div class="row"><select id="jump" aria-label="Choose item"></select><progress id="progress"></progress><span id="count"></span></div>
+<main><section id="sources"></section><aside><h2 id="heading"></h2><p id="guide" class="note"></p><div id="fields"></div><button id="complete"></button></aside></main>
+<footer><button id="prev">← Previous</button><span id="status" role="status"></span><button id="next">Next →</button></footer>
+<script id="data" type="application/json">PACKET_JSON</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), data=JSON.parse($('data').textContent), items=data.items;
+const key='meyer-'+data.id;
+let answers={},index=0,dirty=false;
+function valid(x){return x && x.packet===data.id && x.answers && !Array.isArray(x.answers)&&typeof x.answers==='object'&&Object.entries(x.answers).every(([i,a])=>String(+i)===i && items[i] && a && typeof a==='object' && !Array.isArray(a) && Object.entries(a).every(([k,v])=>k==='done'?typeof v==='boolean':items[i].fields.some(([name,opts])=>name===k&&typeof v==='string'&&(!v||!opts||opts.includes(v)))) && (!a.done||items[i].fields.every(([k])=>a[k]?.trim())))}
+try{const old=JSON.parse(localStorage.getItem(key));if(valid(old))answers=old.answers}catch{}
+function node(t,text){const e=document.createElement(t);e.textContent=text;return e}
+function state(){return {packet:data.id,answers}}
+function persist(){
+ dirty=true;
+ try{localStorage.setItem(key,JSON.stringify(state()));$('status').textContent='Saved locally · Export a backup'}
+ catch{$('status').textContent='Session only · Export before closing'}
+}
+function stats(){
+ const n=items.filter((_,i)=>answers[i]?.done).length;
+ $('progress').max=items.length;$('progress').value=n;$('count').textContent=n+' / '+items.length+' complete';
+ $('complete').textContent=answers[index]?.done?'Reopen item':'Mark reviewed';
+ $('jump').selectedOptions[0].textContent=label(index)
+}
+function label(i){return (answers[i]?.done?'✓ ':'')+items[i].label}
+function show(i){
+ index=i;const r=items[i],a=answers[i]??={};
+ $('tabs').replaceChildren();$('jump').replaceChildren();
+ for(const group of new Set(items.map(x=>x.group))){
+  let b=node('button',group);b.setAttribute('aria-pressed',group===r.group);b.onclick=()=>show(items.findIndex(x=>x.group===group));$('tabs').append(b)
+ }
+ items.forEach((v,j)=>{if(v.group===r.group)$('jump').add(new Option(label(j),j,false,j===i))});
+ $('sources').replaceChildren();$('fields').replaceChildren();
+ for(const [name,text,span] of r.sources){
+  const card=node('article',''),p=node('p','');card.append(node('small',name));
+  if(span){p.append(text.slice(0,span[0]),node('mark',text.slice(...span)),text.slice(span[1]))}else p.textContent=text;
+  card.append(p);$('sources').append(card)
+ }
+ $('heading').textContent=r.group;$('guide').textContent=r.guide;
+ for(const [name,opts] of r.fields){
+  const l=node('label',name),e=document.createElement(opts?'select':'textarea');
+  if(opts){e.add(new Option('Choose…',''));for(const s of opts)e.add(new Option(s,s))}
+  e.value=a[name]||'';e.oninput=()=>{a[name]=e.value;a.done=false;persist();stats()};
+  l.append(e);$('fields').append(l)
+ }
+ $('prev').disabled=i===0;$('next').disabled=i===items.length-1;stats()
+}
+$('jump').onchange=e=>show(+e.target.value);
+$('complete').onclick=()=>{
+ const a=answers[index];
+ if(!a.done && items[index].fields.some(([k])=>!a[k]?.trim())){$('status').textContent='Complete all fields, including uncertainty.';return}
+ a.done=!a.done;persist();stats()
+};
+$('prev').onclick=()=>show(index-1);$('next').onclick=()=>show(index+1);
+$('save').onclick=()=>{const a=node('a','');a.href=URL.createObjectURL(new Blob([JSON.stringify(state(),null,2)],{type:'application/json'}));a.download='meyer-answers-'+data.id+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000);dirty=false};
+$('load').onclick=()=>$('file').click();
+$('file').onchange=async e=>{
+ const file=e.target.files[0];if(!file)return;
+ try{const x=JSON.parse(await file.text());if(!valid(x))throw Error();
+ if(!Object.values(answers).some(a=>Object.keys(a).length)||confirm('Replace the current answers? Export first to keep them.')){answers=x.answers;persist();show(index)}}
+ catch{$('status').textContent='Invalid answers or different packet.'}e.target.value=''
+};
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=true}};
+$('status').textContent='Export before closing';show(0);
+</script></html>

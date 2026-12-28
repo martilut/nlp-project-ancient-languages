@@ -1,0 +1,22 @@
+{
+  "arm_seconds": {
+    "nllb-100": 191.1333806347102,
+    "nllb-control": 116.15873522823676,
+    "opus-control": 66.6790868723765
+  },
+  "whole_operation": {
+    "cuda": "13.0",
+    "end": "2026-12-28T12:56:13.959872Z",
+    "failed": 0,
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "gpu_count": 1,
+    "hf": "4.57.6",
+    "job_seconds": 1023.246794,
+    "precision": "float32",
+    "retries": 0,
+    "seconds_setup_return_queue_excluded": 270.3089510921503,
+    "start": "2026-12-28T12:39:10.713078Z",
+    "torch": "2.14.0+cu130",
+    "yt_weight": 1
+  }
+}

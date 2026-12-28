@@ -1,0 +1,15 @@
+{
+  "forms": 12,
+  "pairs_with_repeated_context": 8,
+  "families": {
+    "fechten": 1,
+    "sterck": 2,
+    "klinge": 1,
+    "winden": 2,
+    "stueck": 1,
+    "schneide": 1,
+    "bloss": 2,
+    "zucken": 1,
+    "hau": 1
+  }
+}

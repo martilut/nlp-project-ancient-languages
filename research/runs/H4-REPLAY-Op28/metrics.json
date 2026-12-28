@@ -1,0 +1,994 @@
+{
+  "arms": {
+    "letters123": {
+      "BLEU": 21.478727647751892,
+      "cap": 2,
+      "chrF": 48.43685823303541,
+      "chrFpp": 46.977954025998216,
+      "duplicate": 14,
+      "empty": 0,
+      "predict_seconds": 42.22165025072172,
+      "proxy": {
+        "action": {
+          "added": 27,
+          "missing": 1,
+          "present": 64
+        },
+        "actor": {
+          "added": 4,
+          "missing": 53,
+          "present": 86
+        },
+        "direction": {
+          "added": 3,
+          "missing": 9,
+          "present": 73
+        },
+        "edge": {
+          "added": 18,
+          "missing": 0,
+          "present": 27
+        }
+      },
+      "repeat8_rows": 14,
+      "screen": {
+        "flagged": 7,
+        "flagged_segments": 19,
+        "repeats": 14
+      },
+      "segments_generated": 15664,
+      "short": 0
+    },
+    "letters7": {
+      "BLEU": 21.05083679016889,
+      "cap": 0,
+      "chrF": 48.15197892354915,
+      "chrFpp": 47.014292655716304,
+      "duplicate": 5,
+      "empty": 0,
+      "predict_seconds": 35.62981534283608,
+      "proxy": {
+        "action": {
+          "added": 24,
+          "missing": 2,
+          "present": 64
+        },
+        "actor": {
+          "added": 3,
+          "missing": 53,
+          "present": 86
+        },
+        "direction": {
+          "added": 2,
+          "missing": 5,
+          "present": 73
+        },
+        "edge": {
+          "added": 17,
+          "missing": 0,
+          "present": 27
+        }
+      },
+      "repeat8_rows": 5,
+      "screen": {
+        "flagged": 8,
+        "flagged_segments": 17,
+        "repeats": 5
+      },
+      "segments_generated": 12980,
+      "short": 1
+    },
+    "opus-100": {
+      "BLEU": 19.610218308146113,
+      "cap": 5,
+      "chrF": 46.40590336181994,
+      "chrFpp": 45.081264370796035,
+      "duplicate": 14,
+      "empty": 0,
+      "predict_seconds": 45.85638958681375,
+      "proxy": {
+        "action": {
+          "added": 26,
+          "missing": 1,
+          "present": 64
+        },
+        "actor": {
+          "added": 1,
+          "missing": 53,
+          "present": 86
+        },
+        "direction": {
+          "added": 4,
+          "missing": 9,
+          "present": 73
+        },
+        "edge": {
+          "added": 17,
+          "missing": 0,
+          "present": 27
+        }
+      },
+      "repeat8_rows": 14,
+      "screen": {
+        "flagged": 13,
+        "flagged_segments": 25,
+        "repeats": 14
+      },
+      "segments_generated": 16728,
+      "short": 0
+    },
+    "opus-letters": {
+      "BLEU": 21.158118123483987,
+      "cap": 1,
+      "chrF": 48.48107444861016,
+      "chrFpp": 47.22912944455133,
+      "duplicate": 11,
+      "empty": 0,
+      "predict_seconds": 39.74964889057446,
+      "proxy": {
+        "action": {
+          "added": 25,
+          "missing": 1,
+          "present": 64
+        },
+        "actor": {
+          "added": 1,
+          "missing": 53,
+          "present": 86
+        },
+        "direction": {
+          "added": 3,
+          "missing": 8,
+          "present": 73
+        },
+        "edge": {
+          "added": 16,
+          "missing": 0,
+          "present": 27
+        }
+      },
+      "repeat8_rows": 11,
+      "screen": {
+        "flagged": 10,
+        "flagged_segments": 16,
+        "repeats": 11
+      },
+      "segments_generated": 14320,
+      "short": 0
+    },
+    "opus-replay": {
+      "BLEU": 22.640497754189457,
+      "cap": 3,
+      "chrF": 48.968995954968456,
+      "chrFpp": 47.64652402474642,
+      "duplicate": 7,
+      "empty": 0,
+      "predict_seconds": 41.86402597010601,
+      "proxy": {
+        "action": {
+          "added": 26,
+          "missing": 1,
+          "present": 64
+        },
+        "actor": {
+          "added": 3,
+          "missing": 53,
+          "present": 86
+        },
+        "direction": {
+          "added": 4,
+          "missing": 6,
+          "present": 73
+        },
+        "edge": {
+          "added": 12,
+          "missing": 0,
+          "present": 27
+        }
+      },
+      "repeat8_rows": 7,
+      "screen": {
+        "flagged": 7,
+        "flagged_segments": 14,
+        "repeats": 7
+      },
+      "segments_generated": 14862,
+      "short": 0
+    },
+    "opus-s123": {
+      "BLEU": 21.036454271038714,
+      "cap": 1,
+      "chrF": 47.95761076578606,
+      "chrFpp": 46.51386324017054,
+      "duplicate": 12,
+      "empty": 0,
+      "predict_seconds": 41.826837964588776,
+      "proxy": {
+        "action": {
+          "added": 25,
+          "missing": 1,
+          "present": 64
+        },
+        "actor": {
+          "added": 2,
+          "missing": 53,
+          "present": 86
+        },
+        "direction": {
+          "added": 3,
+          "missing": 6,
+          "present": 73
+        },
+        "edge": {
+          "added": 18,
+          "missing": 0,
+          "present": 27
+        }
+      },
+      "repeat8_rows": 12,
+      "screen": {
+        "flagged": 12,
+        "flagged_segments": 26,
+        "repeats": 12
+      },
+      "segments_generated": 14926,
+      "short": 0
+    },
+    "opus-s7": {
+      "BLEU": 21.227399668383075,
+      "cap": 2,
+      "chrF": 47.261933350212615,
+      "chrFpp": 46.08473835131626,
+      "duplicate": 7,
+      "empty": 0,
+      "predict_seconds": 39.238870702683926,
+      "proxy": {
+        "action": {
+          "added": 25,
+          "missing": 2,
+          "present": 64
+        },
+        "actor": {
+          "added": 3,
+          "missing": 53,
+          "present": 86
+        },
+        "direction": {
+          "added": 3,
+          "missing": 7,
+          "present": 73
+        },
+        "edge": {
+          "added": 17,
+          "missing": 0,
+          "present": 27
+        }
+      },
+      "repeat8_rows": 7,
+      "screen": {
+        "flagged": 9,
+        "flagged_segments": 20,
+        "repeats": 7
+      },
+      "segments_generated": 14057,
+      "short": 2
+    },
+    "random123": {
+      "BLEU": 22.887287674219273,
+      "cap": 2,
+      "chrF": 49.480586395502705,
+      "chrFpp": 48.07604425743817,
+      "duplicate": 14,
+      "empty": 0,
+      "predict_seconds": 43.768284514546394,
+      "proxy": {
+        "action": {
+          "added": 26,
+          "missing": 0,
+          "present": 64
+        },
+        "actor": {
+          "added": 2,
+          "missing": 53,
+          "present": 86
+        },
+        "direction": {
+          "added": 4,
+          "missing": 7,
+          "present": 73
+        },
+        "edge": {
+          "added": 13,
+          "missing": 0,
+          "present": 27
+        }
+      },
+      "repeat8_rows": 14,
+      "screen": {
+        "flagged": 11,
+        "flagged_segments": 17,
+        "repeats": 14
+      },
+      "segments_generated": 15980,
+      "short": 0
+    },
+    "random7": {
+      "BLEU": 22.1259873051428,
+      "cap": 1,
+      "chrF": 48.268010043838196,
+      "chrFpp": 47.23227125421342,
+      "duplicate": 7,
+      "empty": 0,
+      "predict_seconds": 36.528422410134226,
+      "proxy": {
+        "action": {
+          "added": 24,
+          "missing": 2,
+          "present": 64
+        },
+        "actor": {
+          "added": 3,
+          "missing": 53,
+          "present": 86
+        },
+        "direction": {
+          "added": 3,
+          "missing": 9,
+          "present": 73
+        },
+        "edge": {
+          "added": 13,
+          "missing": 0,
+          "present": 27
+        }
+      },
+      "repeat8_rows": 7,
+      "screen": {
+        "flagged": 10,
+        "flagged_segments": 13,
+        "repeats": 7
+      },
+      "segments_generated": 13502,
+      "short": 1
+    },
+    "replay123": {
+      "BLEU": 22.74504009434397,
+      "cap": 4,
+      "chrF": 49.135835404852315,
+      "chrFpp": 47.72313929156625,
+      "duplicate": 12,
+      "empty": 0,
+      "predict_seconds": 43.3099059346132,
+      "proxy": {
+        "action": {
+          "added": 26,
+          "missing": 1,
+          "present": 64
+        },
+        "actor": {
+          "added": 4,
+          "missing": 53,
+          "present": 86
+        },
+        "direction": {
+          "added": 4,
+          "missing": 8,
+          "present": 73
+        },
+        "edge": {
+          "added": 13,
+          "missing": 0,
+          "present": 27
+        }
+      },
+      "repeat8_rows": 12,
+      "screen": {
+        "flagged": 11,
+        "flagged_segments": 22,
+        "repeats": 12
+      },
+      "segments_generated": 16277,
+      "short": 0
+    },
+    "replay7": {
+      "BLEU": 22.594007305270775,
+      "cap": 1,
+      "chrF": 49.4948389097144,
+      "chrFpp": 48.283995633100204,
+      "duplicate": 5,
+      "empty": 0,
+      "predict_seconds": 36.3705709152855,
+      "proxy": {
+        "action": {
+          "added": 25,
+          "missing": 1,
+          "present": 64
+        },
+        "actor": {
+          "added": 3,
+          "missing": 53,
+          "present": 86
+        },
+        "direction": {
+          "added": 4,
+          "missing": 6,
+          "present": 73
+        },
+        "edge": {
+          "added": 14,
+          "missing": 0,
+          "present": 27
+        }
+      },
+      "repeat8_rows": 5,
+      "screen": {
+        "flagged": 8,
+        "flagged_segments": 10,
+        "repeats": 5
+      },
+      "segments_generated": 13681,
+      "short": 0
+    }
+  },
+  "changes": {
+    "123": {
+      "action": 8,
+      "edge": 7,
+      "side": 3
+    },
+    "42": {
+      "action": 6,
+      "edge": 8,
+      "side": 3
+    },
+    "7": {
+      "action": 10,
+      "edge": 6,
+      "side": 2
+    }
+  },
+  "diagnostic_fixed_seed_mean": {
+    "all": {
+      "delta_chrF": -0.8432528881134852,
+      "draws": 10000,
+      "interval95": [
+        -1.2928505329711062,
+        -0.22341401308869516
+      ],
+      "leave_one_range": [
+        -1.103769721419636,
+        -0.7152067023221894
+      ],
+      "seed": 42
+    },
+    "without_overlap": {
+      "delta_chrF": -1.0869061063293965,
+      "draws": 10000,
+      "interval95": [
+        -1.3417375710403452,
+        -0.8074922028107115
+      ],
+      "leave_one_range": [
+        -1.1708877740523889,
+        -1.0053485888579037
+      ],
+      "seed": 42
+    }
+  },
+  "paired": {
+    "letters123 minus opus-s123": {
+      "delta_chrF": 0.4792474672493512,
+      "draws": 10000,
+      "interval95": [
+        0.33104183099510465,
+        0.6531283737436269
+      ],
+      "leave_one_range": [
+        0.41002618857764617,
+        0.514524355896171
+      ],
+      "seed": 42
+    },
+    "letters123 minus random123": {
+      "delta_chrF": -1.0437281624672963,
+      "draws": 10000,
+      "interval95": [
+        -3.3371716001406737,
+        1.3805815262834358
+      ],
+      "leave_one_range": [
+        -2.0253627892867954,
+        0.04563910982555086
+      ],
+      "seed": 42
+    },
+    "letters123 minus replay123": {
+      "delta_chrF": -0.6989771718169067,
+      "draws": 10000,
+      "interval95": [
+        -1.9439979535066172,
+        1.6116118877252674
+      ],
+      "leave_one_range": [
+        -1.683864898623007,
+        -0.13599182869828041
+      ],
+      "seed": 42
+    },
+    "letters7 minus opus-s7": {
+      "delta_chrF": 0.8900455733365362,
+      "draws": 10000,
+      "interval95": [
+        -0.7078985134553548,
+        2.5481325914224655
+      ],
+      "leave_one_range": [
+        -0.05939039725116402,
+        1.2081021685382893
+      ],
+      "seed": 42
+    },
+    "letters7 minus random7": {
+      "delta_chrF": -0.11603112028904405,
+      "draws": 10000,
+      "interval95": [
+        -1.384968891060069,
+        1.6291157704256547
+      ],
+      "leave_one_range": [
+        -0.9272360820641339,
+        0.39700492909115326
+      ],
+      "seed": 42
+    },
+    "letters7 minus replay7": {
+      "delta_chrF": -1.3428599861652515,
+      "draws": 10000,
+      "interval95": [
+        -2.137607917895288,
+        -0.8147193504452883
+      ],
+      "leave_one_range": [
+        -1.6242030342391232,
+        -1.1709807854488687
+      ],
+      "seed": 42
+    },
+    "opus-letters minus opus-100": {
+      "delta_chrF": 2.0751710867902204,
+      "draws": 10000,
+      "interval95": [
+        0.8797562064547023,
+        2.803353989071688
+      ],
+      "leave_one_range": [
+        1.7726860803286826,
+        2.5164580447464218
+      ],
+      "seed": 42
+    },
+    "opus-letters minus opus-replay": {
+      "delta_chrF": -0.48792150635829756,
+      "draws": 10000,
+      "interval95": [
+        -1.393711668674231,
+        0.5222856625869099
+      ],
+      "leave_one_range": [
+        -0.865474602452295,
+        -0.16135401380377346
+      ],
+      "seed": 42
+    },
+    "opus-replay minus opus-100": {
+      "delta_chrF": 2.563092593148518,
+      "draws": 10000,
+      "interval95": [
+        1.130472305761201,
+        3.7644562023071586
+      ],
+      "leave_one_range": [
+        2.0107010872119346,
+        2.8709400177153057
+      ],
+      "seed": 42
+    },
+    "random123 minus opus-s123": {
+      "delta_chrF": 1.5229756297166475,
+      "draws": 10000,
+      "interval95": [
+        -0.9700088142234289,
+        3.8959745050460715
+      ],
+      "leave_one_range": [
+        0.42147634161049297,
+        2.5354350265926655
+      ],
+      "seed": 42
+    },
+    "random7 minus opus-s7": {
+      "delta_chrF": 1.0060766936255803,
+      "draws": 10000,
+      "interval95": [
+        -1.7361459079958763,
+        2.9476215817521307
+      ],
+      "leave_one_range": [
+        0.13678464401391466,
+        2.135338250602423
+      ],
+      "seed": 42
+    },
+    "replay123 minus opus-s123": {
+      "delta_chrF": 1.1782246390662579,
+      "draws": 10000,
+      "interval95": [
+        -1.2094981012324908,
+        2.4663843326950214
+      ],
+      "leave_one_range": [
+        0.6505161845944514,
+        2.193937135928877
+      ],
+      "seed": 42
+    },
+    "replay123 minus random123": {
+      "delta_chrF": -0.3447509906503896,
+      "draws": 10000,
+      "interval95": [
+        -2.000850790765682,
+        0.894204857547301
+      ],
+      "leave_one_range": [
+        -1.0156309637395395,
+        0.4057021687492224
+      ],
+      "seed": 42
+    },
+    "replay7 minus opus-s7": {
+      "delta_chrF": 2.2329055595017877,
+      "draws": 10000,
+      "interval95": [
+        1.1283526224489435,
+        3.4613289891808776
+      ],
+      "leave_one_range": [
+        1.5648126369879591,
+        2.5324164099990583
+      ],
+      "seed": 42
+    },
+    "replay7 minus random7": {
+      "delta_chrF": 1.2268288658762074,
+      "draws": 10000,
+      "interval95": [
+        0.21470813849813197,
+        3.1103346985370166
+      ],
+      "leave_one_range": [
+        0.39707815939663504,
+        1.6998238651232853
+      ],
+      "seed": 42
+    }
+  },
+  "training": {
+    "letters123": {
+      "aux_input": 41278,
+      "aux_target": 28281,
+      "fit_seconds": 3.0584370200522244,
+      "main_seconds": 10.168114457279444,
+      "peak_bytes": 2673530880,
+      "predict_seconds": 42.33192138187587,
+      "seconds": 62.493336834944785,
+      "updates": 605
+    },
+    "letters7": {
+      "aux_input": 41278,
+      "aux_target": 28281,
+      "fit_seconds": 3.0346440048888326,
+      "main_seconds": 10.220444324892014,
+      "peak_bytes": 2672482304,
+      "predict_seconds": 35.7378727151081,
+      "seconds": 55.7309923809953,
+      "updates": 605
+    },
+    "random123": {
+      "aux_input": 31467,
+      "aux_target": 23794,
+      "fit_seconds": 3.0338404830545187,
+      "main_seconds": 10.204689708072692,
+      "peak_bytes": 2675128320,
+      "predict_seconds": 43.87702194461599,
+      "seconds": 63.83323246007785,
+      "updates": 605
+    },
+    "random7": {
+      "aux_input": 26977,
+      "aux_target": 20439,
+      "fit_seconds": 3.0160445561632514,
+      "main_seconds": 10.4103211928159,
+      "peak_bytes": 2674391040,
+      "predict_seconds": 36.636135906912386,
+      "seconds": 56.75581968994811,
+      "updates": 605
+    },
+    "replay123": {
+      "aux_input": 40670,
+      "aux_target": 29269,
+      "fit_seconds": 3.05595197994262,
+      "main_seconds": 10.070868098177016,
+      "peak_bytes": 2674366464,
+      "predict_seconds": 43.41717037325725,
+      "seconds": 63.420073823072016,
+      "updates": 605
+    },
+    "replay7": {
+      "aux_input": 40670,
+      "aux_target": 29269,
+      "fit_seconds": 3.0826757759787142,
+      "main_seconds": 10.141418260987848,
+      "peak_bytes": 2672482304,
+      "predict_seconds": 36.481032128911465,
+      "seconds": 56.61517757829279,
+      "updates": 605
+    }
+  },
+  "without_overlap": {
+    "letters123 minus opus-s123": {
+      "after": 47.38706448099282,
+      "before": 46.92915833911634,
+      "delta_chrF": 0.45790614187647805,
+      "draws": 10000,
+      "groups": 7,
+      "interval95": [
+        0.2897043815872422,
+        0.677326227512836
+      ],
+      "leave_one_range": [
+        0.3745300967597487,
+        0.5099353241741156
+      ],
+      "n": 89,
+      "seed": 42
+    },
+    "letters123 minus random123": {
+      "after": 47.38706448099282,
+      "before": 49.31299265311552,
+      "delta_chrF": -1.9259281721227026,
+      "draws": 10000,
+      "groups": 7,
+      "interval95": [
+        -3.963576211310148,
+        -0.5990479054702931
+      ],
+      "leave_one_range": [
+        -2.4458124326635655,
+        -0.9134236202252382
+      ],
+      "n": 89,
+      "seed": 42
+    },
+    "letters123 minus replay123": {
+      "after": 47.38706448099282,
+      "before": 48.86798799540702,
+      "delta_chrF": -1.4809235144142008,
+      "draws": 10000,
+      "groups": 7,
+      "interval95": [
+        -1.9543334896005362,
+        -0.5989788346507763
+      ],
+      "leave_one_range": [
+        -1.675476074930586,
+        -1.1979643838860383
+      ],
+      "n": 89,
+      "seed": 42
+    },
+    "letters7 minus opus-s7": {
+      "after": 47.03313943344011,
+      "before": 46.040979495003164,
+      "delta_chrF": 0.9921599384369486,
+      "draws": 10000,
+      "groups": 7,
+      "interval95": [
+        -0.7673103795203673,
+        2.861456933463458
+      ],
+      "leave_one_range": [
+        -0.04778671430047865,
+        1.3247927506565773
+      ],
+      "n": 89,
+      "seed": 42
+    },
+    "letters7 minus random7": {
+      "after": 47.03313943344011,
+      "before": 47.96565065799215,
+      "delta_chrF": -0.9325112245520373,
+      "draws": 10000,
+      "groups": 7,
+      "interval95": [
+        -1.4756124391895042,
+        -0.22453871412186288
+      ],
+      "leave_one_range": [
+        -1.2756177981067012,
+        -0.7409207112212712
+      ],
+      "n": 89,
+      "seed": 42
+    },
+    "letters7 minus replay7": {
+      "after": 47.03313943344011,
+      "before": 48.384924888836146,
+      "delta_chrF": -1.3517854553960333,
+      "draws": 10000,
+      "groups": 7,
+      "interval95": [
+        -2.215329351966588,
+        -0.7336016123272202
+      ],
+      "leave_one_range": [
+        -1.6742553295977345,
+        -1.1630834730854218
+      ],
+      "n": 89,
+      "seed": 42
+    },
+    "opus-letters minus opus-100": {
+      "after": 47.53481343376906,
+      "before": 45.30425165418619,
+      "delta_chrF": 2.230561779582871,
+      "draws": 10000,
+      "groups": 7,
+      "interval95": [
+        0.9574472312234121,
+        3.0000385749229466
+      ],
+      "leave_one_range": [
+        1.9107742965394081,
+        2.6697386341764897
+      ],
+      "n": 89,
+      "seed": 42
+    },
+    "opus-letters minus opus-replay": {
+      "after": 47.53481343376906,
+      "before": 47.962822782947015,
+      "delta_chrF": -0.4280093491779553,
+      "draws": 10000,
+      "groups": 7,
+      "interval95": [
+        -1.4244092852436339,
+        0.5814963164020952
+      ],
+      "leave_one_range": [
+        -0.822903959796264,
+        -0.07698392825420086
+      ],
+      "n": 89,
+      "seed": 42
+    },
+    "opus-replay minus opus-100": {
+      "after": 47.962822782947015,
+      "before": 45.30425165418619,
+      "delta_chrF": 2.6585711287608262,
+      "draws": 10000,
+      "groups": 7,
+      "interval95": [
+        1.1540658939782706,
+        3.957596046784907
+      ],
+      "leave_one_range": [
+        2.089583002420241,
+        3.0016238317805346
+      ],
+      "n": 89,
+      "seed": 42
+    },
+    "random123 minus opus-s123": {
+      "after": 49.31299265311552,
+      "before": 46.92915833911634,
+      "delta_chrF": 2.3838343139991807,
+      "draws": 10000,
+      "groups": 7,
+      "interval95": [
+        1.0059395309185106,
+        4.315904444605471
+      ],
+      "leave_one_range": [
+        1.4233589443993537,
+        2.9203801508578167
+      ],
+      "n": 89,
+      "seed": 42
+    },
+    "random7 minus opus-s7": {
+      "after": 47.96565065799215,
+      "before": 46.040979495003164,
+      "delta_chrF": 1.9246711629889859,
+      "draws": 10000,
+      "groups": 7,
+      "interval95": [
+        0.4563399422085652,
+        3.188446006666006
+      ],
+      "leave_one_range": [
+        1.2278310838062225,
+        2.2128971407367644
+      ],
+      "n": 89,
+      "seed": 42
+    },
+    "replay123 minus opus-s123": {
+      "after": 48.86798799540702,
+      "before": 46.92915833911634,
+      "delta_chrF": 1.9388296562906788,
+      "draws": 10000,
+      "groups": 7,
+      "interval95": [
+        0.9818845864806462,
+        2.464374789603262
+      ],
+      "leave_one_range": [
+        1.6725321020802895,
+        2.13810128855593
+      ],
+      "n": 89,
+      "seed": 42
+    },
+    "replay123 minus random123": {
+      "after": 48.86798799540702,
+      "before": 49.31299265311552,
+      "delta_chrF": -0.44500465770850184,
+      "draws": 10000,
+      "groups": 7,
+      "interval95": [
+        -2.5035018325314327,
+        0.9513432355308566
+      ],
+      "leave_one_range": [
+        -1.2478480487775272,
+        0.46328476018069153
+      ],
+      "n": 89,
+      "seed": 42
+    },
+    "replay7 minus opus-s7": {
+      "after": 48.384924888836146,
+      "before": 46.040979495003164,
+      "delta_chrF": 2.343945393832982,
+      "draws": 10000,
+      "groups": 7,
+      "interval95": [
+        1.1877969709394263,
+        3.699272756860033
+      ],
+      "leave_one_range": [
+        1.6264686152972558,
+        2.635444329798041
+      ],
+      "n": 89,
+      "seed": 42
+    },
+    "replay7 minus random7": {
+      "after": 48.384924888836146,
+      "before": 47.96565065799215,
+      "delta_chrF": 0.41927423084399607,
+      "draws": 10000,
+      "groups": 7,
+      "interval95": [
+        0.18008167844460132,
+        0.9419975915115373
+      ],
+      "leave_one_range": [
+        0.30798263176678375,
+        0.5749910775207567
+      ],
+      "n": 89,
+      "seed": 42
+    }
+  }
+}

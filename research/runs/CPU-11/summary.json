@@ -1,0 +1,596 @@
+{
+  "records": {
+    "meyer": 484,
+    "augsburg": 16,
+    "krakow": 119,
+    "ref": 189,
+    "before1500": 31,
+    "from1500": 80
+  },
+  "comparisons": {
+    "meyer_augsburg": {
+      "n": 6,
+      "mean": 0.442667,
+      "families": {
+        "sterck": {
+          "cosine": 0.3742,
+          "support": [
+            126,
+            5
+          ]
+        },
+        "winden": {
+          "cosine": 0.3614,
+          "support": [
+            54,
+            7
+          ]
+        },
+        "hau": {
+          "cosine": 0.4573,
+          "support": [
+            303,
+            7
+          ]
+        },
+        "ort": {
+          "cosine": 0.4775,
+          "support": [
+            92,
+            8
+          ]
+        },
+        "schneide": {
+          "cosine": 0.5101,
+          "support": [
+            196,
+            4
+          ]
+        },
+        "schwert": {
+          "cosine": 0.4755,
+          "support": [
+            128,
+            15
+          ]
+        }
+      }
+    },
+    "meyer_krakow": {
+      "n": 23,
+      "mean": 0.54083,
+      "families": {
+        "sterck": {
+          "cosine": 0.5902,
+          "support": [
+            126,
+            27
+          ]
+        },
+        "schwach": {
+          "cosine": 0.4501,
+          "support": [
+            25,
+            7
+          ]
+        },
+        "ochs": {
+          "cosine": 0.6145,
+          "support": [
+            31,
+            13
+          ]
+        },
+        "winden": {
+          "cosine": 0.6395,
+          "support": [
+            54,
+            25
+          ]
+        },
+        "binden": {
+          "cosine": 0.3703,
+          "support": [
+            31,
+            7
+          ]
+        },
+        "versetzen": {
+          "cosine": 0.6699,
+          "support": [
+            123,
+            28
+          ]
+        },
+        "zucken": {
+          "cosine": 0.2814,
+          "support": [
+            98,
+            4
+          ]
+        },
+        "stueck": {
+          "cosine": 0.6655,
+          "support": [
+            168,
+            28
+          ]
+        },
+        "hau": {
+          "cosine": 0.708,
+          "support": [
+            303,
+            67
+          ]
+        },
+        "oberhau": {
+          "cosine": 0.3173,
+          "support": [
+            42,
+            3
+          ]
+        },
+        "unterhau": {
+          "cosine": 0.2532,
+          "support": [
+            32,
+            3
+          ]
+        },
+        "ort": {
+          "cosine": 0.6684,
+          "support": [
+            92,
+            33
+          ]
+        },
+        "klinge": {
+          "cosine": 0.5157,
+          "support": [
+            197,
+            13
+          ]
+        },
+        "schneide": {
+          "cosine": 0.6371,
+          "support": [
+            196,
+            40
+          ]
+        },
+        "hut": {
+          "cosine": 0.7008,
+          "support": [
+            65,
+            26
+          ]
+        },
+        "schwert": {
+          "cosine": 0.7967,
+          "support": [
+            128,
+            95
+          ]
+        },
+        "zufechten": {
+          "cosine": 0.5538,
+          "support": [
+            95,
+            22
+          ]
+        },
+        "schlag": {
+          "cosine": 0.6403,
+          "support": [
+            70,
+            19
+          ]
+        },
+        "vor": {
+          "cosine": 0.6475,
+          "support": [
+            138,
+            42
+          ]
+        },
+        "nach": {
+          "cosine": 0.5964,
+          "support": [
+            231,
+            16
+          ]
+        },
+        "fechten": {
+          "cosine": 0.5859,
+          "support": [
+            105,
+            18
+          ]
+        },
+        "pflug": {
+          "cosine": 0.4295,
+          "support": [
+            10,
+            13
+          ]
+        },
+        "alber": {
+          "cosine": 0.1071,
+          "support": [
+            3,
+            8
+          ]
+        }
+      }
+    },
+    "meyer_ref": {
+      "n": 27,
+      "mean": 0.347826,
+      "families": {
+        "sterck": {
+          "cosine": 0.4206,
+          "support": [
+            126,
+            154
+          ]
+        },
+        "schwach": {
+          "cosine": 0.3966,
+          "support": [
+            25,
+            74
+          ]
+        },
+        "ochs": {
+          "cosine": 0.2728,
+          "support": [
+            31,
+            44
+          ]
+        },
+        "winden": {
+          "cosine": 0.4016,
+          "support": [
+            54,
+            110
+          ]
+        },
+        "binden": {
+          "cosine": 0.3382,
+          "support": [
+            31,
+            51
+          ]
+        },
+        "versetzen": {
+          "cosine": 0.2984,
+          "support": [
+            123,
+            17
+          ]
+        },
+        "abnehmen": {
+          "cosine": 0.2067,
+          "support": [
+            4,
+            44
+          ]
+        },
+        "zucken": {
+          "cosine": 0.2343,
+          "support": [
+            98,
+            55
+          ]
+        },
+        "stueck": {
+          "cosine": 0.598,
+          "support": [
+            168,
+            104
+          ]
+        },
+        "bloss": {
+          "cosine": 0.4416,
+          "support": [
+            120,
+            50
+          ]
+        },
+        "hau": {
+          "cosine": 0.4527,
+          "support": [
+            303,
+            136
+          ]
+        },
+        "ort": {
+          "cosine": 0.4473,
+          "support": [
+            92,
+            97
+          ]
+        },
+        "klinge": {
+          "cosine": 0.3189,
+          "support": [
+            197,
+            22
+          ]
+        },
+        "schneide": {
+          "cosine": 0.3451,
+          "support": [
+            196,
+            41
+          ]
+        },
+        "hut": {
+          "cosine": 0.4947,
+          "support": [
+            65,
+            97
+          ]
+        },
+        "schwert": {
+          "cosine": 0.5396,
+          "support": [
+            128,
+            72
+          ]
+        },
+        "stoss": {
+          "cosine": 0.2426,
+          "support": [
+            52,
+            75
+          ]
+        },
+        "schlag": {
+          "cosine": 0.3544,
+          "support": [
+            70,
+            86
+          ]
+        },
+        "vor": {
+          "cosine": 0.3816,
+          "support": [
+            138,
+            170
+          ]
+        },
+        "nach": {
+          "cosine": 0.5181,
+          "support": [
+            231,
+            179
+          ]
+        },
+        "fechten": {
+          "cosine": 0.428,
+          "support": [
+            105,
+            50
+          ]
+        },
+        "zwerch": {
+          "cosine": 0.3196,
+          "support": [
+            86,
+            20
+          ]
+        },
+        "dolch": {
+          "cosine": 0.205,
+          "support": [
+            26,
+            3
+          ]
+        },
+        "stange": {
+          "cosine": 0.2264,
+          "support": [
+            4,
+            31
+          ]
+        },
+        "pflug": {
+          "cosine": 0.1263,
+          "support": [
+            10,
+            11
+          ]
+        },
+        "alber": {
+          "cosine": 0.0794,
+          "support": [
+            3,
+            37
+          ]
+        },
+        "schnitt": {
+          "cosine": 0.3028,
+          "support": [
+            5,
+            16
+          ]
+        }
+      }
+    },
+    "before1500_from1500": {
+      "n": 24,
+      "mean": 0.551875,
+      "families": {
+        "sterck": {
+          "cosine": 0.8565,
+          "support": [
+            24,
+            71
+          ]
+        },
+        "schwach": {
+          "cosine": 0.5385,
+          "support": [
+            6,
+            58
+          ]
+        },
+        "ochs": {
+          "cosine": 0.4884,
+          "support": [
+            7,
+            21
+          ]
+        },
+        "winden": {
+          "cosine": 0.4962,
+          "support": [
+            16,
+            50
+          ]
+        },
+        "binden": {
+          "cosine": 0.6569,
+          "support": [
+            9,
+            26
+          ]
+        },
+        "abnehmen": {
+          "cosine": 0.4135,
+          "support": [
+            5,
+            29
+          ]
+        },
+        "zucken": {
+          "cosine": 0.5684,
+          "support": [
+            9,
+            26
+          ]
+        },
+        "stueck": {
+          "cosine": 0.738,
+          "support": [
+            17,
+            44
+          ]
+        },
+        "bloss": {
+          "cosine": 0.5448,
+          "support": [
+            6,
+            31
+          ]
+        },
+        "hau": {
+          "cosine": 0.7806,
+          "support": [
+            15,
+            68
+          ]
+        },
+        "ort": {
+          "cosine": 0.4214,
+          "support": [
+            10,
+            54
+          ]
+        },
+        "klinge": {
+          "cosine": 0.2381,
+          "support": [
+            4,
+            12
+          ]
+        },
+        "schneide": {
+          "cosine": 0.3472,
+          "support": [
+            4,
+            28
+          ]
+        },
+        "hut": {
+          "cosine": 0.801,
+          "support": [
+            18,
+            33
+          ]
+        },
+        "schwert": {
+          "cosine": 0.6258,
+          "support": [
+            9,
+            46
+          ]
+        },
+        "stoss": {
+          "cosine": 0.5246,
+          "support": [
+            10,
+            35
+          ]
+        },
+        "schlag": {
+          "cosine": 0.7058,
+          "support": [
+            10,
+            50
+          ]
+        },
+        "vor": {
+          "cosine": 0.8667,
+          "support": [
+            26,
+            72
+          ]
+        },
+        "nach": {
+          "cosine": 0.8911,
+          "support": [
+            28,
+            78
+          ]
+        },
+        "fechten": {
+          "cosine": 0.5284,
+          "support": [
+            5,
+            25
+          ]
+        },
+        "zwerch": {
+          "cosine": 0.3131,
+          "support": [
+            3,
+            15
+          ]
+        },
+        "stange": {
+          "cosine": 0.2818,
+          "support": [
+            5,
+            11
+          ]
+        },
+        "alber": {
+          "cosine": 0.3701,
+          "support": [
+            5,
+            24
+          ]
+        },
+        "schnitt": {
+          "cosine": 0.2481,
+          "support": [
+            3,
+            10
+          ]
+        }
+      }
+    }
+  }
+}

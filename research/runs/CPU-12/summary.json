@@ -1,0 +1,163 @@
+{
+  "all": {
+    "chrF": {
+      "style": 112,
+      "technical": 232
+    },
+    "BLEU": {
+      "tie": 254,
+      "style": 24,
+      "technical": 66
+    },
+    "TER": {
+      "tie": 344
+    },
+    "fidelity": {
+      "style": 268,
+      "tie": 75,
+      "missing": 1
+    }
+  },
+  "categories": {
+    "action": {
+      "chrF": {
+        "technical": 60,
+        "style": 19
+      },
+      "BLEU": {
+        "tie": 31,
+        "technical": 43,
+        "style": 5
+      },
+      "TER": {
+        "tie": 79
+      },
+      "fidelity": {
+        "style": 79
+      }
+    },
+    "actor": {
+      "chrF": {
+        "technical": 49,
+        "style": 27
+      },
+      "BLEU": {
+        "tie": 70,
+        "style": 6
+      },
+      "TER": {
+        "tie": 76
+      },
+      "fidelity": {
+        "tie": 75,
+        "missing": 1
+      }
+    },
+    "count": {
+      "chrF": {
+        "technical": 25,
+        "style": 6
+      },
+      "BLEU": {
+        "technical": 1,
+        "tie": 27,
+        "style": 3
+      },
+      "TER": {
+        "tie": 31
+      },
+      "fidelity": {
+        "style": 31
+      }
+    },
+    "direction": {
+      "chrF": {
+        "style": 23,
+        "technical": 30
+      },
+      "BLEU": {
+        "tie": 51,
+        "style": 2
+      },
+      "TER": {
+        "tie": 53
+      },
+      "fidelity": {
+        "style": 53
+      }
+    },
+    "edge": {
+      "chrF": {
+        "style": 8,
+        "technical": 13
+      },
+      "BLEU": {
+        "tie": 20,
+        "technical": 1
+      },
+      "TER": {
+        "tie": 21
+      },
+      "fidelity": {
+        "style": 21
+      }
+    },
+    "negation": {
+      "chrF": {
+        "technical": 17,
+        "style": 3
+      },
+      "BLEU": {
+        "technical": 19,
+        "style": 1
+      },
+      "TER": {
+        "tie": 20
+      },
+      "fidelity": {
+        "style": 20
+      }
+    },
+    "target": {
+      "chrF": {
+        "style": 6,
+        "technical": 29
+      },
+      "BLEU": {
+        "tie": 32,
+        "style": 2,
+        "technical": 1
+      },
+      "TER": {
+        "tie": 35
+      },
+      "fidelity": {
+        "style": 35
+      }
+    },
+    "timing": {
+      "chrF": {
+        "style": 20,
+        "technical": 9
+      },
+      "BLEU": {
+        "tie": 23,
+        "style": 5,
+        "technical": 1
+      },
+      "TER": {
+        "tie": 29
+      },
+      "fidelity": {
+        "style": 29
+      }
+    }
+  },
+  "paired_n": 91,
+  "predictions": {
+    "F1_base": 0.620948,
+    "F1_tuned": 0.826545,
+    "F3_base": 0.404459,
+    "F3_tuned": 0.789637
+  }
+}

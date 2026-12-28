@@ -1,0 +1,101 @@
+{
+  "letters123": {
+    "any": 11,
+    "copy": 0,
+    "empty": 0,
+    "long": 1,
+    "possible_german": 0,
+    "repetition": 11,
+    "short": 0
+  },
+  "letters7": {
+    "any": 5,
+    "copy": 0,
+    "empty": 0,
+    "long": 0,
+    "possible_german": 0,
+    "repetition": 5,
+    "short": 1
+  },
+  "opus-100": {
+    "any": 10,
+    "copy": 0,
+    "empty": 0,
+    "long": 4,
+    "possible_german": 0,
+    "repetition": 10,
+    "short": 0
+  },
+  "opus-letters": {
+    "any": 7,
+    "copy": 0,
+    "empty": 0,
+    "long": 0,
+    "possible_german": 0,
+    "repetition": 7,
+    "short": 0
+  },
+  "opus-replay": {
+    "any": 7,
+    "copy": 0,
+    "empty": 0,
+    "long": 0,
+    "possible_german": 0,
+    "repetition": 7,
+    "short": 0
+  },
+  "opus-s123": {
+    "any": 8,
+    "copy": 0,
+    "empty": 0,
+    "long": 1,
+    "possible_german": 0,
+    "repetition": 8,
+    "short": 0
+  },
+  "opus-s7": {
+    "any": 5,
+    "copy": 0,
+    "empty": 0,
+    "long": 1,
+    "possible_german": 0,
+    "repetition": 5,
+    "short": 2
+  },
+  "random123": {
+    "any": 11,
+    "copy": 0,
+    "empty": 0,
+    "long": 2,
+    "possible_german": 0,
+    "repetition": 11,
+    "short": 0
+  },
+  "random7": {
+    "any": 7,
+    "copy": 0,
+    "empty": 0,
+    "long": 1,
+    "possible_german": 0,
+    "repetition": 6,
+    "short": 1
+  },
+  "replay123": {
+    "any": 8,
+    "copy": 0,
+    "empty": 0,
+    "long": 2,
+    "possible_german": 0,
+    "repetition": 8,
+    "short": 0
+  },
+  "replay7": {
+    "any": 5,
+    "copy": 0,
+    "empty": 0,
+    "long": 0,
+    "possible_german": 0,
+    "repetition": 5,
+    "short": 0
+  }
+}
