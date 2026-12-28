@@ -1,0 +1,97 @@
+{
+  "ordinance": {
+    "sha256": "33e26866e617121131940b8f2befd3400f689427d55b6fa3fddbc542d34812a5",
+    "page": 124,
+    "list_terms_verified": true,
+    "related_form_in_penalty": true,
+    "explicit_wind_stem": false
+  },
+  "witnesses": {
+    "ringeck": {
+      "n": 16,
+      "hits": {
+        "exact": 0,
+        "broad_heb": 0,
+        "incipit": 0,
+        "wind": 7,
+        "three_piece_direct": 0,
+        "three_piece_gap01": 0,
+        "three_wonder_direct": 2,
+        "three_wind_window": 1,
+        "three_wind_window20": 2,
+        "three_actions": 0
+      },
+      "changed_row_sets": {},
+      "locators": {
+        "exact": [],
+        "broad_heb": [],
+        "incipit": [],
+        "three_piece_direct": [],
+        "three_piece_gap01": [],
+        "three_wonder_direct": [
+          116,
+          121
+        ],
+        "three_wind_window": [
+          116
+        ],
+        "three_wind_window20": [
+          116,
+          121
+        ],
+        "three_actions": []
+      }
+    },
+    "danzig": {
+      "n": 119,
+      "hits": {
+        "exact": 0,
+        "broad_heb": 7,
+        "incipit": 2,
+        "wind": 25,
+        "three_piece_direct": 0,
+        "three_piece_gap01": 1,
+        "three_wonder_direct": 1,
+        "three_wind_window": 2,
+        "three_wind_window20": 2,
+        "three_actions": 2
+      },
+      "changed_row_sets": {},
+      "locators": {
+        "exact": [],
+        "broad_heb": [
+          18,
+          60,
+          69,
+          85,
+          89,
+          112,
+          115
+        ],
+        "incipit": [
+          18,
+          60
+        ],
+        "three_piece_direct": [],
+        "three_piece_gap01": [
+          24
+        ],
+        "three_wonder_direct": [
+          127
+        ],
+        "three_wind_window": [
+          24,
+          127
+        ],
+        "three_wind_window20": [
+          24,
+          127
+        ],
+        "three_actions": [
+          24,
+          127
+        ]
+      }
+    }
+  }
+}

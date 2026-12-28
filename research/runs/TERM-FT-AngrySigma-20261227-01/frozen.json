@@ -1,0 +1,27 @@
+{
+  "dev": "d35a10d99dd57109cddba138de58e8fc58426e45929ec7c53f5e30a4deb1c943",
+  "dev_sha": "f5ed761bf4e3a3ba5ff36481bf573cd3d40807624297ecca39ecbda5959e1f72",
+  "files": {
+    "PLAN.md": "aeffc90737981786f32ca347e689d442e29abb5c8042568715d3064e3d8d35fd",
+    "config.json": "c5f8313d02676aacd1c99292b1af62273b3bb70a13f8ad415be92b21abfe1d80",
+    "design.json": "bd81bb7691219cc00039740e94bb8ae786135bfcb72e4878f306f115d10cbd42",
+    "design.py": "df08ef0ec2f1a7ba349fd49ccd9f6165ed94537c9b4415f7e9b7ff1dd8342e2c",
+    "evaluate.py": "87043367cc31731f4394f2c7b81029e718b8ec04de70447d68b0618d2884bf00",
+    "generation_config.json": "e5cccf365761fb31175fc978a75f5e857a822f173d0e447aa3a25d7cbcda15a4",
+    "model.safetensors": "406799a8255d51d5597e8ccbf2d31423ff9ef70240f452e6081a0070d2184e6e",
+    "pilot.py": "0c4d380896bf7e039e341af778e591b2f3d3595d40213f41ab9d99c2cc9d41e8",
+    "source.spm": "bbd1f495eea99c8e21ae086d9146e0fa7b096c3dfdd9ba07ab8b631889df5c9b",
+    "target.spm": "678f2a1177d8389f67b66299762dcc4fc567e89b07e212ba91b0c56daecf47ce",
+    "terms.py": "0921bf7dfc34b82742ab2dc641296bc08f017e290cd9939d78a52e0de6ad1bd0",
+    "test_holdout.py": "98886fbfdbb38c1d3b4d000ed3b42dfaf6293671bc644f6885d49330d1ca791a",
+    "tokenizer_config.json": "51c3c3260d27cb7c4d11d0c53752b8fe87f2367129d7636fa917ce588b97306c",
+    "vocab.json": "0d70d89fee4a8b4ef99a56d712163baadcabd5600a597f71515547ee70306329"
+  },
+  "order": {
+    "excluded": "ccf88cd0b505b7308d424974f789211e2850e9533cfb11f7798b69591fb56745",
+    "full": "2228e3ccea61ca5fe67bfc6577c7b0aa51fa760984e0f68be5714183cebd4f34",
+    "matched": "ba3bdf73400a6e357b3786959d03c4080121d18ed09609275ebc43fe9dd12ea8"
+  },
+  "tokens": "cfb65ef4b4b1668c88018d0a4a1dede5afea8e810d8a639d08aa43bfa5f33e85",
+  "train_sha": "9dba1e0e085f51e9d2cd086a930dffa276508e58b11a7b27a1f7b6f2901d9d4d"
+}

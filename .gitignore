@@ -17,3 +17,10 @@ research/runs/**/private/
 *.ckpt
 *.pt
 *.pth
+
+# Root output and local model sources used by research runners
+/private/
+/model/
+
+# Local translations and environment records from research runners
+/results/
