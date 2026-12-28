@@ -1,5 +1,21 @@
 [
   {
+    "category": "ReF · Exploratory",
+    "date": "28 Dec 2026",
+    "title": "Qwen3-8B led on development data. CHLG helped in five separate sentence splits.",
+    "text": "Qwen3-8B LoRA scored 91.59% on development, 0.91 points above joint GBERT. No new held-out document score is available. In a separate reconstruction, CHLG raised mean GBERT evaluation accuracy from 89.34% to 90.39%. The original Table 3 split remains unavailable.",
+    "evidence": "research/runs/REF-ADAPT-senmour-01/report.md",
+    "pendingPR": 65
+  },
+  {
+    "category": "ReF · Exploratory",
+    "date": "28 Dec 2026",
+    "title": "Qwen features improved POS tagging on three held-out ReF works",
+    "text": "Accuracy averaged 85.01% versus 80.93% for the character CNN–BiLSTM across three seeds. The gain fell to 2.25 points without Neues Buch Köln. The published 90.88% used different partitions and resources.",
+    "evidence": "research/runs/REF-POS-senmour-01/report.md",
+    "pendingPR": 64
+  },
+  {
     "category": "Exploratory · FT-SEEDS",
     "date": "27 Dec 2026",
     "title": "Qwen3-4B tuning gains persisted across three seeds",
@@ -104,6 +120,13 @@
     "title": "Retrieval found the same family for 420 of 426 queries",
     "text": "Hybrid hit@5 was 98.59% versus 76.67% expected at random. Historical relevance needs human judgment.",
     "evidence": "research/runs/CPU-04/report.md"
+  },
+  {
+    "category": "ATLAS-MT · Exploratory",
+    "date": "28 Dec 2026",
+    "title": "Historical context showed no clear gain for adapted Qwen",
+    "text": "Across 98 passages, historical context scored 1.486 chrF below plain Qwen. The 95% chapter interval for the difference was [−2.785, +0.350]. The glossary and training example also showed no clear gain. Human review is pending.",
+    "evidence": "research/runs/ATLAS-MT-AS-20261228-01/report.md"
   },
   {
     "category": "CPU-05 · Exploratory",
@@ -230,6 +253,13 @@
     "date": "23 Dec 2026",
     "title": "Can normalization distort a technique?",
     "text": "Compare matched raw and normalized translations. A changed historical spelling can help readability or change a technical term. Assess both."
+  },
+  {
+    "category": "SPELL · Exploratory",
+    "date": "28 Dec 2026",
+    "title": "Protecting eight spellings barely changed translation scores",
+    "text": "Compared with N1 alone, protecting selected spellings changed Qwen by +0.003 chrF and OPUS by −0.019. Both chapter intervals include zero. Technical readings still need human review.",
+    "evidence": "research/runs/SPELL-AS-20261228-01/report.md"
   },
   {
     "category": "Open question · RQ4",

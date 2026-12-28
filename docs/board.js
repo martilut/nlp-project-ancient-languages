@@ -240,8 +240,8 @@ function drawNotes(notes){
   $('notes').replaceChildren();
   for(const n of notes){
     const block=el('article','');
-    block.append(el('b',n.category+' / '+n.date),el('h3',n.title),el('p',n.text));
-    if(n.evidence)block.append(link('Read evidence ↗',evidenceURL(n.evidence)));
+    block.append(el('b',n.category+' / '+n.date+(n.pendingPR?' · pending #'+n.pendingPR:'')),el('h3',n.title),el('p',n.text));
+    if(n.evidence)block.append(link('Read evidence ↗',n.pendingPR?repo+'/pull/'+n.pendingPR:evidenceURL(n.evidence)));
     $('notes').append(block);
   }
 }
@@ -303,6 +303,9 @@ async function loadEvidence(root){
   if(!Array.isArray(runs)||!Array.isArray(notes)||!reports||Array.isArray(reports))throw Error('Invalid board data');
   if(root){
     const snapshot=await get(fresh('experiments.json')).catch(()=>[]);
+    const drafts=await get(fresh('findings.json')).catch(()=>[]);
+    const published=new Set(notes.map(n=>n.evidence));
+    notes=drafts.filter(n=>n.pendingPR&&!published.has(n.evidence)).concat(notes);
     const current=new Set(runs.map(r=>r.id));
     runs=runs.concat(snapshot.filter(r=>r.pendingPR&&!current.has(r.id)));
   }
