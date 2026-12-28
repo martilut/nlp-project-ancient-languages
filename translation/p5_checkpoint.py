@@ -60,9 +60,31 @@ def restore(path, key, model, opt, steps):
         v = state["adapter"][k]
         if v.shape != p.shape or v.dtype != p.dtype or not torch.isfinite(v).all():
             raise ValueError("Invalid adapter tensor")
-    slots = state["optimizer"]["state"]
-    if not slots or any(float(row["step"]) != step for row in slots.values()):
-        raise ValueError("Inconsistent optimizer step")
+    saved = state["optimizer"]
+    groups = saved["param_groups"]
+    slots = saved["state"]
+    expected = opt.state_dict()["param_groups"]
+    if groups != expected:
+        raise ValueError("Optimizer parameter order or settings differ")
+    ids = [i for group in groups for i in group["params"]]
+    if set(slots) != set(ids):
+        raise ValueError("Incomplete optimizer state")
+    live = [p for group in opt.param_groups for p in group["params"]]
+    for i, p in zip(ids, live, strict=True):
+        row = slots[i]
+        if float(row["step"]) != step:
+            raise ValueError("Inconsistent optimizer step")
+        for key in ("exp_avg", "exp_avg_sq"):
+            value = row.get(key)
+            if (
+                not torch.is_tensor(value)
+                or value.shape != p.shape
+                or value.dtype != p.dtype
+                or not torch.isfinite(value).all()
+            ):
+                raise ValueError("Invalid AdamW moment")
+        if (row["exp_avg_sq"] < 0).any():
+            raise ValueError("Negative second moment")
     opt.load_state_dict(state["optimizer"])
     with torch.no_grad():
         for k, p in params.items():

@@ -51,3 +51,25 @@ class Resume(unittest.TestCase):
     def test_identity(self):
         self.assertNotEqual(self.key, self.key_for("ref"))
         self.assertNotEqual(self.key_for("ref"), self.key_for("shuffled"))
+
+    def test_bad_optimizer(self):
+        from copy import deepcopy
+
+        for case in ("missing", "rate", "nan", "shape", "negative"):
+            with self.subTest(case=case):
+                state = deepcopy(self.state)
+                opt = state["optimizer"]
+                slot = opt["state"][0]
+                if case == "missing":
+                    del opt["state"][1]
+                elif case == "rate":
+                    opt["param_groups"][0]["lr"] *= 2
+                elif case == "nan":
+                    slot["exp_avg"].fill_(float("nan"))
+                elif case == "shape":
+                    slot["exp_avg"] = torch.zeros(5)
+                else:
+                    slot["exp_avg_sq"].fill_(-1)
+                torch.save(state, self.p)
+                with self.assertRaises(ValueError):
+                    restore(self.p, self.key, self.model, self.opt, 64)
