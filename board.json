@@ -1071,6 +1071,14 @@
       "until": "2026-12-29T14:39:18.241299+00:00",
       "note": "Audit corrected PCENHG, CHLG and later ReF POS work. Establish a reproducible baseline and split contract.",
       "updated": "2026-12-28T14:39:18.241299+00:00"
+    },
+    "REF-FIT": {
+      "owner": "martilut/senmour-mac-agent",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-29T14:39:28.990816+00:00",
+      "note": "Train contextual POS tagging on train/dev only. Up to two cloud-ru H100s for 3 hours each. Stop on nonfinite loss or budget.",
+      "updated": "2026-12-28T14:39:28.990816+00:00"
     }
   },
   "preferences": {
