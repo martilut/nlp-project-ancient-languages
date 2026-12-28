@@ -1,0 +1,158 @@
+{
+  "caps": 0,
+  "complete": {
+    "by_system": {
+      "base": {
+        "edited": 3,
+        "failed": 0,
+        "identical": 0,
+        "joint": 0,
+        "n": 6,
+        "original": 2,
+        "preserved": 4,
+        "switch": 0
+      },
+      "tuned": {
+        "edited": 6,
+        "failed": 0,
+        "identical": 0,
+        "joint": 6,
+        "n": 6,
+        "original": 6,
+        "preserved": 6,
+        "switch": 6
+      }
+    },
+    "chapters": 3,
+    "diagnostic": {
+      "joint": {
+        "chapter_interval": [
+          1,
+          1
+        ],
+        "id_weighted_delta": 1,
+        "leave_range": [
+          1,
+          1
+        ],
+        "pair_table": {
+          "01": 6
+        }
+      },
+      "preserved": {
+        "chapter_interval": [
+          0,
+          0.3333333333333333
+        ],
+        "id_weighted_delta": 0.2,
+        "leave_range": [
+          0,
+          0.25
+        ],
+        "pair_table": {
+          "01": 2,
+          "11": 4
+        }
+      },
+      "switch": {
+        "chapter_interval": [
+          1,
+          1
+        ],
+        "id_weighted_delta": 1,
+        "leave_range": [
+          1,
+          1
+        ],
+        "pair_table": {
+          "01": 6
+        }
+      }
+    },
+    "sources": 5
+  },
+  "controls": {
+    "bank": 443,
+    "paired": 396,
+    "paired_sources": 77,
+    "passages": 90,
+    "selected_sources_with_control": 2,
+    "selected_with_control": 2
+  },
+  "empty": 1,
+  "errors": 1,
+  "primary": {
+    "by_system": {
+      "base": {
+        "edited": 4,
+        "failed": 0,
+        "identical": 0,
+        "joint": 0,
+        "n": 7,
+        "original": 2,
+        "preserved": 5,
+        "switch": 0
+      },
+      "tuned": {
+        "edited": 6,
+        "failed": 1,
+        "identical": 0,
+        "joint": 6,
+        "n": 7,
+        "original": 7,
+        "preserved": 6,
+        "switch": 6
+      }
+    },
+    "chapters": 3,
+    "diagnostic": {
+      "joint": {
+        "chapter_interval": [
+          0.75,
+          1
+        ],
+        "id_weighted_delta": 0.8333333333333334,
+        "leave_range": [
+          0.8,
+          1
+        ],
+        "pair_table": {
+          "00": 1,
+          "01": 6
+        }
+      },
+      "preserved": {
+        "chapter_interval": [
+          0,
+          0
+        ],
+        "id_weighted_delta": 0,
+        "leave_range": [
+          0,
+          0
+        ],
+        "pair_table": {
+          "01": 2,
+          "10": 1,
+          "11": 4
+        }
+      },
+      "switch": {
+        "chapter_interval": [
+          0.75,
+          1
+        ],
+        "id_weighted_delta": 0.8333333333333334,
+        "leave_range": [
+          0.8,
+          1
+        ],
+        "pair_table": {
+          "00": 1,
+          "01": 6
+        }
+      }
+    },
+    "sources": 6
+  }
+}
