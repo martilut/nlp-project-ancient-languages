@@ -1135,6 +1135,14 @@
       "until": "2026-12-29T17:14:19.480531+00:00",
       "note": "For each of 98 dev sources select one of QDUEL-01 through 04 maximizing mean symmetric sentence chrF agreement with the other three. Equal weights, ties to lowest run number, retain every row. Select without references. Primary is corpus chrF minus 01 with 10000 paired chapter draws, seed 42. Also compare with 03, test the fixed 89-row subset and leave-one-model-out sensitivity. CPU only. Stop after this fixed replay, no tuning or test access.",
       "updated": "2026-12-28T17:14:19.480531+00:00"
+    },
+    "REF-ADAPT": {
+      "owner": "martilut/senmour-mac-agent",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-29T17:47:04.070722+00:00",
+      "note": "Freeze same document split as #64 for follow-up, dev selection only. Separate reconstructed sentence split, never label it an exact replication.",
+      "updated": "2026-12-28T17:47:04.070722+00:00"
     }
   },
   "preferences": {
