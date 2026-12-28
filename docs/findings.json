@@ -164,6 +164,13 @@
     "text": "Compare tokenizer extension, synthetic supervision and linguistic boundaries in separate controlled runs. Compression alone cannot show meaning preservation."
   },
   {
+    "category": "REPLAY · Exploratory",
+    "date": "28 Dec 2026",
+    "evidence": "research/runs/H4-REPLAY-Op28/report.md",
+    "text": "Letters minus matched replay was −0.49, −1.34 and −0.70 chrF at 42, 7 and 123. Two paired chapter intervals include zero. Random replay led letters in both new fits. Human review remains open.",
+    "title": "Matched Meyer replay led synthetic correspondence at three seeds"
+  },
+  {
     "category": "Exploratory · H7",
     "date": "26 Dec 2026",
     "title": "Normalization beat Meyer alone, with an uncertain advantage over copying",

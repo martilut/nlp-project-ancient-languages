@@ -1,0 +1,230 @@
+{
+  "balance": {
+    "exact": 1,
+    "marginal_L1": [
+      638,
+      1008
+    ],
+    "max": [
+      38,
+      41
+    ],
+    "median": [
+      3.0,
+      5.0
+    ],
+    "shared_random": 34,
+    "within_sum": [
+      656,
+      1066
+    ]
+  },
+  "letters": {
+    "drawing": "letters",
+    "maxima": [
+      844,
+      587
+    ],
+    "median": [
+      326.0,
+      222.0
+    ],
+    "overlap12": {
+      "de": {
+        "distinct_hits": 0,
+        "hits_outside_training": 0,
+        "passages_hit": 0,
+        "ref_same": 0,
+        "reused_rows": 0
+      },
+      "en": {
+        "distinct_hits": 0,
+        "hits_outside_training": 0,
+        "passages_hit": 0,
+        "ref_same": 0,
+        "reused_rows": 0
+      }
+    },
+    "overlap8": {
+      "de": {
+        "distinct_hits": 0,
+        "hits_outside_training": 0,
+        "passages_hit": 0,
+        "ref_same": 0,
+        "reused_rows": 0
+      },
+      "en": {
+        "distinct_hits": 0,
+        "hits_outside_training": 0,
+        "passages_hit": 0,
+        "ref_same": 0,
+        "reused_rows": 0
+      }
+    },
+    "p90": [
+      509.0,
+      354.0
+    ],
+    "same_as_replay": 0,
+    "subword_totals": [
+      41278,
+      28281
+    ]
+  },
+  "random123": {
+    "drawing": "random",
+    "maxima": [
+      1760,
+      1364
+    ],
+    "median": [
+      212.0,
+      155.0
+    ],
+    "overlap12": {
+      "de": {
+        "distinct_hits": 0,
+        "hits_outside_training": 0,
+        "passages_hit": 0,
+        "ref_same": 0,
+        "reused_rows": 121
+      },
+      "en": {
+        "distinct_hits": 0,
+        "hits_outside_training": 0,
+        "passages_hit": 0,
+        "ref_same": 0,
+        "reused_rows": 121
+      }
+    },
+    "overlap8": {
+      "de": {
+        "distinct_hits": 2,
+        "hits_outside_training": 0,
+        "passages_hit": 2,
+        "ref_same": 0,
+        "reused_rows": 121
+      },
+      "en": {
+        "distinct_hits": 61,
+        "hits_outside_training": 0,
+        "passages_hit": 29,
+        "ref_same": 0,
+        "reused_rows": 121
+      }
+    },
+    "p90": [
+      394.0,
+      304.0
+    ],
+    "same_as_replay": 35,
+    "subword_totals": [
+      31467,
+      23794
+    ]
+  },
+  "random7": {
+    "drawing": "random",
+    "maxima": [
+      1760,
+      1364
+    ],
+    "median": [
+      179.0,
+      136.0
+    ],
+    "overlap12": {
+      "de": {
+        "distinct_hits": 0,
+        "hits_outside_training": 0,
+        "passages_hit": 0,
+        "ref_same": 0,
+        "reused_rows": 121
+      },
+      "en": {
+        "distinct_hits": 0,
+        "hits_outside_training": 0,
+        "passages_hit": 0,
+        "ref_same": 0,
+        "reused_rows": 121
+      }
+    },
+    "overlap8": {
+      "de": {
+        "distinct_hits": 5,
+        "hits_outside_training": 0,
+        "passages_hit": 3,
+        "ref_same": 0,
+        "reused_rows": 121
+      },
+      "en": {
+        "distinct_hits": 54,
+        "hits_outside_training": 0,
+        "passages_hit": 32,
+        "ref_same": 0,
+        "reused_rows": 121
+      }
+    },
+    "p90": [
+      380.0,
+      281.0
+    ],
+    "same_as_replay": 25,
+    "subword_totals": [
+      26977,
+      20439
+    ]
+  },
+  "replay": {
+    "drawing": "replay",
+    "maxima": [
+      830,
+      606
+    ],
+    "median": [
+      313.0,
+      236.0
+    ],
+    "overlap12": {
+      "de": {
+        "distinct_hits": 0,
+        "hits_outside_training": 0,
+        "passages_hit": 0,
+        "ref_same": 0,
+        "reused_rows": 121
+      },
+      "en": {
+        "distinct_hits": 0,
+        "hits_outside_training": 0,
+        "passages_hit": 0,
+        "ref_same": 0,
+        "reused_rows": 121
+      }
+    },
+    "overlap8": {
+      "de": {
+        "distinct_hits": 9,
+        "hits_outside_training": 0,
+        "passages_hit": 7,
+        "ref_same": 0,
+        "reused_rows": 121
+      },
+      "en": {
+        "distinct_hits": 85,
+        "hits_outside_training": 0,
+        "passages_hit": 46,
+        "ref_same": 0,
+        "reused_rows": 121
+      }
+    },
+    "p90": [
+      499.0,
+      366.0
+    ],
+    "same_as_replay": 121,
+    "subword_totals": [
+      40670,
+      29269
+    ]
+  }
+}
