@@ -1,0 +1,539 @@
+{
+  "diagnostics": {
+    "balance": {
+      "excluded": {
+        "chapter_count": 23,
+        "cofamily_passages": 434,
+        "cue_count": 163,
+        "cue_rows": 104,
+        "cue_support": {
+          "0": 338,
+          "1": 104
+        },
+        "exposed": 0,
+        "joint": 0,
+        "n": 442,
+        "overlap_dev": 9,
+        "source": 56545,
+        "substring_only": 0,
+        "surface": 0,
+        "target": 60484
+      },
+      "full": {
+        "chapter_count": 23,
+        "cofamily_passages": 476,
+        "cue_count": 237,
+        "cue_rows": 146,
+        "cue_support": {
+          "0": 338,
+          "1": 146
+        },
+        "exposed": 42,
+        "joint": 42,
+        "n": 484,
+        "overlap_dev": 9,
+        "source": 63387,
+        "substring_only": 0,
+        "surface": 53,
+        "target": 67857
+      },
+      "matched": {
+        "chapter_count": 23,
+        "cofamily_passages": 434,
+        "cue_count": 186,
+        "cue_rows": 110,
+        "cue_support": {
+          "0": 332,
+          "1": 110
+        },
+        "exposed": 42,
+        "joint": 42,
+        "n": 442,
+        "overlap_dev": 8,
+        "source": 56309,
+        "substring_only": 0,
+        "surface": 53,
+        "target": 60275
+      }
+    },
+    "dev": {
+      "chapters": 3,
+      "dev_support": 12,
+      "eligible": 12,
+      "forms_in_train": 2,
+      "unseen_forms": 1
+    },
+    "other_gap": {
+      "abnehmen": 0,
+      "alber": 0,
+      "binden": 3,
+      "bloss": 0,
+      "dolch": 0,
+      "fechten": 1,
+      "hau": -3,
+      "hut": -1,
+      "indes": 0,
+      "klinge": -1,
+      "nach": 5,
+      "ochs": 1,
+      "ort": -6,
+      "pflug": 0,
+      "schlag": -1,
+      "schneide": 11,
+      "schnitt": -1,
+      "schwach": -2,
+      "schwert": 1,
+      "stange": 0,
+      "sterck": 1,
+      "stoss": 2,
+      "stueck": -2,
+      "unterhau": -7,
+      "versetzen": -4,
+      "vor": 1,
+      "winden": -2,
+      "zucken": 0,
+      "zufechten": 0,
+      "zwerch": 5
+    },
+    "pairs": 42,
+    "training": {
+      "excluded": {
+        "fit_seconds": 13.296730874106288,
+        "generated": 13248,
+        "loss_mean": 2.691370263628291,
+        "predict_seconds": 53.309371774084866,
+        "updates": 442
+      },
+      "full": {
+        "fit_seconds": 15.323536959476769,
+        "generated": 16728,
+        "loss_mean": 2.661777982534456,
+        "predict_seconds": 67.26561870332807,
+        "updates": 484
+      },
+      "matched": {
+        "fit_seconds": 13.282834123820066,
+        "generated": 12727,
+        "loss_mean": 2.7011305099159344,
+        "predict_seconds": 51.046705001965165,
+        "updates": 442
+      }
+    }
+  },
+  "scores": {
+    "contrasts": {
+      "excluded minus full": {
+        "chrF": {
+          "delta_chrF": -0.13991595469910578,
+          "draws": 10000,
+          "interval95": [
+            -2.757119409199767,
+            1.4614870401448554
+          ],
+          "leave_one_range": [
+            -0.7488665126206087,
+            0.6170917787456958
+          ],
+          "seed": 42
+        },
+        "cue": {
+          "bounds": [
+            -0.75,
+            0.0
+          ],
+          "missing": 194,
+          "n": 9806
+        },
+        "cue_leave_one_range": [
+          -0.6666666666666666,
+          -0.375
+        ],
+        "delta": -0.5,
+        "paired_cells": {
+          "01": 6,
+          "11": 6
+        }
+      },
+      "excluded minus matched": {
+        "chrF": {
+          "delta_chrF": -0.5154034245773929,
+          "draws": 10000,
+          "interval95": [
+            -2.201229453022769,
+            0.3753618565166619
+          ],
+          "leave_one_range": [
+            -0.7481443242448265,
+            -3.914607453481267e-05
+          ],
+          "seed": 42
+        },
+        "cue": {
+          "bounds": [
+            -0.75,
+            0.0
+          ],
+          "missing": 194,
+          "n": 9806
+        },
+        "cue_leave_one_range": [
+          -0.6666666666666666,
+          -0.375
+        ],
+        "delta": -0.5,
+        "paired_cells": {
+          "01": 6,
+          "11": 6
+        }
+      },
+      "matched minus full": {
+        "chrF": {
+          "delta_chrF": 0.3754874698782871,
+          "draws": 10000,
+          "interval95": [
+            -1.0118069157067353,
+            1.6099811581483652
+          ],
+          "leave_one_range": [
+            -0.181831338197199,
+            0.633542301484745
+          ],
+          "seed": 42
+        },
+        "cue": {
+          "bounds": [
+            0.0,
+            0.0
+          ],
+          "missing": 194,
+          "n": 9806
+        },
+        "cue_leave_one_range": [
+          0,
+          0
+        ],
+        "delta": 0.0,
+        "paired_cells": {
+          "11": 12
+        }
+      }
+    },
+    "rows": 98,
+    "systems": {
+      "excluded": {
+        "bleu": 19.230439502568125,
+        "cap": 1,
+        "chrF": 46.26598740712083,
+        "chrFpp": 44.91427456351531,
+        "context_only": {
+          "chapters": 7,
+          "hits": 21,
+          "n": 86,
+          "ratio": 0.2441860465116279
+        },
+        "empty": 0,
+        "flags": {
+          "long": 1,
+          "repetition": 4,
+          "short": 1
+        },
+        "off_reference": {
+          "chapters": 7,
+          "hits": 1,
+          "n": 52,
+          "ratio": 0.019230769230769232
+        },
+        "source_only": {
+          "chapters": 3,
+          "hits": 6,
+          "n": 12,
+          "ratio": 0.5
+        },
+        "target": {
+          "chapters": 3,
+          "hits": 6,
+          "n": 12,
+          "ratio": 0.5
+        }
+      },
+      "full": {
+        "bleu": 19.610218308146113,
+        "cap": 5,
+        "chrF": 46.40590336181994,
+        "chrFpp": 45.081264370796035,
+        "context_only": {
+          "chapters": 7,
+          "hits": 23,
+          "n": 86,
+          "ratio": 0.26744186046511625
+        },
+        "empty": 0,
+        "flags": {
+          "long": 4,
+          "repetition": 10
+        },
+        "off_reference": {
+          "chapters": 7,
+          "hits": 1,
+          "n": 52,
+          "ratio": 0.019230769230769232
+        },
+        "source_only": {
+          "chapters": 3,
+          "hits": 12,
+          "n": 12,
+          "ratio": 1.0
+        },
+        "target": {
+          "chapters": 3,
+          "hits": 12,
+          "n": 12,
+          "ratio": 1.0
+        }
+      },
+      "matched": {
+        "bleu": 19.807484538295434,
+        "cap": 0,
+        "chrF": 46.781390831698225,
+        "chrFpp": 45.626751854173435,
+        "context_only": {
+          "chapters": 7,
+          "hits": 18,
+          "n": 86,
+          "ratio": 0.20930232558139536
+        },
+        "empty": 0,
+        "flags": {
+          "repetition": 6,
+          "short": 1
+        },
+        "off_reference": {
+          "chapters": 7,
+          "hits": 1,
+          "n": 52,
+          "ratio": 0.019230769230769232
+        },
+        "source_only": {
+          "chapters": 3,
+          "hits": 12,
+          "n": 12,
+          "ratio": 1.0
+        },
+        "target": {
+          "chapters": 3,
+          "hits": 12,
+          "n": 12,
+          "ratio": 1.0
+        }
+      }
+    },
+    "without_overlap": {
+      "contrasts": {
+        "excluded minus full": {
+          "chrF": {
+            "delta_chrF": -0.15182982086578534,
+            "draws": 10000,
+            "interval95": [
+              -2.86040994568355,
+              1.481815523117919
+            ],
+            "leave_one_range": [
+              -0.6770921383557251,
+              0.6655844095428165
+            ],
+            "seed": 42
+          },
+          "cue": {
+            "bounds": [
+              -0.75,
+              0.0
+            ],
+            "missing": 194,
+            "n": 9806
+          },
+          "cue_leave_one_range": [
+            -0.6666666666666666,
+            -0.375
+          ],
+          "delta": -0.5,
+          "paired_cells": {
+            "01": 6,
+            "11": 6
+          }
+        },
+        "excluded minus matched": {
+          "chrF": {
+            "delta_chrF": -0.558479788168782,
+            "draws": 10000,
+            "interval95": [
+              -2.375322613452733,
+              0.5052811730063027
+            ],
+            "leave_one_range": [
+              -0.8182830518227462,
+              -0.007202232576638323
+            ],
+            "seed": 42
+          },
+          "cue": {
+            "bounds": [
+              -0.75,
+              0.0
+            ],
+            "missing": 194,
+            "n": 9806
+          },
+          "cue_leave_one_range": [
+            -0.6666666666666666,
+            -0.375
+          ],
+          "delta": -0.5,
+          "paired_cells": {
+            "01": 6,
+            "11": 6
+          }
+        },
+        "matched minus full": {
+          "chrF": {
+            "delta_chrF": 0.40664996730299663,
+            "draws": 10000,
+            "interval95": [
+              -1.058370862393204,
+              1.77776478441808
+            ],
+            "leave_one_range": [
+              -0.2046151267123264,
+              0.6727866421194548
+            ],
+            "seed": 42
+          },
+          "cue": {
+            "bounds": [
+              0.0,
+              0.0
+            ],
+            "missing": 194,
+            "n": 9806
+          },
+          "cue_leave_one_range": [
+            0,
+            0
+          ],
+          "delta": 0.0,
+          "paired_cells": {
+            "11": 12
+          }
+        }
+      },
+      "rows": 89,
+      "systems": {
+        "excluded": {
+          "bleu": 18.129242825207314,
+          "cap": 1,
+          "chrF": 45.1524218333204,
+          "chrFpp": 43.79706847935861,
+          "context_only": {
+            "chapters": 7,
+            "hits": 19,
+            "n": 77,
+            "ratio": 0.24675324675324675
+          },
+          "empty": 0,
+          "flags": {
+            "long": 1,
+            "repetition": 4,
+            "short": 1
+          },
+          "off_reference": {
+            "chapters": 7,
+            "hits": 1,
+            "n": 47,
+            "ratio": 0.02127659574468085
+          },
+          "source_only": {
+            "chapters": 3,
+            "hits": 6,
+            "n": 12,
+            "ratio": 0.5
+          },
+          "target": {
+            "chapters": 3,
+            "hits": 6,
+            "n": 12,
+            "ratio": 0.5
+          }
+        },
+        "full": {
+          "bleu": 18.46351688252965,
+          "cap": 5,
+          "chrF": 45.30425165418619,
+          "chrFpp": 43.99381686119472,
+          "context_only": {
+            "chapters": 7,
+            "hits": 20,
+            "n": 77,
+            "ratio": 0.2597402597402597
+          },
+          "empty": 0,
+          "flags": {
+            "long": 4,
+            "repetition": 10
+          },
+          "off_reference": {
+            "chapters": 7,
+            "hits": 1,
+            "n": 47,
+            "ratio": 0.02127659574468085
+          },
+          "source_only": {
+            "chapters": 3,
+            "hits": 12,
+            "n": 12,
+            "ratio": 1.0
+          },
+          "target": {
+            "chapters": 3,
+            "hits": 12,
+            "n": 12,
+            "ratio": 1.0
+          }
+        },
+        "matched": {
+          "bleu": 18.803281020796803,
+          "cap": 0,
+          "chrF": 45.710901621489185,
+          "chrFpp": 44.56863643151614,
+          "context_only": {
+            "chapters": 7,
+            "hits": 17,
+            "n": 77,
+            "ratio": 0.22077922077922077
+          },
+          "empty": 0,
+          "flags": {
+            "repetition": 6,
+            "short": 1
+          },
+          "off_reference": {
+            "chapters": 7,
+            "hits": 1,
+            "n": 47,
+            "ratio": 0.02127659574468085
+          },
+          "source_only": {
+            "chapters": 3,
+            "hits": 12,
+            "n": 12,
+            "ratio": 1.0
+          },
+          "target": {
+            "chapters": 3,
+            "hits": 12,
+            "n": 12,
+            "ratio": 1.0
+          }
+        }
+      }
+    }
+  }
+}
