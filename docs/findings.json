@@ -197,6 +197,13 @@
     "evidence": "research/runs/DEV-02/report.md"
   },
   {
+    "category": "Reported · Q4MOE",
+    "date": "29 Dec 2026",
+    "title": "Qwen4-35B-A3B finished close to the 8B control on Meyer",
+    "text": "The tuned mixture scored 65.68 chrF, down 1.74 [−2.72, −0.94] from SIZE14. The difference from REMATCH8 was −0.27 [−1.11, +0.19]. Routing, template and precision differed.",
+    "evidence": "research/runs/Q4MOE-AS-20261229-01/report.md"
+  },
+  {
     "category": "MR3",
     "title": "Multiple references can change the ranking",
     "text": "The evaluator passed synthetic checks. An independent human translation is still needed for a real comparison.",
