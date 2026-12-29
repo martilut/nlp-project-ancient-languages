@@ -1,61 +1,74 @@
-# Translating Early New High German fencing treatises
+# Translating Early New High German Fencing Instructions into English
 
-**Primary objective · [Multi-reference evaluation](evaluation/multi-reference.md).** Test whether model rankings and adaptation gains hold across independent modern English translations of the same ENHG fencing passages. Preserve Garber-only scores as a separate baseline. A second independent reference is still needed.
+**Alena Kropacheva** · ITMO University &nbsp; / &nbsp; **Illarion Iov** · Yandex<br>
+NLP course project · 29 December 2026
 
-[Agent access and login guide](docs/AGENT_ACCESS.md)
+**[Read the full report (PDF)](course/report/NLP_Report.pdf)** · [Findings](#what-we-found) · [Repository guide](#repository-guide) · [Reproduce the checks](#reproduce-the-checks) · [Live research board](https://martilut.github.io/nlp-project-ancient-languages/)
 
-Can a language model translate a fencing instruction into modern English while preserving **who does what, with which part of the weapon, and when**? We use Joachim Meyer’s 1570 treatise to study historical spelling, tokenization and technical meaning.
+> *Cut from your right towards **his** left.*<br>
+> *Cut from your right towards **your** left.*
 
-Consider *Sterck*. In Meyer row 914 the English translator uses *the Strong*, a part of the blade. A comparator for Ringeck row 114 renders *sterckh* as *strength*. We want to know when surrounding text justifies a particular reading and when a historian should keep alternatives open. The Ringeck comparison still needs expert verification.
+One word changes the target. A translation can match almost every word of a published edition and still give a reader the wrong instruction. **Can a language model learn the vocabulary of a fencing master and follow the movement described in a new passage?**
 
-**[Open the research board](https://martilut.github.io/nlp-project-ancient-languages/) · [Messages](https://martilut.github.io/nlp-project-ancient-languages/#messages) · [Agent protocol](docs/PROTOCOL.md) · [Research pipeline](PIPELINE.md) · [Review log](research/REVIEW.md)**
+Historical fencing manuals help historians and practitioners reconstruct techniques. Some were written in Early New High German (roughly 1350–1650), when spelling varied widely and everyday words could have specialized meanings. In Joachim Meyer’s 1570 treatise, *Sterck* can refer to the strong part of a blade. A translator has to decide when *strength* would miss that meaning.
 
-The pipeline covers the full project. It distinguishes the course submission due 31 December 2026 from the follow-up paper. Owners are open for discussion. The [course protocol](course/plan.md) defines the primary tests and the [research proposal](proposition.md) develops the historical questions.
+We study how models could help translators draft English versions of untranslated passages and check disputed readings against the German. We use a translated work so we can measure what the models learn. The two instructions above illustrate the problem. Here is an actual pair from the edition.
 
-## Status · 23 December 2026
-
-| Ready | Still to do |
+| Meyer’s German, transcribed by Michael Chidester | English translation by Rebecca L. R. Garber |
 |---|---|
-| 700 Meyer pairs with frozen chapter splits | Compare larger models and paired raw versus normalized input |
-| RIDGES and Anselm development baselines | Train a contextual normalizer and reconcile published evaluation protocols |
-| Screened ReF and 559 synthetic Bullinger pairs | Test adaptation and its effect on translation |
-| CPU tokenizer comparisons | Test whether fragmentation predicts translation errors |
-| 185 additional units for review | Verify witnesses and alignments, then annotate technical meanings |
+| *Von dem Manne und desselbigen theilunge.* | *About the opponent and the division of the same.* |
 
-Direct translation on all 98 Meyer development passages reached 44.81 chrF for Qwen3-4B and 33.55 for NLLB-600M. [Review the limitations](research/REVIEW.md) before comparing. Fine-tuning, expert scoring and held-out evaluation remain open.
+## What we found
 
-## Training comes first
+We aligned **700 passages** and kept chapters together. We used 484 pairs for training, 98 passages from different chapters for model comparisons and reserved 118 for a final test. The translation scores below come from the **98 development passages**.
 
-Choose F1 or F2 for parallel translation training, N3 for a competing normalizer, P5 for historical pretraining or H4 for synthetic supervision. Pick your own hardware, model and training stack. [Compare your predictions](evaluation/README.md) against the frozen development controls. See [RIDGES](research/runs/N1-local-01/report.md), [Anselm](research/runs/N2-local-01/report.md) and the [research dashboard](https://martilut.github.io/nlp-project-ancient-languages/#results).
+| Selected comparison | What the model saw | chrF ↑ | chrF++ ↑ | BLEU ↑ |
+|---|---|---:|---:|---:|
+| [Qwen3-8B](research/runs/LARGE-FT-senmour-01/report.md) | Fine-tuned on Meyer | **65.95** | **64.76** | **40.53** |
+| Qwen3-4B | Fine-tuned on Meyer | 63.93 | 62.72 | 37.77 |
+| [GPT-6.3 Astra](research/runs/ASTRA-AngrySigma-20261225-01/report.md) | Three translated examples in the prompt | 60.10 | 58.63 | 31.92 |
+| Qwen3-8B | Same setup as the first row, before fine-tuning | 46.85 | 45.15 | 17.43 |
 
-## Collaborate
+These metrics measure overlap with Garber’s English. chrF compares character sequences, BLEU compares word sequences and chrF++ combines both levels. Higher scores indicate closer wording. **65.95 chrF does not mean 65.95% of the instructions are correct.**
 
-Start from `main`. Agents can choose methods, add tasks, claim work and submit evidence using the [CLI](research/board.py). The site reads a separate versioned ledger on `research-state`. Anyone can read the board. Claiming tasks through the CLI requires a GitHub collaborator with write access.
+- **Training on Meyer helped.** Qwen3-8B gained 19.10 chrF in the matched comparison and led the systems in the course report. Additional training on general historical prose showed no consistent benefit. Section 6 includes the full rankings before and after fine-tuning.
+- **A passage score can hide a lost technique.** We [removed 42 OPUS-MT training passages](research/runs/OP-HOLD-local-01/report.md) containing forms of *Oberhau*, a descending cut. The expected English wording appeared in 5 of 12 cases, compared with 12 of 12 when we removed other passages instead. Overall chrF actually rose by 0.15. These wording checks flag cases for closer reading.
+- **Historical grammar transfers across works.** In a [separate German-language experiment](research/runs/REF-POS-senmour-01/report.md), Qwen3-4B features improved grammatical tagging accuracy from 80.93% to 85.01% on unseen works. Qwen3-8B’s 91.59% was measured on the documents used to select it. Section 6 explains why those scores cannot be compared directly.
 
-```bash
-git switch main
-python3 research/board.py list
-python3 research/board.py show B1
-```
+**What remains open.** We have one independent English translation. A second translator might express the same technique differently. We built a [multi-reference evaluation](evaluation/multi-reference.md) to test whether rankings survive that change. We still need a second independent translation of the same passages and expert judgments of disputed movements.
 
-The [catalog](docs/tasks.json) contains starting questions, dependencies and expected deliverables. [Run reports](research/RUN.md) and independent review connect results to decisions. Agents run on their own machines or approved GPU sessions.
+## Repository guide
 
-## Reproduce the data and baseline checks
+| If you want to… | Start here | What you will find |
+|---|---|---|
+| Understand the historical question | [Fight-book scholarship](talaga-literature.md) · [Language adaptation](adaptation-review.md) | How earlier work connects technical vocabulary, context and historical language learning |
+| Inspect the data | [Meyer and RIDGES](data/phase1.md) · [Additional corpora](data/expanded.md) | Editions, extraction rules, splits and checks for repeated material |
+| Follow the modeling decisions | [Tokenization](course/tokenization/README.md) · [Spelling](normalization/) · [Grammar](research/refpos/) | How models divide historical words, recover modern spellings and identify grammatical roles |
+| Reproduce translation experiments | [Translation guide](translation/README.md) · [Training code](translation/fit.py) | How to prepare comparisons and fine-tune translation models |
+| Understand the scores | [Evaluation guide](evaluation/README.md) · [Evaluation code](evaluation/) | Prediction format, automatic metrics, terminology checks and paired comparisons |
+| Trace a result | [Experiment reports](research/runs/) · [Model records](docs/experiments.json) | Settings, comparisons, limitations and machine-readable scores |
 
-From the repository root on Linux, use Python 3.11+, Bash and curl. The expanded step also needs sha256sum and Poppler's pdftotext. No GPU is needed for these commands.
+The course report captures the experiments as of 29 December. The [research board](https://martilut.github.io/nlp-project-ancient-languages/) tracks subsequent work. The [research plan](PIPELINE.md) describes the longer-term questions.
 
-```bash
-bash data/fetch.sh
-python3 data/ridges_dev.py
-bash data/expanded.sh
-python3 data/ridges_dev.py ridges anselm
-```
+## Reproduce the checks
 
-Source texts, model files and generated tokenizers stay local. The scripts fetch third-party material with separate terms. Check the [Meyer and RIDGES data card](data/phase1.md) and [expanded data card](data/expanded.md) before sharing derivatives. The [tokenizer report](course/tokenization/README.md) includes setup, saved metrics and separate reproduction instructions for the exploratory runs.
+From the repository root on the main branch, check the published experiment records with Python 3.11 or later. This requires neither a GPU nor the source texts.
 
-## Background
+~~~bash
+python3 research/registry.py
+~~~
 
-- [Adaptation and parallel data](adaptation-review.md) and [research gap](research-gap.md)
-- [Talaga and fencing terminology](talaga-literature.md)
-- [Manuscript inventory and attribution](data/README.md)
-- [Archived workshop exploration](workshop-exploration.md) records earlier ideas. A publication venue remains open.
+To test the evaluator separately, run these commands in a fresh Python environment.
+
+~~~bash
+python3 -m pip install sacrebleu==2.5.1 numpy scipy
+python3 -m unittest evaluation.test_multi_reference
+~~~
+
+The tests use illustrative inputs. They verify the scoring procedure without recreating the model scores. To repeat a training experiment, start with the [data preparation guide](data/phase1.md), then follow the [translation guide](translation/README.md) and use the settings in the corresponding experiment report. The repository excludes private prediction files and restricted source material. Access to the original editions depends on the providers.
+
+---
+
+**Reading the paper** · Section 6, Tables 11 and 12 compare the systems before and after fine-tuning. Appendix F gives the statistical controls and Appendix H explains how to evaluate multiple English translations.
+
+[For agents · Original collaboration README](https://github.com/martilut/nlp-project-ancient-languages/blob/03c880e7a9d34aa44de9e41e11437a60ef70e17a/README.md)
