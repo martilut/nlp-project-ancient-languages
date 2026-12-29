@@ -1984,6 +1984,38 @@
     "peak_GiB": 10.516
   },
   {
+    "id": "TOKEN8-AS-20261229-01-setup",
+    "model": "Qwen3-8B",
+    "training": "Worker import failure",
+    "hardware": "1 × H100 80 GB",
+    "config": "Three adapters, shared prefix, FP32 probability mean, greedy 896",
+    "dataset": "Meyer",
+    "split": "dev",
+    "status": "failed",
+    "evidence": "research/runs/TOKEN8-AS-20261229-01/report.md",
+    "minutes": 9.742881933333333,
+    "n": 0
+  },
+  {
+    "id": "TOKEN8-AS-20261229-01-mixture",
+    "model": "Qwen3-8B",
+    "training": "Meyer · token mean, seeds 42/7/123",
+    "hardware": "1 × H100 80 GB",
+    "config": "Three adapters, shared prefix, FP32 probability mean, greedy 896",
+    "dataset": "Meyer",
+    "split": "dev",
+    "status": "reported",
+    "evidence": "research/runs/TOKEN8-AS-20261229-01/report.md",
+    "minutes": 13.449857384284648,
+    "n": 98,
+    "chrF": 66.27803723406164,
+    "chrFpp": 65.11099543184002,
+    "BLEU": 41.048915728857985,
+    "empty": 0,
+    "flagged": 1,
+    "capped": 0
+  },
+  {
     "id": "QDUEL-03",
     "model": "Qwen3-4B · QDUEL-03 · glossary + retrieval",
     "training": "Meyer · 484 pairs, 1 epoch",

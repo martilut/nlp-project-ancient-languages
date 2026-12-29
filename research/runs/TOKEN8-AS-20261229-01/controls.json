@@ -1,0 +1,43 @@
+{
+  "parity": [
+    {
+      "adapter": "42",
+      "effect": 5.436781406402588,
+      "max_abs": 0.1747572422027588,
+      "mean_abs": 0.015457574278116226,
+      "top_equal": true
+    },
+    {
+      "adapter": "7",
+      "effect": 4.1741204261779785,
+      "max_abs": 0.14679479598999023,
+      "mean_abs": 0.012228579260408878,
+      "top_equal": true
+    },
+    {
+      "adapter": "123",
+      "effect": 5.232333183288574,
+      "max_abs": 0.17302846908569336,
+      "mean_abs": 0.013529597781598568,
+      "top_equal": true
+    }
+  ],
+  "check": [
+    {
+      "row": 1,
+      "same": false,
+      "historical": 155,
+      "fresh": 154,
+      "first_diff": 59,
+      "similarity": 0.9967637540453075
+    },
+    {
+      "row": 2,
+      "same": true,
+      "historical": 98,
+      "fresh": 98,
+      "first_diff": null,
+      "similarity": 1.0
+    }
+  ]
+}

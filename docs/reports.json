@@ -86,5 +86,6 @@
   "SIZE14-AS-20261229-01": "Qwen3-14B improved Meyer chrF while matching fewer explicit relations",
   "SPELL-AS-20261228-01": "What survives whole-token protection?",
   "TERM-ARCHIVE-AngrySigma-20261227-01": "When does a terminology cue stay in the translation?",
-  "TERM-FT-AngrySigma-20261227-01": "Removing a fencing term family from OPUS training"
+  "TERM-FT-AngrySigma-20261227-01": "Removing a fencing term family from OPUS training",
+  "TOKEN8-AS-20261229-01": "Token averaging did not clearly improve on a single Qwen3-8B adapter"
 }

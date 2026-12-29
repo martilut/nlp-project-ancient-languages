@@ -1,0 +1,100 @@
+{
+  "task": "TOKEN8",
+  "source": "f559ae7d836ce177920fcb6294ec6e06b3eb5193",
+  "dev": "f5ed761bf4e3a3ba5ff36481bf573cd3d40807624297ecca39ecbda5959e1f72",
+  "inputs": {
+    "queries.json": "c752ce0ae26d93893743ae76aac7b049a88d40fdc9edcc7479288bf60bfd23f1",
+    "translation/h7.py": "4d804f4acb7fc28b4d271fb700e3ab10547d2413f598479e5281dab3f790b5f3",
+    "translation/fit.py": "d38c64b14624bc532c32d9b43f7212bf1be949efb0bf4d6cf873e46a7a4d90dc",
+    "adapters/42/adapter_config.json": "def33c4e9728a5f30f6fba760d162ad4a165c8025449aaf8def24d81ba1325bb",
+    "adapters/42/adapter_model.safetensors": "e6f7d3946d6658a7e8291a454bccadb80f0c02cb5703bbd5602255900083c890",
+    "adapters/7/adapter_config.json": "bb7742d07f9e0cdb98d65a0d2d624af0b51dd0a63dbc7eb7c9a2660719f71a94",
+    "adapters/7/adapter_model.safetensors": "90ffc8b12751ae9bd19aec87721b7b3a61bd5889f0825ac8527eace5012f20cc",
+    "adapters/123/adapter_config.json": "4ec37147bd17de995f929bbb88870b2e63b44bfcbacf31cc1893351cbeb4c545",
+    "adapters/123/adapter_model.safetensors": "41ee5777b1f3517091bf0463babf90b7c52409b254dbbf7c9463a10a9784c4c6",
+    "driver29.py": "33b2fcda7b2a19c6756c2cd3f3f57e2f4eda22f617f60250526cb762b025142c",
+    "mixture.py": "f03b9281407dc1f6ad6b274b7016b4929087a65a91713000f605bf2a284d16f1",
+    "translation/run_environment.py": "f86aab47aa3ac6793bd7fb1337539d23b70cdd5182a93026c2dfc186b018becd"
+  },
+  "stock": {
+    "model/LICENSE": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+    "model/config.json": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+    "model/generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+    "model/merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "model/model-00001-of-00005.safetensors": "31d6a825ae35f11fb85b195b4c42c146c051e446433125a215336abdf95cbf5f",
+    "model/model-00002-of-00005.safetensors": "5991236cea6fe21f3d43cab0f0e84448734fbbe0789816202989f2ddc9d18282",
+    "model/model-00003-of-00005.safetensors": "c5185c4794be2d8a9784d5753c9922db38df478ce11f9ed0b415b7304d896836",
+    "model/model-00004-of-00005.safetensors": "b5ee7de71fbf17db3d5704e0c8f2bc7d005ca9e1d7ca2aeb19827b0cfcaa917a",
+    "model/model-00005-of-00005.safetensors": "20c2d6366ab85c90786ccdd829cd2b9e7d30ef3b2ebbb998280e7e4014b542ff",
+    "model/model.safetensors.index.json": "f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc",
+    "model/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "model/tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+    "model/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "outputs": {
+    "mixture.csv": "b867ca30ce717bd170bc2ae2d26faed550ceb04b702cd2beeda401121542c3d3",
+    "mixture.trace": "9a3fb3e252f23dfbdc8fd03af8790342d6cc28a5e8f2766a936cc848f303e490"
+  },
+  "systems": {
+    "42": {
+      "file": "q8-42/tuned.csv",
+      "sha256": "3817390082bccf8fe9ccd19156de2d6558582330ef42d80ee1196a7749928563",
+      "new": false
+    },
+    "7": {
+      "file": "q8-7/tuned.csv",
+      "sha256": "6583d49bc60310ade930373f7d7daa35d264e2157c949d9991cec7f696321470",
+      "new": false
+    },
+    "sentence": {
+      "file": "consensus.csv",
+      "sha256": "cf511672c00a4513805e5ceae9592973ef7cdcbb6be1f1e054e3c49ce109637f",
+      "new": false
+    },
+    "mixture": {
+      "file": "mixture.csv",
+      "sha256": "b867ca30ce717bd170bc2ae2d26faed550ceb04b702cd2beeda401121542c3d3",
+      "new": true
+    }
+  },
+  "pairs": [
+    [
+      "mixture",
+      "7"
+    ],
+    [
+      "mixture",
+      "sentence"
+    ],
+    [
+      "mixture",
+      "42"
+    ]
+  ],
+  "packages": {
+    "accelerate": "1.16.0",
+    "bitsandbytes": "0.49.2",
+    "numpy": "2.5.5",
+    "peft": "0.18.0",
+    "sacrebleu": "2.5.1",
+    "scipy": "1.16.3",
+    "torch": "2.14.0",
+    "transformers": "4.57.6"
+  },
+  "durations": {
+    "mixture": {
+      "seconds": 806.9914430570789,
+      "peak_bytes": 31648074240
+    }
+  },
+  "attempts": [
+    {
+      "scheduled_s": 588.342282,
+      "allocated_s": 584.572916
+    },
+    {
+      "scheduled_s": 1454.978353,
+      "allocated_s": 1445.887127
+    }
+  ]
+}
