@@ -1,0 +1,454 @@
+{
+  "primary": {
+    "n": 272,
+    "sources": 62,
+    "chapters": 7,
+    "paired": {
+      "neither": 31,
+      "both": 231,
+      "gained": 8,
+      "lost": 2
+    },
+    "rates": [
+      0.7939132104454685,
+      0.8060099846390169
+    ],
+    "delta": 0.012096774193548387,
+    "wins": 3,
+    "ties": 57,
+    "losses": 2,
+    "ci": [
+      -0.007211538461538462,
+      0.028688524590163935
+    ],
+    "leave": [
+      0.0125,
+      0.022222222222222223,
+      0.0125,
+      0.0078125,
+      0.005208333333333333,
+      0.012295081967213115,
+      0.0125
+    ]
+  },
+  "full": {
+    "arms": [
+      {
+        "chrF": 64.00070132649088,
+        "chrFpp": 62.79196623733178,
+        "BLEU": 37.71684993733225,
+        "signatures": {
+          "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+          "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+          "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+        },
+        "n": 98,
+        "chapters": 7
+      },
+      {
+        "chrF": 64.14436647890618,
+        "chrFpp": 62.92647490423933,
+        "BLEU": 37.84515925508288,
+        "signatures": {
+          "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+          "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+          "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+        },
+        "n": 98,
+        "chapters": 7
+      }
+    ],
+    "paired": [
+      {
+        "metric": "chrF",
+        "delta": 0.14366515241529498,
+        "ci": [
+          -0.21617437601881306,
+          0.4036249836487613
+        ],
+        "leave": [
+          0.2233330242302003,
+          0.10296010337968653,
+          0.19505802073028633,
+          0.1162772688364484,
+          0.021444658542222328,
+          0.16339533512035587,
+          0.1702899342421489
+        ]
+      },
+      {
+        "metric": "chrFpp",
+        "delta": 0.13450866690754992,
+        "ci": [
+          -0.21677681206620036,
+          0.376387970649958
+        ],
+        "leave": [
+          0.21296979581926223,
+          0.09049146438230338,
+          0.18100188708500298,
+          0.11720448361126756,
+          0.0191527042955002,
+          0.1567952897836875,
+          0.15078943481564266
+        ]
+      },
+      {
+        "metric": "BLEU",
+        "delta": 0.12830931775063448,
+        "ci": [
+          -0.34676083532751417,
+          0.4579877395692833
+        ],
+        "leave": [
+          0.2443558523352749,
+          0.04400578481102002,
+          0.22133317917685247,
+          0.11540612421065788,
+          0.012114034218193126,
+          0.1625945127814319,
+          0.08738810320940615
+        ]
+      }
+    ]
+  },
+  "clean": {
+    "arms": [
+      {
+        "chrF": 63.665513882991306,
+        "chrFpp": 62.45390342010858,
+        "BLEU": 37.17752689871306,
+        "signatures": {
+          "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+          "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+          "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+        },
+        "n": 89,
+        "chapters": 7
+      },
+      {
+        "chrF": 63.842634338941565,
+        "chrFpp": 62.62563481019765,
+        "BLEU": 37.3767443739334,
+        "signatures": {
+          "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+          "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+          "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+        },
+        "n": 89,
+        "chapters": 7
+      }
+    ],
+    "paired": [
+      {
+        "metric": "chrF",
+        "delta": 0.17712045595025927,
+        "ci": [
+          -0.21905156802877457,
+          0.48939064649818675
+        ],
+        "leave": [
+          0.26582835608203226,
+          0.08729490775382942,
+          0.25909474269307964,
+          0.15460430853616458,
+          0.05550919541002486,
+          0.19965439510966831,
+          0.2096299253831404
+        ]
+      },
+      {
+        "metric": "chrFpp",
+        "delta": 0.17173139008907157,
+        "ci": [
+          -0.21485272928271115,
+          0.47838946832916207
+        ],
+        "leave": [
+          0.2593551827687648,
+          0.08205393819251583,
+          0.24582456925858054,
+          0.16127170810330682,
+          0.05392313094623802,
+          0.1971646300965304,
+          0.19328862031082394
+        ]
+      },
+      {
+        "metric": "BLEU",
+        "delta": 0.19921747522033684,
+        "ci": [
+          -0.34719587508196526,
+          0.6094345092283504
+        ],
+        "leave": [
+          0.3300945545958669,
+          0.0587392936095128,
+          0.3296087159297372,
+          0.183408886746399,
+          0.08771365307008949,
+          0.2386977079208279,
+          0.16032242586751266
+        ]
+      }
+    ]
+  },
+  "diagnostics": [
+    {
+      "flags": {
+        "repetition": 1
+      },
+      "flagged": 1,
+      "proxy": {
+        "action": {
+          "reference": 2,
+          "output": 4,
+          "matched": 1,
+          "missing": 1,
+          "extra": 3,
+          "mismatch_rows": 4
+        },
+        "side": {
+          "reference": 93,
+          "output": 90,
+          "matched": 86,
+          "missing": 7,
+          "extra": 4,
+          "mismatch_rows": 10
+        }
+      },
+      "edits": {
+        "direction": {
+          "n": 272,
+          "changed": 271,
+          "capped": 0,
+          "empty": 0,
+          "directional_shift": 233
+        },
+        "edge": {
+          "n": 18,
+          "changed": 18,
+          "capped": 0,
+          "empty": 0
+        },
+        "negation": {
+          "n": 23,
+          "changed": 23,
+          "capped": 0,
+          "empty": 0
+        },
+        "height": {
+          "n": 50,
+          "changed": 50,
+          "capped": 0,
+          "empty": 0
+        },
+        "action": {
+          "n": 59,
+          "changed": 58,
+          "capped": 0,
+          "empty": 0
+        },
+        "time": {
+          "n": 10,
+          "changed": 10,
+          "capped": 0,
+          "empty": 0
+        },
+        "number": {
+          "n": 11,
+          "changed": 11,
+          "capped": 0,
+          "empty": 0
+        }
+      },
+      "coverage": {
+        "dev": {
+          "n": 98,
+          "empty": 0,
+          "caps": 0,
+          "tokens": 14222,
+          "no_eos": 0
+        },
+        "edits": {
+          "n": 443,
+          "empty": 0,
+          "caps": 0,
+          "tokens": 83647,
+          "no_eos": 0
+        }
+      }
+    },
+    {
+      "flags": {
+        "repetition": 1
+      },
+      "flagged": 1,
+      "proxy": {
+        "action": {
+          "reference": 2,
+          "output": 5,
+          "matched": 1,
+          "missing": 1,
+          "extra": 4,
+          "mismatch_rows": 5
+        },
+        "side": {
+          "reference": 93,
+          "output": 90,
+          "matched": 85,
+          "missing": 8,
+          "extra": 5,
+          "mismatch_rows": 11
+        }
+      },
+      "edits": {
+        "direction": {
+          "n": 272,
+          "changed": 272,
+          "capped": 0,
+          "empty": 0,
+          "directional_shift": 239
+        },
+        "edge": {
+          "n": 18,
+          "changed": 18,
+          "capped": 0,
+          "empty": 0
+        },
+        "negation": {
+          "n": 23,
+          "changed": 23,
+          "capped": 0,
+          "empty": 0
+        },
+        "height": {
+          "n": 50,
+          "changed": 48,
+          "capped": 0,
+          "empty": 0
+        },
+        "action": {
+          "n": 59,
+          "changed": 59,
+          "capped": 0,
+          "empty": 0
+        },
+        "time": {
+          "n": 10,
+          "changed": 8,
+          "capped": 0,
+          "empty": 0
+        },
+        "number": {
+          "n": 11,
+          "changed": 11,
+          "capped": 0,
+          "empty": 0
+        }
+      },
+      "coverage": {
+        "dev": {
+          "n": 98,
+          "empty": 0,
+          "caps": 0,
+          "tokens": 14248,
+          "no_eos": 0
+        },
+        "edits": {
+          "n": 443,
+          "empty": 0,
+          "caps": 0,
+          "tokens": 83672,
+          "no_eos": 0
+        }
+      }
+    }
+  ],
+  "gate": false,
+  "chapter_totals": [
+    {
+      "n": 2,
+      "control": 1.0,
+      "contrast": 1.0
+    },
+    {
+      "n": 17,
+      "control": 14.416666666666668,
+      "contrast": 14.166666666666668
+    },
+    {
+      "n": 12,
+      "control": 9.898809523809526,
+      "contrast": 10.023809523809526
+    },
+    {
+      "n": 14,
+      "control": 12.083333333333332,
+      "contrast": 12.458333333333332
+    },
+    {
+      "n": 14,
+      "control": 9.823809523809524,
+      "contrast": 10.323809523809524
+    },
+    {
+      "n": 1,
+      "control": 1.0,
+      "contrast": 1.0
+    },
+    {
+      "n": 2,
+      "control": 1.0,
+      "contrast": 1.0
+    }
+  ],
+  "edit_flags": [
+    {
+      "repetition": 17
+    },
+    {
+      "repetition": 17
+    }
+  ],
+  "timing": {
+    "contrast": {
+      "submitted": "2026-12-28T18:28:26+00:00",
+      "scheduled": "2026-12-28T18:29:11.649308Z",
+      "end": "2026-12-28T19:14:29.870319Z",
+      "jobs": 1,
+      "allocation_s": 2703.454764,
+      "scheduled_s": 2718.221011,
+      "status": "completed",
+      "fit_s": 249.23970368492883,
+      "decode_s": 2086.318161051022,
+      "peak_bytes": 15163450880,
+      "dev_s": 398.52291941200383,
+      "edits_s": 1687.325575265102
+    },
+    "control": {
+      "submitted": "2026-12-28T17:36:47+00:00",
+      "scheduled": "2026-12-28T17:42:34.111324Z",
+      "end": "2026-12-28T18:27:22.437162Z",
+      "jobs": 1,
+      "allocation_s": 2677.303415,
+      "scheduled_s": 2688.325838,
+      "status": "completed",
+      "fit_s": 263.2483749280218,
+      "decode_s": 2067.723277367011,
+      "peak_bytes": 15163450880,
+      "dev_s": 413.1184381208732,
+      "edits_s": 1653.5894572729594
+    }
+  },
+  "versions": {
+    "numpy": "2.3.5",
+    "sacrebleu": "2.5.1",
+    "scipy": "1.16.3"
+  },
+  "environment": "3.12.3",
+  "conditions": [
+    "CONTRAST-FT-01-control",
+    "CONTRAST-FT-01-contrast"
+  ]
+}

@@ -3157,5 +3157,43 @@
     "BLEU": 19.807484538295434,
     "flagged": 7,
     "minutes": 1.1386383926185468
+  },
+  {
+    "id": "CONTRAST-FT-01-control",
+    "status": "reported",
+    "analysis": "secondary",
+    "training": "Frozen Meyer, 484 pairs, one epoch",
+    "dataset": "Meyer",
+    "model": "Qwen3-4B",
+    "split": "dev",
+    "n": 98,
+    "config": "QDUEL-01 stock NF4, raw prompt, rank 16, CE + lexical objective strength 0, seed 42, greedy 896, width 8",
+    "precision": "NF4 double BF16",
+    "hardware": "1 H100 80 GB",
+    "evidence": "research/runs/CONTRAST-FT-01/report.md",
+    "chrF": 64.00070132649088,
+    "chrFpp": 62.79196623733178,
+    "BLEU": 37.71684993733225,
+    "flagged": 1,
+    "minutes": 44.62172358333333
+  },
+  {
+    "id": "CONTRAST-FT-01-contrast",
+    "status": "reported",
+    "analysis": "secondary",
+    "training": "Frozen Meyer, 484 pairs, one epoch",
+    "dataset": "Meyer",
+    "model": "Qwen3-4B",
+    "split": "dev",
+    "n": 98,
+    "config": "QDUEL-01 stock NF4, raw prompt, rank 16, CE + lexical objective strength 2, seed 42, greedy 896, width 8",
+    "precision": "NF4 double BF16",
+    "hardware": "1 H100 80 GB",
+    "evidence": "research/runs/CONTRAST-FT-01/report.md",
+    "chrF": 64.14436647890618,
+    "chrFpp": 62.92647490423933,
+    "BLEU": 37.84515925508288,
+    "flagged": 1,
+    "minutes": 45.0575794
   }
 ]

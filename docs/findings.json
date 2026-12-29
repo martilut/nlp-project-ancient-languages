@@ -12,6 +12,13 @@
     "text": "Qwen3-8B improved from 46.85 to 65.95 chrF, a paired gain of 19.10 [16.64, 21.03]. Automated relation F1 rose from 0.616 to 0.914. All 98 passages had nonempty, uncapped predictions. One seed and one reference limit generalization."
   },
   {
+    "category": "Reported · CONTRAST-FT",
+    "date": "28 Dec 2026",
+    "title": "Contrastive training left the effect on direction uncertain",
+    "text": "Across 62 Meyer development passages with 272 direction edits, source-weighted success rose from 79.39% to 80.60%. The paired chapter interval for the change spanned −0.72 to +2.87 percentage points. The study missed its threshold for scaling up.",
+    "evidence": "research/runs/CONTRAST-FT-01/report.md"
+  },
+  {
     "category": "Exploratory · REF-MEYER",
     "date": "27 Dec 2026",
     "title": "Short ReF continuation showed no clear gain after Meyer tuning",
