@@ -26,7 +26,7 @@ We aligned **700 passages** and kept chapters together. We used 484 pairs for tr
 |---|---|---:|---:|---:|
 | [Qwen3-8B](research/runs/LARGE-FT-senmour-01/report.md) | Fine-tuned on Meyer | **65.95** | **64.76** | **40.53** |
 | Qwen3-4B | Fine-tuned on Meyer | 63.93 | 62.72 | 37.77 |
-| [GPT-6.3 Astra](research/runs/ASTRA-AngrySigma-20261225-01/report.md) | Three translated examples in the prompt | 60.10 | 58.63 | 31.92 |
+| [GPT-6.3 Astra](research/runs/B3-AngrySigma-20261225-01/report.md) | Three translated examples in the prompt, set A | 60.10 | 58.63 | 31.92 |
 | Qwen3-8B | Same setup as the first row, before fine-tuning | 46.85 | 45.15 | 17.43 |
 
 These metrics measure overlap with Garber’s English. chrF compares character sequences, BLEU compares word sequences and chrF++ combines both levels. Higher scores indicate closer wording. **65.95 chrF does not mean 65.95% of the instructions are correct.**
