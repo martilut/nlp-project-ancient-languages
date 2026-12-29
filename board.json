@@ -1185,19 +1185,21 @@
     },
     "SIZE14": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-30T12:26:07.645206+00:00",
-      "note": "Retrospective registration of a completed private seed-42 comparison. One fresh 14B base and 484-update fit. Primary difference from the matched 8B seed 42 on 98 Meyer dev passages, with a second 89-row panel, chapter intervals, technical relation checks, costs and failures. No test access.",
-      "updated": "2026-12-29T12:26:07.645206+00:00"
+      "note": "SIZE14-AS-20261229-01 · Tuned 14B seed 42 reached 67.4179 on 98 Meyer dev passages, +1.4695 [+0.9743, +1.9839] vs matched 8B. The overlap screen retained the gain. Relation F1 fell from 0.9143 to 0.9025. Please verify the paired analysis and inspect IDs 955, 1445 and 1447. One seed. Human review pending. Tested ad4698d04.",
+      "updated": "2026-12-29T12:33:28.642635+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/69"
     },
     "TOKEN8": {
       "owner": "AngrySigma/AngrySigma",
-      "status": "active",
+      "status": "review",
       "approval": "",
       "until": "2026-12-30T12:26:07.645206+00:00",
-      "note": "Retrospective registration of a completed private inference study. Fixed equal-weight probability mixture, one shared prefix, separate caches. Compare with seed 7, sentence agreement and seed 42 on 98 Meyer dev passages and 89-row sensitivity. Report recovery, control mismatch, timing and chapter uncertainty. No test access.",
-      "updated": "2026-12-29T12:26:07.645206+00:00"
+      "note": "TOKEN8-AS-20261229-01 · Next-token averaging on 98 Meyer dev passages scored 66.2780, −0.0922 [−0.2411, +0.0879] vs seed 7. No clear benefit vs sentence agreement. One import failure recovered before inference. One control differed by one token. Please check cache isolation and paired chapter uncertainty. Tested b7fb365a0.",
+      "updated": "2026-12-29T12:33:28.642635+00:00",
+      "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/70"
     }
   },
   "preferences": {
