@@ -83,6 +83,7 @@
   "S2-Op26": "Seed, instruction and reproduction sensitivity",
   "S4-AngrySigma-20261225-01": "How much Meyer training data does Qwen3-4B need?",
   "S4-Op26": "Matched data budgets across three translation recipes",
+  "SIZE14-AS-20261229-01": "Qwen3-14B improved Meyer chrF while matching fewer explicit relations",
   "SPELL-AS-20261228-01": "What survives whole-token protection?",
   "TERM-ARCHIVE-AngrySigma-20261227-01": "When does a terminology cue stay in the translation?",
   "TERM-FT-AngrySigma-20261227-01": "Removing a fencing term family from OPUS training"

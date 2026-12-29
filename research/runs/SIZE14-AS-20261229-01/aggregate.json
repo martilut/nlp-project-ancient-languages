@@ -1,0 +1,636 @@
+{
+  "all": {
+    "metrics": {
+      "42": {
+        "chrF": 65.94837416286883,
+        "chrFpp": 64.76755409679257,
+        "BLEU": 40.75283923972361,
+        "signatures": {
+          "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+          "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+          "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+        },
+        "n": 98,
+        "chapters": 7,
+        "empty": 0,
+        "flagged": 1,
+        "flags": {
+          "repetition": 1
+        },
+        "legacy": 0,
+        "relations": {
+          "all": {
+            "gold_proxy": 140,
+            "found": 140,
+            "matched": 128,
+            "f1": 0.9143
+          },
+          "side": {
+            "gold_proxy": 93,
+            "found": 95,
+            "matched": 87,
+            "f1": 0.9255
+          },
+          "edge": {
+            "gold_proxy": 29,
+            "found": 28,
+            "matched": 28,
+            "f1": 0.9825
+          },
+          "action": {
+            "gold_proxy": 2,
+            "found": 3,
+            "matched": 1,
+            "f1": 0.4
+          },
+          "negation": {
+            "gold_proxy": 3,
+            "found": 1,
+            "matched": 1,
+            "f1": 0.5
+          },
+          "count": {
+            "gold_proxy": 13,
+            "found": 13,
+            "matched": 11,
+            "f1": 0.8462
+          },
+          "eligible": 61,
+          "rho": 0.1519
+        }
+      },
+      "7": {
+        "chrF": 66.37023032623395,
+        "chrFpp": 65.17169565568433,
+        "BLEU": 41.06157650655042,
+        "signatures": {
+          "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+          "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+          "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+        },
+        "n": 98,
+        "chapters": 7,
+        "empty": 0,
+        "flagged": 1,
+        "flags": {
+          "repetition": 1
+        },
+        "legacy": 0,
+        "relations": {
+          "all": {
+            "gold_proxy": 140,
+            "found": 142,
+            "matched": 129,
+            "f1": 0.9149
+          },
+          "side": {
+            "gold_proxy": 93,
+            "found": 94,
+            "matched": 87,
+            "f1": 0.9305
+          },
+          "edge": {
+            "gold_proxy": 29,
+            "found": 28,
+            "matched": 28,
+            "f1": 0.9825
+          },
+          "action": {
+            "gold_proxy": 2,
+            "found": 5,
+            "matched": 2,
+            "f1": 0.5714
+          },
+          "negation": {
+            "gold_proxy": 3,
+            "found": 1,
+            "matched": 1,
+            "f1": 0.5
+          },
+          "count": {
+            "gold_proxy": 13,
+            "found": 14,
+            "matched": 11,
+            "f1": 0.8148
+          },
+          "eligible": 61,
+          "rho": 0.1253
+        }
+      },
+      "base": {
+        "chrF": 48.74137624187027,
+        "chrFpp": 46.913377948543456,
+        "BLEU": 18.389935660996823,
+        "signatures": {
+          "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+          "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+          "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+        },
+        "n": 98,
+        "chapters": 7,
+        "empty": 0,
+        "flagged": 0,
+        "flags": {},
+        "legacy": 0,
+        "relations": {
+          "all": {
+            "gold_proxy": 140,
+            "found": 172,
+            "matched": 101,
+            "f1": 0.6474
+          },
+          "side": {
+            "gold_proxy": 93,
+            "found": 140,
+            "matched": 83,
+            "f1": 0.7124
+          },
+          "edge": {
+            "gold_proxy": 29,
+            "found": 12,
+            "matched": 12,
+            "f1": 0.5854
+          },
+          "action": {
+            "gold_proxy": 2,
+            "found": 3,
+            "matched": 0,
+            "f1": 0.0
+          },
+          "negation": {
+            "gold_proxy": 3,
+            "found": 6,
+            "matched": 0,
+            "f1": 0.0
+          },
+          "count": {
+            "gold_proxy": 13,
+            "found": 11,
+            "matched": 6,
+            "f1": 0.5
+          },
+          "eligible": 61,
+          "rho": 0.3386
+        }
+      },
+      "tuned": {
+        "chrF": 67.41790814595242,
+        "chrFpp": 66.22183070481238,
+        "BLEU": 42.17805326129949,
+        "signatures": {
+          "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+          "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+          "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+        },
+        "n": 98,
+        "chapters": 7,
+        "empty": 0,
+        "flagged": 1,
+        "flags": {
+          "repetition": 1
+        },
+        "legacy": 0,
+        "relations": {
+          "all": {
+            "gold_proxy": 140,
+            "found": 137,
+            "matched": 125,
+            "f1": 0.9025
+          },
+          "side": {
+            "gold_proxy": 93,
+            "found": 92,
+            "matched": 85,
+            "f1": 0.9189
+          },
+          "edge": {
+            "gold_proxy": 29,
+            "found": 28,
+            "matched": 28,
+            "f1": 0.9825
+          },
+          "action": {
+            "gold_proxy": 2,
+            "found": 4,
+            "matched": 1,
+            "f1": 0.3333
+          },
+          "negation": {
+            "gold_proxy": 3,
+            "found": 1,
+            "matched": 1,
+            "f1": 0.5
+          },
+          "count": {
+            "gold_proxy": 13,
+            "found": 12,
+            "matched": 10,
+            "f1": 0.8
+          },
+          "eligible": 61,
+          "rho": 0.1091
+        }
+      }
+    },
+    "paired": {
+      "tuned minus 42": {
+        "delta_chrF": 1.4695339830835934,
+        "draws": 10000,
+        "seed": 42,
+        "interval95": [
+          0.974284035239636,
+          1.983849296460292
+        ],
+        "without_chapter": {
+          "Dusack_Ch2": 1.5179141807079048,
+          "Dusack_Ch4": 1.4268228405233856,
+          "Rapier_Ch4": 1.723037931479169,
+          "Rapier_Ch5": 1.354272991211019,
+          "Sword_Ch4": 1.2988753089809393,
+          "Sword_Ch6": 1.453648837461003,
+          "Sword_Ch9": 1.5351459073079923
+        }
+      },
+      "tuned minus base": {
+        "delta_chrF": 18.676531904082154,
+        "draws": 10000,
+        "seed": 42,
+        "interval95": [
+          15.876776642865106,
+          20.682626474045314
+        ],
+        "without_chapter": {
+          "Dusack_Ch2": 18.954997533465928,
+          "Dusack_Ch4": 17.732700398866548,
+          "Rapier_Ch4": 18.5533620534543,
+          "Rapier_Ch5": 18.144592284123142,
+          "Sword_Ch4": 19.29943616458513,
+          "Sword_Ch6": 18.72163618230597,
+          "Sword_Ch9": 19.182456257851868
+        }
+      },
+      "tuned minus 7": {
+        "delta_chrF": 1.0476778197184728,
+        "draws": 10000,
+        "seed": 42,
+        "interval95": [
+          0.5078713984857615,
+          1.3533422178986543
+        ],
+        "without_chapter": {
+          "Dusack_Ch2": 1.1634453510624354,
+          "Dusack_Ch4": 0.958173970933899,
+          "Rapier_Ch4": 1.0600901719808888,
+          "Rapier_Ch5": 0.9389852283513278,
+          "Sword_Ch4": 0.9930515931781798,
+          "Sword_Ch6": 1.0493049155430327,
+          "Sword_Ch9": 1.1424390101626472
+        }
+      },
+      "base minus 42": {
+        "delta_chrF": -17.20699792099856,
+        "draws": 10000,
+        "seed": 42,
+        "interval95": [
+          -19.12483084002568,
+          -14.456253097393287
+        ],
+        "without_chapter": {
+          "Dusack_Ch2": -17.437083352758023,
+          "Dusack_Ch4": -16.305877558343163,
+          "Rapier_Ch4": -16.83032412197513,
+          "Rapier_Ch5": -16.790319292912123,
+          "Sword_Ch4": -18.000560855604192,
+          "Sword_Ch6": -17.26798734484497,
+          "Sword_Ch9": -17.647310350543876
+        }
+      }
+    },
+    "chapters": [
+      "Dusack_Ch2",
+      "Dusack_Ch4",
+      "Rapier_Ch4",
+      "Rapier_Ch5",
+      "Sword_Ch4",
+      "Sword_Ch6",
+      "Sword_Ch9"
+    ]
+  },
+  "strict": {
+    "metrics": {
+      "42": {
+        "chrF": 65.4911960677481,
+        "chrFpp": 64.28637589301111,
+        "BLEU": 39.96177533441948,
+        "signatures": {
+          "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+          "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+          "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+        },
+        "n": 89,
+        "chapters": 7,
+        "empty": 0,
+        "flagged": 1,
+        "flags": {
+          "repetition": 1
+        },
+        "legacy": 0,
+        "relations": {
+          "all": {
+            "gold_proxy": 118,
+            "found": 117,
+            "matched": 106,
+            "f1": 0.9021
+          },
+          "side": {
+            "gold_proxy": 75,
+            "found": 76,
+            "matched": 69,
+            "f1": 0.9139
+          },
+          "edge": {
+            "gold_proxy": 26,
+            "found": 25,
+            "matched": 25,
+            "f1": 0.9804
+          },
+          "action": {
+            "gold_proxy": 2,
+            "found": 3,
+            "matched": 1,
+            "f1": 0.4
+          },
+          "negation": {
+            "gold_proxy": 3,
+            "found": 1,
+            "matched": 1,
+            "f1": 0.5
+          },
+          "count": {
+            "gold_proxy": 12,
+            "found": 12,
+            "matched": 10,
+            "f1": 0.8333
+          },
+          "eligible": 53,
+          "rho": 0.1037
+        }
+      },
+      "7": {
+        "chrF": 66.01689515218797,
+        "chrFpp": 64.79209799860199,
+        "BLEU": 40.370700662746756,
+        "signatures": {
+          "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+          "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+          "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+        },
+        "n": 89,
+        "chapters": 7,
+        "empty": 0,
+        "flagged": 1,
+        "flags": {
+          "repetition": 1
+        },
+        "legacy": 0,
+        "relations": {
+          "all": {
+            "gold_proxy": 118,
+            "found": 118,
+            "matched": 107,
+            "f1": 0.9068
+          },
+          "side": {
+            "gold_proxy": 75,
+            "found": 75,
+            "matched": 69,
+            "f1": 0.92
+          },
+          "edge": {
+            "gold_proxy": 26,
+            "found": 25,
+            "matched": 25,
+            "f1": 0.9804
+          },
+          "action": {
+            "gold_proxy": 2,
+            "found": 4,
+            "matched": 2,
+            "f1": 0.6667
+          },
+          "negation": {
+            "gold_proxy": 3,
+            "found": 1,
+            "matched": 1,
+            "f1": 0.5
+          },
+          "count": {
+            "gold_proxy": 12,
+            "found": 13,
+            "matched": 10,
+            "f1": 0.8
+          },
+          "eligible": 53,
+          "rho": 0.1206
+        }
+      },
+      "base": {
+        "chrF": 48.72602193555792,
+        "chrFpp": 46.88266151447509,
+        "BLEU": 18.11399706731334,
+        "signatures": {
+          "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+          "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+          "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+        },
+        "n": 89,
+        "chapters": 7,
+        "empty": 0,
+        "flagged": 0,
+        "flags": {},
+        "legacy": 0,
+        "relations": {
+          "all": {
+            "gold_proxy": 118,
+            "found": 141,
+            "matched": 84,
+            "f1": 0.6486
+          },
+          "side": {
+            "gold_proxy": 75,
+            "found": 111,
+            "matched": 67,
+            "f1": 0.7204
+          },
+          "edge": {
+            "gold_proxy": 26,
+            "found": 12,
+            "matched": 12,
+            "f1": 0.6316
+          },
+          "action": {
+            "gold_proxy": 2,
+            "found": 2,
+            "matched": 0,
+            "f1": 0.0
+          },
+          "negation": {
+            "gold_proxy": 3,
+            "found": 6,
+            "matched": 0,
+            "f1": 0.0
+          },
+          "count": {
+            "gold_proxy": 12,
+            "found": 10,
+            "matched": 5,
+            "f1": 0.4545
+          },
+          "eligible": 53,
+          "rho": 0.3227
+        }
+      },
+      "tuned": {
+        "chrF": 66.93134778318601,
+        "chrFpp": 65.71331862375533,
+        "BLEU": 41.398250869954005,
+        "signatures": {
+          "chrF": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1",
+          "chrFpp": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+          "BLEU": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.5.1"
+        },
+        "n": 89,
+        "chapters": 7,
+        "empty": 0,
+        "flagged": 1,
+        "flags": {
+          "repetition": 1
+        },
+        "legacy": 0,
+        "relations": {
+          "all": {
+            "gold_proxy": 118,
+            "found": 116,
+            "matched": 104,
+            "f1": 0.8889
+          },
+          "side": {
+            "gold_proxy": 75,
+            "found": 75,
+            "matched": 68,
+            "f1": 0.9067
+          },
+          "edge": {
+            "gold_proxy": 26,
+            "found": 25,
+            "matched": 25,
+            "f1": 0.9804
+          },
+          "action": {
+            "gold_proxy": 2,
+            "found": 4,
+            "matched": 1,
+            "f1": 0.3333
+          },
+          "negation": {
+            "gold_proxy": 3,
+            "found": 1,
+            "matched": 1,
+            "f1": 0.5
+          },
+          "count": {
+            "gold_proxy": 12,
+            "found": 11,
+            "matched": 9,
+            "f1": 0.7826
+          },
+          "eligible": 53,
+          "rho": 0.0803
+        }
+      }
+    },
+    "paired": {
+      "tuned minus 42": {
+        "delta_chrF": 1.4401517154379064,
+        "draws": 10000,
+        "seed": 42,
+        "interval95": [
+          0.99338571873142,
+          1.916943698041237
+        ],
+        "without_chapter": {
+          "Dusack_Ch2": 1.4913036268878557,
+          "Dusack_Ch4": 1.3324024200407365,
+          "Rapier_Ch4": 1.647853602371626,
+          "Rapier_Ch5": 1.4389340553491792,
+          "Sword_Ch4": 1.259024594911068,
+          "Sword_Ch6": 1.4219135504732776,
+          "Sword_Ch9": 1.5087536494474847
+        }
+      },
+      "tuned minus base": {
+        "delta_chrF": 18.205325847628096,
+        "draws": 10000,
+        "seed": 42,
+        "interval95": [
+          15.57244708185425,
+          19.965905591686578
+        ],
+        "without_chapter": {
+          "Dusack_Ch2": 18.480534712512963,
+          "Dusack_Ch4": 17.427451101652935,
+          "Rapier_Ch4": 17.920693634307774,
+          "Rapier_Ch5": 17.749528798524267,
+          "Sword_Ch4": 18.758986085876522,
+          "Sword_Ch6": 18.23888275162043,
+          "Sword_Ch9": 18.711037912531275
+        }
+      },
+      "tuned minus 7": {
+        "delta_chrF": 0.9144526309980421,
+        "draws": 10000,
+        "seed": 42,
+        "interval95": [
+          0.33290512871451483,
+          1.3107211834910686
+        ],
+        "without_chapter": {
+          "Dusack_Ch2": 1.0328701616554667,
+          "Dusack_Ch4": 0.7062764218801192,
+          "Rapier_Ch4": 0.8916929121962909,
+          "Rapier_Ch5": 0.8888916756970247,
+          "Sword_Ch4": 0.9301845061982164,
+          "Sword_Ch6": 0.9120003188664612,
+          "Sword_Ch9": 1.0046838461425978
+        }
+      },
+      "base minus 42": {
+        "delta_chrF": -16.76517413219019,
+        "draws": 10000,
+        "seed": 42,
+        "interval95": [
+          -18.46983150427907,
+          -14.167438522267112
+        ],
+        "without_chapter": {
+          "Dusack_Ch2": -16.989231085625107,
+          "Dusack_Ch4": -16.095048681612198,
+          "Rapier_Ch4": -16.27284003193615,
+          "Rapier_Ch5": -16.310594743175088,
+          "Sword_Ch4": -17.499961490965454,
+          "Sword_Ch6": -16.816969201147153,
+          "Sword_Ch9": -17.20228426308379
+        }
+      }
+    },
+    "chapters": [
+      "Dusack_Ch2",
+      "Dusack_Ch4",
+      "Rapier_Ch4",
+      "Rapier_Ch5",
+      "Sword_Ch4",
+      "Sword_Ch6",
+      "Sword_Ch9"
+    ]
+  }
+}
