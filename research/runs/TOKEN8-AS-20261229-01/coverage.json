@@ -1,0 +1,16 @@
+{
+  "all": {
+    "mixture": {
+      "tokens": 14328,
+      "eos": 98,
+      "cap": 0
+    }
+  },
+  "strict": {
+    "mixture": {
+      "tokens": 13200,
+      "eos": 89,
+      "cap": 0
+    }
+  }
+}

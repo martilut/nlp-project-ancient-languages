@@ -221,6 +221,13 @@
     "text": "Qwen gained 11.26 corpus chrF over NLLB. Leaving one chapter out at a time gave gains between 9.94 and 12.05. Model architecture and precision also differ."
   },
   {
+    "category": "Reported · TOKEN8",
+    "date": "29 Dec 2026",
+    "title": "Token averaging showed no clear advantage on Meyer",
+    "text": "Three Qwen3-8B adapters averaged 66.278 chrF at token level vs 66.370 for seed 7. The change was −0.092 [−0.241, +0.088]. One of two single-adapter controls differed by one token.",
+    "evidence": "research/runs/TOKEN8-AS-20261229-01/report.md"
+  },
+  {
     "category": "Decision · A1",
     "date": "23 Dec 2026",
     "title": "Keep the split and report sensitivity",
