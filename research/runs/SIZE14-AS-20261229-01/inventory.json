@@ -1,0 +1,111 @@
+{
+  "task": "SIZE14",
+  "source": "f559ae7d836ce177920fcb6294ec6e06b3eb5193",
+  "dev": "f5ed761bf4e3a3ba5ff36481bf573cd3d40807624297ecca39ecbda5959e1f72",
+  "inputs": {
+    "queries.json": "c752ce0ae26d93893743ae76aac7b049a88d40fdc9edcc7479288bf60bfd23f1",
+    "translation/h7.py": "4d804f4acb7fc28b4d271fb700e3ab10547d2413f598479e5281dab3f790b5f3",
+    "translation/fit.py": "d38c64b14624bc532c32d9b43f7212bf1be949efb0bf4d6cf873e46a7a4d90dc",
+    "translation/run_environment.py": "f86aab47aa3ac6793bd7fb1337539d23b70cdd5182a93026c2dfc186b018becd",
+    "research/runs/QDUEL-01/replay/baseline.py": "2157cfbccdd819cf2a8cdb4904d58060e7e7e9dd45de018c690f0706dfc5af8a",
+    "research/runs/Meyer-01/results.json": "829d0d0f76a9448534a88c0df159be7cd3aa843838c4c307adf1a06f4a5c6d12",
+    "meyer-train.jsonl": "9dba1e0e085f51e9d2cd086a930dffa276508e58b11a7b27a1f7b6f2901d9d4d",
+    "orders.json": "8bdff5aaabb532f47943cb267c83dcc48db51e6790639adcc55d8eef39af6bed",
+    "driver29.py": "e34cefec3099ef76ce5c44165a8d3422855a569b93745cb169ee07cc2a483de6"
+  },
+  "stock": {
+    "model/LICENSE": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+    "model/config.json": "e73c3664ca09b10a673fef0c22e8a6b456201d49bd4713c9691f775720e8857a",
+    "model/generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+    "model/merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "model/model-00001-of-00008.safetensors": "e942bdbdf08857d16a8fef7d1dae9fceabeb4e84def6043485fe2f6f085dab0e",
+    "model/model-00002-of-00008.safetensors": "f7c9c6eee628f5ad831d2d1d292e120505e5fcadeb38f88b4d3c4cb86306ccf9",
+    "model/model-00003-of-00008.safetensors": "dfb8c5df9404b41ad6ae74e8b6b367135f017b4467b884cf71b17c71954f18a9",
+    "model/model-00004-of-00008.safetensors": "eab286fec759e3e59ab228621aefa0fef14ed56039e06f959e67257d5af7604d",
+    "model/model-00005-of-00008.safetensors": "97f0dc2992e59da95c466eff6f4fd0c8335843bbc36ed5c913a6f5150748c0e6",
+    "model/model-00006-of-00008.safetensors": "9e8e76a013cd5e253865b792991e0b410f869b136b3c500079b531b09198e99e",
+    "model/model-00007-of-00008.safetensors": "0aee70ee6e91dc00d818804fb47f124d13ee4ad5b4a64553e09dbf9391cd5750",
+    "model/model-00008-of-00008.safetensors": "0d6b92296e326d39bbbaeb32c3ec454ac606da843d4c8ffa8edf010b62b8c9e0",
+    "model/model.safetensors.index.json": "62d7ad35757bae5e7baa452cb1483178b7daa50e869e923226b8da10871f7ebc",
+    "model/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "model/tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+    "model/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "outputs": {
+    "base.csv": "5b8641f93140d2bbe2dc5360be29dd9fd5ab237e3f81eecd370b1f0e84425a84",
+    "base.trace": "daafd88884786f018bd62506823d9c9eff50b36522f5583cc8a34152638bec17",
+    "tuned.csv": "1b1c0c86135e851b8de296ad2db2f0c0b3259c2415f99128d2b3311bc1c58c23",
+    "tuned.trace": "d33ff59ddd03f3c66a918445f584738a9f180e488d34ad93d370ad419ee6c030"
+  },
+  "systems": {
+    "42": {
+      "file": "q8-42/tuned.csv",
+      "sha256": "3817390082bccf8fe9ccd19156de2d6558582330ef42d80ee1196a7749928563",
+      "new": false
+    },
+    "7": {
+      "file": "q8-7/tuned.csv",
+      "sha256": "6583d49bc60310ade930373f7d7daa35d264e2157c949d9991cec7f696321470",
+      "new": false
+    },
+    "base": {
+      "file": "base.csv",
+      "sha256": "5b8641f93140d2bbe2dc5360be29dd9fd5ab237e3f81eecd370b1f0e84425a84",
+      "new": true
+    },
+    "tuned": {
+      "file": "tuned.csv",
+      "sha256": "1b1c0c86135e851b8de296ad2db2f0c0b3259c2415f99128d2b3311bc1c58c23",
+      "new": true
+    }
+  },
+  "pairs": [
+    [
+      "tuned",
+      "42"
+    ],
+    [
+      "tuned",
+      "base"
+    ],
+    [
+      "tuned",
+      "7"
+    ],
+    [
+      "base",
+      "42"
+    ]
+  ],
+  "packages": {
+    "accelerate": "1.16.0",
+    "bitsandbytes": "0.49.2",
+    "numpy": "2.5.5",
+    "peft": "0.18.0",
+    "sacrebleu": "2.5.1",
+    "scipy": "1.16.3",
+    "torch": "2.14.0",
+    "transformers": "4.57.6"
+  },
+  "durations": {
+    "base": {
+      "empty": 0,
+      "capped": 0,
+      "seconds": 318.40626973396866
+    },
+    "tuned": {
+      "empty": 0,
+      "capped": 0,
+      "seconds": 564.9216172500164,
+      "train_s": 284.03866271302104,
+      "steps": 484,
+      "peak_bytes": 23908168192
+    }
+  },
+  "attempts": [
+    {
+      "scheduled_s": 1925.38111,
+      "allocated_s": 1921.079431
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "all": {
+    "base": {
+      "tokens": 14862,
+      "eos": 98,
+      "cap": 0
+    },
+    "tuned": {
+      "tokens": 14380,
+      "eos": 98,
+      "cap": 0
+    }
+  },
+  "strict": {
+    "base": {
+      "tokens": 13685,
+      "eos": 89,
+      "cap": 0
+    },
+    "tuned": {
+      "tokens": 13228,
+      "eos": 89,
+      "cap": 0
+    }
+  }
+}

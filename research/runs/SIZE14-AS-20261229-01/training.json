@@ -1,0 +1,12 @@
+{
+  "adapter": "7aa2066bf7441cfb147b2d36b54f2c113e5b1912bf4f29de7e0eaeeae02bd836",
+  "tensors": 560,
+  "parameters": 64225280,
+  "updates": 484,
+  "warmup": 24,
+  "peak_lr": 5e-05,
+  "final_lr": 5.000000000000002e-06,
+  "max_norm": 10.345769882202148,
+  "clipped": 480,
+  "order": "c605cb23d9d38411ef3a5fb8ec82a385d58556d7eee68dc332b9c9ba259162da"
+}

@@ -92,6 +92,13 @@
     "evidence": "research/runs/CPU-02/report.md"
   },
   {
+    "category": "Reported · SIZE14",
+    "date": "29 Dec 2026",
+    "title": "Qwen3-14B gained 1.47 chrF with fewer matched technical relations",
+    "text": "At seed 42, 14B reached 67.418 vs 65.948 for 8B on 98 passages. The paired chapter interval was +0.974 to +1.984. Explicit relation matches fell from 128 to 125 of 140. Human review remains open.",
+    "evidence": "research/runs/SIZE14-AS-20261229-01/report.md"
+  },
+  {
     "category": "CPU-03 · Exploratory",
     "date": "26 Dec 2026",
     "title": "Qwen gained 23 edge matches after tuning",
