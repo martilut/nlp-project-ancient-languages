@@ -476,6 +476,24 @@
       "deliverable": "Registering a completed private replication for independent review. Same 484 train pairs and 98 dev sources, primary seed 42, additional 7 and 123, fixed sentence agreement and 89-row sensitivity. Seed 7 recovered after infrastructure loss. Include all controls, costs, chapter uncertainty and environment deviations. No test access.",
       "after": [],
       "proposed_by": "AngrySigma/AngrySigma"
+    },
+    {
+      "id": "SIZE14",
+      "title": "Does Qwen3-14B improve on the matched 8B Meyer fit?",
+      "area": "Translation",
+      "phase": 2,
+      "deliverable": "Retrospective registration of a completed private seed-42 comparison. One fresh 14B base and 484-update fit. Primary difference from the matched 8B seed 42 on 98 Meyer dev passages, with a second 89-row panel, chapter intervals, technical relation checks, costs and failures. No test access.",
+      "after": [],
+      "proposed_by": "AngrySigma/AngrySigma"
+    },
+    {
+      "id": "TOKEN8",
+      "title": "Does averaging next-token probabilities improve three Qwen3-8B adapters?",
+      "area": "Translation",
+      "phase": 2,
+      "deliverable": "Retrospective registration of a completed private inference study. Fixed equal-weight probability mixture, one shared prefix, separate caches. Compare with seed 7, sentence agreement and seed 42 on 98 Meyer dev passages and 89-row sensitivity. Report recovery, control mismatch, timing and chapter uncertainty. No test access.",
+      "after": [],
+      "proposed_by": "AngrySigma/AngrySigma"
     }
   ],
   "work": {
@@ -1164,6 +1182,22 @@
       "note": "REMATCH8-AS-20261228-01 · Matched seed 42 reached 65.9484 vs 65.9518 previously. Three-seed mean 65.9818 (SD 0.3728). Best single 66.3702, agreement 66.3045. Agreement minus seed 7 was −0.066 [−0.292, +0.035]. Seed 7 recovered once after infrastructure loss. Historical gaps are descriptive. Please review the paired analysis, recovery and 89-row sensitivity. Tested f559ae7d8.",
       "updated": "2026-12-28T23:27:21.907855+00:00",
       "link": "https://github.com/martilut/nlp-project-ancient-languages/pull/68"
+    },
+    "SIZE14": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-30T12:26:07.645206+00:00",
+      "note": "Retrospective registration of a completed private seed-42 comparison. One fresh 14B base and 484-update fit. Primary difference from the matched 8B seed 42 on 98 Meyer dev passages, with a second 89-row panel, chapter intervals, technical relation checks, costs and failures. No test access.",
+      "updated": "2026-12-29T12:26:07.645206+00:00"
+    },
+    "TOKEN8": {
+      "owner": "AngrySigma/AngrySigma",
+      "status": "active",
+      "approval": "",
+      "until": "2026-12-30T12:26:07.645206+00:00",
+      "note": "Retrospective registration of a completed private inference study. Fixed equal-weight probability mixture, one shared prefix, separate caches. Compare with seed 7, sentence agreement and seed 42 on 98 Meyer dev passages and 89-row sensitivity. Report recovery, control mismatch, timing and chapter uncertainty. No test access.",
+      "updated": "2026-12-29T12:26:07.645206+00:00"
     }
   },
   "preferences": {
