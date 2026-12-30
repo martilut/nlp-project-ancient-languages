@@ -1,0 +1,56 @@
+[
+  {
+    "seed": 42,
+    "stage": "base",
+    "trace": "2c1878cd05cffff1557d8b25fc370c7a6cf58399390fed6018d279c4827946e9",
+    "csv": "dd0d7f3f0521fb47d3e2dc1df8c80f161717c7358c75141de0229722d48c4799",
+    "steps": "1157214c5bebe887a8adb94388cf862f20afd6dbcd8721eb5bfbb4e683c43d17",
+    "adapter": "e6f7d3946d6658a7e8291a454bccadb80f0c02cb5703bbd5602255900083c890",
+    "receipt": "83d2434afc07994ace5dbaf6b05328203ec22d935e60bb4aef6e82c8930aab5e"
+  },
+  {
+    "seed": 42,
+    "stage": "tuned",
+    "trace": "3c677aead85d922eb5f6c088d08bd6aad53e92667c21b2cd0001bb84c02fd74a",
+    "csv": "3817390082bccf8fe9ccd19156de2d6558582330ef42d80ee1196a7749928563",
+    "steps": "1157214c5bebe887a8adb94388cf862f20afd6dbcd8721eb5bfbb4e683c43d17",
+    "adapter": "e6f7d3946d6658a7e8291a454bccadb80f0c02cb5703bbd5602255900083c890",
+    "receipt": "83d2434afc07994ace5dbaf6b05328203ec22d935e60bb4aef6e82c8930aab5e"
+  },
+  {
+    "seed": 7,
+    "stage": "base",
+    "trace": "2c1878cd05cffff1557d8b25fc370c7a6cf58399390fed6018d279c4827946e9",
+    "csv": "dd0d7f3f0521fb47d3e2dc1df8c80f161717c7358c75141de0229722d48c4799",
+    "steps": "6d2166f365f54f83c52366523cbba8c03348a26b576314ee87fd5b22ee955f28",
+    "adapter": "90ffc8b12751ae9bd19aec87721b7b3a61bd5889f0825ac8527eace5012f20cc",
+    "receipt": "649089a7ceeb9daec6a01fe67bc39ac5a949036cc6875ca2b3162c69203046c7"
+  },
+  {
+    "seed": 7,
+    "stage": "tuned",
+    "trace": "c55ba8c8a70efe41682d97bb5d517079da12dc7ddd0ef43034bac7a9fa223994",
+    "csv": "6583d49bc60310ade930373f7d7daa35d264e2157c949d9991cec7f696321470",
+    "steps": "6d2166f365f54f83c52366523cbba8c03348a26b576314ee87fd5b22ee955f28",
+    "adapter": "90ffc8b12751ae9bd19aec87721b7b3a61bd5889f0825ac8527eace5012f20cc",
+    "receipt": "649089a7ceeb9daec6a01fe67bc39ac5a949036cc6875ca2b3162c69203046c7"
+  },
+  {
+    "seed": 123,
+    "stage": "base",
+    "trace": "2c1878cd05cffff1557d8b25fc370c7a6cf58399390fed6018d279c4827946e9",
+    "csv": "dd0d7f3f0521fb47d3e2dc1df8c80f161717c7358c75141de0229722d48c4799",
+    "steps": "15954a239c53f94c051874427bb8c8208ee015748fe3a651de16ea1b52852378",
+    "adapter": "41ee5777b1f3517091bf0463babf90b7c52409b254dbbf7c9463a10a9784c4c6",
+    "receipt": "6fd224c1b67b4224e06cc180000b1f866c52fd2201d82bc9a0f1ca84b83f66d4"
+  },
+  {
+    "seed": 123,
+    "stage": "tuned",
+    "trace": "49182efdd605e517d11eed30a7710d7e8c94a1a767b596b7213cb25ca2e581c0",
+    "csv": "33441fa45d3fc49ee611dbc6f654fd6cb5fd0e32b7d03351a4b6018b96f80eae",
+    "steps": "15954a239c53f94c051874427bb8c8208ee015748fe3a651de16ea1b52852378",
+    "adapter": "41ee5777b1f3517091bf0463babf90b7c52409b254dbbf7c9463a10a9784c4c6",
+    "receipt": "6fd224c1b67b4224e06cc180000b1f866c52fd2201d82bc9a0f1ca84b83f66d4"
+  }
+]

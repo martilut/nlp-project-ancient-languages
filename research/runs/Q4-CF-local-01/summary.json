@@ -1,0 +1,116 @@
+{
+  "base": {
+    "direction": {
+      "n": 272,
+      "changed": 272,
+      "capped": null,
+      "legacy_flags": 0,
+      "empty": 0,
+      "directional_shift": 231
+    },
+    "edge": {
+      "n": 18,
+      "changed": 18,
+      "capped": null,
+      "legacy_flags": 0,
+      "empty": 0
+    },
+    "negation": {
+      "n": 23,
+      "changed": 23,
+      "capped": null,
+      "legacy_flags": 0,
+      "empty": 0
+    },
+    "height": {
+      "n": 50,
+      "changed": 50,
+      "capped": null,
+      "legacy_flags": 0,
+      "empty": 0
+    },
+    "action": {
+      "n": 59,
+      "changed": 59,
+      "capped": null,
+      "legacy_flags": 0,
+      "empty": 0
+    },
+    "time": {
+      "n": 10,
+      "changed": 10,
+      "capped": null,
+      "legacy_flags": 0,
+      "empty": 0
+    },
+    "number": {
+      "n": 11,
+      "changed": 11,
+      "capped": null,
+      "legacy_flags": 0,
+      "empty": 0
+    }
+  },
+  "full": {
+    "direction": {
+      "n": 272,
+      "changed": 270,
+      "capped": null,
+      "legacy_flags": 0,
+      "empty": 0,
+      "directional_shift": 232
+    },
+    "edge": {
+      "n": 18,
+      "changed": 18,
+      "capped": null,
+      "legacy_flags": 0,
+      "empty": 0
+    },
+    "negation": {
+      "n": 23,
+      "changed": 23,
+      "capped": null,
+      "legacy_flags": 0,
+      "empty": 0
+    },
+    "height": {
+      "n": 50,
+      "changed": 50,
+      "capped": null,
+      "legacy_flags": 0,
+      "empty": 0
+    },
+    "action": {
+      "n": 59,
+      "changed": 59,
+      "capped": null,
+      "legacy_flags": 1,
+      "empty": 0
+    },
+    "time": {
+      "n": 10,
+      "changed": 10,
+      "capped": null,
+      "legacy_flags": 0,
+      "empty": 0
+    },
+    "number": {
+      "n": 11,
+      "changed": 11,
+      "capped": null,
+      "legacy_flags": 0,
+      "empty": 0
+    }
+  },
+  "direction": {
+    "paired": {
+      "neither": 22,
+      "lost": 18,
+      "both": 213,
+      "gained": 19
+    },
+    "sources": 62,
+    "source_weighted_delta": 0.00588837685611879
+  }
+}

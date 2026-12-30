@@ -12,6 +12,13 @@
     "text": "Qwen3-8B improved from 46.85 to 65.95 chrF, a paired gain of 19.10 [16.64, 21.03]. Automated relation F1 rose from 0.616 to 0.914. All 98 passages had nonempty, uncapped predictions. One seed and one reference limit generalization."
   },
   {
+    "category": "Reported · CONTRAST-FT",
+    "date": "28 Dec 2026",
+    "title": "Contrastive training left the effect on direction uncertain",
+    "text": "Across 62 Meyer development passages with 272 direction edits, source-weighted success rose from 79.39% to 80.60%. The paired chapter interval for the change spanned −0.72 to +2.87 percentage points. The study missed its threshold for scaling up.",
+    "evidence": "research/runs/CONTRAST-FT-01/report.md"
+  },
+  {
     "category": "Exploratory · REF-MEYER",
     "date": "27 Dec 2026",
     "title": "Short ReF continuation showed no clear gain after Meyer tuning",
@@ -64,6 +71,20 @@
     "evidence": "research/runs/CPU-09/report.md"
   },
   {
+    "category": "Reported · REMATCH8",
+    "date": "28 Dec 2026",
+    "title": "Qwen3-8B reproduced the earlier Meyer score across three seeds",
+    "text": "The matched seed scored 65.948 chrF against 65.952 previously. The three-seed mean was 65.982 (SD 0.373). Seed 7 led at 66.370, while sentence agreement reached 66.305. These are exploratory development results on one reference.",
+    "evidence": "research/runs/REMATCH8-AS-20261228-01/report.md"
+  },
+  {
+    "category": "Reported · Q38",
+    "date": "29 Dec 2026",
+    "title": "Qwen3.8-27B reached 70.59 chrF on Meyer development",
+    "text": "The gain over SIZE14 was +3.17 [+2.43, +3.66] on 98 passages. The detector matched 129 of 140 cues but only one of three negations. One seed and a single reference limit interpretation.",
+    "evidence": "research/runs/Q38-AS-20261229-01/report.md"
+  },
+  {
     "category": "CPU-10 · Exploratory",
     "date": "27 Dec 2026",
     "title": "Detect near-identical contradictions",
@@ -92,6 +113,13 @@
     "evidence": "research/runs/CPU-02/report.md"
   },
   {
+    "category": "Reported · SIZE14",
+    "date": "29 Dec 2026",
+    "title": "Qwen3-14B gained 1.47 chrF with fewer matched technical relations",
+    "text": "At seed 42, 14B reached 67.418 vs 65.948 for 8B on 98 passages. The paired chapter interval was +0.974 to +1.984. Explicit relation matches fell from 128 to 125 of 140. Human review remains open.",
+    "evidence": "research/runs/SIZE14-AS-20261229-01/report.md"
+  },
+  {
     "category": "CPU-03 · Exploratory",
     "date": "26 Dec 2026",
     "title": "Qwen gained 23 edge matches after tuning",
@@ -104,6 +132,13 @@
     "title": "Retrieval found the same family for 420 of 426 queries",
     "text": "Hybrid hit@5 was 98.59% versus 76.67% expected at random. Historical relevance needs human judgment.",
     "evidence": "research/runs/CPU-04/report.md"
+  },
+  {
+    "category": "ATLAS-MT · Exploratory",
+    "date": "28 Dec 2026",
+    "title": "Historical context showed no clear gain for adapted Qwen",
+    "text": "Across 98 passages, historical context scored 1.486 chrF below plain Qwen. The 95% chapter interval for the difference was [−2.785, +0.350]. The glossary and training example also showed no clear gain. Human review is pending.",
+    "evidence": "research/runs/ATLAS-MT-AS-20261228-01/report.md"
   },
   {
     "category": "CPU-05 · Exploratory",
@@ -148,6 +183,13 @@
     "evidence": "research/runs/QDUEL-01/comparison.md"
   },
   {
+    "category": "Reported · ENSEMBLE",
+    "date": "28 Dec 2026",
+    "title": "Agreement among four Qwen adapters improved Meyer development chrF",
+    "text": "Selecting one existing translation per passage gave 64.465 chrF, up 0.581 [0.275, 0.825] over plain QDUEL-01. The gain held on 89 passages without eight-word overlap. Shared errors and the single reference limit interpretation.",
+    "evidence": "research/runs/ENSEMBLE-AS-20261228-01/report.md"
+  },
+  {
     "category": "F1 · F3",
     "title": "Fine-tuned Qwen leads on Meyer",
     "text": "On 98 passages Qwen rose from 44.73 to 57.73 chrF and OPUS-MT from 27.37 to 47.92. Both used 484 training pairs. Garber is the sole reference.",
@@ -160,6 +202,13 @@
     "text": "Removing nine passages with eight-word matches left Qwen ahead of NLLB by 11.48 chrF. All ten NLLB generation caps coincided with repetition.",
     "date": "24 Dec 2026",
     "evidence": "research/runs/DEV-02/report.md"
+  },
+  {
+    "category": "Reported · Q4MOE",
+    "date": "29 Dec 2026",
+    "title": "Qwen4-35B-A3B finished close to the 8B control on Meyer",
+    "text": "The tuned mixture scored 65.68 chrF, down 1.74 [−2.72, −0.94] from SIZE14. The difference from REMATCH8 was −0.27 [−1.11, +0.19]. Routing, template and precision differed.",
+    "evidence": "research/runs/Q4MOE-AS-20261229-01/report.md"
   },
   {
     "category": "MR3",
@@ -214,6 +263,13 @@
     "text": "Qwen gained 11.26 corpus chrF over NLLB. Leaving one chapter out at a time gave gains between 9.94 and 12.05. Model architecture and precision also differ."
   },
   {
+    "category": "Reported · TOKEN8",
+    "date": "29 Dec 2026",
+    "title": "Token averaging showed no clear advantage on Meyer",
+    "text": "Three Qwen3-8B adapters averaged 66.278 chrF at token level vs 66.370 for seed 7. The change was −0.092 [−0.241, +0.088]. One of two single-adapter controls differed by one token.",
+    "evidence": "research/runs/TOKEN8-AS-20261229-01/report.md"
+  },
+  {
     "category": "Decision · A1",
     "date": "23 Dec 2026",
     "title": "Keep the split and report sensitivity",
@@ -230,6 +286,13 @@
     "date": "23 Dec 2026",
     "title": "Can normalization distort a technique?",
     "text": "Compare matched raw and normalized translations. A changed historical spelling can help readability or change a technical term. Assess both."
+  },
+  {
+    "category": "SPELL · Exploratory",
+    "date": "28 Dec 2026",
+    "title": "Protecting eight spellings barely changed translation scores",
+    "text": "Compared with N1 alone, protecting selected spellings changed Qwen by +0.003 chrF and OPUS by −0.019. Both chapter intervals include zero. Technical readings still need human review.",
+    "evidence": "research/runs/SPELL-AS-20261228-01/report.md"
   },
   {
     "category": "Open question · RQ4",

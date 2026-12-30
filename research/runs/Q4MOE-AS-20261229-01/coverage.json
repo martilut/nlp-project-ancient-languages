@@ -1,0 +1,30 @@
+{
+  "all": {
+    "base": {
+      "cap": 0,
+      "eos": 98,
+      "reason": 0,
+      "tokens": 16350
+    },
+    "tuned": {
+      "cap": 0,
+      "eos": 98,
+      "reason": 0,
+      "tokens": 14621
+    }
+  },
+  "strict": {
+    "base": {
+      "cap": 0,
+      "eos": 89,
+      "reason": 0,
+      "tokens": 15061
+    },
+    "tuned": {
+      "cap": 0,
+      "eos": 89,
+      "reason": 0,
+      "tokens": 13465
+    }
+  }
+}

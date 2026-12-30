@@ -1,0 +1,196 @@
+{
+  "env": {
+    "device": "Tesla T4",
+    "versions": {
+      "torch": "2.14.1+cu130",
+      "transformers": "4.57.6",
+      "peft": "0.18.0",
+      "sentencepiece": "0.2.3"
+    }
+  },
+  "paired": {
+    "oberhau": {
+      "paired": {
+        "lost": 4,
+        "neither": 3,
+        "both": 5
+      },
+      "review_ids": [
+        "945",
+        "1236",
+        "1242",
+        "1255"
+      ]
+    }
+  },
+  "metrics": {
+    "qwen-base": {
+      "n": 98,
+      "empty": 0,
+      "capped": null,
+      "legacy_flags": 0,
+      "BLEU": 16.215803629731848,
+      "chrF": 45.92869684976345,
+      "chrFpp": 44.269626983188346,
+      "oberhau": {
+        "n": 12,
+        "hits": 3,
+        "outside": 86,
+        "other_hits": 12
+      },
+      "ochs": {
+        "n": 13,
+        "hits": 10,
+        "outside": 85,
+        "other_hits": 0
+      },
+      "sterck": {
+        "n": 12,
+        "hits": 11,
+        "outside": 85,
+        "other_hits": 0
+      },
+      "winden": {
+        "n": 6,
+        "hits": 4,
+        "outside": 92,
+        "other_hits": 2
+      },
+      "schwach": {
+        "n": 4,
+        "hits": 4,
+        "outside": 93,
+        "other_hits": 0
+      }
+    },
+    "qwen-full": {
+      "n": 98,
+      "empty": 0,
+      "capped": null,
+      "legacy_flags": 0,
+      "BLEU": 28.916626232030815,
+      "chrF": 56.67682777563534,
+      "chrFpp": 55.438624732264344,
+      "oberhau": {
+        "n": 12,
+        "hits": 9,
+        "outside": 86,
+        "other_hits": 25
+      },
+      "ochs": {
+        "n": 13,
+        "hits": 13,
+        "outside": 85,
+        "other_hits": 0
+      },
+      "sterck": {
+        "n": 12,
+        "hits": 12,
+        "outside": 85,
+        "other_hits": 0
+      },
+      "winden": {
+        "n": 6,
+        "hits": 3,
+        "outside": 92,
+        "other_hits": 1
+      },
+      "schwach": {
+        "n": 4,
+        "hits": 4,
+        "outside": 93,
+        "other_hits": 1
+      }
+    },
+    "qwen-oberhau-excluded": {
+      "n": 98,
+      "empty": 0,
+      "capped": 0,
+      "legacy_flags": null,
+      "BLEU": 28.158048889370804,
+      "chrF": 56.37560337479896,
+      "chrFpp": 55.113738445816765,
+      "oberhau": {
+        "n": 12,
+        "hits": 5,
+        "outside": 86,
+        "other_hits": 23
+      },
+      "ochs": {
+        "n": 13,
+        "hits": 13,
+        "outside": 85,
+        "other_hits": 0
+      },
+      "sterck": {
+        "n": 12,
+        "hits": 12,
+        "outside": 85,
+        "other_hits": 0
+      },
+      "winden": {
+        "n": 6,
+        "hits": 3,
+        "outside": 92,
+        "other_hits": 1
+      },
+      "schwach": {
+        "n": 4,
+        "hits": 4,
+        "outside": 93,
+        "other_hits": 1
+      }
+    },
+    "qwen-oberhau-matched": {
+      "n": 98,
+      "empty": 0,
+      "capped": 0,
+      "legacy_flags": null,
+      "BLEU": 27.60874046286651,
+      "chrF": 55.68614270312655,
+      "chrFpp": 54.44846262335127,
+      "oberhau": {
+        "n": 12,
+        "hits": 9,
+        "outside": 86,
+        "other_hits": 24
+      },
+      "ochs": {
+        "n": 13,
+        "hits": 13,
+        "outside": 85,
+        "other_hits": 0
+      },
+      "sterck": {
+        "n": 12,
+        "hits": 12,
+        "outside": 85,
+        "other_hits": 0
+      },
+      "winden": {
+        "n": 6,
+        "hits": 4,
+        "outside": 92,
+        "other_hits": 1
+      },
+      "schwach": {
+        "n": 4,
+        "hits": 4,
+        "outside": 93,
+        "other_hits": 1
+      }
+    }
+  },
+  "sha256": {
+    "input.json": "35e1910691e1f5b799339d106f9cbb0db9e1a2e3859d42eea6c507b1367283ac",
+    "qwen-base.json": "a7df1e4c37fdfdbd2caf52685d3a8efeed48db66512f85bb7878ccd7963b2fb3",
+    "qwen-full.json": "9aea8ef4b82f35c88e3cce3512ba8bbdcb82d444b5bda6d0751668a7ad306f3f",
+    "qwen-full-loss.json": "08c830872e456b6c790803764ae8bf5142d03aaa9bb47976d683d5e94bceb8e4",
+    "qwen-oberhau-excluded.json": "5de6ccae430660830f14c3d1e0017b7fdc6b927dad5cf4280cbaea2a087eedb5",
+    "qwen-oberhau-excluded-loss.json": "5ea1a61822ae9ded061cfe0dec8ded3f2dc871eba4a1d45cf8a062d4b46aeeca",
+    "qwen-oberhau-matched.json": "88562803bf45bd9f9ad6f364ca508c1c4841a6a6b7f3d83a8566472b3c4bf283",
+    "qwen-oberhau-matched-loss.json": "848f853db29389031c9aca63a2ab9251fd1f06faa3009d9ba135557a6217426c",
+    "qwen-base-cf.json": "e592a808cc2258db0ced499b6147b388da5c93adfe912913db358a6ffbe807cf",
+    "qwen-full-cf.json": "bd72b4fab1dd79cc22e6a6f5b078b2847a1c5196e106dedeb67db50debd5aba8"
+  }
+}
