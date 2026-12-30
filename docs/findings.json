@@ -325,5 +325,12 @@
     "title": "Qwen features improved POS tagging on three held-out ReF works",
     "text": "Accuracy averaged 85.01% versus 80.93% for the character CNN–BiLSTM across three seeds. The gain fell to 2.25 points without Neues Buch Köln. The published 90.88% used different partitions and resources.",
     "evidence": "research/runs/REF-POS-senmour-01/report.md"
+  },
+  {
+    "category": "ReF · Exploratory",
+    "date": "28 Dec 2026",
+    "title": "Qwen3-8B led on development data. CHLG helped in five separate sentence splits.",
+    "text": "Qwen3-8B LoRA scored 91.59% on development, 0.91 points above joint GBERT. No new held-out document score is available. In a separate reconstruction, CHLG raised mean GBERT evaluation accuracy from 89.34% to 90.39%. The original Table 3 split remains unavailable.",
+    "evidence": "research/runs/REF-ADAPT-senmour-01/report.md"
   }
 ]

@@ -24,3 +24,6 @@ research/runs/**/private/
 
 # Local translations and environment records from research runners
 /results/
+
+data/proxy/
+data/chlg/

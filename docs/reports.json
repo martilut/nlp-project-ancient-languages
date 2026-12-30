@@ -77,6 +77,7 @@
   "QDUEL-02": "Weapon + glossary",
   "QDUEL-03": "Glossary + retrieval",
   "QDUEL-04": "Weighted loss + accumulation",
+  "REF-ADAPT-senmour-01": "Larger POS taggers and CHLG transfer",
   "REF-MEYER-senmour-01": "Does historical continuation help after Meyer supervision?",
   "REF-POS-senmour-01": "POS tagging on three held-out ReF works",
   "REMATCH8-AS-20261228-01": "Three Qwen3-8B fits and sentence agreement on Meyer",
