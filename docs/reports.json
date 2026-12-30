@@ -72,6 +72,7 @@
   "Q38-AS-20261229-01": "Qwen3.8-27B on Meyer",
   "Q4-CF-local-01": "Does Qwen change direction when the German changes?",
   "Q4-HOLD-local-01": "Qwen3-4B and Oberhau",
+  "Q4MOE-AS-20261229-01": "Qwen4-35B-A3B on Meyer",
   "QDUEL-01": "Original LoRA",
   "QDUEL-02": "Weapon + glossary",
   "QDUEL-03": "Glossary + retrieval",
