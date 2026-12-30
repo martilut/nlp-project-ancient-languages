@@ -1,0 +1,120 @@
+{
+  "task": "Q38",
+  "dev": "f5ed761bf4e3a3ba5ff36481bf573cd3d40807624297ecca39ecbda5959e1f72",
+  "inputs": {
+    "queries.json": "c752ce0ae26d93893743ae76aac7b049a88d40fdc9edcc7479288bf60bfd23f1",
+    "translation/h7.py": "463ac30f230fd602eae5bdc228f5cd1c1af8fae2d918b9d78a148296f31cfb99",
+    "translation/fit.py": "d38c64b14624bc532c32d9b43f7212bf1be949efb0bf4d6cf873e46a7a4d90dc",
+    "translation/run_environment.py": "f86aab47aa3ac6793bd7fb1337539d23b70cdd5182a93026c2dfc186b018becd",
+    "research/runs/QDUEL-01/replay/baseline.py": "2157cfbccdd819cf2a8cdb4904d58060e7e7e9dd45de018c690f0706dfc5af8a",
+    "research/runs/Meyer-01/results.json": "829d0d0f76a9448534a88c0df159be7cd3aa843838c4c307adf1a06f4a5c6d12",
+    "meyer-train.jsonl": "9dba1e0e085f51e9d2cd086a930dffa276508e58b11a7b27a1f7b6f2901d9d4d",
+    "orders.json": "8bdff5aaabb532f47943cb267c83dcc48db51e6790639adcc55d8eef39af6bed",
+    "driver29.py": "12e87a4ffcb70b6daee3dde12f8df0306e7fa7c3aa8105c1e1de54cdf7decd85",
+    "qport.py": "cb8901ab698e80e655b000f42a83785ef0ba6ca94af67a66d1563153b839d51a",
+    "order27": "e4aa21b6ed6fef83bc359d3fadd917382259e7a539a7c8ad92a3280b7a85ab2d",
+    "condition": "da4270e3735a3418c9d462af2e17d045132dede43df058e85b1f0399fcf96f1b"
+  },
+  "stock": {
+    "model/LICENSE": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+    "model/chat_template.jinja": "af16f654968d47d09a6c604e00370b12dbc21f76456f59c9e98b82e84d9f6375",
+    "model/config.json": "191e0af232104ed8b65258cf3fb2b842e288008baca7633c11b82a1ac7203aab",
+    "model/generation_config.json": "e70c136c1b78ddc1fb0905bac8e733a4dc448d4f852a5dd75143fffc70be550e",
+    "model/merges.txt": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+    "model/model.safetensors.index.json": "77042094076611b69791a610065f28b7013b8c621795fa86ddccc8bac7d1b9df",
+    "model/tokenizer.json": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3",
+    "model/tokenizer_config.json": "207c03c41a06a9c3b0cc527d8a56115159c1eac6b59a4ffae85b646e773d074e",
+    "model/vocab.json": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+    "model/model-00001-of-00018.safetensors": "ba0ce20aae489ad196733da5064bcdf159a1fe84f53336648196e1ebb7751b1c",
+    "model/model-00002-of-00018.safetensors": "06a148c01bfbe3faa14a5f184a7ff29a706f7ae1c8b2705d2058e26d17a001fb",
+    "model/model-00003-of-00018.safetensors": "2e1bf62cbcd406eaa64b60d10353e1f0ef4039d0976e56f05cabe953454f9968",
+    "model/model-00004-of-00018.safetensors": "511e34063187882659753c4d93f3859f93c019fd438d8813071921c81d9a3f1a",
+    "model/model-00005-of-00018.safetensors": "635cb53446dc74f219740fc59e18b774f877b803b9722e289ca62575a6efa701",
+    "model/model-00006-of-00018.safetensors": "0bc5214fac607f0e6cc92eec3789d4b8559410ef9fce66621ba8158e8410dae0",
+    "model/model-00007-of-00018.safetensors": "80b0c49033e9a0d5762562aa12f4acdb7f54da586f3d0110f28c48d91cf07892",
+    "model/model-00008-of-00018.safetensors": "7192c5b66185d3592927daabee1cc19e6f6e0ce75988ee20e824b624765fda79",
+    "model/model-00009-of-00018.safetensors": "af3c48cc37af44f3db6ae0579baf019180d48d9c527caa0a1f03ff85813a56d8",
+    "model/model-00010-of-00018.safetensors": "163490a76f3bea3a40855b7efc04ce6d27afaf1a34f0bbde495b9491f76457c9",
+    "model/model-00011-of-00018.safetensors": "5f3ae1b948aeee39da77aec558e8236cd65fe4d7cb7686a76bb007acc563c6d8",
+    "model/model-00012-of-00018.safetensors": "a3de1c7114677a8f5ac5c4892c90e8238ea5c1e2038c80e757dfc87c3902ca55",
+    "model/model-00013-of-00018.safetensors": "06ab79a41f74c9c5cb734816feb0c7fc364104b227165ee7391231e1155aa02a",
+    "model/model-00014-of-00018.safetensors": "4138ed94603065ba884bbcadedb04d7718bb40117e85e6f5c6fc5b9c05b7a85b",
+    "model/model-00015-of-00018.safetensors": "69224e27b9de4e7dbf6fc936c6eaae08447bda3b80a6c31a871ab451173afd22",
+    "model/model-00016-of-00018.safetensors": "73cb9a1089fb6155cb648609478d6633be8a5c7d9ca5a05bc8925ce8a553cefe",
+    "model/model-00017-of-00018.safetensors": "beb51f01056142ac4984bd800507b0dd0fd18de57f8e9ef6ea41d1a3598983a8",
+    "model/model-00018-of-00018.safetensors": "1d3479509e21494658f9b64d317f5ea8e55c4025d28c702d6c4d0b356ce8ea06"
+  },
+  "device": {
+    "gpu": "NVIDIA H200",
+    "driver": "13.0",
+    "python": "3.12.11",
+    "seed": 42,
+    "quant": "nf4 double",
+    "reentrant_checkpointing": false
+  },
+  "training": {
+    "steps": 484,
+    "tensors": 992,
+    "parameters": 116727808,
+    "clipped": 481,
+    "peak_norm": 14.228474617004395,
+    "last_loss": 0.47991785407066345
+  },
+  "outputs": {
+    "adapter/adapter_config.json": "841c7f86239b17ccf8c240fe552edcf53c052436937e1c4d0feea1fb03bb1945",
+    "adapter/adapter_model.safetensors": "66599b501d11405afebda2d03540a85176506e5c1313f4a80d22b51f683ec659",
+    "adapter/README.md": "874326b5544b56123667ada084b09874d3670e203b985c73e6149a7576dc92b2",
+    "base.csv": "42c8f5b566d8d39dfcd175c9480753c5a5e6612a476202c3b8a4d7e05b45e2f0",
+    "base.json": "685d8858f2f910aaeda95700cc273a31c1058965cc5b1a6469525c89a6e3240a",
+    "baseline.py": "2157cfbccdd819cf2a8cdb4904d58060e7e7e9dd45de018c690f0706dfc5af8a",
+    "base.trace": "57219fda949cf8639943adb241abb457d0927af4b34207885100cc12390d228a",
+    "device.json": "84bcfc16c582c309d76bc901630384227c8cff1cdd176f7cfb5261502e92a96b",
+    "environment.txt": "3ce2fb9bc5cd0abf65db7754775ed0a1f9b671a13def5cd1907919bb96ff8050",
+    "f1.json": "96f9a811a8da5c7faa595bc7a349824de961cd6660bdd88d35ff314e66d4c0e4",
+    "params.json": "8e7476c515b21e60115f01765e0fe7883138e1d0c3abb1909f3c1f753dea26e2",
+    "steps.jsonl": "a52c0edabc2ca17af456cf963dfd24a16eb2b7ad823bf64cd23e698cd99fc80d",
+    "tuned.csv": "ceb7b80b5fc4260e6adc3286bf545fedf351684bd843b78bec254b500c920120",
+    "tuned.json": "acab20348ba13223070bfce9a2da3c140a8a59b980b2045abbaa9b6c55476c3d",
+    "tuned.trace": "ec3d467a820f18b1b4124a2085a56b41eb21779d57cb1969ee1e1b41e0189b21"
+  },
+  "systems": {
+    "14B": {
+      "file": "q14-42/tuned.csv",
+      "sha256": "1b1c0c86135e851b8de296ad2db2f0c0b3259c2415f99128d2b3311bc1c58c23",
+      "new": false
+    },
+    "42": {
+      "file": "q8-42/tuned.csv",
+      "sha256": "3817390082bccf8fe9ccd19156de2d6558582330ef42d80ee1196a7749928563",
+      "new": false
+    },
+    "base": {
+      "file": "base.csv",
+      "sha256": "42c8f5b566d8d39dfcd175c9480753c5a5e6612a476202c3b8a4d7e05b45e2f0",
+      "new": true
+    },
+    "tuned": {
+      "file": "tuned.csv",
+      "sha256": "ceb7b80b5fc4260e6adc3286bf545fedf351684bd843b78bec254b500c920120",
+      "new": true
+    }
+  },
+  "pairs": [
+    [
+      "tuned",
+      "14B"
+    ],
+    [
+      "tuned",
+      "base"
+    ],
+    [
+      "tuned",
+      "42"
+    ],
+    [
+      "base",
+      "14B"
+    ]
+  ]
+}
